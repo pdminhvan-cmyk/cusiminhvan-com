@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tap-a-ham", "sa455", "sa458", "sa459", "sa461", "sa462", "muoi-tam-gioi", "chanh-tu-duy", "ba-coi", "nghiep", "niet-ban", "han-tang", "tuong-duong-pali"]
 work: "Saṃyukta Āgama (Tạp A-hàm 雜阿含), T99 - nhóm kinh số 455, 458, 459, 461, 462"
-uids: ["sa455", "sa458", "sa459", "sa461", "sa462"]
+uids: ["sa455", "sa456", "sa457", "sa458", "sa459", "sa461", "sa462"]
 heroImage: "/images/posts/sa455-462-hero-v1.webp"
 heroAlt: "Cánh đồng cỏ khô ven làng lúc chiều, khói mỏng bốc lên ở xa, không có người - Cánh đồng hoang bốc lửa, tự mình làm và ba giới, Tạp A-hàm 455-462"
 faq:
@@ -51,7 +51,47 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 455 - T99 0125a07–a29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa455/vi/tue_sy-thang" target="_blank" rel="noopener">sa455/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 2. SA458 - Kinh Nhân (<span class="han">因</span>)
+## 2. SA456 - Bảy giới: từ quang giới đến diệt giới
+
+<div class="kinh"><div class="kinh-head">Bảy giới: từ quang giới đến diệt giới - SA 456 1-12</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「有光界、淨界、無量空入處界、無量識入處界、無所有入處界、非想非非想入處界、有滅界。」時，有異比丘從座起，整衣服，稽首禮足，合掌白佛言：「世尊！彼光界、淨界、無量空入處界、無量識入處界、無所有入處界、非想非非想入處界、滅界。如此諸界，何因緣可知？」佛告比丘：「彼光界者，緣闇故可知，淨界緣不淨故可知，無量空入處界者，緣色故可知，無量識入處界者，緣內故可知，無所有入處界者，緣所有可知，非想非非想入處界者，緣有第一故可知，滅界者，緣有身可知。」諸比丘白佛言：「世尊！彼光界，乃至滅界，以何正受而得？」佛告比丘：「彼光界、淨界、無量空入處界、無量識入處界、無所有入處界，此諸界於自行正受而得，非想非非想入處界，於第一有正受而得，滅界者，於有身滅正受而得。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Đức Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà thuộc nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
+<p class="viet">“Có quang giới, tịnh giới, vô lượng không nhập xứ giới, vô lượng thức nhập xứ giới, vô sở hữu nhập xứ giới, phi tưởng phi phi tưởng nhập xứ giới, hữu diệt giới.”</p>
+<p class="viet">Khi ấy có Tỳ-kheo từ chỗ ngồi đứng dậy, sửa lại y phục, cúi đầu lễ dưới chân Phật, chắp tay, bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, có quang giới, tịnh giới, vô lượng không nhập xứ giới, vô lượng thức nhập xứ giới, vô sở hữu nhập xứ giới, phi tưởng phi phi tưởng nhập xứ giới, diệt giới. Các thứ giới như vậy do nhân duyên gì để có thể biết?”</p>
+<p class="viet">Phật bảo Tỳ-kheo:</p>
+<p class="viet">“Quang giới kia do duyên tối tăm mà được biết. Tịnh giới do duyên bất tịnh nên biết. Vô lượng không nhập xứ giới do duyên sắc mà biết. Vô lượng thức nhập xứ giới do không mà được biết. Vô sở hữu nhập xứ giới do duyên sở hữu mà được biết. Phi tưởng phi phi tưởng nhạâp xứ giới do duyên hữu đệ nhất mà được biết. Diệt giới là do duyên hữu thân mà được biết”.</p>
+<p class="viet">Các Tỳ-kheo bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, từ quang giới cho đến diệt giới này do vào chánh thọ gì mà đạt được?”</p>
+<p class="viet">Phật bảo các Tỳ-kheo:</p>
+<p class="viet">“Quang giới, tịnh giới, vô lượng không nhập xứ giới, vô lượng thức nhập xứ giới, vô sở hữu nhập xứ giới; các cõi này ngay nơi chánh thọ đang tự hành mà đạt được. Phi tưởng phi phi tưởng nhập xứ giới ở nơi chánh thọ của đệ nhất hữu mà đạt được và diệt giới do chánh thọ của diệt hữu thân mà đạt được.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe lời Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 456 - T99 0116c12–0117a02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa456/vi/tue_sy-thang" target="_blank" rel="noopener">sa456/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Đức Phật nêu bảy giới: quang giới, tịnh giới, bốn vô sắc nhập xứ giới và diệt giới. Một Tỳ-kheo hỏi mỗi giới duyên đâu mà có và do chánh thọ nào mà đạt; Phật lần lượt trả lời, như quang giới duyên bóng tối, diệt giới duyên hữu thân và đạt được do chánh thọ diệt hữu thân.
+
+## 3. SA457 - Duyên giới mà sanh thuyết
+
+<div class="kinh"><div class="kinh-head">Duyên giới mà sanh thuyết - SA 457 1-10</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國東園鹿子母講堂。爾時，世尊晡時從禪覺，於講堂陰中敷座，於大眾前坐，說優檀那句，告諸比丘：「緣界故生說，非不界，緣界故生見，非不界，緣界故生想，非不界。緣下界，我說生下說、下見、下想、下思、下欲、下願、下士夫、下所作、下施設、下建立、下部分、下顯示、下受生。如是中。如是勝界，緣勝界，我說彼生勝說、勝見、勝想、勝思、勝願、勝士夫、勝所作、勝施設、勝建立、勝部分、勝顯示、勝受生勝。」時，有婆迦利比丘在佛後執扇扇佛，白佛言：「世尊！若於三藐三佛陀起非三藐三佛陀見，彼見亦緣界而生耶？」佛告比丘：「於三藐三佛陀起非三藐三佛陀見，亦緣界而生，非不界。所以者何？凡夫界者，是無明界，如我先說，緣下界生下說、下見，乃至下受生，中勝界生勝說、勝見，乃至勝受生。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nhge như vầy:</p>
+<p class="viet">Một thời, Đức Phật ở tại giảng đường Lộc mẫu, Đông viên, nước Xá-vệ. Bấy giờ vào buổi chiều, Đức Thế Tôn sau khi từ thiền tịnh tỉnh giác, đến trong bóng mát giảng đường, trải tòa, ngồi trước đại chúng, nói những câu kệ Ưu-đàn-na, rồi bảo các Tỳ-kheo:</p>
+<p class="viet">“Vì duyên giới mà sanh thuyết, chứ không phải không do giới. Duyên giới mà sanh kiến, không phải không do giới, Duyên giới mà sanh tưởng, không phải không do giới. Duyên giới hạ liệt, Ta nói, sanh thuyết hạ liệt, kiến hạ liệt, tưởng hạ liệt, tư hạ liệt, dục hạ liệt, nguyện hạ liệt, hạ sĩ phu hạ liệt, sở tác hạ liệt, thi thiết hạ liệt, kiến lập hạ liệt, hạ bộ phận hạ liệt, hạ hiển thị hạ liệt, hạ thọ sanh hạ liệt.</p>
+<p class="viet">“Trung giới cũng như vậy.</p>
+<p class="viet">“Cũng vậy, đối với giới thù thắng. Do duyên thắng giới, Ta nói kia sanh thuyết thù thắng, kiến thù thắng, tưởng thù thắng, nguyện thù thắng, sĩ phu thù thắng, sở tác thù thắng, thi thiết thù thắng, kiến lập thù thắng, bộ phận thù thắng, hiển thị thù thắng, thọ sanh thù thắng”.</p>
+<p class="viet">Bấy giờ có Tỳ-kheo Bà-ca-lị đang đứng sau, cầm quạt hầu Phật, bạch rằng:</p>
+<p class="viet">“Bạch Thế Tôn, nếu đối với Chánh đẳng Chánh giác, mà khởi lên kiến giải không phải Chánh đẳng Chánh giác, thì các kiến giải này cũng duyên theo giới mà sanh chăng?”</p>
+<p class="viet">Phật bảo Tỳ-kheo:</p>
+<p class="viet">“Đối với Chánh đẳng Chánh giác mà khởi kiến giải không phải Chánh đẳng Chánh giác, cũng duyên theo giới mà sanh ra, không phải không duyên giới. Vì sao? Giới của phàm phu là vô minh giới. Như trước Ta đã nói, duyên hạ giới sanh hạ thuyết, hạ kiến,… cho đến, hạ thọ sanh. Duyên trung giới cũng như vậy, đối với thắng giới, cũng sanh thắng thuyết, thắng kiến, cho đến, thắng thọ sanh.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe lời Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 457 - T99 0117a04–a20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa457/vi/tue_sy-thang" target="_blank" rel="noopener">sa457/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Buổi chiều tại giảng đường Lộc mẫu, Thế Tôn nói kệ Ưu-đàn-na rồi dạy: do duyên giới mà sanh thuyết, sanh kiến, sanh tư duy, sanh thọ. Duyên hạ giới thì sanh hạ thuyết cho đến hạ thọ sanh; trung giới và thắng giới cũng như vậy.
+
+## 4. SA458 - Kinh Nhân (<span class="han">因</span>)
 
 <div class="kinh"><div class="kinh-head">Cánh đồng hoang bốc lửa - SA 458 ¶1-12</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「有因生欲想，非無因，有因生恚想、害想，非無因。「云何因生欲想？謂緣欲界也。緣欲界故，生欲想、欲欲、欲覺、欲熱、欲求。愚癡凡夫起欲求已，此眾生起三處邪，謂身、口、心。如是邪因緣故，現法苦住，有苦、有礙、有惱、有熱，身壞命終，生惡趣中，是名因緣生欲想。「云何因緣生恚想、害想？謂害界也。緣害界，生害想、害欲、害覺、害熱、害求，愚癡凡夫起害求已，此眾生起三處邪，謂身、口、心。起三處邪因緣已，現法苦住，有苦、有礙、有惱、有熱，身壞命終，生惡趣中，是名因緣生害想。「諸比丘！若諸沙門、婆羅門如是安於生，生危嶮想，不求捨離，不覺、不吐，彼則現法苦住，有苦、有礙、有惱、有熱，身壞命終，生惡趣中。譬如城邑聚落不遠有曠野，大火卒起，彼無有力能滅火者，當知彼諸野中眾生悉被火害。如是諸沙門、婆羅門安於生，生危嶮想，身壞命終，生惡趣中。「諸比丘！有因生出要想，非無因。云何有因生出要想？謂出要界，緣出要界，生出要想、出要欲、出要覺、出要熱、出要求，謂彼慧者出要求時，眾生三處生正，謂身、口、心，彼如是生正因緣已，現法樂住，不苦、不礙、不惱、不熱，身壞命終，生善趣中，是名因緣生出要想。「云何因緣生不恚、不害想？謂不害界也，不害界因緣生不害想、不害欲、不害覺、不害熱、不害求，彼慧者不害求時，眾生三處正，謂身、口、心。彼正因緣生已，現法樂住，不苦、不礙、不惱、不熱，身壞命終，生善趣中，是名因緣生不害想。「若諸沙門、婆羅門安於生，生不害想，不捨離、不覺、不吐，現法樂住，不苦、不礙、不惱、不熱，身壞命終，生善趣中。譬如城邑聚落邊有曠野，大火卒起，有人堪能手足滅火，當知彼諸眾生依草木者，悉不被害。如是諸沙門、婆羅門安於生，生正想，不捨、不覺、不吐，現法樂住，不苦、不礙、不惱、不熱，身壞命終，生善趣中。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -72,7 +112,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 458 - T99 0117a22–c01 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa458/vi/tue_sy-thang" target="_blank" rel="noopener">sa458/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 3. SA459 - Kinh Tự Tác (<span class="han">自作</span>)
+## 5. SA459 - Kinh Tự Tác (<span class="han">自作</span>)
 
 <div class="kinh"><div class="kinh-head">Tự mình làm hay cái khác làm? - SA 459 ¶1-13</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。時，有婆羅門來詣佛所，與世尊面相慰勞已，於一面住，白佛言：「眾生非自作、非他作？」佛告婆羅門：「如是論者，我不與相見，汝今自來，而言我非自作、非他作？」婆羅門言：「云何？瞿曇！眾生為自作、為他作耶？」佛告婆羅門：「我今問汝，隨意答我。婆羅門！於意云何？有眾生方便界，令諸眾生知作方便耶？」婆羅門言：「瞿曇！有眾生方便界，令諸眾生知作方便也。」佛告婆羅門：「若有方便界，令諸眾生知有方便者，是則眾生自作、是則他作。婆羅門！於意云何？有眾生安住界、堅固界、出界、造作界，令彼眾生知有造作耶？」婆羅門白佛：「有眾生安住界、堅固界、出界、造作界，令諸眾生知有造作。」佛告婆羅門：「若彼安住界、堅固界、出界、造作界，令諸眾生知有造作者，是則眾生自作、是則他作。」婆羅門白佛：「有眾生自作、有他作，瞿曇！世間多事，今當請辭。」佛告婆羅門：「世間多事，宜知是時。」時，彼婆羅門聞佛所說，歡喜隨喜，從座起去。</p>
@@ -102,7 +142,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 459 - T99 0117c03–c22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa459/vi/tue_sy-thang" target="_blank" rel="noopener">sa459/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 4. SA461 - Kinh Tam Giới (1) (<span class="han">三界</span>)
+## 6. SA461 - Kinh Tam Giới (1) (<span class="han">三界</span>)
 
 <div class="kinh"><div class="kinh-head">Dục giới, Sắc giới, Vô sắc giới - SA 461 ¶1-6</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住拘睒彌國瞿師羅園。爾時，瞿師羅長者詣尊者阿難所，稽首禮足，於一面坐。白尊者阿難：「所說種種界。云何為種種界？」尊者阿難告瞿師羅長者：「有三界。云何三？謂欲界、色界、無色界。」爾時，尊者阿難即說偈言：「曉了於欲界，  色界亦復然，<br> 捨一切有餘，  得無餘寂滅。<br> 於身和合界，  永盡無餘證，<br> 三耶三佛說，  無憂離垢句。」尊者阿難說是經已，瞿師羅長者歡喜隨喜，作禮而去。</p>
@@ -119,7 +159,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 461 - T99 0118a09–a19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa461/vi/tue_sy-thang" target="_blank" rel="noopener">sa461/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 5. SA462 - Kinh Tam Giới (2) (<span class="han">三界</span>)
+## 7. SA462 - Kinh Tam Giới (2) (<span class="han">三界</span>)
 
 <div class="kinh"><div class="kinh-head">Sắc giới, Vô sắc giới, Diệt giới - SA 462 ¶1-6</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住拘睒彌國瞿師羅園。爾時，瞿師羅長者詣尊者阿難所，稽首禮足，退坐一面，白尊者阿難：「所說種種界。云何名為種種界？」尊者阿難告瞿師羅長者：「有三界，色界、無色界、滅界，是名三界。」即說偈言：「若色界眾生，  及住無色界，<br> 不識滅界者，  還復受諸有。<br> 若斷於色界，  不住無色界，<br> 滅界心解脫，  永離於生死。」尊者阿難說是經已，瞿師羅長者歡喜隨喜，作禮而去。</p>

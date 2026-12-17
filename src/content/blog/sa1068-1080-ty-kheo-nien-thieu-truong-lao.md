@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tap-a-ham", "sa1068", "sa1069", "sa1070", "sa1071", "sa1072", "sa1073", "sa1074", "sa1076", "sa1080", "xuat-gia", "kieu-man", "tri-gioi", "a-la-han", "pham-hanh", "han-tang", "tuong-duong-pali"]
 work: "Saṃyukta Āgama (Tạp A-hàm 雜阿含), T99 - nhóm kinh số 1068, 1069, 1070, 1071, 1072, 1073, 1074, 1076, 1080"
-uids: ["sa1068", "sa1069", "sa1070", "sa1071", "sa1072", "sa1073", "sa1074", "sa1076", "sa1080"]
+uids: ["sa1068", "sa1069", "sa1070", "sa1071", "sa1072", "sa1073", "sa1074", "sa1075", "sa1076", "sa1077", "sa1078", "sa1079", "sa1080"]
 heroImage: "/images/posts/sa1068-1080-hero-v1.webp"
 heroAlt: "Hương trầm bay nhẹ trong gian phòng gỗ đơn sơ, ánh nắng chiều xuyên qua cửa sổ - Tỳ-kheo trẻ và trưởng lão: khiêm hạ, độc trụ và hương ngược gió, Tạp A-hàm 1068-1080"
 faq:
@@ -212,7 +212,78 @@ Hình ảnh rất dễ nhớ: tiếng tốt của người sống tử tế lan 
 <span class="kinh-cite">SA 1074 - T99 0279a13–c13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1074/vi/tue_sy-thang" target="_blank" rel="noopener">sa1074/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 8. SA1076 - Kinh Đà-phiêu (2) (<span class="han">陀驃</span>)
+## 8. SA1075 - Tôn giả Đà-phiêu Ma-la Tử bị vu khống
+
+<div class="kinh"><div class="kinh-head">Tôn giả Đà-phiêu Ma-la Tử bị vu khống - SA 1075 1-62</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住王舍城迦蘭陀竹園。時，有陀驃摩羅子，舊住王舍城，典知眾僧飲食，床座隨次差請，不令越次。時，有慈地比丘，頻三過次得麤食處，食時辛苦，作是念：「怪哉！大苦！陀驃摩羅子比丘有情故，以麤食惱我，令我食時極苦，我當云何為其作不饒益事？」時，慈地比丘有姊妹比丘尼，名蜜多羅，住王舍城王園比丘尼眾中。蜜多羅比丘尼來詣慈地比丘，稽首禮足，於一面住。慈地比丘不顧眄，不與語。蜜多羅比丘尼語慈地比丘：「阿梨！何故不見顧眄，不共言語？」慈地比丘言：「陀驃摩羅子比丘數以麤食惱我，令我食時極苦，汝復棄我。」比丘尼言：「當如何？」慈地比丘言：「汝可至世尊所，白言：『世尊！陀驃摩羅子比丘非法不類，共我作非梵行波羅夷罪。』我當證言：『如是。世尊！如妹所說。』」比丘尼言：「阿梨！我當云何於梵行比丘所，以波羅夷謗？」慈地比丘言：「汝若不如是者，我與汝絕，不復來往言語、共相瞻視。」時，比丘尼須臾默念，而作是言：「阿梨！欲令我爾，當從其教。」慈地比丘言：「汝且待我先至世尊所，汝隨後來。」時，慈地比丘即往稽首，禮世尊足，退住一面。蜜多羅比丘尼即隨後至，稽首佛足，退住一面，白佛言：「世尊！一何不善不類陀驃摩羅子！於我所作非梵行波羅夷罪。」慈地比丘復白佛言：「如妹所說，我先亦知。」爾時，陀驃摩羅子比丘即在彼大眾中。爾時，世尊告陀驃摩羅子比丘：「汝聞此語不？」陀驃摩羅子比丘言：「已聞，世尊！」佛告陀驃摩羅子比丘：「汝今云何？」陀驃摩羅子白佛：「如世尊所知，如善逝所知。」佛告陀驃摩羅子：「汝言如世尊所知，今非是時，汝今憶念，當言憶念；不憶念，當言不憶念。」陀驃摩羅子言：「我不自憶念。」爾時，尊者羅睺羅住於佛後，執扇扇佛，白佛言：「世尊！不善不類是比丘尼言：『尊者陀驃摩羅子共我作非梵行。』慈地比丘言：『如是，世尊！我先已知，如妹所說。』」佛告羅睺羅：「我今問汝，隨意答我。若蜜多羅比丘尼來語我言：『世尊！不善不類羅睺羅，共我作非梵行波羅夷罪。』慈地比丘復白我言：『如是，世尊！如妹所說，我先亦知』者，汝當云何？」羅睺羅白佛：「世尊！我若憶念，當言憶念；不憶念，當言不憶念。」佛言：「羅睺羅！愚癡人汝尚得作此語，陀驃摩羅子清淨比丘何以不得作如是語？」爾時，世尊告諸比丘：「於陀驃摩羅子比丘當憶念，蜜多羅比丘尼當以自言滅，慈地比丘僧當極善呵諫教誡：『汝云何見？何處見？汝何因往見？』」世尊如是教已，從座起，入室坐禪。爾時，諸比丘於陀驃摩羅子比丘憶念，蜜多羅比丘尼與自言滅，慈地比丘極善呵諫教誡言：「汝云何見？何處見？何因往見？」如是諫時，彼作是言：「彼陀驃摩羅子不作非梵行，不犯波羅夷，然陀驃摩羅子比丘三以麤惡食恐怖，令我食時辛苦。我於陀驃摩羅子比丘愛恚癡怖，故作是說，然陀驃摩羅子清淨無罪。」爾時，世尊晡時從禪覺，至大眾前敷座而坐。諸比丘白佛言：「世尊！我等於陀驃摩羅子比丘所憶念持，蜜多羅比丘尼與自言滅，慈地比丘極善呵諫，乃至彼言：『陀驃摩羅子清淨無罪。』」爾時，世尊告諸比丘：「云何愚癡？以因飲食故，知而妄語。」爾時，世尊即說偈言：「若能捨一法，知而故妄語，不計於後世，無惡而不為。寧食熱鐵丸，如熾然炭火，不以犯禁戒，而食僧信施。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời Phật trú tại thành Vương xá, trong vườn Trúc, khu Ca-lan-đà, có Đà-phiêu Ma-la Tử, quê cũ ở thành Vương xá, lo việc Tăng chúng, phân chia thức ăn uống và các vật dụng: giường nằm, chỗ ngồi,… và xếp đặt phiên thứ, sai thỉnh rất chu đáo. Lúc đó, có Tỳ-kheo Từ Địa trải qua ba lần nhận thức ăn thô dở. Trong khi ăn lòng cảm thấy khó chịu, cay đắng nghĩ thầm: “Quái lạ thay! Khổ thay! Tỳ-kheo Đà-phiêu Ma-la Tử chắc cố tình đem thức ăn dở để là xúc não ta, khiến ta khi ăn cảm thấy cực khổ. Ta phải làm sao gây bất lợi cho y mới được?”</p>
+<p class="viet">Tỳ-kheo Từ Địa có một cô em gái là Tỳ-kheo-ni tên Mật-đa-la đang ở trong chúng Tỳ-kheo-ni nơi vườn nhà vua thuộc thành Vương xá. Tỳ-kheo-ni Mật-đa-la đi đến chỗ Tỳ-kheo Từ Địa, cúi đầu lễ chân Từ Địa rồi đứng một bên. Tỳ-kheo Từ Địa không nhìn đến cũng không mở lời.</p>
+<p class="viet">Tỳ-kheo-ni Mật-đa-la nói với Tỳ-kheo Từ Địa:</p>
+<p class="viet">“A-lê, vì sao không ngó ngàng và chẳng nói chuyện với tôi?”</p>
+<p class="viet">Tỳ-kheo Từ Địa nói:</p>
+<p class="viet">“Tỳ-kheo Đà-phiêu Ma-la Tử nhiều lần đem thức ăn thô dở để làm xúc não tôi, khiến tôi khi ăn cảm thấy cực khổ. Còn cô thì cứ bỏ mặc tôi.”</p>
+<p class="viet">Tỳ-kheo-ni nói:</p>
+<p class="viet">“Làm gì bây giờ?”</p>
+<p class="viet">Tỳ-kheo Từ Địa nói:</p>
+<p class="viet">“Cô hãy đến Thế Tôn bạch như vầy: ‘Bạch Thế Tôn, Tỳ-kheo Đà-phiêu Ma-la Tử là kẻ phi pháp, không ra gì, đã cùng con làm điều trái phạm, phạm tội Ba-la-di’. Tôi sẽ làm chứng và nói: ‘Bạch Thế Tôn, đúng như lời em gái con đã nói’.”</p>
+<p class="viet">Tỳ-kheo-ni nói:</p>
+<p class="viet">“A-lê, làm sao tôi lại đem tội Ba-la-di để vu báng cho Tỳ-kheo phạm hạnh?”</p>
+<p class="viet">Tỳ-kheo Từ Địa bảo:</p>
+<p class="viet">“Nếu cô không làm như thế, tôi và cô từ nay chấm dứt tình anh em. Cô đừng lui tới đây để chuyện trò, thăm hỏi nhau nữa.”</p>
+<p class="viet">Tỳ-kheo-ni im lặng một hồi, suy nghĩ rồi nói:</p>
+<p class="viet">“A-lê khiến tôi làm như thế, tôi sẽ vâng theo lời dạy.”</p>
+<p class="viet">Tỳ-kheo Từ Địa bảo:</p>
+<p class="viet">“Cô hãy đợi tôi đi đến Thế Tôn trước, cô sẽ đi theo sau.”</p>
+<p class="viet">Tỳ-kheo Từ Địa đi đến chỗ Phật, cúi đầu đảnh lễ rồi lui đứng một bên. Tỳ-kheo-ni Mật-đa-la đi theo sau, đảnh lễ Phật rồi lui ngồi một bên, bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, một việc không đẹp thay! Thật phi lý thay! Đà-phiêu Ma-la Tử đã làm điều phi phạm hạnh với con, phạm tội Ba-la-di!”</p>
+<p class="viet">Tỳ-kheo Từ Địa lại bạch Phật:</p>
+<p class="viet">“Như lời nói của em gái con, trước đây con đã biết.”</p>
+<p class="viet">Bấy giờ, Tỳ-kheo Đà-phiêu Ma-la Tử đang ở giữa đại chúng.</p>
+<p class="viet">Khi ấy Thế Tôn bảo Tỳ-kheo Đà-phiêu-ma-la Tử:</p>
+<p class="viet">“Ông có nghe lời nói này không?”</p>
+<p class="viet">Tỳ-kheo Đà-phiêu Ma-la Tử bạch:</p>
+<p class="viet">“Bạch Thế Tôn, con đã nghe.”</p>
+<p class="viet">Phật bảo Tỳ-kheo Đà-phiêu Ma-la Tử:</p>
+<p class="viet">“Hôm nay ông như thế nào?”</p>
+<p class="viet">Tỳ-kheo Đà-phiêu Ma-la Tử bạch Phật:</p>
+<p class="viet">“Như Thế Tôn đã biết! Như Thiện Thệ đã biết!”</p>
+<p class="viet">Phật bảo Tỳ-kheo Đà-phiêu Ma-la Tử:</p>
+<p class="viet">“Ông nói như Thế Tôn đã biết, nay chẳng hợp thời. Bây giờ ông có nhớ thì nói nhớ, không nhớ thì nói không nhớ.”</p>
+<p class="viet">Tỳ-kheo Đà-phiêu Ma-la Tử bạch:</p>
+<p class="viet">“Con không tự nhớ.”</p>
+<p class="viet">Trong lúc đó Tôn giả La-hầu-la đang đứng phía sau cầm quạt hầu Phật, bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, không đẹp thay! Thật phi lý thay! Tỳ-kheo-ni này nói: ‘Tôn giả Đà-phiêu Ma-la Tử cùng với con làm điều phi phạm hạnh’. Tỳ-kheo Từ Địa lại nói: ‘Bạch Thế Tôn, đúng thế! Trước đây con đã biết như em con đã nói.’”</p>
+<p class="viet">Phật bảo La-hầu-la:</p>
+<p class="viet">“Bây giờ, Ta hỏi La-hầu-la, tùy ý ngươi đáp lời Ta. Nếu Tỳ-kheo-ni Mật-đa-la đến nói với Ta rằng: ‘Thật không đẹp thay! Thật phi lý thay! La-hầu-la cùng con làm điều phi phạm hạnh, phạm tội Ba-la-di.’ Tỳ-kheo Từ Địa lại bạch với Ta: ‘Thưa đúng như vậy, trước đây con đã biết, như lời em gái con nói.’ Ngươi sẽ làm thế nào?”</p>
+<p class="viet">La-hầu-la bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, nếu con nhớ con sẽ nói nhớ, nếu không nhớ sẽ nói không nhớ.”</p>
+<p class="viet">Phật bảo La-hầu-la:</p>
+<p class="viet">“Này người ngu si, ngươi còn nói được những lời này, huống chi Đà-phiêu Ma-la Tử là Tỳ-kheo thanh tịnh, cớ sao không nói được những lời như vậy?”</p>
+<p class="viet">Bấy giờ Thế Tôn bảo các Tỳ-kheo:</p>
+<p class="viet">“Đối với Tỳ-kheo Đà-phiêu Ma-la Tử, hãy để ức niệm. Với Tỳ-kheo-ni Mật-đa-la, hãy diệt tránh bằng tự xác nhận. Với Tỳ-kheo Từ Địa, Tăng sẽ tích cực giáo giới can gián và khiển trách: ‘Ngươi thấy gì? Thấy ở đâu? Do nhân duyên gì đến để thấy?’”</p>
+<p class="viet">Thế Tôn dạy như vậy xong, Ngài rời chỗ ngồi đứng lên, vào phòng tọa thiền. Khi ấy các Tỳ-kheo để cho Tỳ-kheo Đà-phiêu tự ức niệm. Với Tỳ-kheo-ni Mật-đa-la, cho pháp diệt tránh bằng tự nhận. Với Tỳ-kheo Từ Địa, Tăng tích cực giáo giới can gián và khiển trách: ‘Ngươi thấy gì? Thấy ở đâu? Do nhân duyên gì đến để thấy?’ Trong khi can ngăn như thế, Tỳ-kheo Từ Địa nói rằng: “Đà-phiêu Ma-la Tử không làm chuyện phi phạm hạnh; không phạm Ba-la-di. Đà-phiêu Ma-la Tử đã ba phen cho tôi thức ăn tệ, đáng sợ, khiến tôi khi ăn cảm thấy cực khổ, nên tôi đối với Tỳ-kheo Đà-phiêu Ma-la Tử mà có sự thiên vị, giận hờn, ngu si, sợ hãi, nên cố ý nói như thế. Nhưng thật sự Đà-phiêu Ma-la Tử là người thanh tịnh, vô tội.”</p>
+<p class="viet">Chiều hôm ấy, Thế Tôn từ thiền định ra, đến trước đại chúng trải tòa, ngồi xuống.</p>
+<p class="viet">Các Tỳ-kheo bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, chúng con đã cho Tỳ-kheo Đà-phiêu Ma-la Tử tự ức niệm. Với Tỳ-kheo-ni Mật-đa-la cho pháp diệt tránh bằng tự nhận. Với Tỳ-kheo Từ Địa thì tích cực giáo giới can gián. Tỳ-kheo ấy nói rằng: ‘Đà-phiêu Ma-la Tử thanh tịnh vô tội’.”</p>
+<p class="viet">Bấy giờ, Thế Tôn bảo các Tỳ-kheo:</p>
+<p class="viet">“Vì sao ngu si, chỉ vì việc ăn uống, mà cố ý vọng ngữ?”</p>
+<p class="viet">Lúc ấy, Thế Tôn liền nói kệ:</p>
+<p class="viet">Nếu hay xả một pháp,</p>
+<p class="viet">Biết mà cố vọng ngữ;</p>
+<p class="viet">Chẳng kể gì đời sau,</p>
+<p class="viet">Điều ác nào chẳng làm.</p>
+<p class="viet">Thà ăn viên sắt nóng,</p>
+<p class="viet">Như lửa than cháy hừng;</p>
+<p class="viet">Không vì phạm giới cấm,</p>
+<p class="viet">Ăn của thí cho Tăng.</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 1075 - T99 0279c15–0280b24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1075/vi/tue_sy-thang" target="_blank" rel="noopener">sa1075/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Tôn giả Đà-phiêu Ma-la Tử lo việc phân chia thức ăn và chỗ ở cho Tăng; Tỳ-kheo Từ Địa nhận phần không vừa ý nên cùng em gái vu khống Tôn giả. Đức Phật xét hỏi, Tôn giả xác nhận chưa từng nhớ có việc ấy; kinh kết bằng bài kệ răn: thà ăn viên sắt nóng còn hơn phạm giới mà ăn của tín thí.
+
+## 9. SA1076 - Kinh Đà-phiêu (2) (<span class="han">陀驃</span>)
 
 <div class="kinh"><div class="kinh-head">Đà-phiêu nhập Niết-bàn - SA 1076 ¶1-6</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住王舍城迦蘭陀竹園。爾時，尊者陀驃摩羅子詣佛所，稽首佛足，退住一面，白佛言：「世尊！我願於佛前取般涅槃。」世尊默然。如是三啟，佛告陀驃摩羅子：「此有為諸行，法應如是！」爾時，尊者陀驃摩羅子即於佛前，入於三昧，如其正受，向於東方，昇虛空行，現四威儀，行、住、坐、臥，入火三昧，身下出火，舉身洞然，光焰四布，青、黃、赤、白、頗梨紅色。身下出火，還燒其身，身上出水，以灑其身，或身上出火，下燒其身，身下出水，上灑其身。周向十方，種種現化已，即於空中，內身出火，還自焚其身，取無餘涅槃，消盡寂滅，令無遺塵。譬如空中然燈，油炷俱盡，陀驃摩羅子空中涅槃，身心俱盡，亦復如是。爾時，世尊即說偈言：「譬如燒鐵丸，  其焰洞熾然，<br> 熱勢漸息滅，  莫知其所歸。<br> 如是等解脫，  度煩惱淤泥，<br> 諸流永已斷，  莫知其所之。<br> 逮得不動跡，  入無餘涅槃。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -229,7 +300,248 @@ Hình ảnh rất dễ nhớ: tiếng tốt của người sống tử tế lan 
 <span class="kinh-cite">SA 1076 - T99 0280b26–c17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1076/vi/tue_sy-thang" target="_blank" rel="noopener">sa1076/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 9. SA1080 - Kinh Tàm Quý (<span class="han">慚愧根</span>)
+## 10. SA1077 - Kinh Giặc (<span class="han">賊</span>)
+
+<div class="kinh"><div class="kinh-head">Ương-cù-lợi-ma-la - SA 1077 1-114</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛在央瞿多羅國人間遊行。經陀婆闍梨迦林中，見有牧牛者、牧羊者、採柴草者，及餘種種作人，見世尊行路，見已，皆白佛言：「世尊！莫從此道去！前有央瞿利摩羅賊，脫恐怖人。」佛告諸人：「我不畏懼！」作此語已，從道而去。彼再三告，世尊猶去。遙見央瞿利摩羅手執刀楯走向，世尊以神力現身徐行，令央瞿利摩羅駃走不及。走極疲乏已，遙語世尊：「住！住！勿去！」世尊竝行而答：「我常住耳，汝自不住！」爾時，央瞿利摩羅即說偈言：「沙門尚駃行，而言我常住，我今疲勌住，說言汝不住，沙門說云何，我住汝不住？」爾時，世尊以偈答言：「央瞿利摩羅，我說常住者，於一切眾生，謂息於刀杖。汝恐怖眾生，惡業不休息，我於一切蟲，止息於刀杖。汝於一切蟲，常逼迫恐怖，造作凶惡業，終無休息時。我於一切神，止息於刀杖，汝於一切神，長夜苦逼迫。造作黑惡業，于今不止息，我住於息法，一切不放逸。汝不見四諦，故不息放逸。」央瞿利摩羅說偈白佛：「久乃見牟尼，故隨路而逐，今聞真妙說，當捨久遠惡。作如是說已，即放捨刀楯，投身世尊足，願聽我出家。佛以慈悲心，大僊多哀愍，告比丘善來，出家受具足。」爾時，央瞿利摩羅出家已，獨一靜處，專精思惟：「所以族姓子剃除鬚髮，著袈裟衣，正信非家，出家學道，增修梵行，現法自知作證：『我生已盡，梵行已立，所作已作，自知不受後有。』」時，央瞿利摩羅得阿羅漢，覺解脫喜樂。即說偈言：「本受不害名，而中多殺害，今得見諦名，永離於傷殺。身行不殺害，口意俱亦然，當知真不殺，不迫於眾生。洗手常血色，名央瞿摩羅，浚流之所漂，三歸制令息。歸依三寶已，出家得具足，成就於三明，佛教作已作。調牛以捶杖，伏象以鐵鈎，不以刀捶杖，正度調天人。利刀以水石，直箭以熅火，治材以斧斤，自調以黠慧。人前行放逸，隨後能自斂，是則照世間，如雲解月現。人前放逸行，隨後能自斂，於世恩愛流，正念而超出。少壯年出家，精勤修佛教，是則照世間，如雲解月現。少壯年出家，精勤修佛教，於世恩愛流，正念以超出。若度諸惡業，正善能令滅，是則照世間，如雲解月現。人前造惡業，正善能令滅，於世恩愛流，正念能超出。我已作惡業，必向於惡趣，已受於惡報，宿責食已食。若彼我怨憎，聞此正法者，得清淨法眼，於我修行忍。不復興鬪訟，蒙佛恩力故，我怨行忍辱，亦常讚歎忍。隨時聞正法，聞已隨修行。」佛說此經已，央瞿利摩羅聞佛所說，歡喜奉行。ThisChinesetranslationoftheSaṁyuktāgamaoftheSarvāstivāda(說一切有部)schoolwasdonebyGuṇabhadra(求那跋陀羅)intheSongstate(宋),datedto435–443CE.ThetextisfromCBETA,whichisbasedontheTaishōeditionoftheChinesecanon.PreparedforSuttaCentralbyBhikkhuSujato.</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời Đức Phật trú tại nước Ương-cù-đa-la du hành nhân gian. Khi đi qua trong rừng Đà-bà-xà-lê-ca, Ngài gặp những người chăn bò, người chăn dê, người nhặt củi, cỏ và các người làm việc khác. Họ trông thấy Thế Tôn đang đi trên đường, đều vội vàng bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, chớ đi theo con đường này. Phía trước có tên cướp Ương-cù-lợi-ma-la chuyên môn khủng bố người.”</p>
+<p class="viet">Đức Phật nói với các người này:</p>
+<p class="viet">“Ta không sợ.”</p>
+<p class="viet">Nói xong, Ngài cứ theo đường mà đi. Họ nói ba lần, Đức Phật vẫn cứ đi. Từ xa Phật trông thấy Ương-cù-lợi-ma-la, tay cầm dao chạy thẳng đến. Thế Tôn dùng thần lực hiện thân đi từ từ khiến cho Ương-cù-lợi-ma-la chạy như bay cũng không kịp. Chạy theo đến mệt đuối, Ương-cù-lợi-ma-la từ xa nói với Thế Tôn:</p>
+<p class="viet">“Đứng lại, đứng lại, chớ đi!”</p>
+<p class="viet">Thế Tôn vừa đi vừa đáp:</p>
+<p class="viet">“Ta luôn dừng. Ngươi không tự dừng đó thôi.”</p>
+<p class="viet">Lúc ấy Ương-cù-lợi-ma-la nói kệ:</p>
+<p class="viet">Sa-môn vẫn rảo nhanh,</p>
+<p class="viet">Lại nói ‘Ta luôn dừng.’</p>
+<p class="viet">Nay tôi mệt, dừng nghỉ.</p>
+<p class="viet">Sao nói ‘Ngươi chẳng dừng’?</p>
+<p class="viet">Thế Tôn lại nói kệ đáp:</p>
+<p class="viet">Ương-cù-lợi-ma-la,</p>
+<p class="viet">Ta nói Ta thường dừng:</p>
+<p class="viet">Với tất cả chúng sanh,</p>
+<p class="viet">Đã dừng mọi đao trượng.</p>
+<p class="viet">Ông khủng bố chúng sanh,</p>
+<p class="viet">Nghiệp ác không chịu dừng.</p>
+<p class="viet">Với tất cả côn trùng,</p>
+<p class="viet">Ta dứt dùng đao gậy.</p>
+<p class="viet">Với côn trùng bé nhỏ,</p>
+<p class="viet">Ông bức bách đe dọa;</p>
+<p class="viet">Cố tạo nghiệp hung ác,</p>
+<p class="viet">Trọn chẳng lúc nào thôi.</p>
+<p class="viet">Ta đối tất cả thần,</p>
+<p class="viet">Dừng thôi mọi đao, trượng.</p>
+<p class="viet">Ông đối với các thần,</p>
+<p class="viet">Luôn làm khổ, bức bách.</p>
+<p class="viet">Tạo tác ác nghiệp đen,</p>
+<p class="viet">Đến nay không dừng nghỉ.</p>
+<p class="viet">Ta dừng nơi pháp nghỉ,</p>
+<p class="viet">Tất cả không phóng dật.</p>
+<p class="viet">Ông chẳng thấy Bốn đế,</p>
+<p class="viet">Nên chẳng dừng buông lung.</p>
+<p class="viet">Ương-cù-lợi-ma-la nói kệ bạch Phật:</p>
+<p class="viet">Lâu mới thấy Mâu-ni,</p>
+<p class="viet">Nên theo đường chạy đuổi;</p>
+<p class="viet">Nay nghe lời vi diệu,</p>
+<p class="viet">Sẽ bỏ điều ác xưa.</p>
+<p class="viet">Nói ra như thế rồi,</p>
+<p class="viet">Liền buông bỏ đao gậy;</p>
+<p class="viet">Dập đầu dưới chân Phật,</p>
+<p class="viet">Xin cho con xuất gia.</p>
+<p class="viet">Phật đầy lòng từ bi,</p>
+<p class="viet">Đại Tiên tràn thương xót;</p>
+<p class="viet">Gọi Tỳ-kheo, thiện lai!</p>
+<p class="viet">Xuất gia thọ cụ túc.</p>
+<p class="viet">Ương-cù-lợi-ma-la sau khi xuất gia, thường một mình ở chỗ vắng, chuyên tâm tư duy lý do khiến thiện gia nam tử cạo bỏ râu tóc, khoác áo ca-sa, chánh tín xuất gia, học đạo, sống không nhà, tinh tấn tu phạm hạnh, hiện tại tự biết tác chứng: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những việc cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’ Lúc ấy Ương-cù-lợi-ma-la đắc quả A-la-hán, giác ngộ, giải thoát, hỷ lạc, Tôn giả liền nói kệ:</p>
+<p class="viet">Vốn mang tên ‘Bất Hại’</p>
+<p class="viet">Mà lại sát hại nhiều.</p>
+<p class="viet">Nay được tên ‘Kiến Đế’,</p>
+<p class="viet">Xa lìa sự tổn, sát.</p>
+<p class="viet">Thân không giết, không hại,</p>
+<p class="viet">Miệng ý cũng như thế;</p>
+<p class="viet">Nên biết ‘chân bất sát’,</p>
+<p class="viet">Chẳng bức bách chúng sanh.</p>
+<p class="viet">Rửa sạch tay vấy máu,</p>
+<p class="viet">Gọi là Ương ma-la;</p>
+<p class="viet">Trôi nổi giữa dòng sâu,</p>
+<p class="viet">Tam quy làm dừng bặt.</p>
+<p class="viet">Quy y Tam bảo xong,</p>
+<p class="viet">Xuất gia được cụ túc;</p>
+<p class="viet">Thành tựu được tam minh,</p>
+<p class="viet">Điều Phật dạy đã làm.</p>
+<p class="viet">Chăn trâu, dùng gậy đánh,</p>
+<p class="viet">Nài voi, dùng móc sắt;</p>
+<p class="viet">Chẳng dùng đến gươm đao,</p>
+<p class="viet">Thật huấn luyện trời, người.</p>
+<p class="viet">Dao bén nhờ đá mài,</p>
+<p class="viet">Tên thẳng nhờ lửa ấm;</p>
+<p class="viet">Chặt gậy nhờ búa rìu,</p>
+<p class="viet">Tự chế, nhờ trí tuệ.</p>
+<p class="viet">Nơi dòng đời ân ái,</p>
+<p class="viet">Chánh niệm mà vượt ra.</p>
+<p class="viet">Người tuổi trẻ xuất gia,</p>
+<p class="viet">Siêng tu lời Phật dạy;</p>
+<p class="viet">Sẽ soi sáng thế gian,</p>
+<p class="viet">Như mây tan trăng hiện.</p>
+<p class="viet">Người tuổi trẻ xuất gia,</p>
+<p class="viet">Siêng tu lời Phật dạy;</p>
+<p class="viet">Nơi dòng đời ân ái,</p>
+<p class="viet">Người trước kia phóng dật,</p>
+<p class="viet">Sau đó hay tự kiểm;</p>
+<p class="viet">Sẽ soi sáng thế gian,</p>
+<p class="viet">Như mây tan trăng hiện.</p>
+<p class="viet">Người trước kia phóng dật,</p>
+<p class="viet">Sau này hay tự kiểm;</p>
+<p class="viet">Chánh niệm mà siêu xuất.</p>
+<p class="viet">Nếu thoát các nghiệp ác,</p>
+<p class="viet">Chánh thiện hay khiến diệt;</p>
+<p class="viet">Sẽ soi sáng thế gian,</p>
+<p class="viet">Như mây tan trăng hiện.</p>
+<p class="viet">Trước người tạo nghiệp ác,</p>
+<p class="viet">Chánh niệm hay khiến diệt;</p>
+<p class="viet">Nơi dòng đời ân ái,</p>
+<p class="viet">Chánh niệm hay siêu xuất.</p>
+<p class="viet">Tôi đã làm nghiệp ác,</p>
+<p class="viet">Chắc hướng đến đường ác;</p>
+<p class="viet">Đã nhận lấy báo ác,</p>
+<p class="viet">Nợ trước vay đã trả.</p>
+<p class="viet">Nếu người oán ghét tôi,</p>
+<p class="viet">Được nghe Chánh pháp này;</p>
+<p class="viet">Được pháp nhãn thanh tịnh,</p>
+<p class="viet">Tôi tu hạnh nhẫn nhục.</p>
+<p class="viet">Chẳng còn khởi tranh cãi,</p>
+<p class="viet">Nhờ ân lực của Phật;</p>
+<p class="viet">Tôi hiền lành, nhẫn nhục,</p>
+<p class="viet">Cũng thường khen ngợi nhẫn.</p>
+<p class="viet">Tùy thời được nghe pháp,</p>
+<p class="viet">Nghe rồi tu hành theo.</p>
+<p class="viet">Phật nói kinh này xong, Ương-cù-lợi-ma-la nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 1077 - T99 0280c19–0281c03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1077/vi/tue_sy-thang" target="_blank" rel="noopener">sa1077/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Dân chăn bò can Thế Tôn chớ đi vào rừng có giặc Ương-cù-lợi-ma-la, nhưng Ngài vẫn đi. Tên giặc đuổi theo mà không kịp; Thế Tôn nói Ta đã dừng, chỉ có ngươi chưa dừng. Hắn buông dao, xin xuất gia, và bài kệ cuối là lời Tôn giả tự thuật đời mình đã đổi thành hiền lành, nhẫn nhục.
+
+## 11. SA1078 - Thiên tử hỏi Tỳ-kheo bên sông Tháp-bổ
+
+<div class="kinh"><div class="kinh-head">Thiên tử hỏi Tỳ-kheo bên sông Tháp-bổ - SA 1078 1-63</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住王舍城迦蘭陀竹園。時，有異比丘，於夜明相出時，出搨補河邊，脫衣著岸邊，入水洗浴。浴已上岸，被一衣，待身乾。時，有一天子放身光明，普照搨補河側，語比丘言：「汝少出家，鮮白髮黑，年始盛美，應習五欲，莊嚴瓔珞，塗香華鬘，五樂自娛，而於是時，違親背俗，悲泣別離，剃除鬚髮，著袈裟衣，正信非家，出家學道。如何捨現前樂，而求非時之利？」比丘答言：「我不捨現前樂求非時樂，我今乃是捨非時樂得現前樂。」天問比丘：「云何捨非時樂得現前樂？」比丘答言：「如世尊說，非時之欲，少味多苦，少利多難。我今於現法中，已離熾然，不待時節，能自通達，現前觀察，緣自知覺。如是，天子！是名捨非時樂得現前樂。」天復問比丘：「云何復是如來所說，非時之欲，少樂多苦？云何復是如來所說，現法利樂，乃至緣自覺知？」比丘答言：「我年少出家，不能廣宣如來所說正法、律儀。世尊近在迦蘭陀竹園。汝可往詣如來，問其所疑，如世尊說，隨憶受持。」天子復言：「比丘！於如來所，有諸力天眾多圍遶，我先無問，未易可詣。比丘！汝若能為先白世尊者，我可隨往。」比丘答言：「當為汝去！」天白比丘：「唯然，尊者！我隨後來。」時，彼比丘往詣佛所，稽首禮足，退住一面，以向天子往反問答具白世尊：「今者，世尊！彼天子誠實言者須臾應至，不誠實者自當不來。」時，彼天子遙語比丘：「我已在此，我已在此。」爾時，世尊即說偈言：「眾生隨愛想，以愛想而住，以不知愛故，則為死方便。」佛告天子：「汝解此偈者，便可發問。」天子白佛：「不解，世尊！不解，善逝！」佛復說偈而告天子曰：「若知所愛者，不於彼生愛，彼此無所有，他人莫能說。」佛告天子：「汝解此義者，便可發問。」天子白佛：「不解，世尊！不解，善逝！」佛復說偈言：「見等勝劣者，則有言論生，三事不傾動，則無軟中上。」佛告天子：「解此義者，則可發問。」天子白佛：「不解，世尊！不解，善逝！」佛復說偈言：「斷愛及名色，除慢無所繫，寂滅息瞋恚，離結絕悕望，不見於人天，此世及他世。」佛告天子：「解此義者，乃可發問。」天子白佛：「已解，世尊！已解，善逝！」佛說此經已，彼天子聞佛所說，歡喜隨喜，即沒不現。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời Đức Phật ở trong vườn trúc Ca-la-đà, tại thành Vương xá. Bấy giờ, có một Tỳ-kheo kia, lúc sáng sớm đi ra bên bờ sông Tháp-bổ, cởi y phục để trên bờ, xuống sông tắm rửa. Tắm xong, lên bờ, khoác sơ một cái y đợi thân khô.</p>
+<p class="viet">Khi ấy có một Thiên tử từ thân tỏa ra ánh sáng, chiếu sáng bên sông Tháp-bổ, bảo Tỳ-kheo rằng:</p>
+<p class="viet">“Ông trẻ tuổi xuất gia, tươi trắng, tóc đen, đang ở vào lứa tuổi tráng thịnh đẹp đẽ. Đáng nên hưởng thụ ngũ dục, trang nghiêm chuỗi ngọc, xức dầu thơm, đeo tràng hoa, tự vui sướng với năm dục. Nhưng sao bây giờ lại trái với người thân, quay lưng với thế tục, khiến họ phải khóc lóc biệt ly; cạo bỏ râu tóc, khoác áo ca-sa, chánh tín xuất gia học đạo, sống không nhà? Sao lại bỏ cái vui hiện tiền mà tìm cái lợi phi thời?”</p>
+<p class="viet">Tỳ-kheo đáp:</p>
+<p class="viet">“Tôi không xả bỏ cái lạc hiện tại, để tìm cầu cái lạc phi thời. Thật sự chính tôi đang xả bỏ cái lạc phi thời, được lạc hiện tiền.”</p>
+<p class="viet">Thiên tử hỏi Tỳ-kheo:</p>
+<p class="viet">“Thế nào là xả bỏ cái lạc phi thời, được lạc hiện tiền?”</p>
+<p class="viet">Tỳ-kheo đáp:</p>
+<p class="viet">“Như Thế Tôn nói, dục là phi thời, vị ngọt ít mà khổ nhiều; ít lợi nhiều nạn. Tôi nay trong các pháp hiện thực đã lìa sự thiêu đốt, chẳng đợi thời tiết, hay tự thông đạt, hiện tiền quán sát, duyện tự tâm mà tri giác. Này Thiên tử, như thế gọi là xả bỏ cái lạc phi thời, được niềm lạc hiện tiền.”</p>
+<p class="viet">Thiên tử lại hỏi Tỳ-kheo:</p>
+<p class="viet">“Điều mà Như Lai nói là thế nào, rằng dục là phi thời, ít vui, nhiều khổ? Điều mà Như Lai nói là thế nào, rằng lợi lạc trong đời hiện tại,… cho đến, tự giác tri?”</p>
+<p class="viet">Tỳ-kheo đáp:</p>
+<p class="viet">“Tôi trẻ tuổi xuất gia, không thể nói rõ hết ý nghĩa Chánh pháp luật của Như Lai. Thế Tôn đang ở trong vườn Trúc, khu Ca-lan-đà gần đây. Ngài có thể đến hỏi Thế Tôn điều nghi ngờ. Thế Tôn sẽ nói, tùy sự ghi nhớ mà lãnh thọ.”</p>
+<p class="viet">Thiên tử lại nói:</p>
+<p class="viet">“Này Tỳ-kheo, nơi chỗ Như Lai đang có nhiều chư Thiên oai lực vây quanh. Tôi trước chưa hỏi, không dễ gì đến được. Tỳ-kheo, nếu có thể vì tôi bạch trước Thế Tôn, tôi sẽ đi theo.”</p>
+<p class="viet">Tỳ-kheo đáp:</p>
+<p class="viet">“Tôi sẽ vì ngài đi đây.”</p>
+<p class="viet">Thiên tử thưa với Tỳ-kheo:</p>
+<p class="viet">“Vâng, Tôn giả đi, tôi đi theo sau Tôn giả.”</p>
+<p class="viet">Tỳ-kheo đi đến chỗ Phật, cúi đầu lễ Phật, lui đứng một bên; tường thuật lại đầy đủ cuộc vấn đáp với Thiên tử cho Thế Tôn nghe và bạch:</p>
+<p class="viet">“Bạch Thế Tôn, vị Thiên tử này nếu là người thành thật chốc lát sẽ đến, nếu không thành thật sẽ không đến.”</p>
+<p class="viet">Lúc ấy vị Thiên tử kia từ xa nói vọng lại với Tỳ-kheo:</p>
+<p class="viet">“Tôi đã ở đây. Tôi đã ở đây.”</p>
+<p class="viet">Bây giờ Thế Tôn liền nói kệ:</p>
+<p class="viet">Chúng sanh theo ái tưởng,</p>
+<p class="viet">Do ái tưởng mà trụ.</p>
+<p class="viet">Vì chẳng biết rõ ái,</p>
+<p class="viet">Nên thần chết tùy tiện.</p>
+<p class="viet">Phật bảo Thiên tử:</p>
+<p class="viet">“Ông giải thích bài kệ này rồi mới có thể hỏi.”</p>
+<p class="viet">Thiên tử bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, con không hiểu. Thưa Thiện Thệ, con không hiểu.”</p>
+<p class="viet">Đức Phật nói kệ và bảo Thiên tử:</p>
+<p class="viet">Nếu biết ái được yêu,</p>
+<p class="viet">Ở đó không sanh yêu.</p>
+<p class="viet">Người không có sự này,</p>
+<p class="viet">Người khác không thể nói.</p>
+<p class="viet">Phật bảo Thiên tử:</p>
+<p class="viet">“Ông hiểu nghĩa này rồi có thể hỏi câu khác.”</p>
+<p class="viet">Thiên tử bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, con không hiểu. Thưa Thiện Thệ, con không hiểu.”</p>
+<p class="viet">Đức Phật lại nói kệ:</p>
+<p class="viet">Ai thấy: bằng, hơn, kém,</p>
+<p class="viet">Ắt có ngôn luận sanh.</p>
+<p class="viet">Ba việc chẳng khuynh động:</p>
+<p class="viet">Không yếu mền, trung, thượng.</p>
+<p class="viet">Phật bảo Thiên tử:</p>
+<p class="viet">“Hiểu được nghĩa này thì có thể hỏi.”</p>
+<p class="viet">Thiên tử bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, con không hiểu. Thưa Thiện Thệ, con không hiểu.”</p>
+<p class="viet">Đức Phật lại nói kệ:</p>
+<p class="viet">Đoạn ái và danh sắc,</p>
+<p class="viet">Trừ mạn, không ràng buộc;</p>
+<p class="viet">Tịch diệt, dừng sân nhuế,</p>
+<p class="viet">Lìa kết, bặt dục vọng.</p>
+<p class="viet">Chẳng thấy nơi trời, người,</p>
+<p class="viet">Đời này và đời khác.</p>
+<p class="viet">Phật bảo Thiên tử:</p>
+<p class="viet">“Ông hiểu nghĩa này rồi mới nên hỏi.”</p>
+<p class="viet">Thiên tử bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, con đã hiểu. Thưa Thiện Thệ, con đã hiểu.”</p>
+<p class="viet">Đức Phật nói kinh này xong, Thiên tử nghe những gì Phật dạy, hoan hỷ tùy hỷ biến mất.</p>
+<span class="kinh-cite">SA 1078 - T99 0281c04–0282a21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1078/vi/tue_sy-thang" target="_blank" rel="noopener">sa1078/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Một Tỳ-kheo tắm bên sông Tháp-bổ thì gặp Thiên tử tỏa ánh sáng, nêu câu hỏi mà vị ấy không trả lời được nên về thưa Phật. Đức Phật giải thích, rồi dạy Thiên tử phải hiểu nghĩa trước rồi mới nên hỏi; Thiên tử thưa đã hiểu và hoan hỷ biến mất.
+
+## 12. SA1079 - Kinh Bạt-Chẩn (<span class="han">丘塚</span>)
+
+<div class="kinh"><div class="kinh-head">Gò mối (Bạt-chẩn) - SA 1079 1-37</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛在王舍城迦蘭陀竹園。時，有異比丘於後夜時至搨補河邊，脫衣置岸邊，入水洗浴。浴已，還上岸，著一衣，待身乾。時，有一天子放身光明，普照搨補河側，問比丘言：「比丘！比丘！此是丘塚，夜則起烟，晝則火然，彼婆羅門見已而作是言：『壞此丘塚，發掘者智，持以刀劍。』又見大龜，婆羅門見已，作是言：『除此大龜，發掘者智，持以刀劍。』見有氍氀，婆羅門見已，作此言：『却此氍氀，發掘者智，持以刀劍。』見有肉段，彼婆羅門見已，作是言：『除此肉段，發掘者智，持以刀劍。』見有屠殺，婆羅門見已，作是言：『壞是屠殺處，發掘者智，持以刀劍。』見有楞耆，彼婆羅門見已，作是言：『却此楞耆，發掘者智，持以刀劍。』見有二道，彼婆羅門見已，作是言：『除此二道，發掘者智，持以刀劍。』見有門扇，婆羅門見已，作是言：『却此門扇，發掘者智，持以刀劍。』見有大龍，婆羅門見已，作是言：『止！勿却大龍，應當恭敬。』比丘！汝來受此論，往問世尊，如佛所說，汝隨受持。所以者何？除如來，我不見世間諸天、魔、梵、沙門、婆羅門於此論心悅樂者，若諸弟子從我所聞，然後能說。」爾時，比丘從彼天所聞此論已，往詣世尊，稽首禮足，退坐一面。以彼天子所問諸論廣問世尊：「云何為丘塚？云何為夜則起烟？云何為晝則火然？云何是婆羅門？云何發掘？云何智者？云何刀劍？云何為大龜？云何氍氀？云何為肉段？云何為屠殺處？云何為楞耆？云何為二道？云何為門扇？云何為大龍？」佛告比丘：「丘塚者，謂眾生身，麤四大色父母遺體，摶食、衣服、覆蓋、澡浴、摩飾、長養，皆是變壞磨滅之法。夜起烟者，謂有人於夜時起，隨覺隨觀。晝行其教，身業、口業。婆羅門者，謂如來、應、等正覺。發掘者，謂精勤方便。智士者，謂多聞聖弟子。刀劍者，謂智慧刀劍。大龜者，謂五蓋。氍氀者，謂忿恨。肉段者，謂慳愱。屠殺者，謂五欲功德。楞耆者，謂無明。二道，謂疑惑。門扇者，謂我慢。大龍者，謂漏盡羅漢。如是，比丘！若大師為聲聞所作，哀愍悲念，以義安慰，於汝已作，汝等當作所作，當於曝露、林中、空舍、山澤、巖窟，敷草樹葉，思惟禪思，不起放逸，莫令後悔，是則為我隨順之教。」即說偈言：「說身為丘塚，覺觀夜起烟，晝業為火然，婆羅門正覺。精進勤發掘，黠慧明智士，以智慧利劍，厭離勝進者。五蓋為巨龜，忿恨為氍氀，慳愱為肉段，五欲屠殺處。無明為楞耆，疑惑於二道，門扇現我慢，漏盡羅漢龍。究竟斷諸論，故我如是說。」佛說此經已，彼比丘聞佛所說，歡喜奉行。ThisChinesetranslationoftheSaṁyuktāgamaoftheSarvāstivāda(說一切有部)schoolwasdonebyGuṇabhadra(求那跋陀羅)intheSongstate(宋),datedto435–443CE.ThetextisfromCBETA,whichisbasedontheTaishōeditionoftheChinesecanon.PreparedforSuttaCentralbyBhikkhuSujato.</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời Đức Phật ở trong vườn Trúc, khu Ca-lan-đà, tại thành Vương xá. Bấy giờ, có Tỳ-kheo kia cuối đêm đến bên bờ sông Tháp-bổ, cởi y phục để trên bờ, xuống sông tắm rửa, tắm xong lên bờ khoác sơ một cái y đợi thân khô. Khi ấy có một Thiên tử từ thân tỏa ra ánh sáng, chiếu sáng bên sông Tháp-bổ, bảo Tỳ-kheo rằng:</p>
+<p class="viet">“Tỳ-kheo! Tỳ-kheo! Đây là gò mả, ban đêm bốc khói, ban ngày bốc lửa. Người Bà-la-môn kia thấy vậy, nói rằng: ‘Hãy phá cái gò mả này đi. Đào lên là người trí, hãy cầm lấy gươm đao.’</p>
+<p class="viet">“Lại thấy con rùa lớn. Bà-la-môn thấy rồi nói: ‘Trừ đi con rùa này. Đào lên là người trí, hãy cầm lấy gươm đao.’</p>
+<p class="viet">“Lại thấy có cái cù lâu, Bà-la-môn thấy rồi nói: ‘Trừ đi cái cù lâu này. Đào lên là người trí, hãy cầm lấy gươm đao.’</p>
+<p class="viet">“Lại thấy có miếng thịt. Bà-la-môn thấy rồi nói: ‘Trừ đi miếng thịt này. Đào lên là người trí, hãy cầm lấy gươm đao.’</p>
+<p class="viet">“Lại thấy chỗ giết chóc. ‘Trừ đi chỗ giết chóc này. Đào lên là người trí, hãy cầm lấy gươm đao.’</p>
+<p class="viet">“Lại thấy cái lăng-kỳ, Bà-la-môn thấy rồi nói: ‘Trừ đi cái lăng-kỳ này. Đào lên là người trí, hãy cầm lấy gươm đao.’</p>
+<p class="viet">“Lại thấy có hai đường. Bà-la-môn thấy rồi nói: ‘Trừ đi hai đường này. Đào lên là người trí, hãy cầm lấy gươm đao.’</p>
+<p class="viet">“Lại thấy có một cánh cửa. Bà-la-môn thấy rồi nói: ‘Trừ đi cánh cửa này. Đào lên là người trí, hãy cầm lấy gươm đao.’</p>
+<p class="viet">“Lại thấy có con rồng lớn. Bà-la-môn thấy rồi nói: ‘Dừng lại, chớ bỏ qua con rồng to. Phải nên cung kính.’</p>
+<p class="viet">“Này Tỳ-kheo, ông hãy đem luận này đến hỏi Thế Tôn. Như lời Phật dạy, ông theo đó thọ trì. Vì sao? Vì trừ Như Lai ra, tôi không thấy ai trong thế gian này, chư Thiên, Ma, Phạm, Sa môn, Bà-la-môn nào, mà đối với luận này có tâm ưa thích. Trừ các đệ tử, hay những người nghe từ tôi rồi nói lại.”</p>
+<p class="viet">Bấy giờ, vị Tỳ-kheo sau khi nghe luận này từ Thiên tử ấy, liền đi đến chỗ Phật, cúi đầu lễ Phật, rồi lui ngồi một bên. Tỳ-kheo đem các luận của Thiên tử kia hỏi Thế Tôn:</p>
+<p class="viet">“Bạch Thế Tôn, thế nào là gò mả? Thế nào là đêm thì bốc khói? Thế nào là ngày thì lửa cháy? Thế nào là Bà-la-môn? Thế nào là đào lên? Thế nào là người trí? Thế nào là gươm đao? Thế nào là con rùa lớn? Thế nào là cù lâu? Thế nào là miếng thịt? Thế nào là chỗ giết chóc? Thế nào là lăng-kỳ? Thế nào là hai đường? Thế nào là cánh cửa? Thế nào là con rồng lớn?”</p>
+<p class="viet">Phật bảo Tỳ-kheo:</p>
+<p class="viet">“Gò mả là cái thân sắc gồm sắc đại thô phù của chúng sanh, bẩm thọ di thể của cha mẹ, ăn uống, y phục che chở, tắm rửa trau chuốt, nuôi dưỡng. Tất cả đều là pháp biến hoại, ma diệt. Ban đêm bốc khói nghĩa là giữa đêm có người thức dậy tùy giác tùy quán. Ban ngày lửa cháy nghĩa là thực hành theo lời dạy tạo các nghiệp thân, miệng. Bà-la-môn nghĩa là Như Lai, Ứng Cúng, Đẳng Chánh Giác. Đào lên, nghĩa là nỗ lực tinh tấn. Người trí nghĩa là đa văn Thánh đệ tử. Gươm đao là gươm đao trí tuệ. Con rùa lớn nghĩa là năm cái. Cù lâu nghĩa là phẫn hận. Khúc thịt là bỏn xẻn tật đố. Giết chóc nghĩa là công năng năm dục. Lăng-kỳ nghĩa là vô minh. Hai đường là nghi hoặc. Cánh cửa là ngã mạn. Con rồng to là bậc Lậu tận A-la-hán.</p>
+<p class="viet">“Như vậy, này Tỳ-kheo, những gì Đại Sư cần làm cho đệ tử, do thương yêu, nghĩ tưởng đến, vì lợi ích mà an ủi. Đối với ông, việc Ta đã làm rồi. Các ông nên làm những việc cần làm. Hãy ở chỗ vắng trong rừng, trong nhà trống, chỗ núi non, nơi hẻo lánh, trong hang núi v.v… trải cỏ hoặc lá cây để ngồi, tư duy thiền định, không khởi buông lung, chớ để sau này phải hối tiếc. Đó là giáo huấn của Ta.”</p>
+<p class="viet">Phật liền nói kệ:</p>
+<p class="viet">Nói thân là gò mả,</p>
+<p class="viet">Giác, quán đêm bốc khói;</p>
+<p class="viet">Nghiệp là lửa ban ngày.</p>
+<p class="viet">Bà-la-môn: Chánh giác.</p>
+<p class="viet">Tinh tấn: chăm khai quật,</p>
+<p class="viet">Người trí tuệ sáng suốt,</p>
+<p class="viet">Dùng gươm bén trí tuệ.</p>
+<p class="viet">Bậc thăng tiến, chán lìa.</p>
+<p class="viet">Năm cái là rùa to,</p>
+<p class="viet">Phẫn hận là cù lâu;</p>
+<p class="viet">Xan tật là khúc thịt,</p>
+<p class="viet">Năm dục, nơi giết chóc.</p>
+<p class="viet">Vô minh là lăng-kỳ,</p>
+<p class="viet">Nghi hoặc là hai đường;</p>
+<p class="viet">Cánh cửa hiện ngã mạn,</p>
+<p class="viet">Rồng, La-hán lậu tận.</p>
+<p class="viet">Cứu cánh dứt các luận,</p>
+<p class="viet">Nên Ta nói như vậy.</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 1079 - T99 0282a23–c18 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1079/vi/tue_sy-thang" target="_blank" rel="noopener">sa1079/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Thiên tử đưa cho Tỳ-kheo một câu đố về gò mối đêm bốc khói ngày bốc lửa, người Bà-la-môn trí đào bới thấy then chốt, con rùa, con rồng… Đức Phật giải thích: gò mối là thân, đào là tinh tấn, mỗi vật là một chướng ngại như vô minh, phẫn nộ, nghi, ngã mạn; con rồng là bậc A-la-hán lậu tận.
+
+## 13. SA1080 - Kinh Tàm Quý (<span class="han">慚愧根</span>)
 
 <div class="kinh"><div class="kinh-head">Thấy Phật liền nhiếp các căn - SA 1080 ¶1-10</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住波羅㮈國仙人住處鹿野苑中。爾時，世尊晨朝著衣持鉢，入波羅㮈城乞食。時，有異比丘以不住心，其心惑亂，不攝諸根，晨朝著衣持鉢，入波羅㮈城乞食。是比丘遙見世尊，見已，攝持諸根，端視而行。世尊見是比丘攝持諸根，端視而行，見已入城。乞食畢，還精舍，舉衣鉢，洗足已，入室坐禪。晡時從禪覺，入僧中，敷坐具，於大眾前坐，告諸比丘：「我今晨朝著衣持鉢，入波羅㮈城乞食，見有比丘！以不住心、惑亂心，諸根放散，亦持衣鉢入城乞食，彼遙見我，即自斂攝竟，為是誰？」時，彼比丘從座起，整衣服，到於佛前，偏袒右肩，合掌白佛：「世尊！我於晨朝入城乞食，其心惑亂，不攝諸根行，遙見世尊，即自斂心，攝持諸根。」佛告比丘：「善哉！善哉！汝見我已，能自斂心，攝持諸根。比丘！是法應當如是。若見比丘，亦應自攝持。若復見比丘尼、優婆塞、優婆夷，亦當如是攝持諸根，當得長夜以義饒益，安隱快樂。」爾時，眾中復有異比丘說偈歎曰：「以其心迷亂，  不專繫念住，<br> 晨朝持衣鉢，  入城邑乞食。<br> 中路見大師，  威德容儀備，<br> 欣悅生慚愧，  即攝持諸根。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>

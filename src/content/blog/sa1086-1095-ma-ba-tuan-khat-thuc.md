@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tap-a-ham", "sa1086", "sa1087", "sa1088", "sa1090", "sa1091", "sa1095", "ma-vuong", "niet-ban", "ai-tanha", "kinh-hanh", "khat-thuc", "han-tang", "tuong-duong-pali"]
 work: "Saṃyukta Āgama (Tạp A-hàm 雜阿含), T99 - nhóm kinh số 1086, 1087, 1088, 1090, 1091, 1095"
-uids: ["sa1086", "sa1087", "sa1088", "sa1090", "sa1091", "sa1095"]
+uids: ["sa1086", "sa1087", "sa1088", "sa1090", "sa1091", "sa1092", "sa1093", "sa1094", "sa1095"]
 heroImage: "/images/posts/sa1086-1095-hero-v1.webp"
 heroAlt: "Con đường núi về đêm, mưa bụi và một tia chớp xa, ánh đèn nhỏ nơi am thất - Ma Ba-tuần quấy nhiễu: dây trói, giấc ngủ, khối đá và bát không, Tạp A-hàm 1086-1095"
 faq:
@@ -140,7 +140,212 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 
 Kinh kể một bi kịch: một người tu nghiêm túc nhưng thất vọng vì nhiều lần thoái lui. Điều người đọc hôm nay cần mang theo là sự thoái lui trong tu tập là bình thường; chán nản kéo dài là lúc cần nói chuyện với người thân và tìm đến bác sĩ hoặc cơ sở y tế gần nhất, không phải lúc chịu đựng một mình.
 
-## 6. SA1095 - Kinh Khất Thực (<span class="han">乞食</span>)
+## 6. SA1092 - Ba con gái của ma
+
+<div class="kinh"><div class="kinh-head">Ba con gái của ma - SA 1092 1-146</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住欝鞞羅聚落尼連禪河側，於菩提樹下成佛未久。時，魔波旬作是念：「今沙門瞿曇住欝鞞羅聚落尼連禪河側，於菩提樹下成佛未久。我當往彼，為作留難。」即化作年少，往住佛前，而說偈言：「獨入一空處，禪思靜思惟，已捨國財寶，於此復何求？若求聚落利，何不習近人，既不習近人，終竟何所得。」爾時，世尊作是念：「惡魔波旬欲作嬈亂。」即說偈言：「已得大財利，志足安寂滅，摧伏諸魔軍，不著於色欲。獨一而禪思，服食禪妙樂，是故不與人，周旋相習近。」魔復說偈言：「瞿曇若自知，安隱涅槃道，獨善無為樂，何為強化人。」佛復說偈答言：「非魔所制處，來問度彼岸，我則以正答，令彼得涅槃。時得不放逸，不隨魔自在。」魔復說偈言：「有石似凝膏，飛烏欲來食，竟不得其味，損觜還歸空。我今亦如彼，徒勞歸天宮。」魔說是已，內懷憂慼，心生變悔，低頭伏地，以指畫地。魔有三女，一名愛欲，二名愛念，三名愛樂，來至波旬所，而說偈言：「父今何愁慼，士夫何足憂，我以愛欲繩，縛彼如調象。牽來至父前，令隨父自在。」魔答女言：「彼已離恩愛，非欲所能招，已出於魔境，是故我憂愁。」時，魔三女身放光焰，熾如雲中電，來詣佛所，稽首禮足，退住一面，白佛言：「我今歸世尊足下，給侍使令。」爾時，世尊都不顧視。知如來離諸愛欲，心善解脫。如是第二、第三說。時，三魔女自相謂言：「士夫有種種隨形愛欲，今當各各變化，作百種童女色、作百種初嫁色、作百種未產色、作百種已產色、作百種中年色、作百種宿年色，作此種種形類，詣沙門瞿曇所，作是言：『今悉歸尊足下，供給使令。』」作此議已，即作種種變化，如上所說，詣世尊所，稽首禮足，退住一面，白佛言：「世尊！我等今日歸尊足下，供給使令。」爾時，世尊都不顧念。「如來法離諸愛欲。」如是再三說已。時，三魔女自相謂言：「若未離欲士夫，見我等種種妙體，心則迷亂，欲氣衝擊，胸臆破裂，熱血熏面。然今沙門瞿曇於我等所都不顧眄，如其如來離欲解脫，得善解脫想。我等今日當復各各說偈而問。」復到佛前，稽首禮足，退住一面。愛欲天女即說偈言：「獨一禪寂默，捨俗錢財寶，既捨於世利，今復何所求？若求聚落利，何不習近人，竟不習近人，終竟何所得？」佛說偈答言：「已得大財利，志足安寂滅，摧伏諸魔軍，不著於色欲。是故不與人，周旋相習近。」愛念天女復說偈言：「多修何妙禪，而度五欲流？復以何方便，度於第六海？云何修妙禪，於諸深廣欲，得度於彼岸，不為愛所持？」爾時，世尊說偈答言：「身得止息樂，心得善解脫，無為無所作，正念不傾動，了知一切法，不起諸亂覺，愛恚睡眠覆，斯等皆已離。如是多修習，得度於五欲，亦於第六海，悉得度彼岸。如是修習禪，於諸深廣欲，悉得度彼岸，不為彼所持。」時，愛樂天女復說偈言：「已斷除恩愛，淳厚積集欲，多生人淨信，得度於欲流。開發明智慧，超踰死魔境。」爾時，世尊說偈答言：「大方便廣度，入如來法律，斯等皆已度，慧者復何憂？」時，三天女志願不滿，還詣其父魔波旬所。時，魔波旬遙見女來，說偈弄之：「汝等三女子，自誇說堪能，咸放身光焰，如電雲中流，至大精進所，各現其容姿，反為其所破，如風飄其綿。欲以爪破山，齒齧破鐵丸，欲以髮藕絲，旋轉於大山。和合悉解脫，而望亂其心，若能縛風足，令月空中墮。以手抒大海，氣歔動雪山，和合悉解脫，亦可令傾動。於深巨海中，而求安足地，如來於一切，和合悉解脫。正覺大海中，求傾動亦然。」時魔波旬弄三女已，即沒不現。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời Đức Phật ở dưới gốc cây Bồ-đề, tại làng Uất-bề-la bên bờ sông Ni-liên-thiền, thành đạo chưa bao lâu. Bấy giờ, Ma Ba-tuần tự nghĩ: ‘Hiện tại Sa-môn Cù-đàm đang ở dưới gốc cây Bồ-đề, tại làng Uất-bề-la bên bờ sông Ni-liên-thiền, thành đạo chưa bao lâu. Ta sẽ đến đó làm chướng ngại.’</p>
+<p class="viet">Ma Ba-tuần hóa ra một thiếu niên đến trước Phật mà nói kệ:</p>
+<p class="viet">Một mình vào chỗ vắng,</p>
+<p class="viet">Thiền tư, tĩnh tư duy,</p>
+<p class="viet">Đã bỏ nước, tài bảo,</p>
+<p class="viet">Ở đây cầu lợi gì?</p>
+<p class="viet">Nếu cầu lợi xóm làng,</p>
+<p class="viet">Sao không gần gũi người?</p>
+<p class="viet">Đã không gần gũi người,</p>
+<p class="viet">Rốt cuộc được gì nào?</p>
+<p class="viet">Thế Tôn tự nghĩ: ‘Ma Ba-tuần muốn làm nhiễu loạn.’ Liền nói kệ:</p>
+<p class="viet">Đã được tài lợi nhiều,</p>
+<p class="viet">Tri túc, an tịch diệt,</p>
+<p class="viet">Điều phục bọn quân ma,</p>
+<p class="viet">Không đắm vào sắc dục.</p>
+<p class="viet">Một mình riêng thiền tư,</p>
+<p class="viet">Nếm vị thiền diệu lạc,</p>
+<p class="viet">Cho nên không cùng người,</p>
+<p class="viet">Quanh quẩn gần gũi nhau.</p>
+<p class="viet">Ma lại nói kệ:</p>
+<p class="viet">Cù-đàm nếu tự biết,</p>
+<p class="viet">Đường Niết-bàn an ổn,</p>
+<p class="viet">Riêng mình lạc vô vi,</p>
+<p class="viet">Tại sao gượng dạy người?</p>
+<p class="viet">Phật lại nói kệ đáp:</p>
+<p class="viet">Chẳng phải chỗ ma cấm,</p>
+<p class="viet">Lại hỏi qua bờ kia,</p>
+<p class="viet">Thì Ta đáp chân chánh,</p>
+<p class="viet">Khiến người đắc Niết-bàn.</p>
+<p class="viet">Kịp thời không phóng dật,</p>
+<p class="viet">Tự tại không theo ma.</p>
+<p class="viet">Ma lại nói kệ:</p>
+<p class="viet">Có đá như mỡ đặc,</p>
+<p class="viet">Chim chóc muốn lại ăn,</p>
+<p class="viet">Cuối cùng không được vị,</p>
+<p class="viet">Trượt mỏ trở về không.</p>
+<p class="viet">Nay ta cũng như chúng</p>
+<p class="viet">Luống nhọc về Thiên cung.</p>
+<p class="viet">Ma nói vậy xong, trong lòng cảm thấy lo buồn, tâm bỗng biến đổi, hối hận, cúi đầu sát đất, dùng ngón tay vẽ lên đất.</p>
+<p class="viet">Ma có ba người con gái: Người thứ nhất tên là Ái Dục, người thứ hai tên là Ái Niệm, người thứ ba tên là Ái Lạc đi đến chỗ Ma Ba-tuần nói kệ:</p>
+<p class="viet">Cha đang lo buồn gì?</p>
+<p class="viet">Con người đáng gì lo,</p>
+<p class="viet">Con dùng dây ái trói</p>
+<p class="viet">Trói chúng như điều voi</p>
+<p class="viet">Lôi đem đến trước cha,</p>
+<p class="viet">Tùy ý cha sai khiến.</p>
+<p class="viet">Ma đáp lại con gái:</p>
+<p class="viet">Khi đã lìa ân ái,</p>
+<p class="viet">Không dục nào lôi được</p>
+<p class="viet">Đã ra khỏi cảnh ma</p>
+<p class="viet">Cho nên ta lo buồn.</p>
+<p class="viet">Bấy giờ, ba con gái ma từ thân phóng ra ánh sáng lóe lên như những tia chớp trong mây, đến chỗ Phật, đảnh lễ dưới chân Phật, rồi đứng qua một bên bạch Phật:</p>
+<p class="viet">“Nay con trở về dưới chân Thế Tôn, để giúp đỡ hầu hạ, xin Ngài sai khiến.”</p>
+<p class="viet">Bấy giờ, Thế Tôn không ngó ngàng đến. Biết Như Lai đã lìa ái dục, tâm thiện giải thoát. Hai ba phen nói như vậy, sau đó ba gái ma tự bảo với nhau rằng:</p>
+<p class="viet">“Đàn ông có những loại ái dục tùy theo hình tướng. Bây giờ chúng ta mỗi người sẽ biến hóa ra những loại này, thành trăm thứ sắc của đồng nữ, trăm thứ sắc của thiếu nữ mới lấy chồng, trăm thứ sắc của phụ nữ chưa sanh, trăm thứ sắc của phụ nữ đã sanh, trăm thứ sắc của phụ nữ trung niên, trăm thứ sắc của phụ nữ đứng tuổi. Hóa ra những loại hình như vậy rồi, chúng ta đi đến Sa-môn Cù-đàm nói rằng: ‘Hôm nay tất cả đều về dưới chân Thế Tôn, hiến dâng cho Ngài sai sử.’”</p>
+<p class="viet">Bàn bạc với nhau xong, chúng liền biến hóa thành những loại như đã nói trên, đến chỗ Phật, đảnh lễ dưới chân Phật, đứng lui qua một bên, bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, bọn chúng con hôm nay về dưới chân Thế Tôn, hiến dâng cho Ngài sai sử.”</p>
+<p class="viet">Bấy giờ, Thế Tôn cũng không hề để ý đến.</p>
+<p class="viet">“Pháp của Như Lai là lìa các ái dục.” Phật lặp lại như vậy ba lần.</p>
+<p class="viet">Bấy giờ, ba ma nữ lại bảo với nhau:</p>
+<p class="viet">“Nếu đàn ông chưa lìa dục trông thấy các hình thể tuyệt diệu của chúng ta, tâm sẽ bị mê loạn, dục khí dồn nén bốc lên, lồng ngực muốn vỡ, máu nóng đỏ bừng trên mặt. Nhưng hiện Sa-môn Cù-đàm không hề để ý đến chúng ta, nên biết Như Lai đã lìa dục, giải thoát, được thiện giải thoát tưởng. Bây giờ chúng ta mỗi người nên nói kệ để cật vấn.”</p>
+<p class="viet">Ba ma nữ trở lại trước Phật, đảnh lễ dưới chân Phật, đứng lui qua một bên. Thiên nữ Ái Dục liền nói kệ:</p>
+<p class="viet">Một mình vào chỗ vắng,</p>
+<p class="viet">Thiền tư, tĩnh tư duy,</p>
+<p class="viet">Đã bỏ nước, tài bảo,</p>
+<p class="viet">Ở đây lại cầu gì?</p>
+<p class="viet">Nếu cầu lợi xóm làng,</p>
+<p class="viet">Sao không gần gũi người?</p>
+<p class="viet">Đã không gần gũi người,</p>
+<p class="viet">Rốt cuộc được gì nào?</p>
+<p class="viet">Thế Tôn nói kệ đáp:</p>
+<p class="viet">Đã được tài lợi nhiều,</p>
+<p class="viet">Tri túc, an tịch diệt,</p>
+<p class="viet">Điều phục bọn quân ma,</p>
+<p class="viet">Không đắm vào sắc dục.</p>
+<p class="viet">Một mình riêng thiền tư,</p>
+<p class="viet">Nếm vị thiền diệu lạc.</p>
+<p class="viet">Cho nên không cùng người,</p>
+<p class="viet">Quanh quẩn gần gũi nhau.</p>
+<p class="viet">Thiên nữ Ái Niệm nói kệ:</p>
+<p class="viet">Tu nhiều thiền diệu gì,</p>
+<p class="viet">Để thoát dòng ngũ dục?</p>
+<p class="viet">Lại nhờ phương tiện nào,</p>
+<p class="viet">Vượt qua biển thứ sáu?</p>
+<p class="viet">Đối các dục sâu rộng,</p>
+<p class="viet">Làm sao tu diệu thiền,</p>
+<p class="viet">Để qua được bờ kia,</p>
+<p class="viet">Mà không bị ái giữ?</p>
+<p class="viet">Bấy giờ, Thế Tôn nói kệ đáp:</p>
+<p class="viet">Thân được lạc dừng nghỉ,</p>
+<p class="viet">Tâm được khéo giải thoát,</p>
+<p class="viet">Vô vi, không tạo tác,</p>
+<p class="viet">Chánh niệm không dao động.</p>
+<p class="viet">Biết rõ tất cả pháp,</p>
+<p class="viet">Không khởi các loạn giác,</p>
+<p class="viet">Ái, nhuế, thùy miên, phú,</p>
+<p class="viet">Tất cả đều đã lìa.</p>
+<p class="viet">Tu tập nhiều như vậy,</p>
+<p class="viet">Thoát khỏi được năm dục,</p>
+<p class="viet">Như đổi biển thứ sáu,</p>
+<p class="viet">Tất qua được bờ kia.</p>
+<p class="viet">Tu tập thiền như vậy,</p>
+<p class="viet">Đối các dục sâu rộng,</p>
+<p class="viet">Đều qua được bờ kia,</p>
+<p class="viet">Không bị chúng giữ lại.</p>
+<p class="viet">Khi ấy, Thiên nữ Ái Lạc lại nói kệ:</p>
+<p class="viet">Đã đoạn trừ sân ái,</p>
+<p class="viet">Chất chứa dục sâu dày,</p>
+<p class="viet">Người nhiều đời tịnh tín,</p>
+<p class="viet">Vượt qua được biển dục.</p>
+<p class="viet">Mở ra trí tuệ sáng,</p>
+<p class="viet">Vượt qua cảnh tử ma.</p>
+<p class="viet">Bấy giờ, Thế Tôn nói kệ đáp:</p>
+<p class="viet">Đại phương tiện, rộng độ,</p>
+<p class="viet">Vào Pháp luật Như Lai,</p>
+<p class="viet">Những người này đã độ,</p>
+<p class="viet">Người trí còn lo gì?</p>
+<p class="viet">Bấy giờ, chí nguyện của ba Thiên nữ chưa được thỏa mãn, trở lại chỗ Ma Ba-tuần, cha của chúng. Khi ấy, Ma Ba-tuần vừa trông thấy các con gái đến, liền nói kệ trêu họ:</p>
+<p class="viet">Các con, này ba đứa,</p>
+<p class="viet">Tự khoe mình kham năng,</p>
+<p class="viet">Toàn thân phóng lửa sáng,</p>
+<p class="viet">Như lằn chớp trong mây.</p>
+<p class="viet">Đến chỗ Đại Tinh Tấn,</p>
+<p class="viet">Mỗi người phô sắc đẹp.</p>
+<p class="viet">Ngược lại đều bị phá,</p>
+<p class="viet">Như gió lùa bông gòn.</p>
+<p class="viet">Dùng ngón tay phá núi,</p>
+<p class="viet">Dùng răng cắn hòn sắt,</p>
+<p class="viet">Hay muốn dùng tóc, tơ,</p>
+<p class="viet">Di chuyển hòn núi lớn?</p>
+<p class="viet">Những người thoát hòa hợp,</p>
+<p class="viet">Mà mong loạn tâm kia.</p>
+<p class="viet">Muốn buộc dính chân gió,</p>
+<p class="viet">Khiến trăng rơi giữa không,</p>
+<p class="viet">Dùng tay khuấy biển lớn,</p>
+<p class="viet">Hà hơi động núi tuyết.</p>
+<p class="viet">Đã giải thoát hòa hợp,</p>
+<p class="viet">Dễ làm gì dao động.</p>
+<p class="viet">Ở giữa biển sâu rộng,</p>
+<p class="viet">Mà tìm đất đặt chân,</p>
+<p class="viet">Như Lai đối tất cả,</p>
+<p class="viet">Hòa hợp tất giải thoát,</p>
+<p class="viet">Trong biển lớn Chánh giác,</p>
+<p class="viet">Tìm dao động cũng vậy.</p>
+<p class="viet">Ma Ba-tuần trêu ba cô con gái rồi biến mất.</p>
+<span class="kinh-cite">SA 1092 - T99 0286b23–0287c06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1092/vi/tue_sy-thang" target="_blank" rel="noopener">sa1092/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Thế Tôn vừa thành đạo dưới cội Bồ-đề, ma Ba-tuần đến quấy phá không được nên buồn rầu ngồi vạch đất. Ba người con gái của ma xin đi cám dỗ, biến hiện nhiều hình dạng nhưng Thế Tôn không chút động tâm; bài kệ ví Như Lai như biển lớn, không có chỗ nào để lay động.
+
+## 7. SA1093 - Ma hiện hình sắc đẹp xấu
+
+<div class="kinh"><div class="kinh-head">Ma hiện hình sắc đẹp xấu - SA 1093 1-13</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住欝鞞羅處尼連禪河側大菩提樹下，初成佛道。天魔波旬作是念：「此沙門瞿曇在欝鞞羅住處尼連禪河側菩提樹下，初成佛道。我今當往，為作留難。」即自變身，作百種淨、不淨色，詣佛所。佛遙見波旬百種淨、不淨色，作是念：「惡魔波旬作百種淨、不淨色，欲作嬈亂。」即說偈言：「長夜生死中，作淨不淨色，汝何為作此，不度苦彼岸。若諸身口意，不作留難者，魔所不能教，不隨魔自在。如是知惡魔，於是自滅去。」時，魔波旬作是念：「沙門瞿曇已知我心。」內懷憂慼，即沒不現。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời Đức Phật mới thành đạo, ở dưới cây Bồ-đề lớn bên bờ sông Ni-liền-thiền, tại xứ Uất-bề-la. Thiên ma Ba-tuần tự nghĩ: ‘Sa-môn Cù-đàm mới thành đạo, đang ở dưới bóng cây Bồ-đề, bên bờ sông Ni-liền-thiền, xứ Uất-bề-la. Nay ta sẽ đến làm chướng ngại.’ Tức thì tự biến thân mình thành trăm thứ sắc tịnh và bất tịnh, đến chỗ Phật. Từ xa, Đức Phật trông thấy một trăm thứ sắc tịnh và bất tịnh của Ma Ba-tuần liền tự nghĩ: ‘Ác Ma Ba-tuần biến trăm thứ sắc tịnh và bất tịnh là muốn làm nhiễu loạn.’ Liền nói kệ:</p>
+<p class="viet">Mãi mãi trong sanh tử,</p>
+<p class="viet">Làm sắc tịnh bất tịnh,</p>
+<p class="viet">Vì sao ngươi làm vậy?</p>
+<p class="viet">Không vượt khổ, bờ kia.</p>
+<p class="viet">Nếu thân, miệng và ý,</p>
+<p class="viet">Không làm chướng ngại người,</p>
+<p class="viet">Không bị ma sai sử,</p>
+<p class="viet">Không bị ma khống chế.</p>
+<p class="viet">Biết ma ác như vậy,</p>
+<p class="viet">Ma liền tự biến mất.</p>
+<p class="viet">Khi ấy, Ma Ba-tuần tự nghĩ: ‘Sa-môn Cù-đàm đã biết tâm ta.’ Trong lòng cảm thấy buồn lo liền biến mất.</p>
+<span class="kinh-cite">SA 1093 - T99 0287c08–c20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1093/vi/tue_sy-thang" target="_blank" rel="noopener">sa1093/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Ma Ba-tuần biến thân thành nhiều hình sắc tốt xấu để làm chướng ngại Đức Phật mới thành đạo. Thế Tôn đáp bằng kệ rằng người khéo giữ thân, khẩu, ý không bị ma sai sử, khống chế; biết bị nhận ra, ma buồn lo biến mất.
+
+## 8. SA1094 - Đã thoát khổ hạnh
+
+<div class="kinh"><div class="kinh-head">Đã thoát khổ hạnh - SA 1094 1-19</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住欝鞞羅處尼連禪河側菩提樹下，初成正覺。爾時，世尊獨一靜處，專心禪思，作如是念：「我今解脫苦行。善哉！我今善解脫苦行，先修正願，今已果得無上菩提。」時，魔波旬作是念：「今沙門瞿曇住欝鞞羅處尼連禪河側菩提樹下，初成正覺。我今當往，為作留難。」即化作年少，住於佛前，而說偈言：「大修苦行處，能令得清淨，而今反棄捨，於此何所求？欲於此求淨，淨亦無由得。」爾時，世尊作是念：「此魔波旬欲作嬈亂。」即說偈言：「知諸修苦行，皆與無義俱，終不獲其利，如弓彈有聲。戒定聞慧道，我已悉修習，得第一清淨，其淨無有上。」時，魔波旬作是念：「沙門瞿曇已知我心。」內懷憂慼，即沒不現。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời Đức Phật mới thành đạo, ở dưới cây Bồ-đề lớn, bên bờ sông Ni-liền-thiền, tại xứ Uất-bề-la. Bấy giờ, Thế Tôn một mình ở chỗ yên tĩnh, chuyên tâm thiền định tư duy, tự nghĩ như vầy: ‘Nay Ta khéo giải thoát khổ hạnh. Lành thay! Nay Ta khéo giải thoát khổ hạnh. Trước kia tu chánh nguyện, ngày nay đã được quả Vô thượng Bồ-đề.’</p>
+<p class="viet">Khi ấy, Ma Ba-tuần tự nghĩ: ‘Sa-môn Cù-đàm mới thành Chánh giác đang ở dưới cây Bồ-đề, tại xứ Uất-bề-la bên bờ sông Ni-liền-thiền. Nay ta sẽ đến làm chướng ngại’. Liền biến thành một thiếu niên đến trước Phật mà nói kệ:</p>
+<p class="viet">Chỗ tu đại khổ hạnh,</p>
+<p class="viet">Thường khiến được thanh tịnh,</p>
+<p class="viet">Nay ngược lại, vất bỏ,</p>
+<p class="viet">Ở đây tìm những gì?</p>
+<p class="viet">Muốn cầu tịnh ở đây,</p>
+<p class="viet">Tịnh cũng không thể được.</p>
+<p class="viet">Bấy giờ, Thế Tôn tự nghĩ: ‘Ma Ba-tuần muốn làm nhiễu loạn.’ Liền nói kệ:</p>
+<p class="viet">Biết các tu khổ hạnh,</p>
+<p class="viet">Thảy đều không có nghĩa,</p>
+<p class="viet">Hoàn toàn không được ích,</p>
+<p class="viet">Như cung chỉ có tiếng.</p>
+<p class="viet">Giới, định, văn, tuệ, đạo,</p>
+<p class="viet">Ta đều đã tu tập,</p>
+<p class="viet">Được thanh tịnh bậc nhất,</p>
+<p class="viet">Tịnh này không gì hơn.</p>
+<p class="viet">Khi đó Ma Ba-tuần tự nghĩ: ‘Sa-môn Cù-đàm đã biết tâm ta.’ Trong lòng cảm thấy buồn lo liền biến mất.</p>
+<span class="kinh-cite">SA 1094 - T99 0287c22–0288a10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1094/vi/tue_sy-thang" target="_blank" rel="noopener">sa1094/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Thế Tôn tự nghĩ mình đã khéo giải thoát khỏi khổ hạnh vô ích. Ma đến bảo Ngài đã rời đạo thanh tịnh; Thế Tôn đáp khổ hạnh không đem lại lợi ích, còn giới, định, văn, tuệ thì Ta đã tu tập, đạt thanh tịnh bậc nhất.
+
+## 9. SA1095 - Kinh Khất Thực (<span class="han">乞食</span>)
 
 <div class="kinh"><div class="kinh-head">Bát không và hỷ lạc - SA 1095 ¶1-8</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住娑羅婆羅門聚落。爾時，世尊晨朝著衣持鉢，入婆羅聚落乞食。時，魔波旬作是念：「今沙門瞿曇晨朝著衣持鉢，入婆羅聚落乞食，我今當往，先入其舍，語諸信心婆羅門長者，令沙門瞿曇空鉢而出。」時，魔波旬隨逐佛後，作是唱言：「沙門！沙門！都不得食耶？」爾時，世尊作是念：「惡魔波旬欲作嬈亂。」即說偈言：「汝新於如來，  獲得無量罪，<br> 汝謂呼如來，  受諸苦惱耶？」時，魔波旬作是言：「瞿曇！更入聚落，當令得食。」爾時，世尊而說偈言：「正使無所有，  安樂而自活，<br> 如彼光音天，  常以欣悅食。<br> 正使無所有，  安樂而自活，<br> 常以欣悅食，  不依於有身。」時，魔波旬作是念：「沙門瞿曇已知我心。」內懷憂慼，即沒不現。</p>

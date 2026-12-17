@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tap-a-ham", "sa759", "sa760", "sa761", "sa762", "sa763", "sa764", "sa765", "sa766", "sa767", "sa770", "bat-chanh-dao", "ba-tho", "gia-benh-chet", "vo-hoc", "ta-kien", "ngu-cai", "han-tang", "tuong-duong-pali"]
 work: "Saṃyukta Āgama (Tạp A-hàm 雜阿含), T99 - nhóm kinh số 759, 760, 761, 762, 763, 764, 765, 766, 767, 770"
-uids: ["sa759", "sa760", "sa761", "sa762", "sa763", "sa764", "sa765", "sa766", "sa767", "sa770"]
+uids: ["sa759", "sa760", "sa761", "sa762", "sa763", "sa764", "sa765", "sa766", "sa767", "sa768", "sa769", "sa770"]
 heroImage: "/images/posts/sa759-770-hero-v1.webp"
 heroAlt: "Người trẻ đẩy xe lăn cho bà ngoại đi dạo trong công viên buổi chiều, lá vàng rơi nhẹ - Bát chánh đạo: ba thọ, già bệnh chết, học và vô học, Tạp A-hàm 759-770"
 faq:
@@ -156,7 +156,49 @@ Một cách nhìn đáng suy ngẫm: Phật pháp không phải là thứ trang 
 <span class="kinh-cite">SA 767 - T99 0200b24–c02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa767/vi/tue_sy-thang" target="_blank" rel="noopener">sa767/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 10. SA770 - Kinh Tà Kiến Có Thể Đoạn (<span class="han">邪</span>)
+## 10. SA768 - Thiện tri thức là trọn phạm hạnh (Bát chánh đạo)
+
+<div class="kinh"><div class="kinh-head">Thiện tri thức là trọn phạm hạnh (Bát chánh đạo) - SA 768 1-4</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住王舍城山谷精舍。時，尊者阿難獨一靜處，作如是念：「半梵行者，謂善知識、善伴黨、善隨從。」乃至。佛告阿難：「純一滿淨具梵行者，謂善知識。所以者何？我為善知識故，令諸眾生修習正見，依遠離、依無欲、依滅、向於捨，乃至修正定，依遠離、依無欲、依滅、向於捨。」佛說此經已，尊者阿難聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở trong tinh xá Sơn cốc, thành Vương xá. Bấy giờ Tôn giả A-nan một mình ở nơi chỗ vắng, tự nghĩ như vầy: “Một nửa phạm hạnh, tức là thiện tri thức, thiện bạn đảng, thiện tùy tùng… cho đến Phật bảo A-nan:</p>
+<p class="viet">“Phạm hạnh viên mãn, thuần nhất thanh tịnh, tức là thiện tri thức. Vì sao? Vì Ta là thiện tri thức nên khiến cho các chúng sanh tu tập chánh kiến, y viễn ly, y vô dục, y diệt, hướng đến xả… cho đến tu chánh định, y viễn ly, y vô dục, y diệt, hướng đến xả.”</p>
+<p class="viet">Sau khi Phật nói kinh này xong, Tôn giả A-nan nghe những gì Phật đã dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 768 - T99 0200c04–c10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa768/vi/tue_sy-thang" target="_blank" rel="noopener">sa768/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Cùng câu hỏi của Tôn giả A-nan như kinh trước, nhưng ở đây Phật nói nhờ thiện tri thức mà người ta tu chánh kiến cho đến chánh định, y viễn ly, y vô dục, y diệt, hướng đến xả. Thiện tri thức vì thế là toàn bộ phạm hạnh, không phải một nửa.
+
+## 11. SA769 - Bà-la-môn Sanh Văn và cỗ xe trắng
+
+<div class="kinh"><div class="kinh-head">Bà-la-môn Sanh Văn và cỗ xe trắng - SA 769 1-20</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，尊者阿難晨朝著衣持鉢，入舍衛城乞食。時，有生聞婆羅門乘白馬車，眾多年少翼從，白馬、白車、白控、白鞭，頭著白帽、白傘蓋，手執白拂，著白衣服、白瓔珞，白香塗身，翼從皆白，出舍衛城，欲至林中教授讀誦，眾人見之咸言：「善乘！善乘！謂婆羅門乘。」時，尊者阿難見婆羅門眷屬、眾具一切皆白，見已，入城乞食。還精舍，舉衣鉢，洗足已，往詣佛所，稽首禮足，退坐一面，白佛言：「世尊！今日晨朝著衣持鉢，入舍衛城乞食，見生聞婆羅門乘白馬車，眷屬、眾具一切皆白，眾人唱言：『善乘！善乘！謂婆羅門乘。』云何？世尊！於正法、律，為是世人乘？為是婆羅門乘？」佛告阿難：「是世人乘，非我法、律婆羅門乘也。阿難！我正法、律乘、天乘、婆羅門乘、大乘，能調伏煩惱軍者，諦聽，善思，當為汝說。阿難！何等為正法、律乘、天乘、婆羅門乘、大乘，能調伏煩惱軍者？謂八正道——正見乃至正定。阿難！是名正法、律乘、天乘、梵乘、大乘，能調伏煩惱軍者。」爾時，世尊即說偈言：「信戒為法軛，慚愧為長縻，正念善護持，以為善御者，捨三昧為轅，智慧精進輪，無著忍辱鎧，安隱如法行，直進不退還，永之無憂處，智士乘戰車，摧伏無智怨。」</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Tôn giả A-nan sáng sớm, đắp y, mang bát, vào thành Xá-vệ khất thực. Bấy giờ có Bà-la-môn Sanh Văn, đi xe ngựa trắng, cùng với đoàn tùy tùng số đông thanh niên, đi ngựa trắng, xe trắng, dàm ngựa trắng, roi trắng, đầu đội mão trắng, dù lọng trắng; tay cầm phất trắng, mặc y phục trắng, đeo anh lạc trắng, dùng hương trắng thoa mình, tùy tùng đều mặc đồ trắng, ra khỏi thành Xá-vệ, muốn vào rừng để truyền dạy đọc tụng. Mọi người trông thấy vậy đều bảo: ‘Xe tốt, xe tốt! Đó là xe của Bà-la-môn.’</p>
+<p class="viet">Sau khi Tôn giả thấy Bà-la-môn, cùng với các quyến thuộc và mọi thứ, tất cả đều màu trắng như vậy rồi, thì vào thành khất thực, trở về tinh xá cất y bát, rửa chân xong, đến chỗ Phật; cúi đầu đảnh lễ dưới chân, rồi ngồi lui qua một bên, bạch Phật rằng:</p>
+<p class="viet">“Bạch Thế Tôn, sáng sớm hôm nay, con đắp y, mang bát, vào thành Xá-vệ khất thực, thấy Bà-la-môn Sanh Văn đi xe ngựa trắng, cùng quyến thuộc và mọi thứ, tất cả đều màu trắng, được mọi người khen rằng: ‘Xe tốt, xe tốt! Đó là xe của Bà-la-môn.’ Thế nào Thế Tôn! Đối với Chánh pháp luật, thì đó là xe của người đời, hay là xe của Bà-la-môn?”</p>
+<p class="viet">Phật bảo A-nan:</p>
+<p class="viet">“Đó là xe của người đời, chứ chẳng phải xe Pháp luật của Ta, hay xe của Bà-la-môn. Này A-nan, xe Chánh pháp luật của Ta, xe của trời, xe của Bà-la-môn, xe lớn là có khả năng điều phục quân ma phiền não. Hãy lắng nghe và suy nghĩ kỹ! Ta sẽ vì ông mà nói:</p>
+<p class="viet">“Này A-nan, những gì là xe Chánh pháp luật, xe cõi trời, xe Bà-la-môn, cỗ xe lớn, có khả năng điều phục quân ma phiền não? Đó là tám Thánh đạo: Chánh kiến… cho đến chánh định. A-nan, đó gọi là xe Chánh pháp luật, xe cõi trời, xe Bà-la-môn, cỗ xe lớn, có khả năng điều phục quân phiền não.”</p>
+<p class="viet">Bấy giờ Đức Thế Tôn liền nói kệ rằng:</p>
+<p class="viet">Tín, giới là cái ách,</p>
+<p class="viet">Tàm quý là vòng cổ;</p>
+<p class="viet">Chánh niệm khéo hộ trì,</p>
+<p class="viet">Là người khéo điều khiển.</p>
+<p class="viet">Xả, tam-muội: càng xe,</p>
+<p class="viet">Trí, tinh tấn bánh xe;</p>
+<p class="viet">Nhẫn, vô trước: giáp sắt,</p>
+<p class="viet">An ổn, đi đúng pháp.</p>
+<p class="viet">Tiến thẳng không thoái lui,</p>
+<p class="viet">Vĩnh viễn không chỗ lo;</p>
+<p class="viet">Người trí đi chiến xa,</p>
+<p class="viet">Dẹp kẻ thù vô trí.</p>
+<span class="kinh-cite">SA 769 - T99 0200c12–0201a08 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa769/vi/tue_sy-thang" target="_blank" rel="noopener">sa769/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Thấy Bà-la-môn Sanh Văn đi cỗ xe toàn màu trắng, người đời khen đó là xe tốt nhất. Tôn giả A-nan thưa Phật, Phật dạy cỗ xe tốt nhất là Bát Thánh đạo, gọi là xe Chánh pháp, xe Thiên, xe Phạm; bài kệ ví tín, giới, tàm quý, niệm, xả, trí, tinh tấn như các bộ phận của chiến xa.
+
+## 12. SA770 - Kinh Tà Kiến Có Thể Đoạn (<span class="han">邪</span>)
 
 <div class="kinh"><div class="kinh-head">Tà kiến bỏ được, chánh kiến tu được - SA 770 ¶1-4</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「應離邪見，應斷邪見，若邪見不可斷者，我終不說應離、斷邪見。以邪見可斷故，我說比丘當離邪見。若不離邪見者，邪見當作非義不饒益苦，是故我說當離邪見。如是邪志、邪語、邪業、邪命、邪方便、邪念、邪定亦如是說。「諸比丘！離邪見已，當修正見，若不得修正見者，我終不說修習正見。以得修正見故，我說比丘應修正見。若不修正見者，當作非義不饒益苦，以不修正見，作非義不饒益苦故，是故我說當修正見，以義饒益，常得安樂。是故，比丘！當修正見。如是正志、正語、正業、正命、正方便、正念、正定亦如是說。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>

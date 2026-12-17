@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tap-a-ham", "sa491", "sa492", "sa493", "sa494", "sa495", "sa496", "sa499", "tri-gioi", "tu-tap", "hoa-hop", "tam-doc", "thien-jhana", "han-tang", "tuong-duong-pali"]
 work: "Saṃyukta Āgama (Tạp A-hàm 雜阿含), T99 - nhóm kinh số 491, 492, 493, 494, 495, 496, 499"
-uids: ["sa491", "sa492", "sa493", "sa494", "sa495", "sa496", "sa499"]
+uids: ["sa491", "sa492", "sa493", "sa494", "sa495", "sa496", "sa497", "sa498", "sa499"]
 heroImage: "/images/posts/sa491-499-hero-v1.webp"
 heroAlt: "Trụ đá cổ cao đứng giữa bãi cỏ lộng gió dưới trời trong, không có người - Xá-lợi-phất giảng: ao bùn, cây khô, tranh cãi và trụ đá, Tạp A-hàm 491-499"
 faq:
@@ -115,7 +115,98 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 496 - T99 0129a28–b24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa496/vi/tue_sy-thang" target="_blank" rel="noopener">sa496/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 7. SA499 - Kinh Thạch Trụ (<span class="han">石柱</span>)
+## 7. SA497 - Năm pháp của Tỳ-kheo cử tội
+
+<div class="kinh"><div class="kinh-head">Năm pháp của Tỳ-kheo cử tội - SA 497 1-44</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，尊者舍利弗詣佛所，稽首佛足，退坐一面，白佛言：「世尊！若舉罪比丘欲舉他罪者，令心安住，幾法得舉他罪？」佛告舍利弗：「若比丘令心安住，五法得舉他罪。云何為五？實非不實、時不非時、義饒益非非義饒益、柔軟不麁澁、慈心不瞋恚。舍利弗！舉罪比丘具此五法，得舉他罪。」舍利弗白佛言：「世尊！被舉比丘復以幾法自安其心？」佛告舍利弗：「被舉比丘當以五法令安其心。念言：『彼何處得，為實莫令不實，令時莫令非時，令是義饒益莫令非義饒益，柔軟莫令麁澁，慈心莫令瞋恚。』舍利弗！被舉比丘當具此五法，自安其心。」舍利弗白佛言：「世尊！我見舉他罪者，不實非實、非時非是時、非義饒益非為義饒益、麁澁不柔軟、瞋恚非慈心。世尊！於不實舉他罪比丘，當以幾法饒益令其改悔？」佛告舍利弗：「不實舉罪比丘當以五法饒益令其改悔，當語之言：『長老！汝今舉罪，不實非是實，當改悔；不時非是時、非義饒益非是義饒益、麁澁非柔軟、瞋恚非慈心，汝當改悔。』舍利弗！不實舉他罪比丘當以此五法饒益令其改悔，亦令當來世比丘不為不實舉他罪。」舍利弗白佛言：「世尊！被不實舉罪比丘復以幾法令不變悔？」佛告舍利弗：「被不實舉罪比丘當以五法不自變悔。彼應作是念：『彼比丘不實舉罪非是實、非時非是時、非義饒益非是義饒益、麁澁非柔軟、瞋恚非慈心，我真不變悔。』被不實舉罪比丘當以此五法自安其心，不自變悔。」舍利弗白佛言：「世尊！有比丘舉罪實非不實、時不非時、義饒益不非義饒益、柔軟非麁澁、慈心非瞋恚，實舉罪比丘當以幾法饒益令不改變？」佛告舍利弗：「實舉罪比丘當以五法饒益令不變悔，當作是言：『長老！汝實舉罪非不實、時不非時、義饒益不非義、柔軟非麁澁、慈心非瞋恚。』舍利弗！實舉罪比丘當以此五法義饒益令不變悔，亦令來世實舉罪比丘而不變悔。」舍利弗白佛言：「世尊！被實舉罪比丘當以幾法饒益令不變悔？」佛告舍利弗：「被舉罪比丘當以五法饒益令不變悔，當作是言：『彼比丘實舉罪非不實，汝莫變悔；時不非時、義饒益不非義饒益、柔軟非麁澁、慈心非瞋恚，汝莫變悔。』」舍利弗白佛言：「世尊！我見被實舉罪比丘有瞋恚者。世尊！被實舉罪瞋恚比丘當以幾法令於瞋恨而自開覺？」佛告舍利弗：「被實舉罪瞋恚比丘當以五法令自開覺，當語彼言：『長老！彼比丘實舉汝罪，非不實，汝莫瞋恨……』乃至『慈心非瞋恚，汝莫瞋恨。』舍利弗！被實舉罪瞋恚比丘當以此五法，令於恚恨而得開覺。」舍利弗白佛言：「世尊！有實、不實舉我罪者，於彼二人，我當自安其心。若彼實者，我當自知，若不實者，當自開解言：『此則不實，我今自知無此法也。』世尊！我當如是，如世尊所說解材譬經說，教諸沙門：『若有賊來，執汝以鋸解身，汝等於賊起惡念惡言者，自生障礙。是故，比丘！若以鋸解汝身，汝當於彼勿起惡心變易及起惡言，自作障礙。於彼人所，當生慈心，無怨無恨，於四方境界慈心正受具足住，應當學。』是故，世尊！我當如是，如世尊所說，解身之苦，當自安忍，況復小苦、小謗而不安忍？沙門利、沙門欲，欲斷不善法，欲修善法；於此不善法當斷，善法當修，精勤方便，善自防護，繫念思惟，不放逸行，應當學。」舍利弗白佛言：「世尊！我若舉他比丘罪，實非不實、時非不時、義饒益非非義饒益、柔軟非麁澁、慈心不瞋恚，然彼被舉比丘有懷瞋恚者。」佛問舍利弗：「何等像類比丘聞舉其罪而生瞋恚？」舍利弗白佛言：「世尊！若彼比丘諂曲幻偽、欺誑不信、無慚無愧、懈怠失念、不定惡慧、慢緩、違於遠離、不敬戒律、不顧沙門、不勤修學、不自省察、為命出家、不求涅槃。如是等人，聞我舉罪，則生瞋恚。」佛問舍利弗：「何等像類比丘聞汝舉罪而不瞋恨？」舍利弗白佛言：「世尊！若有比丘不諂曲、不幻偽、不欺誑、有信、慚愧、精勤正念、正定智慧、不慢緩、不捨遠離、深敬戒律、顧沙門行、尊崇涅槃、為法出家、不為性命。如是比丘聞我舉罪，歡喜頂受，如飲甘露。譬如剎利、婆羅門女，沐浴清淨，得好妙華，愛樂頂戴，以冠其首。如是，比丘不諂曲、不幻偽、不欺誑、正信、慚愧、精勤正念、正定智慧、不慢緩、心存遠離、深敬戒律、顧沙門行、勤修自省、為法出家、志求涅槃。如是比丘聞我舉罪，歡喜頂受，如飲甘露。」佛告舍利弗：「若彼比丘諂曲幻偽、欺誑、不信、無慚無愧、懈怠失念、不定惡慧、慢緩、違於遠離、不敬戒律、不顧沙門行、不求涅槃、為命出家。如是比丘不應教授，與共言語。所以者何？此等比丘破梵行故。若彼比丘不諂曲、不幻偽、不欺誑、信心、慚愧、精勤正念、正定智慧、不慢緩、心存遠離、深敬戒律、顧沙門行、志崇涅槃、為法出家。如是比丘應當教授。所以者何？如是比丘能修梵行，能自建立故。」佛說此經已，尊者舍利弗聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Tôn giả Xá-lợi-phất đi đến chỗ Phật, cúi đầu đảnh lễ dưới chân Phật, rồi ngồi lui qua một bên, bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, nếu Tỳ-kheo cử tội muốn cử tội người khác, khiến cho tâm an trụ, thì cần có bao nhiêu pháp để được cử tội người khác?”</p>
+<p class="viet">Phật dạy Xá-lợi-phất:</p>
+<p class="viet">“Nếu Tỳ-kheo nào khiến tâm an trụ, có đủ năm pháp được cử tội người khác. Năm pháp đó là: Thật, chứ không phải không thật. Đúng thời, chứ không phải phi thời. Ích lợi, chứ chẳng phải không ích lợi. Nhu nhuyến, chứ không thô bạo. Từ tâm, chứ không sân hận. Này Xá-lợi-phất, Tỳ-kheo nào muốn cử tội thì phải đủ năm pháp này mới được cử tội người khác.”</p>
+<p class="viet">Xá-lợi-phất bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, Tỳ-kheo bị cử tội, phải dùng bao nhiêu pháp để tự an được tâm mình?”</p>
+<p class="viet">Phật dạy Xá-lợi-phất:</p>
+<p class="viet">“Tỳ-kheo bị cử tội phải nhờ vào năm pháp khiến cho tâm mình được an. Phải nghĩ rằng, ‘Người này do đâu mà biết được? Hãy là sự thật chứ đừng là không thật. Mong cho đúng thời, chứ đừng khiến phi thời. Mong cho vì ích lợi chứ đừng khiến không vì ích lợi. Mong nhu nhuyến, đừng khiến thô bạo. Mong là từ tâm, đừng khiến sân hận. Này Xá-lợi-phất, người bị cử tội phải đủ năm pháp này thì mới tự an được tâm mình.”</p>
+<p class="viet">Xá-lợi-phất bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, con thấy có sự cử tội người khác mà không thật, chứ chẳng phải thật; phi thời, chứ chẳng phải đúng thời; không vì ích lợi, chứ chẳng phải vì ích lợi; thô bạo, chứ không nhu nhuyến; sân nhuế, chứ không có từ tâm. Bạch Thế Tôn, đối với Tỳ-kheo cử tội người khác mà không đúng sự thật đó, phải dùng bao nhiêu pháp vì lợi ích khiến cho hối cải?”</p>
+<p class="viet">Phật dạy Xá-lợi-phất:</p>
+<p class="viet">“Tỳ-kheo cử tội mà không đúng sự thật, phải dùng năm pháp vì lợi ích khiến cho hối cải. Nên nói với người ấy rằng, ‘Trưởng lão, hôm nay Trưởng lão cử tội, không thật chứ chẳng phải thật; Trưởng lão nên hối cải. Phi thời chứ chẳng phải đúng thời; không vì ích lợi, chứ chẳng phải vì ích lợi; thô bạo, chứ không nhu nhuyến; sân nhuế, chứ không có từ tâm; Trưởng lão nên hối cải.’ Này Xá-lợi-phất, đối với Tỳ-kheo cử tội người khác mà không đúng sự thật, thì phải dùng năm pháp vì lợi ích này, khiến cho hối cải, cũng khiến cho Tỳ-kheo trong vị lai không vì người khác mà cử tội không đúng sự thật.”</p>
+<p class="viet">Xá-lợi-phất bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, Tỳ-kheo bị cử tội không đúng sự thật, phải dùng bao nhiêu pháp để khiến cho không bị hối hận?”</p>
+<p class="viet">Phật dạy Xá-lợi-phất:</p>
+<p class="viet">“Tỳ-kheo bị cử tội không đúng, thì phải nhờ vào năm pháp để không tự mình phải hối hận. Người này phải nghĩ như vầy, ‘Tỳ-kheo kia cử tội không thật, chứ chẳng phải thật; phi thời chứ chẳng phải thời; không vì lợi ích chứ chẳng phải vì lợi ích, thô bạo chứ chẳng phải nhu nhuyến, sân hận chứ không phải từ tâm. Ta thật sự không phải hối hận.’ Tỳ-kheo bị cử tội không thật đó phải nhờ vào năm pháp này để tự an tâm mình, không tự mình phải hối hận.”</p>
+<p class="viet">Xá-lợi-phất bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, có Tỳ-kheo cử tội đúng sự thật, chứ không phải không thật; đúng thời chứ không phải không đúng thời; vì ích lợi chứ không phải không vì ích lợi; nhu nhuyến chứ không phải thô bạo; từ tâm chứ không phải sân hận; Tỳ-kheo cử tội đúng đó nên bằng bao nhiêu pháp vì lợi ích để không bị hối hận?”</p>
+<p class="viet">Phật bảo Xá-lợi-phất:</p>
+<p class="viet">“Tỳ-kheo cử tội đúng sự thật, nên bằng năm pháp vì lợi ích để khiến cho không bị hối hận. Nên nói như vầy, ‘Trưởng lão, ngài đã cử tội đúng sự thật chứ không phải không thật; đúng thời chứ không phải phi thời; vì ích lợi chứ không phải không vì ích lợi; nhu nhuyến chứ không phải thô bạo; từ tâm chứ không phải sân hận.’ Này Xá-lợi-phất, Tỳ-kheo nào cử tội đúng thì phải bằng năm pháp lợi ích này để khiến Tỳ-kheo đó không bị hối hận và cũng để cho Tỳ-kheo vị lai cử tội người khác đúng mà không bị hối hận.”</p>
+<p class="viet">Xá-lợi-phất bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, Tỳ-kheo bị cử tội đúng, thì phải bằng bao nhiêu pháp vì lợi ích để không bị hối hận?”</p>
+<p class="viet">Phật dạy Xá-lợi-phất:</p>
+<p class="viet">“Tỳ-kheo bị cử tội đúng, thì phải bằng năm pháp lợi ích này để không bị hối hận. Nên nói như vầy, ‘Tỳ-kheo này cử tội đúng chứ không phải không đúng, ông chớ hối hận; đúng thời chứ không phải phi thời; nghĩa lợi chứ không phải không nghĩa lợi; nhu nhuyến chứ không phải thô bạo; có từ tâm chứ không phải sân hận, ông chớ hối hận.”</p>
+<p class="viet">Xá-lợi-phất bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, con thấy Tỳ-kheo bị cử tội đúng mà lại sân hận. Bạch Thế Tôn, Tỳ-kheo bị cử tội đúng mà sân hận, thì phải dùng bao nhiêu pháp để tự giải tỏa đối với sân hận?”</p>
+<p class="viet">Phật dạy Xá-lợi-phất:</p>
+<p class="viet">“Tỳ-kheo bị cử tội đúng mà khởi lên sân hận, thì phải dùng năm pháp để tự giải tỏa. Nên nói với người ấy rằng, ‘Trưởng lão, Tỳ-kheo cử tội ông là đúng sự thật chứ không phải không thật, ông chớ sân hận… cho đến từ tâm chứ không phải sân hận.’ Này Xá-lợi-phất, Tỳ-kheo bị cử tội đúng mà khởi lên sân hận, thì nên dùng năm pháp này để đối với sân hận được giải tỏa.”</p>
+<p class="viet">Xá-lợi-phất bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, có người cử tội đúng, có người không đúng; đối với hai người này con tự an tâm. Nếu kia đúng sự thật thì con phải tự biết. Nếu kia không đúng thì con phải tự hóa giải rằng, ‘Điều đó không đúng, nay ta tự biết là không có lỗi này.’ Bạch Thế Tôn, con phải như vậy, như những gì Thế Tôn đã dạy trong kinh Thí dụ xẻ gỗ, dạy các Sa-môn: ‘Nếu có giặc đến bắt ông, rồi dùng cưa, cưa xẻ thân ông. Các ông đối với giặc mà khởi lên niệm ác, nói lời ác, thì tự sanh ra chướng ngại. Cho nên, Tỳ-kheo, nếu bị giặc dùng cưa, cưa xẻ thân các ông, các ông đối với giặc chớ khởi lòng ác và nói lời ác, chỉ tự làm chướng ngại mình mà thôi. Đối với những người đó nên sanh lòng từ bi, không oán hận; chứng nhập, thành tựu và trú với từ tâm cùng khắp bốn phương cảnh giới.’ Cho nên, bạch Thế Tôn, con phải như vậy, như lời Thế Tôn đã dạy, đối với cái khổ thân bị cưa xẻ mà còn tự an nhẫn; huống chi những cái khổ nhỏ nhặt, hay những lời phỉ báng nhỏ nhặt mà không an nhẫn được. Vì mục đích của Sa-môn, vì ước muốn của Sa-môn, muốn đoạn trừ pháp bất thiện, muốn tu tập pháp thiện thì đối với pháp bất thiện này nên đoạn trừ; và đối với pháp thiện thì nên phương tiện tu tập tinh cần, khéo tự phòng ngừa, buộc niệm tư duy, không để buông lung. Hãy tu học như vậy.”</p>
+<p class="viet">Xá-lợi-phất bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, nếu con cử tội Tỳ-kheo khác, đúng sự thật chứ không phải không thật; đúng thời chứ không phải không đúng thời; có nghĩa lợi chứ không phải không nghĩa lợi; nhu nhuyến chứ không phải thô bạo; có từ tâm chứ không phải sân hận, nhưng có Tỳ-kheo bị cử tội kia vẫn ôm lòng thù hận.”</p>
+<p class="viet">Phật hỏi Xá-lợi-phất:</p>
+<p class="viet">“Tỳ-kheo loại nào khi nghe cử tội mà sanh tâm thù hận?”</p>
+<p class="viet">Xá-lợi-phất bạch phật:</p>
+<p class="viet">“Bạch Thế Tôn, nếu Tỳ-kheo kia cong vạy, giả dối, lừa gạt, bất tín, không hổ thẹn, biếng nhác, mất niệm, không định, ác tuệ, ngã mạn, trái với hạnh viễn ly, không kính Giới luật, không trọng Sa-môn, không siêng năng tu học, không tự tỉnh quán sát, vì kế sống mà xuất gia, không vì cầu Niết-bàn; những người như vậy nghe con cử tội liền sanh sân nhuế.”</p>
+<p class="viet">Phật hỏi Xá-lợi-phất:</p>
+<p class="viet">“Những hạng Tỳ-kheo nào nghe ông cử tội mà không sân hận?”</p>
+<p class="viet">Xá-lợi-phất bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, nếu có Tỳ-kheo nào tâm không cong vạy, không giả dối, lừa gạt, có chánh tín, biết hổ thẹn, tinh cần chánh niệm, chánh định, trí tuệ, không ngã mạn, không bỏ hạnh viễn ly, kính sâu Giới luật, trọng hạnh Sa-môn, tôn sùng Niết-bàn, vì pháp xuất gia, không vì kế sống; những Tỳ-kheo như vậy nghe con cử tội thì hoan hỷ nhận lãnh như uống cam lộ. Như người nữ dòng Sát-lợi hay Bà-la-môn tắm gội sạch sẽ, được hoa đẹp đẽ, yêu thích, đội lên đầu, cài lên đầu. Cũng vậy, nếu Tỳ-kheo nào không cong vạy, không giả dối, lừa gạt, chánh tín, có hổ thẹn, tinh cần, chánh niệm, chánh định, trí tuệ, không ngã mạn, tâm giữ hạnh viễn ly, kính sâu Giới luật, trọng hạnh Sa-môn, siêng tu tập, tự tỉnh giác, vì pháp xuất gia, chí cầu Niết-bàn, thì Tỳ-kheo như vậy khi nghe con cử tội vui vẻ nhận lãnh như uống cam lộ.”</p>
+<p class="viet">Phật bảo Xá-lợi-phất:</p>
+<p class="viet">“Nếu Tỳ-kheo nào cong vạy, giả dối, lừa gạt, bất tín, không hổ thẹn, biếng nhác, mất niệm, không định, ác tuệ, ngã mạn, trái với hạnh viễn ly, không kính Giới luật, không trọng hạnh Sa-môn, không cầu Niết-bàn, vì kế sống xuất gia, thì đối với Tỳ-kheo như vậy không nên dạy dỗ và nói chuyện. Vì sao? Vì những Tỳ-kheo này phá phạm hạnh. Nếu Tỳ-kheo nào không cong vạy, không giả dối, không lừa gạt, có lòng tin, hổ thẹn, tinh cần, chánh niệm, chánh định, trí tuệ, không ngã mạn, tâm giữ hạnh viễn ly, kính sâu Giới luật, trọng hạnh Sa-môn, chí sùng Niết-bàn, vì pháp xuất gia, thì những Tỳ-kheo như vậy phải nên dạy dỗ. Vì sao? Vì những Tỳ-kheo này thường tu phạm hạnh, có thể tự đứng vững.”</p>
+<p class="viet">Phật nói kinh này xong, Tôn giả Xá-lợi-phất nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 497 - T99 0129b26–0130c06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa497/vi/tue_sy-thang" target="_blank" rel="noopener">sa497/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Tôn giả Xá-lợi-phất hỏi Tỳ-kheo muốn cử tội người khác cần những pháp gì. Phật dạy phải nói đúng lúc, đúng sự thật, lời nhu hòa, có lợi ích và với tâm từ; kinh còn chỉ cách người bị cử tội nên tự xét, và Tỳ-kheo thế nào thì nên dạy dỗ.
+
+## 8. SA498 - Tôn giả Xá-lợi-phất tán thán Thế Tôn
+
+<div class="kinh"><div class="kinh-head">Tôn giả Xá-lợi-phất tán thán Thế Tôn - SA 498 1-29</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住那羅揵陀賣衣者菴羅園。爾時，舍利弗詣世尊所，稽首禮足，退坐一面，白佛言：「世尊！我深信世尊，過去、當來、今現在，諸沙門、婆羅門所有智慧，無有與世尊菩提等者，況復過上？」佛告舍利弗：「善哉！善哉！舍利弗，善哉所說，第一之說，能於眾中作師子吼，自言深信世尊，言過去、當來、今現在，沙門、婆羅門所有智慧，無有與佛菩提等者，況復過上？」佛問舍利弗：「汝能審知過去三藐三佛陀所有增上戒？」舍利弗白佛言：「不知。」世尊復問：「舍利弗！知如是法、如是慧、如是明、如是解脫、如是住不？」舍利弗白佛言：「不知。世尊！」佛告舍利弗：「汝復知未來三藐三佛陀所有增上戒。如是法、如是慧、如是明、如是解脫、如是住不？」舍利弗白佛言：「不知。世尊！」佛告舍利弗：「汝復能知今現在佛所有增上戒。如是法、如是慧、如是明、如是解脫、如是住不？」舍利弗白佛言：「不知。世尊！」佛告舍利弗：「汝若不知過去、未來、今現在諸佛世尊心中所有諸法。云何如是讚歎？於大眾中作師子吼，說言：『我深信世尊，過去、當來諸沙門、婆羅門所有智慧，無有與世尊菩提等者，況復過上』？」舍利弗白佛言：「世尊！我不能知過去、當來、今現在諸佛世尊心之分齊，然我能知諸佛世尊法之分齊。我聞世尊說法，轉轉深、轉轉勝、轉轉上、轉轉妙，我聞世尊說法，知一法即斷一法，知一法即證一法，知一法即修習一法，究竟於法，於大師所得淨信，心得淨。「世尊是等正覺。世尊！譬如國王有邊城，城周匝方直，牢固堅密，唯有一門，無第二門，立守門者，人民入出皆從此門，若入若出，其守門者，雖復不知人數多少，要知人民唯從此門，更無他處。如是，我知過去諸佛、如來、應、等正覺悉斷五蓋惱心，令慧力羸、墮障礙品、不向涅槃者，住四念處，修七覺分，得阿耨多羅三藐三菩提。彼當來世諸佛世尊亦斷五蓋惱心，令慧力羸、墮障礙品、不向涅槃者，住四念處，修七覺分，得阿耨多羅三藐三菩提。今現在諸佛世尊、如來、應、等正覺亦斷五蓋惱心，令慧力羸、墮障礙品、不向涅槃者，住四念處，修七覺分，得阿耨多羅三藐三菩提。」佛告舍利弗：「如是，如是。舍利弗！過去、未來、今現在佛悉斷五蓋惱心，慧力羸、墮障礙品、不向涅槃者，住四念處，修七覺分，得阿耨多羅三藐三菩提。」佛說是經已，尊者舍利弗聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại Na-la-kiền-đà, trong vườn Am-la của người bán y. Lúc bấy giờ, Tôn giả Xá-lợi-phất đến chỗ Phật, cúi đầu đảnh lễ dưới chân Phật, rồi ngồi lui qua một bên, bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, con tin sâu xa về Thế Tôn rằng, trí tuệ của các Sa-môn, Bà-la-môn dù là quá khứ, vị lai hay hiện tại cũng không bằng sự giác ngộ của Thế Tôn, huống lại là hơn!”</p>
+<p class="viet">Phật bảo Xá-lợi-phất:</p>
+<p class="viet">“Lành thay! Lành thay! Xá-lợi-phất! Lành thay những lời nói hi hữu đệ nhất này, ở giữa đại chúng rống lên tiếng rống sư tử, tự nói tin sâu xa về Thế Tôn rằng, trí tuệ có được của các Sa-môn, Bà-la-môn dù là quá khứ, vị lai hay hiện tại cũng không bằng sự giác ngộ của Thế Tôn, huống lại là hơn!”</p>
+<p class="viet">Phật hỏi Xá-lợi-phất:</p>
+<p class="viet">“Ngươi có thể biết rõ về tăng thượng giới của Phật quá khứ chăng?”</p>
+<p class="viet">Xá-lợi-phất bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, con không biết.”</p>
+<p class="viet">Đức Phật lại hỏi Xá-lợi-phất:</p>
+<p class="viet">“Ngươi có biết pháp như vậy, tuệ như vậy, minh như vậy, giải thoát như vậy và an trụ như vậy chăng?”</p>
+<p class="viet">Xá-lợi-phất bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, con không biết.”</p>
+<p class="viet">Phật lại hỏi Xá-lợi-phất:</p>
+<p class="viet">“Ngươi có biết rõ tăng thượng giới của Phật vị lai, cùng pháp như vậy, tuệ như vậy, minh như vậy, giải thoát như vậy và an trụ như vậy chăng?”</p>
+<p class="viet">Xá-lợi-phất bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, con không biết.”</p>
+<p class="viet">Đức Phật hỏi Xá-lợi-phất:</p>
+<p class="viet">“Ngươi có biết rõ giới tăng thượng của Phật hiện tại, cùng pháp như vậy, tuệ như vậy, minh như vậy, giải thoát như vậy và an trụ như vậy chăng?”</p>
+<p class="viet">Xá-lợi-phất bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, con không biết.”</p>
+<p class="viet">Phật bảo Xá-lợi-phất:</p>
+<p class="viet">“Nếu ông không biết trong tâm của chư Phật quá khứ, vị lai, hiện tại sở hữu các pháp đó, thì tại sao ở giữa đại chúng rống lên tiếng rống sư tử, tán thán như vầy: ‘Con tin sâu xa về Thế Tôn rằng: trí tuệ có được của các Sa-môn, Bà-la-môn dù là quá khứ, vị lai hay hiện tại cũng không bằng trí tuệ Thế Tôn, huống lại là hơn!’”</p>
+<p class="viet">Xá-lợi-phất bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, con không biết giới hạn trong tâm của chư Phật Thế Tôn quá khứ, vị lai, hiện tại, nhưng con có thể biết giới hạn về pháp của chư Phật Thế Tôn. Con nghe pháp được Thế Tôn nói, càng lúc càng sâu xa, càng lúc càng thù thắng, càng lúc càng tăng thượng, càng lúc càng vi diệu. Con nghe pháp được Thế Tôn nói, khi biết một pháp tức thì đoạn một pháp, biết một pháp liền chứng một pháp, biết một pháp tức thì tu tập một pháp, cứu cánh đối với pháp. Cho nên đối với Đại Sư lòng tin được thanh tịnh và tâm được thanh tịnh. Thế Tôn là Bậc Đẳng Chánh Giác.</p>
+<p class="viet">“Bạch Thế Tôn, như quốc vương có thành trì ở biên giới, vòng thành vây quanh vuông vức, bốn mặt kiên cố, chắc chắn, chỉ có một cửa, không có cửa thứ hai, sai người đứng giữ cửa; nhân dân ra vào đều từ cửa này. Việc đi ra hoặc đi vào, tuy người giữ cửa này không biết số người nhiều hay ít, nhưng biết nhân dân chỉ đi từ cửa này, không đi chỗ khác. Cũng vậy, con biết chư Phật, Như Lai, Ứng Cúng, Đẳng Chánh Giác quá khứ, đã đoạn tận năm triền cái là những thứ não loạn tâm, khiến cho tuệ lực suy kém, bị rơi vào chướng ngại, không hướng đến Niết-bàn; đã an trú bốn Niệm xứ; đã tu tập bảy Giác phần; đã chứng đắc Vô thượng Chánh đẳng giác. Chư Phật Thế Tôn đời vị lai cũng đã đoạn tận năm triền cái là những thứ não loạn tâm, khiến cho tuệ lực suy kém, bị rơi vào chướng ngại, không hướng đến Niết-bàn; đã an trú bốn Niệm xứ; đã tu tập bảy Giác phần; đã chứng đắc Vô thượng Chánh đẳng giác. Ngày nay, chư Phật Thế Tôn, Như Lai, Ứng Cúng, Đẳng Chánh Giác hiện tại cũng đã đoạn tận năm triền cái là những thứ não loạn tâm, khiến cho tuệ lực suy kém, bị rơi vào chướng ngại, không hướng đến Niết-bàn; đã an trú bốn Niệm xứ; đã tu tập bảy Giác phần; đã chứng đắc Vô thượng Chánh đẳng giác.”</p>
+<p class="viet">Phật bảo Xá-lợi-phất:</p>
+<p class="viet">“Đúng vậy! Đúng vậy! Này Xá-lợi-phất, chư Phật quá khứ, vị lai và hiện tại thảy đều đã đoạn tận năm triền cái là những thứ não loạn tâm, khiến cho tuệ lực suy kém, bị rơi vào chướng ngại, không hướng đến Niết-bàn; đã an trú bốn Niệm xứ; đã tu tập bảy Giác phần; đã chứng đắc Vô thượng Chánh đẳng giác.”</p>
+<p class="viet">Phật nói kinh này xong, Tôn giả Xá-lợi-phất nghe những gì Đức Phật đã dạy, vui mừng thực hành theo.</p>
+<span class="kinh-cite">SA 498 - T99 0130c08–0131a24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa498/vi/tue_sy-thang" target="_blank" rel="noopener">sa498/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Tại Na-la-kiền-đà, Tôn giả Xá-lợi-phất nói lòng tin sâu xa rằng không Sa-môn, Bà-la-môn nào trong ba đời bằng sự giác ngộ của Thế Tôn. Phật hỏi lại, Tôn giả đáp mình biết theo pháp: chư Phật đều đoạn năm triền cái, trú bốn Niệm xứ, tu bảy Giác phần mà chứng Vô thượng Chánh đẳng giác.
+
+## 9. SA499 - Kinh Thạch Trụ (<span class="han">石柱</span>)
 
 <div class="kinh"><div class="kinh-head">Tâm như trụ đá - SA 499 ¶1-16</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住王舍城迦蘭陀竹園。爾時，尊者舍利弗在耆闍崛山中。時，有月子比丘！是提婆達多弟子，詣尊者舍利弗，共相問訊慰勞已，退住一面。退住一面已，尊者舍利弗問月子比丘言：「提婆達多比丘為諸比丘說法不？」月子比丘答言：「說法。」尊者舍利弗問月子比丘言：「提婆達多云何說法？」月子比丘語尊者舍利弗言：「彼提婆達多如是說法言：『比丘心法修心，是比丘能自記說：「我已離欲，解脫五欲功德。」』」舍利弗語月子比丘言：「汝提婆達多何以不說法言：『比丘心法善修心，離欲心，離瞋恚心，離愚癡心，得無貪法、無恚法、無癡法，不轉還欲有、色有、無色有法，彼比丘能自記說言：「我生已盡，梵行已立，所作已作，自知不受後有。」耶？』」月子比丘言：「彼不能也。尊者舍利弗！」爾時，尊者舍利弗語月子比丘言：「若有比丘心法善修心者，能離貪欲心、瞋恚、愚癡心，得無貪法、無恚、無癡法，是比丘能自記說：『我生已盡，梵行已立，所作已作，自知不受後有。』「譬如村邑，近有大石山，不斷、不壞、不穿、厚密，正使東方風來，不能令動，亦復不能過至西方。如是南、西、北方、四維風來，不能傾動，亦不能過。如是，比丘心法善修心者，離貪欲心，離瞋恚心，離愚癡心，得無貪法、無恚法、無癡法，是比丘能自記說：『我生已盡，梵行已立，所作已作，自知不受後有。』「譬如因陀銅鐵及銅柱深入地中，築令堅密，四方風吹不能傾動。如是，比丘心法善修心已，離貪欲心，離瞋恚心，離愚癡心，得無貪法、無恚法、無癡法，是比丘能自記說：『我生已盡，梵行已立，所作已作，自知不受後有。』「譬如石柱長十六肘，八肘入地，四方風吹不能傾動。如是，比丘心法善修心已，悉離貪欲心，離瞋恚心，離愚癡心，得無貪法、無恚法、無癡法，能自記說：『我生已盡，梵行已立，所作已作，自知不受後有。』「譬如火燒未燒者，燒已不復更燒。如是，比丘心法修心已，離貪欲心，離瞋恚心，離愚癡心，得無貪法、無恚法、無癡法，能自記說：『我生已盡，梵行已立，所作已作，自知不受後有。』」舍利弗說此經已，諸比丘聞其所說，歡喜奉行。</p>

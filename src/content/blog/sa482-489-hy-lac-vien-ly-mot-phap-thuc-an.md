@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tap-a-ham", "sa482", "sa484", "sa486", "sa488", "sa489", "bo-thi", "hy-lac", "thien-jhana", "bon-thuc", "vo-thuong", "han-tang", "tuong-duong-pali"]
 work: "Saṃyukta Āgama (Tạp A-hàm 雜阿含), T99 - nhóm kinh số 482, 484, 486, 488, 489"
-uids: ["sa482", "sa484", "sa486", "sa488", "sa489"]
+uids: ["sa482", "sa483", "sa484", "sa485", "sa486", "sa488", "sa489"]
 heroImage: "/images/posts/sa482-489-hero-v1.webp"
 heroAlt: "Mâm cơm chay đơn giản trên chiếu tre dưới hiên nhà mùa mưa, không có người - Hỷ lạc do viễn ly và \"một pháp\": chúng sanh do thức ăn mà tồn tại, Tạp A-hàm 482-489"
 faq:
@@ -55,7 +55,32 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 482 - T99 0122c25–0123a22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa482/vi/tue_sy-thang" target="_blank" rel="noopener">sa482/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 2. SA484 - Kinh Bạt-đà-la (<span class="han">跋陀羅</span>)
+## 2. SA483 - Có thực vị và không thực vị
+
+<div class="kinh"><div class="kinh-head">Có thực vị và không thực vị - SA 483 1-16</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「有食念者、有無食念者、有無食無食念者；有食樂者、無食樂者、有無食無食樂者；有食捨者、有無食捨者、有無食無食捨者；有食解脫者、有無食解脫者、有無食無食解脫者。「云何食念？謂五欲因緣生念。云何無食念？謂比丘離欲、離惡不善法，有覺有觀，離生喜樂，初禪具足住，是名無食念。云何無食無食念？謂比丘有覺有觀息，內淨一心，無覺無觀，定生喜樂，第二禪具足住，是名無食無食念。「云何有食樂？謂五欲因緣生樂、生喜，是名有食樂。云何無食樂？謂息有覺有觀，內淨一心，無覺無觀，定生喜樂，是名無食樂。云何無食無食樂？謂比丘離喜貪，捨心住正念正知，安樂住彼聖說捨，是名無食無食樂。「云何有食捨？謂五欲因緣生捨，是名有食捨。云何無食捨？謂彼比丘離喜貪，捨心住正念正知，安樂住彼聖說捨，第三禪具足住，是名無食捨。云何無食無食捨？謂比丘離苦息樂，憂喜先已離，不苦不樂捨，淨念一心，第四禪具足住，是名無食無食捨。「云何有食解脫？謂色俱行。云何無食解脫？謂無色俱行。云何無食無食解脫？謂彼比丘貪欲不染、解脫，瞋恚、愚癡心不染、解脫，是名無食無食解脫。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
+<p class="viet">“Có niệm có thực vị, có niệm không thực vị, có niệm vừa không thực vị vừa có thực vị. Có lạc có thực vị, có lạc không thực vị, có lạc vừa không thực vị vừa có thực vị. Có xả có thực vị, có niệm không thực vị, có xả vừa không thực vị vừa có thực vị. Có giải thoát có thực vị, có giải thoát không thực vị, có giải thoát vừa không thực vị vừa có thực vị.</p>
+<p class="viet">“Thế nào là niệm có thực vị? Niệm sanh ra do năm dục làm nhân duyên.</p>
+<p class="viet">“Thế nào là niệm không thực vị? Tỳ-kheo ly dục, ly pháp ác bất thiện; có giác, có quán, có hỷ lạc do viễn ly sanh, thành tựu và an trụ Sơ thiền. Đó gọi là niệm không thực vị.</p>
+<p class="viet">“Thế nào là niệm vừa không thực vị vừa có thực vị?ø Tỳ-kheo có giác, có quán, nội tĩnh nhất tâm; không giác, không quán, có hỷ lạc do định sanh, thành tựu và trụ Nhị thiền. Đó gọi là niệm vừa không thực vị vừa có thực vị.</p>
+<p class="viet">“Thế nào là lạc có thực vị? Lạc, hỷ, do năm dục làm nhân duyên sanh ra. Đó gọi là lạc có thực vị.</p>
+<p class="viet">“Thế nào là lạc không thực vị? Dứt có giác có quán, nội tĩnh nhất tâm; không giác, không quán, có hỷ lạc do định sanh. Đó gọi là vô thực lạc.</p>
+<p class="viet">“Thế nào là lạc vừa không thực vị vừa có thực vị? Tỳ-kheo lìa hỷ, tham, an trụ xả tâm với chánh niệm, chánh tri, trụ an lạc, điều mà Thánh nói là xả. Đó gọi là lạc vừa không thực vị vừa có thực vị.</p>
+<p class="viet">“Thế nào là xả có thực vị? Xả do ngũ dục làm nhân duyên sanh ra. Đó gọi là xả có thực vị.</p>
+<p class="viet">“Thế nào là xả không thực vị? Tỳ-kheo lìa hỷ tham, an trụ xả tâm, với chánh niệm, chánh tri, an trụ lạc, điều Thánh nói là xả, thành tựu và an trú Tam thiền. Đó gọi là xả không thực vị.</p>
+<p class="viet">“Thế nào là xả vừa không thực vị vừa có thực vị? Tỳ-kheo xa lìa khổ, dứt lạc; ưu và hỷ trước đã dứt, không khổ không lạc, xả và niệm thanh tịnh, nhất tâm, thành tựu và an trụ Tứ thiền. Đó gọi là vừa không thực vị vừa có thực vị.</p>
+<p class="viet">“Thế nào là giải thoát có thực vị? Hành cùng đi với sắc.</p>
+<p class="viet">“Thế nào là vô thực giải thoát? Hành cùng đi với vô sắc.</p>
+<p class="viet">“Thế nào là giải thoát vừa không thực vị vừa có thực vị? Tỳ-kheo kia, giải thoát với tâm không nhiễm tham dục, không nhiễm sân nhuế, ngu si. Đó gọi là giải thoát vừa không thực vị vừa có thực vị.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 483 - T99 0123a24–b19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa483/vi/tue_sy-thang" target="_blank" rel="noopener">sa483/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Đức Phật phân biệt niệm, lạc, xả và giải thoát, mỗi thứ đều có loại có thực vị (còn nhiễm), loại không thực vị và loại vượt hẳn hơn cả. Cao nhất là giải thoát của tâm không còn nhiễm tham dục, sân nhuế, ngu si.
+
+## 3. SA484 - Kinh Bạt-đà-la (<span class="han">跋陀羅</span>)
 
 <div class="kinh"><div class="kinh-head">Bạt-đà-la và A-nan bàn về đệ nhất - SA 484 ¶1-9</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，尊者跋陀羅比丘及尊者阿難俱住祇樹給孤獨園。爾時，尊者阿難往詣尊者跋陀羅所，共相問訊慰勞已，於一面住。時，尊者阿難問尊者跋陀羅比丘言：「云何名為見第一？云何聞第一？云何樂第一？云何想第一？云何有第一？」尊者跋陀羅語尊者阿難言：「有梵天自在造作、化如意，為世之父，若見彼梵天者，名曰見第一。「阿難！有眾生離生喜樂，處處潤澤，處處敷悅，舉身充滿，無不滿處。所謂離生喜樂，彼從三昧起，舉聲唱說，遍告大眾：『極寂靜者，離生喜樂，極樂者，離生喜樂。』諸有聞彼聲者，是名聞第一。「復次，阿難！有眾生於此身離喜之樂潤澤，處處潤澤，敷悅充滿，舉身充滿，無不滿處，所謂離喜之樂，是名樂第一。「云何想第一？阿難！有眾生度一切識入處無所有，無所有入處具足住，若起彼想者，是名想第一。「云何有第一？復次，阿難！有眾生度一切無所有入處，非想非非想入處具足住，若起彼有者，是名有第一。」尊者阿難語尊者跋陀羅比丘言：「多有人作如是見、如是說，汝亦同彼，有何差別？我作方便問汝，汝當諦聽，當為汝說。如其所觀，次第盡諸漏，是為見第一。如其所聞，次第盡諸漏，是名聞第一。如所生樂，次第盡諸漏者，是名樂第一。如其所想，次第盡諸漏者，是名想第一。如實觀察，次第盡諸漏，是名有第一。」時，二正士共論說已，從座起去。</p>
@@ -75,7 +100,45 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 484 - T99 0123b21–c20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa484/vi/tue_sy-thang" target="_blank" rel="noopener">sa484/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 3. SA486 - Kinh Nhất Pháp (1) (<span class="han">一法</span>)
+## 4. SA485 - Vua Bình-sa hỏi Tôn giả Ưu-đà-di về các thọ
+
+<div class="kinh"><div class="kinh-head">Vua Bình-sa hỏi Tôn giả Ưu-đà-di về các thọ - SA 485 1-29</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住王舍城迦蘭陀竹園。爾時，瓶沙王詣尊者優陀夷所，稽首作禮，退坐一面。時，瓶沙王白尊者優陀夷言：「云何世尊所說諸受？」優陀夷言：「大王！世尊說三受——樂受、苦受、不苦不樂受。」瓶沙王白尊者優陀夷：「莫作是言：『世尊說三受——樂受、苦受、不苦不樂受。』正應有二受——樂受、苦受。若不苦不樂受，是則寂滅。」如是三說，優陀夷不能為王立三受，王亦不能立二受，俱共詣佛所，稽首禮足，退住一面。時，尊者優陀夷以先所說，廣白世尊：「我亦不能立三受，王亦不能立二受，今故共來具問世尊如是之義，定有幾受？」佛告優陀夷：「我有時說一受，或時說二受，或說三、四、五、六、十八、三十六，乃至百八受，或時說無量受。「云何我說一受？如說所有受，皆悉是苦，是名我說一受。云何說二受？說身受、心受，是名二受。云何三受？樂受、苦受、不苦不樂受。云何四受？謂欲界繫受、色界繫受、無色界繫受，及不繫受。云何說五受？謂樂根、喜根、苦根、憂根、捨根，是名說五受。云何說六受？謂眼觸生受。耳、鼻、舌、身、意觸生受。云何說十八受？謂隨六喜行、隨六憂行、隨六捨行受，是名說十八受。云何三十六受，依六貪著喜、依六離貪著喜、依六貪著憂、依六離貪著憂、依六貪著捨、依六離貪著捨，是名說三十六受。云何說百八受？謂三十六受，過去三十六、未來三十六、現在三十六，是名說百八受。云何說無量受？如說此受彼受等，比如是無量名說，是名說無量受。「優陀夷！我如是種種說受如實義，世間不解，故而共諍論，共相違反，終竟不得我法、律中真實之義以自止息。優陀夷！若於我此所說種種受義，如實解知者，不起諍論、共相違反，起、未起諍能以法、律止令休息。「然，優陀夷！有二受，欲受、離欲受。云何欲受，五欲功德因緣生受，是名欲受。云何離欲受？謂比丘離欲、惡不善法，有覺有觀，離生喜樂，初禪具足住，是名離欲受。「若有說言眾生依此初禪，唯是為樂非餘者，此則不然。所以者何？更有勝樂過於此故，何者是？謂比丘離有覺有觀，內淨，定生喜、樂，第二禪具足住，是名勝樂。如是，乃至非想非非想入處，轉轉勝說。「若有說言：『唯有此處，乃至非想非非想極樂非餘。』亦復不然。所以者何？更有勝樂過於此故，何者是？謂比丘度一切非想非非想入處，想受滅，身作證具足住，是名勝樂過於彼者。「若有異學出家作是說言：『沙門釋種子唯說想受滅，名為至樂。』此所不應。所以者何？應當語言：『此非世尊所說受樂數，世尊說受樂數者，如說。』「優陀夷！有四種樂。何等為四？謂離欲樂、遠離樂、寂滅樂、菩提樂。」佛說此經已，尊者優陀夷及瓶沙王聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ vua Bình-sa đi đến chỗ Tôn giả Ưu-đà-di, cúi đầu đảnh lễ, rồi ngồi lui qua một bên, bạch Tôn giả Ưu-đà-di:</p>
+<p class="viet">“Đức Thế Tôn nói có bao nhiêu thọ?”</p>
+<p class="viet">Tôn giả Ưu-đà-di đáp:</p>
+<p class="viet">“Tâu Đại vương, Thế Tôn nói ba thọ: thọ khổ, thọ lạc thọ không khổ không lạc.”</p>
+<p class="viet">Vua Bình-sa bạch Tôn giả Ưu-đà-di:</p>
+<p class="viet">“Chớ nói như vậy, rằng ‘Thế Tôn nói ba thọ là thọ khổ, thọ lạc, thọ không khổ không lạc.’ Nhưng đúng ra phải nói có hai thọ là thọ khổ và thọ lạc. Thọ không khổ không lạc là tịch diệt.”</p>
+<p class="viet">“Nói ba lần như vậy.”</p>
+<p class="viet">Tôn giả Ưu-đà-di không thể xác lập ba thọ với vua và vua cũng không thể xác lập hai thọ. Cả hai cùng đến chỗ Phật, cúi đầu đảnh lễ dưới chân Phật, rồi ngồi lui qua một bên. Bấy giờ, Tôn giả Ưu-đà-di bạch lại với Phật những sự việc trên một cách đầy đủ:</p>
+<p class="viet">“Con cũng không thể xác lập được ba thọ và vua cũng không thể xác lập được hai thọ; nên nay chúng con cùng đến hỏi Thế Tôn, xin quyết định nghĩa này, là có mấy thọ?”</p>
+<p class="viet">Phật bảo Tôn giả Ưu-đà-di:</p>
+<p class="viet">“Ta có khi nói một thọ, có khi nói hai thọ, hoặc có khi nói ba, bốn, năm, sáu, mười tám, ba mươi sáu, cho đến một trăm lẻ tám thọ, hoặc có khi nói vô lượng thọ.</p>
+<p class="viet">“Ta nói một thọ như thế nào? Như nói, ‘Những gì là thọ đều là khổ.’ Đó gọi là Ta nói có một thọ.</p>
+<p class="viet">“Ta nói hai thọ như thế nào? Nói, ‘Thân thọ và tâm thọ.’ Đó gọi là có hai thọ.</p>
+<p class="viet">“Thế nào là ba thọ? Thọ khổ, thọ vui, thọ không khổ không vui.</p>
+<p class="viet">“Thế nào là bốn thọ? Thọ hệ thuộc Dục giới, thọ hệ thuộc Sắc giới, thọ hệ thuộc Vô sắc giới và thọ không hệ thuộc.</p>
+<p class="viet">“Thế nào là nói năm thọ? Lạc căn, hỷ căn, khổ căn, ưu căn và xả căn. Đó gọi là năm thọ.</p>
+<p class="viet">“Thế nào là sáu thọ? Thọ sanh từ nhãn xúc, thọ sanh từ nhĩ, tỷ, thiệt, thân, ý xúc. Đó gọi là sáu thọ.</p>
+<p class="viet">“Thế nào là mười tám thọ? Thọ, theo sáu hỷ hành, sáu ưu hành và sáu xả hành. Đó gọi là mười tám thọ.</p>
+<p class="viet">“Thế nào là ba mươi sáu thọ? Hỷ y sáu tham trước, hỷ y sáu ly tham; ưu y sáu tham trước, ưu y sáu ly tham; xả y sáu tham trước, xả sáu ly tham. Đó gọi là ba mươi sáu thọ.</p>
+<p class="viet">“Thế nào là một trăm lẻ tám thọ? Ba mươi sáu thọ quá khứ, ba mươi sáu thọ vị lai và ba mươi sáu thọ hiện tại. Đó gọi là một trăm lẻ tám thọ.</p>
+<p class="viet">“Thế nào là vô lượng thọ? Như nói thọ này, thọ kia v.v… Này Tỳ-kheo, như vậy gọi là vô lượng thọ.</p>
+<p class="viet">“Này Ưu-đà-di, Ta bằng nhiều hình thức như vậy nói như thật nghĩa của thọ. Thế gian không hiểu, nên tranh luận và mâu thuẫn chống trái nhau, trọn không nắm được nghĩa chân thật trong pháp luật của Ta, để tự dừng lại.</p>
+<p class="viet">“Này Ưu-đà-di, nếu đối với nghĩa của nhiều loại thọ mà Ta đã nói đây, hiểu biết như thật, thì không khởi tranh luận và mâu thuẫn chống trái nhau. Với tranh luận đã khởi lên hay chưa khởi lên, có thể bằng pháp luật này mà ngăn ngừa, khiến cho nó đình chỉ.</p>
+<p class="viet">“Nhưng này Ưu-đà-di, có hai thọ: thọ dục và thọ ly dục. Thế nào là thọ dục? Thọ do nhân duyên năm công đức của dục sanh ra, đó gọi là thọ dục. Thế nào là thọ ly dục? Tỳ-kheo ly dục và pháp ác bất thiện, có giác, có quán, có hỷ lạc phát sanh do viễn ly, thành tựu và an trụ Sơ thiền, đó gọi là thọ ly dục.</p>
+<p class="viet">“Nếu có người nói: ‘Chúng sanh nương vào Sơ thiền này, chỉ có đây là lạc, ngoài ra không còn gì khác.’ Điều này không đúng. Vì sao? Vì còn có cái lạc thù thắng hơn cái lạc này. Đó là gì? Tỳ-kheo lìa có giác, lìa có quán, nội tĩnh, có hỷ lạc do định sanh, thành tựu và an trụ Nhị thiền; đó gọi là lạc thù thắng. Như vậy, cho đến, Phi tưởng phi phi tưởng nhập xứ, càng lên càng thù thắng hơn.</p>
+<p class="viet">“Nếu có người nói: ‘Chỉ có những xứ này, cho đến, Phi tưởng phi phi tưởng là cực lạc, không còn chỗ nào khác.’ Như vậy cũng lại không đúng. Vì sao? Vì còn có cái lạc thù thắng hơn những nơi này nữa. Đó là gì? Tỳ-kheo vượt qua tất cả Phi tưởng phi phi tưởng nhập xứ, tưởng thọ diệt, tự thân tác chứng thành tựu; đó là cái lạc thù thắng hơn cái lạc trên.</p>
+<p class="viet">“Nếu có kẻ xuất gia dị học nói: ‘Sa-môn Thích tử chỉ nói đến tưởng thọ diệt và cho là đã đến chỗ tận cùng của lạc’, điều này không đúng. Vì sao? Vì đây không phải là danh nghĩa thọ lạc mà Thế Tôn đã nói. Danh nghĩa thọ lạc mà Thế Tôn nói là, như nói: ‘Này Ưu-đà-di, có bốn thứ lạc. Những gì là bốn? Đó là lạc ly dục, lạc viễn ly, lạc tịch diệt và lạc Bồ-đề.’”</p>
+<p class="viet">Phật nói kinh này xong, Ưu-đà-di và vua Bình-sa nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 485 - T99 0123c22–0124b17 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa485/vi/tue_sy-thang" target="_blank" rel="noopener">sa485/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Vua Bình-sa hỏi Thế Tôn nói bao nhiêu thọ; Tôn giả Ưu-đà-di nói ba, có người lại nói hai. Đức Phật dạy cả hai đều đúng tùy theo pháp môn, rồi nói các mức lạc từ lạc ngũ dục lên đến bốn thứ lạc: ly dục, viễn ly, tịch diệt và Bồ-đề.
+
+## 5. SA486 - Kinh Nhất Pháp (1) (<span class="han">一法</span>)
 
 <div class="kinh"><div class="kinh-head">Một pháp sanh nhàm tởm - SA 486 ¶1-4</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住王舍城迦蘭陀竹園。爾時，世尊告諸比丘：「若於一法，生正厭離、不樂、背捨，得盡諸漏，所謂一切眾生由食而存。復有二法，名及色。復有三法，謂三受。復有四法，謂四食。復有五法，謂五受陰。復有六法，謂六內外入處。復有七法，謂七識住。復有八法，謂世八法。復有九法，謂九眾生居。復有十法，謂十業跡。於此十法，生厭、不樂、背捨，得盡諸漏。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -88,7 +151,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 486 - T99 0124b19–b27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa486/vi/tue_sy-thang" target="_blank" rel="noopener">sa486/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 4. SA488 - Kinh Nhất Pháp (2) (<span class="han">一法</span>)
+## 6. SA488 - Kinh Nhất Pháp (2) (<span class="han">一法</span>)
 
 <div class="kinh"><div class="kinh-head">Quán vô thường một pháp - SA 488 ¶1-4</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住王舍城迦蘭陀竹園。爾時，世尊告諸比丘：「若於一法，觀察無常、觀察變易、觀察離欲、觀察滅、觀察捨離，得盡諸漏，謂一切眾生由食而存。復有二法，名及色。復有三法，謂三受。復有四法，謂四食。復有五法，謂五受陰。復有六法，謂六內外入處。復有七法，謂七識住。復有八法，謂世八法。復有九法，謂九眾生居。復有十法，謂十業跡。於此十法，正觀無常、觀察變易、觀察離欲、觀察滅、觀察捨離，得盡諸漏。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -101,7 +164,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 488 - T99 0124c11–c21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa488/vi/tue_sy-thang" target="_blank" rel="noopener">sa488/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 5. SA489 - Kinh Nhất Pháp (3) (<span class="han">一法</span>)
+## 7. SA489 - Kinh Nhất Pháp (3) (<span class="han">一法</span>)
 
 <div class="kinh"><div class="kinh-head">Đến tận cùng mé khổ - SA 489 ¶1-4</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住王舍城迦蘭陀竹園。爾時，世尊告諸比丘：「若於一法，觀察無常、觀察變易、觀察離欲、觀察滅、觀察捨離，究竟苦邊，解脫於苦，謂一切眾生由食存。復有二法，名及色。復有三法，謂三受。復有四法，謂四食。復有五法，謂五受陰。復有六法，謂六內外入處。復有七法，謂七識住。復有八法，謂世八法。復有九法，謂九眾生居。復有十法，謂十業跡。於此十業跡，觀察無常、觀察變易、觀察離欲、觀察滅、觀察捨離，究竟苦邊，解脫於苦。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
