@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tap-a-ham", "sa437", "sa441", "sa443", "sa444", "sa445", "sa446", "sa448", "sa452", "sa453", "sa454", "tu-thanh-de", "muoi-tam-gioi", "ban-hien", "tinh-tan", "xuc", "han-tang", "tuong-duong-pali"]
 work: "Saṃyukta Āgama (Tạp A-hàm 雜阿含), T99 - nhóm kinh số 437, 441, 443, 444, 445, 446, 448, 452, 453, 454"
-uids: ["sa437", "sa441", "sa443", "sa444", "sa445", "sa446", "sa448", "sa452", "sa453", "sa454"]
+uids: ["sa437", "sa438", "sa439", "sa440", "sa441", "sa442", "sa443", "sa444", "sa445", "sa446", "sa447", "sa448", "sa449", "sa450", "sa451", "sa452", "sa453", "sa454"]
 heroImage: "/images/posts/sa437-454-hero-v1.webp"
 heroAlt: "Một nắm đất nhỏ trên lòng bàn tay mở, phía xa là dãy núi phủ tuyết mờ, không thấy mặt người - Hòn đất trong tay và chúng sanh tụ hội theo giới, Tạp A-hàm 437-454"
 faq:
@@ -45,7 +45,59 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 437 - T99 0113b03–b18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa437/vi/tue_sy-thang" target="_blank" rel="noopener">sa437/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 2. SA441 - Kinh Thổ (<span class="han">土等</span>)
+## 2. SA438 - Xâu hết thủy tộc trong biển
+
+<div class="kinh"><div class="kinh-head">Xâu hết thủy tộc trong biển - SA 438 1-8</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「譬如大地草木，悉取為鏘，貫大海中，一切水虫悉能貫不？」比丘白佛：「不能。世尊！所以者何？大海諸虫，種種形類，或於細不可貫，或極大不可貫。」佛告比丘：「如是，如是。眾生界無數無量。是故，比丘！於四聖諦未無間等者，當勤方便，起增上欲，學無間等。」佛說是經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
+<p class="viet">“Như lấy hết cây cỏ trên quả đất này, dùng làm cây thương và xâu hết tất cả các loài thủy vật trong biển lớn; có thể xuyên suốt được tất cả không?”</p>
+<p class="viet">Các Tỳ-kheo bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, không thể được. Vì sao? Vì những con vật ở trong biển lớn đủ các hình tướng, chủng loại, hoặc có loài nhỏ quá, không thể xâu được, hoặc lớn quá, cũng không thể xâu được.”</p>
+<p class="viet">Phật bảo Tỳ-kheo:</p>
+<p class="viet">“Đúng vậy, đúng vậy! Chúng sanh giới vô số vô lượng. Cho nên, Tỳ-kheo, đối với bốn Thánh đế này, nếu chưa hiện quán, thì nên siêng năng tìm phương tiện, phát khởi ý muốn mãnh liệt, tu học hiện quán.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 438 - T99 0113b20–b27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa438/vi/tue_sy-thang" target="_blank" rel="noopener">sa438/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Đức Phật hỏi nếu lấy hết cây cỏ trên đất làm thương để xâu tất cả loài thủy tộc trong biển lớn thì có được không; các Tỳ-kheo đáp không thể, vì loài vật trong biển có loài quá nhỏ, có loài quá lớn. Ngài xác nhận chúng sanh giới vô số vô lượng, nên chưa hiện quán bốn Thánh đế thì phải siêng năng tu học.
+
+## 3. SA439 - Cục sạn trong tay và sạn núi Tuyết
+
+<div class="kinh"><div class="kinh-head">Cục sạn trong tay và sạn núi Tuyết - SA 439 1-8</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住王舍城迦蘭陀竹園。爾時，世尊手執土石，問諸比丘：「於意云何？此手中土石為多？彼大雪山土石為多？」比丘白佛言：「世尊手中土石甚少少耳，雪山土石甚多無量，百千巨億，算數譬類不可為比。」佛告比丘：「其諸眾生於苦聖諦如實知者，苦集聖諦、苦滅聖諦、苦滅道跡聖諦如實知者，如我手中所執土石；其諸眾生於苦聖諦不如實知，於苦集聖諦、苦滅聖諦、苦滅道跡聖諦不如實知者，如彼雪山土石，其數無量。是故，比丘！於四聖諦未無間等者，當勤方便，起增上欲，學無間等。」佛說是經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật trú trong vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ, Đức Thế Tôn cầm một cục sạn, rồi hỏi các Tỳ-kheo:</p>
+<p class="viet">“Các ông nghĩ sao? Sạn trong tay Ta đây là nhiều hay sạn ở núi Tuyết lớn nhiều?”</p>
+<p class="viet">Tỳ-kheo bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, sạn trong tay của Thế Tôn rất ít, còn sạn ở núi Tuyết thì nhiều trăm, muôn ngàn, ức, vô lượng, không thể dùng toán số, thí dụ để so sánh được.”</p>
+<p class="viet">Phật bảo các Tỳ-kheo:</p>
+<p class="viet">“Những chúng sanh mà biết như thật Khổ Thánh đế, biết như thật Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế thì ít như sạn ở trong tay Ta đang cầm. Còn những chúng sanh kia mà không biết như thật đối với Khổ Thánh đế, không biết như thật Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế thì nhiều như sạn ở núi Tuyết, nhiều đến vô lượng. Cho nên, Tỳ-kheo, đối với bốn Thánh đế này, nếu chưa hiện quán, thì nên siêng năng tìm phương tiện, phát khởi ý muốn tích cực, tu học hiện quán.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 439 - T99 0113b29–c12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa439/vi/tue_sy-thang" target="_blank" rel="noopener">sa439/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Đức Phật cầm một cục sạn hỏi sạn trong tay hay sạn ở núi Tuyết nhiều hơn. Ngài dạy chúng sanh biết như thật bốn Thánh đế thì ít như sạn trong tay, còn chúng sanh không biết thì nhiều như sạn núi Tuyết; vì vậy phải siêng năng tu học hiện quán.
+
+## 4. SA440 - Giọt nước đầu sợi tóc và ao lớn
+
+<div class="kinh"><div class="kinh-head">Giọt nước đầu sợi tóc và ao lớn - SA 440 1-9</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住王舍城迦蘭陀竹園。爾時，世尊告諸比丘：「譬如湖池，深廣五十由旬，其水盈滿。若有士夫以髮以毛，或以指端渧彼湖水，乃至再三。云何？比丘！如彼士夫所渧水多？湖池水多？」比丘白佛：「如彼士夫毛髮指端再三渧水，甚少少耳，彼湖大水，其量無數，乃至算數譬類不可為比。」佛告比丘：「如大湖水，甚多無量。如是多聞聖弟子具足見諦，得聖道果，斷諸苦本，如截多羅樹頭，於未來世成不生法，餘不盡者，如彼士夫髮毛指端所渧之水。是故，比丘！於四聖諦未無間等者，當勤方便，起增上欲，學無間等。」佛說是經已，諸比丘聞佛所說，歡喜奉行。如大湖水譬，如是薩羅多吒迦、恒伽、耶符那、薩羅遊、伊羅跋提摩醯，及四大海，其譬亦如上說。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật trú trong vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ, Đức Thế Tôn bảo các Tỳ-kheo:</p>
+<p class="viet">“Như ao hồ, sâu rộng năm mươi do tuần, nước đầy tràn. Nếu có người dùng một sợi tóc, hoặc sợi lông, hoặc đầu ngón tay thấm vào nước hồ này cho đến ba lần, thì thế nào, này các Tỳ-kheo, giọt nước thấm của người kia nhiều hay nước trong hồ nhiều?”</p>
+<p class="viet">Các Tỳ-kheo bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, nước trên sợi tóc, sợi lông, hay dầu ngón tay của người này rất ít, còn nước trong hồ thì nhiều vô lượng, vô số cho đến không thể dùng toán số, thí dụ để so sánh được.”</p>
+<p class="viet">Phật bảo Tỳ-kheo:</p>
+<p class="viet">“Nhiều như nước trong hồ lớn, nhiều vô lượng, là gốc rễ khổ bị cắt đứt như cây đa la bị chặt ngọn, thành các pháp không tái sanh trong tương lai, mà đa văn Thánh đệ tử đoạn trừ khi thành tựu kiến đế, đắc Thánh đạo quả. Những gì còn sót chưa đoạn tận, chỉ ít như nước đầu sợi tóc, sợi lông, ngón tay của người kia mà thôi. Cho nên, Tỳ-kheo, đối với bốn Thánh đế này, nếu chưa hiện quán, thì nên siêng năng tìm phương tiện, phát khởi ý muốn tích cực, tu học hiện quán.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<p class="viet">Như ví dụ hồ nước lớn, cũng vậy những ví dụ về hồ Tát-la-đa-tra-ca, Hằng-già, Da-phù-na, Tát-la-du, Y-la-bạt-đề, Ma-hê, cùng bốn biển lớn cũng nói như trên.</p>
+<span class="kinh-cite">SA 440 - T99 0113c14–c29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa440/vi/tue_sy-thang" target="_blank" rel="noopener">sa440/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Ao hồ rộng sâu năm mươi do tuần, người dùng sợi tóc hay đầu ngón tay thấm nước ba lần thì nước ấy rất ít so với nước hồ. Cuối kinh ghi các ví dụ về hồ Tát-la-đa-tra-ca, sông Hằng-già, Da-phù-na và bốn biển lớn cũng nói như vậy.
+
+## 5. SA441 - Kinh Thổ (<span class="han">土等</span>)
 
 <div class="kinh"><div class="kinh-head">Hòn đất trong tay - SA 441 ¶1-6</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊手捉團土，大如梨果，告諸比丘：「云何？比丘！我手中此團土為多？大雪山中土石為多？」諸比丘白佛言：「世尊手中團土少少耳，彼雪山王，其土石甚多，百千億那由他，乃至算數譬類不得為比。」佛告諸比丘：「如我所捉團土。如是，眾生於苦聖諦如實知，於苦集聖諦、苦滅聖諦、苦滅道跡聖諦如實知者，亦復如是。如大雪山王土石者。如是，眾生於苦聖諦不如實知，於苦集聖諦、苦滅聖諦、苦滅道跡聖諦不如實知者，亦復如是。是故，比丘！於四聖諦未無間等者，當勤方便，起增上欲，學無間等。」佛說是經已，諸比丘聞佛所說，歡喜奉行。如雪山王，如是尼民陀羅山、毘那多迦山、馬耳山、善見山、佉提羅迦山、伊沙陀羅山、由揵陀羅山、須彌山王，及大地土石，亦復如是。如梨果，如是阿摩勒迦果、跋陀羅果、迦羅迦果、豆果，乃至蒜子譬，亦復如是。</p>
@@ -62,7 +114,26 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 441 - T99 0114a02–a20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa441/vi/tue_sy-thang" target="_blank" rel="noopener">sa441/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 3. SA443 - Kinh Tứ Thánh Đế Dĩ Sanh (<span class="han">四聖諦當生來生</span>)
+## 6. SA442 - Đất trên móng tay và đại địa
+
+<div class="kinh"><div class="kinh-head">Đất trên móng tay và đại địa - SA 442 1-10</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊以爪甲擎土已，告諸比丘：「於意云何？我爪甲上土為多？此大地土多？」諸比丘白佛言：「世尊甲上土甚少少耳，此大地土甚多無量，乃至算數譬類不可為比。」佛告比丘：「如甲上土者，若諸眾生，形可見者，亦復如是。其形微細，不可見者，如大地土。是故，比丘！於四聖諦未無間等者，當勤方便，學無間等。」佛說是經已，諸比丘聞佛所說，歡喜奉行。如陸地，如是水性亦爾。如甲上土，如是眾生、人道者，亦復如是。如大地土，如是非人亦爾。如甲上土，如是生中國者亦爾。如大地土，如是生邊地者亦爾。如甲上土，如是成就聖慧眼者，亦復如是。如大地土，如是不成就聖慧眼者亦爾。如甲上土，如是眾生知此法、律者，亦復如是。如大地土，如是眾生不知法、律者亦爾。如知，如是等知、普知，正想、正覺、正解、法無間等亦如是。如甲上土，如是眾生知有父母亦爾。如大地土，如是眾生不知有父母亦爾。如甲上土，如是知有沙門、婆羅門家之尊長，作所應作作福，此世他世畏罪行施，受齋持戒亦爾。如大地土，不知有沙門、婆羅門家之尊長，作所應作作福，此世他世畏罪行施，受齋持戒，亦如是說。如甲上土，如是眾生不殺、不盜、不邪婬、不妄語、不兩舌、不惡口、不綺語亦爾。如大地土，如是眾生不持諸戒者亦爾。如是離貪、恚、邪見，及不離貪、恚、邪見，亦如是說。如甲上土，如是不殺、不盜、不邪婬、不妄語、不飲酒。如大地土，如是不持五戒者亦爾。如甲上土，如是眾生持八戒者亦如是。如大地土，如是眾生不持八戒者亦爾。如甲上土，如是眾生持十善者亦如是。如大地土，如是眾生不持十善者亦如是。如甲上土，如是眾生從地獄命終生人中者亦如是。如大地土，如是眾生從地獄命終還生地獄者亦如是。如地獄，如是畜生、餓鬼亦爾。如甲上土，如是眾生從地獄命終生天上者亦如是。如大地土，如是眾生從地獄命終還生地獄者亦如是。如地獄，如是畜生、餓鬼亦爾。如甲上土，如是眾生人道中沒還生人道中者亦如是。如大地土，其諸眾生從人道中沒生地獄中者亦如是。如地獄，如是畜生、餓鬼亦爾。如甲上土，其諸眾生從天命終還生天上者亦如是。如大地土，其諸眾生天上沒生地獄中者亦如是。如地獄，畜生、餓鬼亦如是。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Đức Thế Tôn dùng trong móng tay khự một ít đất, rồi nói với các Tỳ-kheo:</p>
+<p class="viet">“Các ông nghĩ thế nào, đất trên móng tay Ta nhiều, hay đất ở đại địa này nhiều?”</p>
+<p class="viet">Các Tỳ-kheo bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, đất trong móng tay của Thế Tôn là rất ít, ít lắm, còn đất ở đại địa thì nhiều vô lượng, cho đến không thể dùng toán số, hay thí dụ để so sánh được.”</p>
+<p class="viet">Phật bảo các Tỳ-kheo:</p>
+<p class="viet">“Cũng như vậy, thân hình các chúng sanh mà có thể thấy được thì như đất trên móng tay; còn thân hình của chúng sanh vi tế không thể thấy được nhiều như đất trên đại địa. Cho nên, Tỳ-kheo, đối với bốn Thánh đế, nếu chưa hiện quán, thì nên siêng năng tìm phương tiện, phát khởi ý muốn tích cực, tu học hiện quán.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<p class="viet">Như đất liền nói trên, về thủy tánh cũng lại như vậy.</p>
+<p class="viet">Các kinh khác tương tợ:</p>
+<span class="kinh-cite">SA 442 - T99 0114a22–c19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa442/vi/tue_sy-thang" target="_blank" rel="noopener">sa442/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Đức Phật lấy chút đất trên móng tay hỏi đất ấy hay đất đại địa nhiều hơn; đất trên móng tay rất ít. Ngài dạy chưa hiện quán bốn Thánh đế thì phải siêng năng tu học; cuối kinh ghi ví dụ thủy tánh và các kinh tương tợ cũng như vậy.
+
+## 7. SA443 - Kinh Tứ Thánh Đế Dĩ Sanh (<span class="han">四聖諦當生來生</span>)
 
 <div class="kinh"><div class="kinh-head">Chánh tư duy trước khi nghe pháp - SA 443 ¶1-4</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「我本未聞法時，得正思惟此苦聖諦，正見已生；此苦集聖諦、此苦滅聖諦、苦滅道跡聖諦，正見已生。」佛說此經已，諸比丘聞佛所說，歡喜奉行。如已生，如是今生、當生。如生，如是起、習、近修、多修、觸、作證亦如是。</p>
@@ -75,7 +146,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 443 - T99 0114c21–c26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa443/vi/tue_sy-thang" target="_blank" rel="noopener">sa443/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 4. SA444 - Kinh Nhãn Dược Hoàn (<span class="han">眼藥丸</span>)
+## 8. SA444 - Kinh Nhãn Dược Hoàn (<span class="han">眼藥丸</span>)
 
 <div class="kinh"><div class="kinh-head">Viên thuốc chữa mắt - SA 444 ¶1-3</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「譬如眼藥丸，深廣一由旬，若有士夫取此藥丸，界界安置，能速令盡，於彼界界，不得其邊。當知諸界，其數無量。是故，比丘！當善界學，善種種界，當如是學。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -87,7 +158,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 444 - T99 0114c28–0115a04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa444/vi/tue_sy-thang" target="_blank" rel="noopener">sa444/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 5. SA445 - Kinh Bỉ Tâm (<span class="han">鄙心</span>)
+## 9. SA445 - Kinh Bỉ Tâm (<span class="han">鄙心</span>)
 
 <div class="kinh"><div class="kinh-head">Chúng sanh tụ hội theo giới - SA 445 ¶1-3</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「眾生常與界俱，與界和合。云何眾生常與界俱？謂眾生行不善心時與不善界俱？善心時與善界俱，勝心時與勝界俱，鄙心時與鄙界俱。是故，諸比丘！當作是學，善種種界。」佛說是經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -99,7 +170,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 445 - T99 0115a06–a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa445/vi/tue_sy-thang" target="_blank" rel="noopener">sa445/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 6. SA446 - Kinh Kệ (1) (<span class="han">偈</span>)
+## 10. SA446 - Kinh Kệ (1) (<span class="han">偈</span>)
 
 <div class="kinh"><div class="kinh-head">Kệ ôm gỗ nhỏ vào biển - SA 446 ¶1-7</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘……廣說如上。差別者，即說偈言：「常會故常生，  相離生則斷，<br> 如人執小木，  而入於巨海，<br> 人木則俱沒，  懈怠俱亦然。<br> 當離於懈怠，  卑劣之精進，<br> 賢聖不懈怠，  安住於遠離。<br> 慇懃精進禪，  超度生死流，<br> 膠漆得其素，  火得風熾然。<br> 珂乳則同色，  眾生與界俱，<br> 相似共和合，  增長亦復然。」</p>
@@ -115,7 +186,34 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 446 - T99 0115a13–a23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa446/vi/tue_sy-thang" target="_blank" rel="noopener">sa446/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 7. SA448 - Kinh Kệ (2) (<span class="han">偈</span>)
+## 11. SA447 - Chúng sanh tụ hội theo giới
+
+<div class="kinh"><div class="kinh-head">Chúng sanh tụ hội theo giới - SA 447 1-18</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住王舍城迦蘭陀竹園。爾時，世尊告諸比丘：「眾生常與界俱，與界和合。云何與界俱？謂眾生不善心時與不善界俱，善心時與善界俱，鄙心時與鄙界俱，勝心時與勝界俱。「時，尊者憍陳如與眾多比丘於近處經行，一切皆是上座多聞大德，出家已久，具修梵行。「復有尊者大迦葉與眾多比丘於近處經行，一切皆是少欲知足，頭陀苦行，不畜遺餘。「尊者舍利弗與眾多比丘於近處經行，一切皆是大智辯才。「時，尊者大目揵連與眾多比丘於近處經行，一切皆是神通大力。「時，阿那律陀與眾多比丘於近處經行，一切皆是天眼明徹。「時，尊者二十億耳與眾多比丘於近處經行，一切皆是勇猛精進，專勤修行者。「時，尊者陀驃與眾多比丘於近處經行，一切皆是能為大眾修供具者。「時，尊者優波離與眾多比丘於近處經行，一切皆是通達律行。「時，尊者富樓那與眾多比丘於近處經行，皆是辯才善說法者。「時，尊者迦旃延與眾多比丘於近處經行，一切皆能分別諸經，善說法相。時，尊者阿難與眾多比丘於近處經行，一切皆是多聞總持。「時，尊者羅睺羅與眾多比丘於近處經行，一切皆是善持律行。「時，提婆達多與眾多比丘於近處經行，一切皆是習眾惡行，是名比丘常與界俱，與界和合，是故，諸比丘！當善分別種種諸界。」佛說是經時。諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật trú trong vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ, Phật bảo các Tỳ-kheo:</p>
+<p class="viet">“Chúng sanh thường tụ hội theo giới, hòa hợp với giới. Thế nào là chúng sanh thường tụ hội cảnh giới? Khi chúng sanh hành tâm bất thiện thì cùng tụ hội với cảnh giới bất thiện. Khi tâm hành thiện thì cùng tụ hội với giới thiện. Thiện tâm đi cùng với thiện giới. Thắng tâm đi cùng thắng giới.</p>
+<p class="viet">Bấy giờ, Tôn giả Kiều-trần-như cùng với nhiều Tỳ-kheo đang đi kinh hành gần đó. Tất cả đều là những Đại đức, Thượng tọa, đa văn, xuất gia đã lâu, tu tập đầy đủ phạm hạnh.</p>
+<p class="viet">Lại có Tôn giả Đại Ca-diếp cùng với nhiều Tỳ-kheo cũng đi kinh hành gần đó. Tất cả đều ít muốn, biết đủ, đầu đà, khổ hạnh, không chứa đồ dư.</p>
+<p class="viet">Tôn giả Xá-lợi-phất cùng với nhiều Tỳ-kheo cũng đi kinh hành gần đó. Tất cả đều là những bậc Đại trí biện tài.</p>
+<p class="viet">Tôn giả Đại Mục-kiền-liên cùng với nhiều Tỳ-kheo cũng đi kinh hành gần đó. Tất cả đều là những bậc có sức thần thông lớn.</p>
+<p class="viet">Tôn giả A-na-luật-đà cùng với nhiều Tỳ-kheo cũng đi kinh hành gần đó. Tất cả đều được thiên nhãn sáng suốt.</p>
+<p class="viet">Bấy giờ, cũng có Tôn giả Nhị-thập-ức-nhĩ, cùng với nhiều Tỳ-kheo cũng đi kinh hành gần đó. Tất cả đều dõng mãnh, tinh tấn, chuyên cần tu hành.</p>
+<p class="viet">Lại có Tôn giả Đà-phiêu cùng với nhiều Tỳ-kheo cũng đi kinh hành gần đó. Tất cả đều vì đại chúng sửa sang các thứ cúng dường đầy đủ.</p>
+<p class="viet">Tôn giả Ưu-ba-ly cùng với nhiều Tỳ-kheo cũng đi kinh hành gần đó. Tất cả đều thông đạt luật hạnh.</p>
+<p class="viet">Tôn giả Phú-lâu-na cùng với nhiều Tỳ-kheo cũng đi kinh hành gần đó. Tất cả đều là những bậc biện tài, thuyết pháp.</p>
+<p class="viet">Lại có Tôn giả Ca-chiên-diên cùng với nhiều Tỳ-kheo cũng đi kinh hành gần đó. Tất cả đều có khả năng phân biệt các kinh, khéo nói pháp tướng.</p>
+<p class="viet">Khi đó cũng có Tôn giả A-nan cùng với nhiều Tỳ-kheo đi kinh hành gần đó. Tất cả đều là những bậc tổng trì đa văn.</p>
+<p class="viet">Lại có Tôn giả La-hầu-la cùng với nhiều Tỳ-kheo cũng đi kinh hành gần đó. Tất cả đều khéo giữ gìn luật hạnh.</p>
+<p class="viet">Khi đó cũng có Tôn giả Đề-bà-đạt-đa cùng với nhiều Tỳ-kheo đang đi kinh hành gần đó. Tất cả đều huân tập nhiều ác hạnh.</p>
+<p class="viet">Đó gọi là Tỳ-kheo thường cùng đi và hòa hợp với nhau. Cho nên, Tỳ-kheo, nên khéo phân biệt các giới loại sai biệt.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 447 - T99 0115a25–b23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa447/vi/tue_sy-thang" target="_blank" rel="noopener">sa447/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Đức Phật dạy chúng sanh thường tụ hội và hòa hợp theo giới loại: tâm bất thiện thì tụ hội với giới bất thiện, tâm thiện thì tụ hội với giới thiện. Các Tỳ-kheo cùng đi và hòa hợp với nhau cũng theo giới loại, nên phải khéo phân biệt các giới loại sai biệt.
+
+## 12. SA448 - Kinh Kệ (2) (<span class="han">偈</span>)
 
 <div class="kinh"><div class="kinh-head">Kệ tại thành Vương xá - SA 448 ¶1-7</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住王舍城迦蘭陀竹園……如上廣說已，即說偈言：「常會故常生，  相離生則斷，<br> 如人執小木，  而入於巨海，<br> 人木則俱沒，  懈怠俱亦然。<br> 當離於懈怠，  卑劣之精進，<br> 賢聖不懈怠，  安住於遠離。<br> 慇懃精進禪，  超度生死流，<br> 膠漆得其素，  火得風熾然。<br> 珂乳則同色，  眾生與界俱，<br> 相似共和合，  增長亦復然。」</p>
@@ -131,7 +229,48 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 448 - T99 0115b25–c05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa448/vi/tue_sy-thang" target="_blank" rel="noopener">sa448/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 8. SA452 - Kinh Xúc (1) (<span class="han">觸</span>)
+## 13. SA449 - Thắng tâm đi cùng thắng giới
+
+<div class="kinh"><div class="kinh-head">Thắng tâm đi cùng thắng giới - SA 449 1-4</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「眾生常與界俱，與界和合……」如是廣說，乃至「勝心生時與勝界俱，鄙心生時與鄙界俱，殺生時與殺界俱，盜婬、妄語、飲酒心時，與，飲酒界俱；不殺生時與不殺界俱，不盜、不婬、不妄語、不飲酒，與，不飲酒界俱。是故，諸比丘！當善分別種種界。」佛說是經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
+<p class="viet">“Chúng sanh thường tụ hội theo giới, hòa hợp với giới. Nói đầy đủ như trên… cho đến, “Thắng tâm đi cùng thắng giới. Tâm hèn cùng đi với giới hèn. Khi sát sanh thì đi cùng giới sát sanh. Khi tâm trộm cắp, tà dâm, vọng ngữ, uống rượu thì đi cùng giới trộm cắp, tà dâm, vọng ngữ, uống rượu. Khi tâm không sát sanh đi cùng giới không sát sanh. Khi tâm không trộm cắp, không tà dâm, không vọng ngữ, không uống rượu đi cùng giới không trộm cắp, không tà dâm, không vọng ngữ, không uống rượu. Cho nên, Tỳ-kheo, phải khéo phân biệt các giới loại sai biệt.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 449 - T99 0115c07–c14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa449/vi/tue_sy-thang" target="_blank" rel="noopener">sa449/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Cùng khuôn kinh trước: thắng tâm đi cùng thắng giới, tâm hèn đi cùng giới hèn; khi sát sanh, trộm cắp, tà dâm, vọng ngữ, uống rượu thì đi cùng giới tương ứng, khi không làm các việc ấy cũng vậy. Do đó phải khéo phân biệt giới loại.
+
+## 14. SA450 - Bất tín đi cùng giới bất tín
+
+<div class="kinh"><div class="kinh-head">Bất tín đi cùng giới bất tín - SA 450 1-5</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「眾生常與界俱，與界和合。不信時與不信界俱，犯戒時與犯戒界俱，無慚無愧時與無慚無愧界俱；信心時與信界俱，持戒時與持戒界俱，慚愧心時與慚愧界俱。是故，諸比丘！當善分別種種諸界。」佛說是經已，諸比丘聞佛所說，歡喜奉行。如信、不信。如是精進、不精進，失念、不失念，正受、不正受，多聞、少聞，慳者、施者，惡慧、善慧，難養、易養，難滿、易滿，多欲、少欲，知足、不知足，攝受、不攝受界俱，如上經。如是廣說。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
+<p class="viet">“Chúng sanh thường tụ hội theo giới, hòa hợp với giới. Khi bất tín thì đi cùng giới bất tín. Khi phạm giới thì đi cùng giới phạm giới. Khi không tàm không quý thì đi cùng giới không tàm không quý. Khi có lòng tín thì đi cùng giới có tín. Khi trì giới thì đi cùng giới trì giới. Khi tâm có tàm có quý thì đi cùng giới có tàm có quý. Cho nên, Tỳ-kheo, phải khéo phân biệt các giới loại sai biệt.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<p class="viet">Như tín hay bất tín. Cũng vậy: tinh tấn hay không tinh tấn, thất niệm hay không thất niệm, chánh thọ hay không chánh thọ, đa văn hay thiểu văn, xan lẫn hay bố thí, ác tuệ hay thiện tuệ, khó nuôi hay dễ nuôi, khó thỏa mãn hay dễ thỏa mãn, ham muốn nhiều hay ham muốn ít, biết đủ hay không biết đủ, điều phục hay không điều phục, tất cả đều đi cùng giới đó. Như kinh trên đã nói đầy đủ.</p>
+<span class="kinh-cite">SA 450 - T99 0115c16–c26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa450/vi/tue_sy-thang" target="_blank" rel="noopener">sa450/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Khi bất tín thì đi cùng giới bất tín, phạm giới đi cùng giới phạm giới, không tàm không quý đi cùng giới ấy; ngược lại tín, trì giới, tàm quý cũng vậy. Khó nuôi hay dễ nuôi, ham muốn nhiều hay ít, biết đủ hay không, đều đi cùng giới loại của mình.
+
+## 15. SA451 - Mười tám giới
+
+<div class="kinh"><div class="kinh-head">Mười tám giới - SA 451 1-5</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「我今當說種種諸界。諦聽，善思，當為汝說。云何為種種界？謂眼界、色界、眼識界，耳界、聲界、耳識界，鼻界、香界、鼻識界，舌界、味界、舌識界，身界、觸界、身識界，意界、法界、意識界，是名種種界。」佛說是經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
+<p class="viet">“Hôm nay Ta sẽ nói về các chủng loại sai biệt của giới. Hãy lắng nghe và suy nghĩ kỹ, Ta sẽ vì các ông mà nói.</p>
+<p class="viet">“Thế nào là các giới? Nhãn giới, sắc giới, nhãn thức giới; nhĩ giới, thanh giới, nhĩ thức giới; tỷ giới, hương giới, tỷ thức giới; thiệt giới, vị giới, thiệt thức giới; thân giới, xúc giới, thân thức giới; ý giới, pháp giới, ý thức giới. Đó gọi là các thứ giới.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 451 - T99 0115c28–0116a04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa451/vi/tue_sy-thang" target="_blank" rel="noopener">sa451/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Đức Phật nói các chủng loại sai biệt của giới: nhãn giới, sắc giới, nhãn thức giới cho đến ý giới, pháp giới, ý thức giới, tức mười tám giới.
+
+## 16. SA452 - Kinh Xúc (1) (<span class="han">觸</span>)
 
 <div class="kinh"><div class="kinh-head">Giới sai biệt sanh xúc sai biệt - SA 452 ¶1-6</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「緣種種界生種種觸，緣種種觸生種種受，緣種種受生種種愛。云何種種界？謂十八界，眼界、色界、眼識界，乃至意界、法界、意識界，是名種種界。「云何緣種種界生種種觸，乃至云何緣種種受生種種愛？謂緣眼界生眼觸，緣眼觸生眼觸生受，緣眼觸生受生眼觸生愛。耳、鼻、舌、身、意界緣生意觸，緣意觸生意觸生受，緣意觸生受生意觸生愛。「諸比丘！非緣種種愛生種種受，非緣種種受生種種觸，非緣種種觸生種種界，要緣種種界生種種觸，緣種種觸生種種受，緣種種受生種種愛，是名比丘緣種種界生種種觸，緣種種觸生種種受，緣種種受生種種愛。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -146,7 +285,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 452 - T99 0116a06–a21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa452/vi/tue_sy-thang" target="_blank" rel="noopener">sa452/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 9. SA453 - Kinh Xúc (2) (<span class="han">受</span>)
+## 17. SA453 - Kinh Xúc (2) (<span class="han">受</span>)
 
 <div class="kinh"><div class="kinh-head">Xúc sanh thọ, tưởng - SA 453 ¶1-5</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「緣種種界生種種觸，緣種種觸生種種受，緣種種受生種種愛。云何種種界？謂十八界，眼界、色界、眼識界，乃至意界、法界、意識界，是名種種界。「云何緣種種界生種種觸？緣種種觸生種種受？緣種種受生種種愛？謂緣眼界生眼觸，非緣眼觸生眼界，但緣眼界生眼觸；緣眼觸生眼受，非緣眼受生眼觸，但緣眼觸生眼受；緣眼受生眼愛，非緣眼愛生眼受，但緣眼受生眼愛。如是耳、鼻、舌、身、意界緣生意觸，非緣意觸生意界，但緣意界生意觸；緣意觸生意受，非緣意受生意觸，但緣意觸生意受；緣意受生意愛，非緣意愛生意受，但緣意受生意愛。「是故，比丘！非緣種種愛生種種受，非緣種種受生種種觸，非緣種種觸生種種界；但緣種種界生種種觸，緣種種觸生種種受，緣種種受生種種愛，是名比丘當善分別種種界。」佛說是經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -160,7 +299,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 453 - T99 0116a23–b13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa453/vi/tue_sy-thang" target="_blank" rel="noopener">sa453/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 10. SA454 - Kinh Tưởng (1) (<span class="han">想</span>)
+## 18. SA454 - Kinh Tưởng (1) (<span class="han">想</span>)
 
 <div class="kinh"><div class="kinh-head">Từ giới đến mong cầu - SA 454 ¶1-6</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「緣種種界生種種觸，緣種種觸生種種受，緣種種受生種種想，緣種種想生種種欲，緣種種欲生種種覺，緣種種覺生種種熱，緣種種熱生種種求。「云何種種界？謂十八界，眼界，乃至法界。「云何緣種種界生種種觸？乃至緣種種熱生種種求？謂緣眼界生眼觸，緣眼觸生眼受，緣眼受生眼想，緣眼想生眼欲，緣眼欲生眼覺，緣眼覺生眼熱，緣眼熱生眼求。如是耳、鼻、舌、身、意界緣生意觸，緣意觸生意受，緣意受生意想，緣意想生意覺，緣意覺生意熱，緣意熱生意求，是名比丘緣種種界故生種種觸，乃至緣種種熱生種種求。「比丘！非緣種種求生種種熱，非緣種種熱生種種覺，非緣種種覺生種種想，非緣種種想生種種受，非緣種種受生種種觸，非緣種種觸生種種界，但緣種種界生種種觸，乃至緣種種熱生種種求。」佛說是經已，諸比丘聞佛所說，歡喜奉行。</p>

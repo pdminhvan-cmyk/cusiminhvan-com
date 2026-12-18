@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tap-a-ham", "sa547", "sa549", "sa554", "sa555", "sa556", "sa557", "sa558", "tam-muoi", "tu-bat-hoai-tinh", "luc-niem", "ngu-duc", "benh-tat", "han-tang", "tuong-duong-pali"]
 work: "Saṃyukta Āgama (Tạp A-hàm 雜阿含), T99 - nhóm kinh số 547, 549, 554, 555, 556, 557, 558"
-uids: ["sa547", "sa548", "sa549", "sa551", "sa554", "sa555", "sa556", "sa557", "sa558"]
+uids: ["sa547", "sa548", "sa549", "sa550", "sa551", "sa552", "sa553", "sa554", "sa555", "sa556", "sa557", "sa558"]
 heroImage: "/images/posts/sa547-558-hero-v1.webp"
 heroAlt: "Chiếc gậy tre cũ dựa bên bậc cửa tinh xá, nắng chiều vàng nhạt, không có người - Già mà còn nhỏ, trẻ mà đã lớn, và vô tướng tâm tam-muội, Tạp A-hàm 547-558"
 faq:
@@ -148,7 +148,26 @@ Vua nước Ma-thâu-la hỏi Tôn giả Ma-ha Ca-chiên-diên về lời Bà-la
 <span class="kinh-cite">SA 549 - T99 0143a03–b17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa549/vi/tue_sy-thang" target="_blank" rel="noopener">sa549/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 4. SA551 - Giải nghĩa bài kệ hỏi của Ma-kiền-đề
+## 4. SA550 - Sáu pháp niệm xứ của Ca-chiên-diên
+
+<div class="kinh"><div class="kinh-head">Sáu pháp niệm xứ của Ca-chiên-diên - SA 550 1-10</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，尊者摩訶迦旃延在舍衛國祇樹給孤獨園。尊者摩訶迦旃延語諸比丘：「佛世尊、如來、應、等正覺所知所見，說六法出苦處昇於勝處，說一乘道淨諸眾生，離諸惱苦，憂悲悉滅，得真如法。何等為六？謂聖弟子念如來、應、等正覺所行法淨，如來、應、等正覺、明行足、善逝、世間解、無上士、調御丈夫、天人師、佛世尊。聖弟子念如來、應所行法故，離貪欲覺、離瞋恚覺、離害覺。如是，聖弟子出染著心。何等為染著心？謂五欲功德，於此五欲功德離貪、恚、癡，安住正念正智，乘於直道，修習念佛，正向涅槃，是名如來、應、等正覺所知所見，說第一出苦處昇於勝處，一乘道淨於眾生，離苦惱，滅憂悲，得如實法。「復次，聖弟子念於正法，念於世尊現法、律，離諸熱惱，非時，通達，即於現法，緣自覺悟。爾時，聖弟子念此正法時，不起欲覺、瞋恚、害覺。如是，聖弟子出染著心。何等為染著心？謂五欲功德。於此五欲功德離貪、恚、癡，安住正念正知，乘於直道，修習念法，正向涅槃，是名如來、應、等正覺所知所見，說第二出苦處昇於勝處，一乘道淨於眾生，離苦惱，滅憂悲，得如實法。「復次，聖弟子念於僧法，善向、正向、直向、等向，修隨順行，謂向須陀洹、得須陀洹果，向斯陀含、得斯陀含，向阿那含、得阿那含，向阿羅漢、得阿羅漢。如是四雙八士，是名世尊弟子僧戒具足、定具足、慧具足、解脫具足、解脫知見具足，供養、恭敬、禮拜處，世間無上福田。聖弟子如是念僧時，爾時聖弟子不起欲覺、瞋恚、害覺。如是，聖弟子出染著心。何等為染著心？謂五欲功德。於此五欲功德離貪、恚、癡，安住正念正知，乘於直道，修習念僧，正向涅槃，是名如來、應、等正覺所知所見，說第三出苦處昇於勝處，一乘道淨於眾生，離苦惱，滅憂悲，得如實法。「復次，聖弟子念於戒德，念不缺戒、不斷戒、純厚戒、不離戒、非盜取戒、善究竟戒、可讚歎戒、梵行不憎惡戒。若聖弟子念此戒時，自念身中所成就戒，當於爾時不起欲覺、瞋恚、害覺。如是，聖弟子出染著心。何等為染著心？謂五欲功德。於此五欲功德離貪、恚、癡，安住正念正知，乘於直道，修戒念，正向涅槃，是名如來、應、等正覺所知所見，說第四出苦處昇於勝處，一乘道淨於眾生，離苦惱，滅憂悲，得如實法。「復次，聖弟子自念施法，心自欣慶。我今離慳貪垢、離在居家，解脫心施、常施、捨施、樂施、具足施、平等施。若聖弟子念於自所施法時，不起欲覺、瞋恚、害覺。如是，聖弟子出染著心。於何染著？謂五欲功德。於此五欲功德離貪、恚、癡，安住正念正知，乘於直道，修施念，正向涅槃，是名如來、應、等正覺所知所見，說第五出苦處昇於勝處，一乘道淨於眾生，離苦惱，滅憂悲，得如實法。「復次，聖弟子念於天德，念四王天、三十三天，炎摩天、兜率陀天、化樂天、他化自在天，清淨信心，於此命終，生彼諸天。我亦如是，信、戒、施、聞、慧，於此命終，生彼天中。如是，聖弟子念天功德時，不起欲覺、瞋恚、害覺。如是，聖弟子出染著心。於何染著？謂五欲功德。於此五欲功德離貪、恚、癡，安住正念正知，乘於直道，修天念，正向涅槃，是名如來、應、等正覺所知所見，說第六出苦處昇於勝處，一乘道淨於眾生，離苦惱，滅憂悲，得如實法。」尊者摩訶迦旃延說此經已，諸比丘聞其所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Tôn giả Ma-ha Ca-chiên-diên cũng ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ.</p>
+<p class="viet">Tôn giả Ma-ha Ca-chiên-diên bảo các Tỳ-kheo:</p>
+<p class="viet">“Phật Thế Tôn, Như Lai, Ứng Cúng, Đẳng Chánh Giác, là bậc Tri giả, là bậc Kiến giả, nói sáu pháp ra khỏi chỗ khổ, đạt đến chỗ thù thắng, nói nhất thừa đạo khiến cho chúng sanh được thanh tịnh, lìa mọi sự khổ não, dứt hết lo buồn, được pháp chân như. Sáu pháp ấy là gì? Đó là, Thánh đệ tử niệm tưởng pháp sở hành của Như Lai, Ứng Cúng, Đẳng Chánh Giác, là pháp sở hành thanh niệm: Như Lai, Ứng Cúng, Đẳng Chánh Giác, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, Phật, Thế Tôn. Thánh đệ tử do niệm pháp sở hành của Như Lai, nên lìa giác tưởng tham dục, lìa giác tưởng sân nhuế, lìa giác tưởng não hại. Thánh đệ tử ra khỏi tâm nhiễm trước. Tâm nhiễm trước là gì? Đó là năm phẩm chất của dục. Nếu đối với năm phẩm chất của dục này mà lìa tham, nhuế, si, an trụ chánh niệm, chánh trí, nương theo trực đạo, tu tập niệm Phật, chân chánh hướng thẳng đến Niết-bàn. Đó gọi là Như Lai, Ứng Cúng, Đẳng Chánh Giác, là bậc Tri giả, Kiến giả, nói nhất thừa đạo thứ nhất ra khỏi khổ, đạt đến chỗ thù thắng, khiến chúng sanh được thanh tịnh, lìa khỏi mọi khổ não, diệt hết mọi lo buồn, được pháp như thật.</p>
+<p class="viet">“Lại nữa, Thánh đệ tử luôn niệm tưởng Chánh pháp, niệm: Pháp luật hiện tại của Thế Tôn, lìa mọi nhiệt não, phi thời gian, thông suốt, thấy ngay trong hiện tại, duyên tự mình mà giác ngộ. Lúc Thánh đệ tử niệm Chánh pháp, không khởi giác tưởng tham dục, giác tưởng sân nhuế, não hại. Như vậy, Thánh đệ tử ra khỏi tâm nhiễm trước. Tâm nhiễm trước là gì? Đó là năm phẩm chất của dục. Nếu đối với năm phẩm chất của dục này mà lìa tham, nhuế, si, an trụ chánh niệm, chánh trí, nương theo trực đạo, tu tập niệm Phật, chân chánh hướng thẳng đến Niết-bàn. Đó gọi là Như Lai, Ứng Cúng, Đẳng Chánh Giác, là bậc Tri giả, Kiến giả, nói nhất thừa đạo thứ hai ra khỏi khổ, đạt đến chỗ thù thắng, khiến chúng sanh được thanh tịnh, lìa khỏi mọi khổ não, diệt hết mọi lo buồn, được pháp như thật.</p>
+<p class="viet">“Lại nữa, Thánh đệ tử luôn niệm Tăng pháp là bậc thiện xảo thú hướng, chân chánh thú hướng, trực chỉ thú hướng, bình đẳng thú hướng, tu hạnh tùy thuận, Đó là hướng Tu-đà-hoàn, đắc quả Tu-đà-hoàn; hướng Tư-đà-hàm, đắc quả Tư-đà-hàm; hướng A-na-hàm, đắc quả A-na-hàm; hướng A-la-hán, đắc quả A-la-hán. Như vậy, bốn đôi, tám bậc, đó gọi là Tăng đệ tử của Thế Tôn, đầy đủ giới, đầy đủ định, đầy đủ tuệ, đầy đủ giải thoát, đầy đủ giải thoát tri kiến, là phước điền Vô thượng của thế gian, là nơi xứng đáng cúng dường, cung kính, lễ bái. Khi Thánh đệ tử niệm Tăng, không khởi giác tưởng tham dục, sân nhuế, não hại, như vậy, Thánh đệ tử thoát khỏi tâm nhiễm trước. Tâm nhiễm trước là gì? Đó là năm phẩm chất của dục. Nếu đối với năm phẩm chất của dục này mà lìa tham, nhuế, si, an trụ chánh niệm, chánh trí, nương theo trực đạo, tu tập niệm Phật, chân chánh hướng thẳng đến Niết-bàn. Đó gọi là Như Lai, Ứng Cúng, Đẳng Chánh Giác, là bậc Tri giả, Kiến giả, nói nhất thừa đạo thứ ba ra khỏi khổ, đạt đến chỗ thù thắng, khiến chúng sanh được thanh tịnh, lìa khỏi mọi khổ não, diệt hết mọi lo buồn, được pháp như thật.</p>
+<p class="viet">“Lại nữa, Thánh đệ tử niệm Giới đức, niệm: Giới không khuyết, giới không vỡ, giới thuần hậu, giới không lìa, giới không trộm lấy, giới khéo rốt ráo, giới đáng khen ngợi, giới mà bậc phạm hạnh không ghét bỏ. Nếu Thánh đệ tử khi niệm giới, tự nhớ nghĩ những giới đã được thành tựu trong thân, ngay lúc ấy không khởi giác tưởng tham dục, sân nhuế, não hại, thì như vậy là Thánh đệ tử đã ra khỏi tâm nhiễm trước. Tâm nhiễm trước là gì? Đó là năm phẩm chất của dục. Nếu đối với năm phẩm chất của dục này mà lìa tham, nhuế, si, an trụ chánh niệm, chánh trí, nương theo trực đạo, tu tập niệm Phật, chân chánh hướng thẳng đến Niết-bàn. Đó gọi là Như Lai, Ứng Cúng, Đẳng Chánh Giác, là bậc Tri giả, Kiến giả, nói nhất thừa đạo thứ tư ra khỏi khổ, đạt đến chỗ thù thắng, khiến chúng sanh được thanh tịnh, lìa khỏi mọi khổ não, diệt hết mọi lo buồn, được pháp như thật.</p>
+<p class="viet">“Lại nữa, Thánh đệ tử niệm Thí pháp, tâm tự vui mừng: Nay ta đã lìa cấu uế xan tham; dù là tại gia mà tâm bố thí với sự giải thoát, thường thí, xả thí, vui thí, thành tựu sự bố thí, bố thí bình đẳng. Nếu Thánh đệ tử khi niệm thí pháp mà tự mình bố thí, không khởi giác tưởng tham dục, sân nhuế, não hại, thì như vậy, Thánh đệ tử ra khỏi tâm nhiễm trước. Tâm nhiễm trước là gì? Đó là năm phẩm chất của dục. Nếu đối với năm phẩm chất của dục này mà lìa tham, nhuế, si và an trụ chánh niệm, chánh trí, nương theo trực đạo, tu tập niệm Phật, chân chánh hướng thẳng đến Niết-bàn. Đó gọi là Như Lai, Ứng Cúng, Đẳng Chánh Giác, là bậc Tri giả, Kiến giả, nói nhất thừa đạo thứ năm ra khỏi khổ, đạt đến chỗ thù thắng, khiến chúng sanh được thanh tịnh, lìa khỏi mọi khổ não, diệt hết mọi lo buồn, được pháp như thật.</p>
+<p class="viet">“Lại nữa, Thánh đệ tử luôn niệm Thiên đức, niệm: Tứ vương thiên, Tam thập tam thiên, Diệm-ma thiên, Đâu-suất-đà thiên, Hóa lạc thiên, Tha hóa tự tại thiên, với tín tâm thanh tịnh, khi mạng chung ở nơi nay sẽ sanh lên các cõi trời. Ta cũng như vậy, với tín, giới, thí, văn, tuệ, mạng chung ở nơi này sẽ được sanh lên các cõi trời. Như vậy, khi Thánh đệ tử niệm công đức chư Thiên, không khởi giác tưởng tham dục, sân nhuế, não hại, thì như vậy, Thánh đệ tử ra khỏi tâm nhiễm trước. Tâm nhiễm trước là gì? Đó là năm phẩm chất của dục. Nếu đối với năm phẩm chất của dục này mà lìa tham, nhuế, si và an trụ chánh niệm, chánh trí, nương theo trực đạo, tu tập niệm Phật, chân chánh hướng thẳng đến Niết-bàn. Đó gọi là Như Lai, Ứng Cúng, Đẳng Chánh Giác, là bậc Tri giả, Kiến giả, nói nhất thừa đạo thứ năm ra khỏi khổ, đạt đến chỗ thù thắng, khiến chúng sanh được thanh tịnh, lìa khỏi mọi khổ não, diệt hết mọi lo buồn, được pháp như thật.”</p>
+<p class="viet">Tôn giả Ma-ha Ca-chiên-diên nói kinh này xong, các Tỳ-kheo nghe lời dạy xong, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 550 - T99 0143b19–0144a27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa550/vi/tue_sy-thang" target="_blank" rel="noopener">sa550/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Tôn giả Ma-ha Ca-chiên-diên dạy các Tỳ-kheo về sáu pháp Đức Phật nói để ra khỏi khổ, là nhất thừa đạo khiến chúng sanh thanh tịnh. Mở đầu là Thánh đệ tử niệm pháp sở hành của Như Lai, nhờ đó lìa giác tưởng tham dục, sân nhuế, não hại, ra khỏi tâm nhiễm trước.
+
+## 5. SA551 - Giải nghĩa bài kệ hỏi của Ma-kiền-đề
 
 <div class="kinh"><div class="kinh-head">Giải nghĩa bài kệ hỏi của Ma-kiền-đề - SA 551 1-49</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，尊者摩訶迦旃延住釋氏訶梨聚落精舍。時，訶梨聚落長者詣尊者摩訶迦旃延所，稽首禮足，退坐一面，白尊者摩訶迦旃延：「如世尊義品答摩揵提所問偈：「斷一切諸流，亦塞其流源，聚落相習近，牟尼不稱歎。虛空於五欲，永以不還滿，世間諍言訟，畢竟不復為。「尊者摩訶迦旃延！此偈有何義？」尊者摩訶迦旃延答長者言：「眼流者，眼識起貪，依眼界貪欲流出，故名為流。耳、鼻、舌、身、意流者，謂意識起貪，依意界貪識流出，故名為流。」長者復問尊者摩訶迦旃延：「云何名為不流？」尊者迦旃延語長者言：「謂眼識、眼識所識色依生愛喜，彼若盡、無欲、滅、息、沒，是名不流。耳、鼻、舌、身、意、意識、意識所識法依生貪欲，彼若盡、無欲、滅、息、沒，是名不流。」復問：「云何？」尊者摩訶迦旃延答言：「謂緣眼及色，生眼識，三事和合生觸，緣觸生受，樂受、苦受、不苦不樂受，依此染著流。耳、鼻、舌、身、意、意識、意識法，三事和合生觸，緣觸生受——樂受、苦受、不苦不樂受，依此受生愛喜流，是名流源。云何亦塞其流源？謂眼界取心法境界繫著使，彼若盡、無欲、滅、息、沒，是名塞流源。耳、鼻、舌、身、意取心法境界繫著使，彼若盡、無欲、滅、息、沒，是名亦塞其流源。」復問：「云何名習近相讚歎？」尊者摩訶迦旃延答言：「在家、出家共相習近，同喜、同憂、同樂、同苦，凡所為作，悉皆共同，是名習近相讚歎。」復問：「云何不讚歎？」「在家、出家不相習近，不同喜、不同憂、不同苦、不同樂，凡所為作，悉不相悅可，是名不相讚歎。」「云何不空欲？」「謂五欲功德，眼識色愛樂念長養，愛欲深染著。耳聲、鼻香、舌味、身觸愛樂念長養，愛欲深染著，於此五欲不離貪、不離愛、不離念、不離渴，是名不空欲。」「云何名空欲？」「謂於此五欲功德離貪、離欲、離愛、離念、離渴，是名空欲。說我繫著使，是名心法還復滿。彼阿羅漢比丘諸漏已盡，斷其根本，如截多羅樹頭，於未來世更不復生。云何當復與他諍訟，是故世尊說義品答摩犍提所問偈：「若斷一切流，亦塞其流源，聚落相習近，牟尼不稱歎。虛空於諸欲，永已不還滿，不復與世間，共言語諍訟。「是名如來所說偈義分別也。」爾時，訶梨聚落長者聞尊者摩訶迦旃延所說，歡喜隨喜，作禮而去。</p>
@@ -206,7 +225,37 @@ Vua nước Ma-thâu-la hỏi Tôn giả Ma-ha Ca-chiên-diên về lời Bà-la
 
 Gia chủ Ha-lê Tụ lạc hỏi nghĩa bài kệ Thế Tôn đáp Ma-kiền-đề trong kinh Nghĩa phẩm. Tôn giả Ma-ha Ca-chiên-diên giảng: con mắt là dòng chảy, sắc là chỗ ái nhiễm; đoạn các dòng, lấp nguồn chảy là đoạn tham ái nơi sáu căn. Rồi Tôn giả lần lượt giải các câu về thân cận làng xóm, năm dục trống rỗng và lời tranh tụng thế gian.
 
-## 5. SA554 - Kinh Ha-lê (4) (<span class="han">訶梨</span>)
+## 6. SA552 - Ha-lê hỏi: hỷ nơi sáu căn đoạn tận
+
+<div class="kinh"><div class="kinh-head">Ha-lê hỏi: hỷ nơi sáu căn đoạn tận - SA 552 1-6</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，尊者摩訶迦旃延住釋氏訶梨聚落精舍。時，訶梨聚落主長者詣尊者摩訶迦旃延所，稽首禮足，退坐一面，白尊者摩訶迦旃延：「如世尊於界隔山天帝釋石窟說言：『憍尸迦！若沙門、婆羅門無上愛盡解脫，心正善解脫，究竟邊際，究竟無垢，究竟梵行，畢竟清淨。』云何於此法、律究竟邊際，究竟無垢，究竟梵行，畢竟清淨？」尊者摩訶迦旃延語長者言：「謂眼、眼識、眼識所識色相依生喜，彼若盡、無欲、滅、息、沒，於此法、律究竟邊際，究竟無垢，究竟梵行，畢竟清淨。耳、鼻、舌、身、意、意識、意識所識法相依生喜，彼若盡、滅、息、沒，比丘於此法、律究竟無垢，究竟梵行，畢竟清淨。」時，訶梨聚落主長者聞尊者摩訶迦旃延所說，歡喜隨喜，作禮而去。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Tôn giả Ma-ha Ca-chiên-diên đang ở tại tinh xá của họ Thích trong thôn Ha-lê. Vị gia chủ thôn chủ Ha-lê đi đến chỗ Tôn giả Ma-ha Ca-chiên-diên cúi đầu đảnh lễ dưới chân Tôn giả, rồi ngồi lui qua một bên, thưa Tôn giả Ma-ha Ca-chiên-diên:</p>
+<p class="viet">“Như lúc Đức Thế Tôn ở trong hang đá núi Giới cách đã nói với Thiên đế Thích rằng: ‘Này Kiều-thi-ca, nếu có Sa-môn, Bà-la-môn nào mà giải thoát vô thượng với sự diệt tận ái, tâm khéo chân chánh giải thoát, rốt ráo biên tế, rốt ráo vô cấu, cứu cánh phạm hạnh, tuyệt đối thanh tịnh’. Làm thế nào mà ở trong pháp luật này đạt đến rốt ráo biên tế, rốt ráo vô cấu, cứu cánh phạm hạnh, tuyẹât đối thanh tịnh?”</p>
+<p class="viet">Tôn giả Ma-ha Ca-chiên-diên bảo gia chủ:</p>
+<p class="viet">“Con mắt, thức con mắt, sắc được nhận thức bởi con mắt, nương nhau sanh hỷ. Nếu hỷ này đoạn tận, vô dục, diệt tận, tịch diệt, tĩnh chỉ, thì ngay trong Pháp luật này sẽ đạt đến rốt ráo biên tế, rốt ráo vô cấu, cứu cánh phạm hạnh, tuyẹât đối thanh tịnh. Tai, mắt, lưỡi, thân, ý, ý thức; pháp được nhận thức bởi ý nhau sanh ra hỷ. Nếu hỷ này đoạn tận, vô dục, diệt tận, tịch diẹât, tĩnh chỉ, thì ngay trong Pháp luật này sẽ đạt đến rốt ráo biên tế, rốt ráo vô cấu, cứu cánh phạm hạnh, tuyẹât đối thanh tịnh.”</p>
+<p class="viet">Gia chủ thôn chủ Ha-lê, sau khi nghe lời chỉ dạy của Tôn giả Ma-ha Ca-chiên-diên, tùy hỷ hoan hỷ, làm lễ ra về.</p>
+<span class="kinh-cite">SA 552 - T99 0144c21–0145a07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa552/vi/tue_sy-thang" target="_blank" rel="noopener">sa552/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Gia chủ thôn Ha-lê hỏi lời Đức Phật nói với Thiên đế Thích: làm sao đạt rốt ráo biên tế, cứu cánh phạm hạnh. Tôn giả Ca-chiên-diên đáp: mắt, nhãn thức và sắc nương nhau sanh hỷ; hỷ ấy đoạn tận, tịch diệt thì đạt rốt ráo thanh tịnh, sáu căn cũng vậy.
+
+## 7. SA553 - Ha-lê hỏi: dứt hệ lụy nơi cảnh giới
+
+<div class="kinh"><div class="kinh-head">Ha-lê hỏi: dứt hệ lụy nơi cảnh giới - SA 553 1-6</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，尊者摩訶迦旃延在釋氏訶梨聚落。聚落主長者詣尊者摩訶迦旃延所，稽首禮足，退坐一面，問尊者摩訶迦旃延：「如世尊界隔山石窟中為天帝釋說言：『憍尸迦！若沙門、婆羅門無上愛盡解脫，心善解脫，邊際究竟，究竟無垢，究竟梵行，畢竟清淨。』云何於此法、律究竟邊際，究竟無垢，究竟梵行，畢竟清淨？」尊者迦旃延語長者言：「若比丘眼界取，心法境界繫著使，彼若盡、無欲、息、沒，於此法、律究竟邊際，究竟無垢，究竟梵行，究竟清淨。耳、鼻、舌、身、意、意界取，心法境界繫著使，若盡、離、滅、息、沒，於此法、律究竟邊際，究竟無垢，究竟梵行，畢竟清淨。」時，訶梨聚落主長者聞尊者摩訶迦旃延所說，歡喜隨喜，作禮而去。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Tôn giả Ma-ha Ca-chiên-diên đang ở tại tinh xá của họ Thích trong thôn Ha-lê. Vị gia chủ thôn chủ Ha-lê đi đến chỗ Tôn giả Ma-ha Ca-chiên-diên cúi đầu đảnh lễ dưới chân Tôn giả, rồi ngồi lui qua một bên, thưa Tôn giả Ma-ha Ca-chiên-diên:</p>
+<p class="viet">“Như khi Thế Tôn ở trong hang đá núi Giới cách đã nói với Đế Thích rằng: Này Kiều-thi-ca, nếu có Sa-môn, Bà-la-môn nào mà giải thoát vô thượng với sự dứt sạch ái, tâm khéo chân chánh giải thoát, đạt đến rốt ráo biên tế, rốt ráo vô cấu, cứu cánh phạm hạnh, tuyệt đối thanh tịnh. Làm thế nào mà ở trong Pháp luật này đạt đến rốt ráo biên tế, tốt ráo vô cấu, cứu cánh phạm hạnh, tuyẹât đối thanh tịnh?”</p>
+<p class="viet">Tôn giả Ma-ha Ca-chiên-diên bảo gia chủ:</p>
+<p class="viet">“Nếu Tỳ-kheo nào, đối với sự hệ lụy đắm trước nơi cảnh giới của tâm pháp được tiếp nhận bởi giới con mắt; sự hệ lụy ấy nếu đã dứt sạch, vô dục, diệt tận, tịch diệt, tĩnh chỉ, thì ở trong Pháp luật này mà đạt đến rốt ráo biên tế, rốt ráo vô cấu, cứu cánh phạm hạnh, tuyẹât đối thanh tịnh. Đối với sự hệ lụy đắm trước nơi cảnh giới của tâm pháp được tiếp nhận bởi tai, mũi, lưỡi, thân, ý giới; sự hệ lụy ấy nếu đã dứt sạch, vô dục, diệt tận, tịch diệt, tĩnh chỉ, thì ở trong Pháp luật này mà đạt đến rốt ráo biên tế, rốt ráo vô cấu, cứu cánh phạm hạnh, tuyệt đối thanh tịnh.”</p>
+<p class="viet">Gia chủ thôn Ha-lê, nghe Tôn giả Ma-ha Ca-chiên-diên nói xong, tùy hỷ hoan hỷ, làm lễ ra về.</p>
+<span class="kinh-cite">SA 553 - T99 0145a09–a23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa553/vi/tue_sy-thang" target="_blank" rel="noopener">sa553/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Cùng câu hỏi của gia chủ Ha-lê, Tôn giả Ca-chiên-diên đáp theo cách khác: sự hệ lụy đắm trước nơi cảnh giới tâm pháp được tiếp nhận bởi nhãn giới cho đến ý giới, nếu dứt sạch, tịch diệt, thì đạt rốt ráo biên tế, tuyệt đối thanh tịnh.
+
+## 8. SA554 - Kinh Ha-lê (4) (<span class="han">訶梨</span>)
 
 <div class="kinh"><div class="kinh-head">Thăm gia chủ bệnh ở thôn Ha-lê - SA 554 ¶1-14</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，尊者摩訶迦旃延住釋氏訶梨聚落。時，訶梨聚落主長者身遭病苦。尊者摩訶迦旃延聞訶梨聚落主長者身遭病苦，聞已，晨朝著衣持鉢，入訶梨聚落乞食，次第入訶梨聚落主長者舍。訶梨聚落主長者遙見尊者摩訶迦旃延，從座欲起。尊者摩訶迦旃延見長者欲起，即告之言：「長者莫起！幸有餘座，我自可坐於餘座。」語長者言：「云何？長者！病可忍不？身諸苦痛漸差愈不？得無增耶？」長者答言：「尊者！我病難忍，身諸苦痛轉增無損。」即說三種譬，如前叉摩比丘經說。尊者摩訶迦旃延語長者言：「是故，汝當修佛不壞淨、法不壞淨、僧不壞淨、聖戒成就，當如是學。」長者答言：「如佛所說四不壞淨，我悉成就，我今成就佛不壞淨、法不壞淨、僧不壞淨、聖戒成就。」尊者摩訶迦旃延語長者言：「汝當依此四不壞淨修習六念。長者！當念佛功德，此如來、應、等正覺、明行足、善逝、世間解、無上士、調御丈夫、天人師、佛世尊。念法功德，於世尊正法、律現法離諸熱惱，非時通達，緣自覺悟，念僧功德，善向、正向、直向、等向，修隨順行，謂向須陀洹、得須陀洹，向斯陀含、得斯陀含，向阿那含、得阿那含，向阿羅漢、得阿羅漢。如是四雙八士，是名世尊弟子僧，具足戒、定、慧、解脫、解脫知見，供養、恭敬、尊重之處，堪為世間無上福田。念戒功德，自持正戒，不毀不缺，不斷不壞，非盜取戒、究竟戒、可讚歎戒、梵行戒、不憎惡戒。念施功德，自念布施，心自欣慶，捨除慳貪，雖在居家，解脫心施、常施、樂施、具足施、平等施。念天功德，念四王天、三十三天、炎摩天、兜率陀天、化樂天、他化自在天，清淨信戒，於此命終，生彼天中。我亦如是清淨信、戒、施、聞、慧，生彼天中。長者！如是覺依四不壞淨，增六念處。」長者白尊者摩訶迦旃延：「世尊說依四不壞淨，增六念處，我悉成就，我當修習念佛功德，念法、念僧、念戒、念施、念天。」尊者摩訶迦旃延語長者言：「善哉！長者！能自記說，得阿那含。」是時，長者白尊者摩訶迦旃延，願於此食。尊者摩訶迦旃延默然受請。訶梨聚落主長者知尊者摩訶迦旃延受請已，具種種淨美食，自手供養。飯食訖，澡鉢、洗嗽畢，為長者種種說法，示、教、照、喜；示、教、照、喜已，從座起去。</p>
@@ -235,7 +284,7 @@ Gia chủ Ha-lê Tụ lạc hỏi nghĩa bài kệ Thế Tôn đáp Ma-kiền-đ
 <span class="kinh-cite">SA 554 - T99 0145a25–c11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa554/vi/tue_sy-thang" target="_blank" rel="noopener">sa554/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 6. SA555 - Kinh Ha-lê (5) (<span class="han">訶梨</span>)
+## 9. SA555 - Kinh Ha-lê (5) (<span class="han">訶梨</span>)
 
 <div class="kinh"><div class="kinh-head">Lại ở thôn Ha-lê - SA 555 ¶1</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，尊者摩訶迦旃延於釋氏訶梨聚落住。時，有八城長者名曰陀施，身遭病苦。尊者摩訶迦旃延聞陀施長者身遭苦患，晨朝著衣持鉢，入八城乞食，次到陀施長者舍，如訶梨長者經廣說。</p>
@@ -245,7 +294,7 @@ Gia chủ Ha-lê Tụ lạc hỏi nghĩa bài kệ Thế Tôn đáp Ma-kiền-đ
 <span class="kinh-cite">SA 555 - T99 0145c13–c17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa555/vi/tue_sy-thang" target="_blank" rel="noopener">sa555/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 7. SA556 - Kinh Vô Tướng Tâm Tam-muội (<span class="han">無相心三昧</span>)
+## 10. SA556 - Kinh Vô Tướng Tâm Tam-muội (<span class="han">無相心三昧</span>)
 
 <div class="kinh"><div class="kinh-head">Các Tỳ-kheo-ni hỏi vô tướng tâm tam-muội - SA 556 ¶1-10</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住娑祇城安禪林中。爾時眾多比丘尼詣佛所，稽首禮足，退住一面。爾時，世尊為眾多比丘尼種種說法，示、教、照、喜；示、教、照、喜已，默然住。時，諸比丘尼白佛言：「世尊！若無相心三昧，不涌、不沒，解脫已住，住已解脫，此無相心三昧，世尊說是何果、何功德？」佛告諸比丘尼：「若無相心三昧，不涌、不沒，解脫已住，住已解脫，此無相心三昧智果、智功德。」時，諸比丘尼聞世尊所說，歡喜隨喜，作禮而去。時，眾多比丘尼往詣尊者阿難所，稽首禮足，退坐一面，白尊者阿難：「若無相心三昧，不涌、不沒，解脫已住，住已解脫，此三昧說，是何果、何功德？」尊者阿難語諸比丘尼：「姊妹！若無相心三昧，不涌、不沒、解脫已住，住已解脫，世尊說是智果、智功德。」諸比丘尼言：「奇哉！尊者阿難！大師及弟子同句、同味、同義，所謂第一句義。今諸比丘尼詣世尊所，以如是句、如是味、如是義問世尊，世尊亦已如是句、如是味、如是義為我等說，如尊者阿難所說不異，是故奇特，大師及弟子同句、同味、同義。」時，諸比丘尼聞尊者阿難所說，歡喜隨喜，作禮而去。</p>
@@ -267,7 +316,7 @@ Gia chủ Ha-lê Tụ lạc hỏi nghĩa bài kệ Thế Tôn đáp Ma-kiền-đ
 <span class="kinh-cite">SA 556 - T99 0145c19–0146a12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa556/vi/tue_sy-thang" target="_blank" rel="noopener">sa556/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 8. SA557 - Kinh Xà-tri-la (<span class="han">闍知羅</span>)
+## 11. SA557 - Kinh Xà-tri-la (<span class="han">闍知羅</span>)
 
 <div class="kinh"><div class="kinh-head">Tỳ-kheo-ni Xà-tri-la hỏi - SA 557 ¶1-7</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住拘睒彌國瞿師羅園。爾時，尊者阿難亦在彼住。時，有闍知羅比丘尼詣尊者阿難所，稽首禮足，退坐一面，問尊者阿難：「若無相心三昧，不涌、不沒，解脫已住，住已解脫。尊者阿難！世尊說此何果、何功德？」尊者阿難語闍知羅比丘尼：「若無相心三昧，不涌、不沒，解脫已住，住已解脫，世尊說是智果、智功德。」闍知羅比丘尼言：「奇哉！尊者阿難！大師及弟子同句、同味、同義。尊者阿難！昔於一時，佛在娑祇城安禪林中。時，有眾多比丘尼往詣佛所，問如此義。爾時，世尊以如是句、如是味、如是義為諸比丘尼說，是故當知奇特，大師弟子所說同句、同味、同義，所謂第一句義。」時，闍知羅比丘尼聞尊者阿難所說，歡喜隨喜，作禮而去。如闍知羅比丘尼，迦羅跋比丘尼亦爾。</p>
@@ -285,7 +334,7 @@ Gia chủ Ha-lê Tụ lạc hỏi nghĩa bài kệ Thế Tôn đáp Ma-kiền-đ
 <span class="kinh-cite">SA 557 - T99 0146a14–a29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa557/vi/tue_sy-thang" target="_blank" rel="noopener">sa557/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 9. SA558 - Kinh A-nan (<span class="han">阿難</span>)
+## 12. SA558 - Kinh A-nan (<span class="han">阿難</span>)
 
 <div class="kinh"><div class="kinh-head">Tỳ-kheo theo A-nan sáu năm - SA 558 ¶1-7</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住俱睒彌國瞿師羅園。爾時，尊者阿難亦住俱睒彌國瞿師羅園。時，有異比丘得無相心三昧，作是念：「我若詣尊者阿難所，問尊者阿難：『若比丘得無相心三昧，不涌、不沒，解脫已住，住已解脫，此無相心三昧何果？世尊說此何功德？』尊者阿難若問我言：『比丘！汝得此無相心三昧耶？』『我未曾有。』實問異答。我當隨逐尊者阿難，脫有餘人問此義者，因而得聞。」彼比丘即隨尊者阿難，經六年中，無有餘人問此義者，即自問尊者阿難：「若比丘問無相心三昧，不涌、不沒，解脫已住，住已解脫，世尊說此是何果、何功德？」尊者阿難問彼比丘言：「比丘！汝得此三昧？」彼比丘默然住，尊者阿難語彼比丘言：「若比丘得無相心三昧，不涌、不沒，解脫已住，住已解脫，世尊說此是智果、智功德。」尊者阿難說此法時，異比丘聞其所說，歡喜奉行。</p>

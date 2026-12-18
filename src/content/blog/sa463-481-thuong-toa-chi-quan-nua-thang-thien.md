@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tap-a-ham", "sa463", "sa464", "sa465", "sa477", "sa479", "sa481", "chi-quan", "tho-vedana", "vo-nga", "kieu-man", "ba-coi", "han-tang"]
 work: "Saṃyukta Āgama (Tạp A-hàm 雜阿含), T99 - nhóm kinh số 463, 464, 465, 477, 479, 481"
-uids: ["sa463", "sa464", "sa465", "sa469", "sa470", "sa473", "sa474", "sa477", "sa479", "sa481"]
+uids: ["sa463", "sa464", "sa465", "sa466", "sa467", "sa468", "sa469", "sa470", "sa471", "sa472", "sa473", "sa474", "sa475", "sa476", "sa477", "sa478", "sa479", "sa480", "sa481"]
 heroImage: "/images/posts/sa463-481-hero-v1.webp"
 heroAlt: "Gian thiền đường gỗ trống với hàng tọa cụ xếp thẳng, ánh sáng dịu qua song cửa, không có người - Vị Thượng tọa dạy chỉ quán, và nửa tháng thiền của Thế Tôn, Tạp A-hàm 463-481"
 faq:
@@ -109,7 +109,87 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 465 - T99 0118c25–0119a10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa465/vi/tue_sy-thang" target="_blank" rel="noopener">sa465/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 4. SA469 - Biển sâu hiểm thật sự
+## 4. SA466 - La-hầu-la hỏi: ba thọ do xúc mà có
+
+<div class="kinh"><div class="kinh-head">La-hầu-la hỏi: ba thọ do xúc mà có - SA 466 1-6</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住王舍城迦蘭陀竹園。爾時，尊者羅睺羅往詣佛所，稽首禮足，退坐一面，白佛言：「世尊！云何知、云何見我此識身及外境界一切相，得無有我、我所見、我慢繫著使？」佛告羅睺羅：「有三受——苦受、樂受、不苦不樂受。此三受何因、何集、何生、何轉？謂此三受，觸因、觸集、觸生、觸轉；彼彼觸因、彼彼受生，若彼彼觸滅，彼彼受亦滅、止、清涼、沒。如是知、如是見我此識及外境界一切相，得無有我、我所見、我慢繫著使。」佛說此經已，尊者羅睺羅聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở trong vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ Tôn giả La-hầu-la đi đến chỗ Thế Tôn, cúi đầu đảnh lễ dưới chân Phật, rồi ngồi lui qua một bên, bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, biết cái gì, thấy cái gì, để ở nơi thức thân này của con và tất cả những tướng của cảnh giới bên ngoài mà không có kết sử ngã, ngã sở, ngã mạn?”</p>
+<p class="viet">Phật bảo La-hầu-la:</p>
+<p class="viet">“Có ba thứ thọ, đó là khổ thọ, lạc thọ, không khổ không lạc thọ. Ba thọ này do nhân gì, tập gì, sanh gì, chuyển gì? Tức là, ba thọ này, xúc là nhân, là tập, là sanh, là chuyển. Do xúc nhân như thế này, thế kia sanh các thọ như thế này, thế kia. Nếu xúc thế này thế kia diệt, thọ thế này thế kia cũng diệt, tĩnh chỉ, thanh lương, tịch tĩnh. Biết như vậy, thấy như vậy thì ở nơi thức thân này của con và tất cả những tướng của cảnh giới bên ngoài mà không có kết sử ngã, ngã sở, ngã mạn.”</p>
+<p class="viet">Phật nói kinh này xong, Tôn giả La-hầu-la nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 466 - T99 0119a12–a21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa466/vi/tue_sy-thang" target="_blank" rel="noopener">sa466/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Tôn giả La-hầu-la hỏi biết gì, thấy gì để nơi thức thân này và mọi tướng bên ngoài không còn kết sử ngã, ngã sở, ngã mạn. Đức Phật dạy ba thọ khổ, lạc, không khổ không lạc lấy xúc làm nhân, làm tập, làm sanh, làm chuyển; thấy rõ sự sanh diệt ấy thì kết sử ngã không khởi.
+
+## 5. SA467 - Lạc thọ là khổ, khổ thọ là kiếm đâm
+
+<div class="kinh"><div class="kinh-head">Lạc thọ là khổ, khổ thọ là kiếm đâm - SA 467 1-17</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住王舍城迦蘭陀竹園。爾時，尊者羅睺羅往詣佛所，稽首禮足，退住一面，白佛言：「世尊！云何知、云何見我此識身及外境界一切相，得無有我、我所見、我慢繫著使？」佛告羅睺羅：「有三受，苦受、樂受、不苦不樂受。觀於樂受而作苦想，觀於苦受作劍刺想，觀不苦不樂受作無常想。若彼比丘觀於樂受而作苦想，觀於苦受作劍刺想，觀不苦不樂受作無常、滅想者，是名正見。」爾時，世尊即說偈言：「觀樂作苦想，苦受同劍刺，於不苦不樂，修無常滅想，是則為比丘。正見成就者，寂滅安樂道，住於最後邊，永離諸煩惱，摧伏眾魔軍。」佛說此經已，尊者羅睺羅聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở trong vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ Tôn giả La-hầu-la đi đến chỗ Thế Tôn, cúi đầu đảnh lễ dưới chân Phật, rồi ngồi lui qua một bên, bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, biết cái gì, thấy cái gì, để ở nơi thức thân này của con và tất cả những tướng của cảnh giới bên ngoài mà không có kết sử ngã, ngã sở, ngã mạn?”</p>
+<p class="viet">Phật bảo Tôn giả A-nan:</p>
+<p class="viet">“Có ba thứ thọ, đó là khổ thọ, lạc thọ, không khổ không lạc thọ. Quán sát lạc thọ mà khởi tưởng là khổ; quán sát khổ thọ mà khởi tưởng là kiếm đâm; quán sát không khổ không lạc thọ mà khởi tưởng là vô thường. Nếu Tỳ-kheo quán sát lạc thọ mà khởi tưởng là khổ, quán sát khổ thọ mà khởi tưởng là kiếm đâm, quán sát không khổ không lạc thọ mà khởi tưởng là vô thường, hoại diệt, thì đó gọi là chánh kiến.”</p>
+<p class="viet">Sau đó Thế Tôn nói bài kệ:</p>
+<p class="viet">Quán vui, khởi tưởng khổ,</p>
+<p class="viet">Khổ thọ như kiếm đâm,</p>
+<p class="viet">Đối với không khổ vui,</p>
+<p class="viet">Tu tưởng vô thường, diệt;</p>
+<p class="viet">Đó gọi là Tỳ-kheo</p>
+<p class="viet">Thành tựu được chánh kiến.</p>
+<p class="viet">Đạo an vui tịch diệt,</p>
+<p class="viet">Trụ nơi mé cuối cùng,</p>
+<p class="viet">Vĩnh viễn lìa phiền não,</p>
+<p class="viet">Dẹp tan chúng quân ma.</p>
+<p class="viet">Phật nói kinh này xong, Tôn giả La-hầu-la nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 467 - T99 0119a23–b10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa467/vi/tue_sy-thang" target="_blank" rel="noopener">sa467/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Cùng câu hỏi của La-hầu-la, Đức Phật dạy quán lạc thọ mà khởi tưởng là khổ, quán khổ thọ mà khởi tưởng là kiếm đâm, quán không khổ không lạc thọ mà khởi tưởng vô thường, diệt. Quán như vậy thì không còn kết sử ngã, ngã sở, ngã mạn.
+
+## 6. SA468 - Tu phạm hạnh để dứt các sử nơi thọ
+
+<div class="kinh"><div class="kinh-head">Tu phạm hạnh để dứt các sử nơi thọ - SA 468 1-30</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住王舍城迦蘭陀竹園。爾時，尊者羅睺羅往詣佛所，稽首佛足，退坐一面，白佛言：「世尊！云何知、云何見我此識身及外境界一切相，得無有我、我所見、我慢繫著使？」佛告羅睺羅：「有三受——苦受、樂受、不苦不樂受。觀於樂受，為斷樂受貪使故，於我所修梵行；斷苦受瞋恚使故，於我所修梵行；斷不苦不樂受癡使故，於我所修梵行。「羅睺羅！若比丘樂受貪使已斷、已知，苦受恚使已斷、已知，不苦不樂受癡使已斷、已知者，是名比丘斷除愛欲縛、去諸結，慢無間等，究竟苦邊。」爾時，世尊即說偈言：「樂受所受時，則不知樂受，貪使之所使，不見出要道。苦受所受時，則不知苦受，瞋恚使所使，不見出要道。不苦不樂受，正覺之所說，不善觀察者，終不度彼岸。比丘勤精進，正知不動轉，如此一切受，慧者能覺知。覺知諸受者，現法盡諸漏，明智者命終，不墮於眾數。眾數既已斷，永處般涅槃。」佛說此經已，尊者羅睺羅聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ Tôn giả La-hầu-la đi đến chỗ Đức Phật, cúi đầu đảnh lễ dưới chân Phật, rồi ngồi lui qua một bên, bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, biết cái gì, thấy cái gì, để ở nơi thức thân này của con và tất cả những tướng của cảnh giới bên ngoài mà không có kết sử ngã, ngã sở, ngã mạn?”</p>
+<p class="viet">Phật bảo Tôn giả La-hầu-la:</p>
+<p class="viet">“Có ba thứ thọ, đó là khổ thọ, lạc thọ, không khổ không lạc thọ. Khi quán sát lạc thọ, vì muốn dứt trừ tham sử đối lạc thọ, nên ở nơi Ta mà tu phạm hạnh; vì muốn dứt trừ sân nhuế sử đối với khổ thọ, nên ở nơi Ta mà tu phạm hạnh; vì muốn dứt trừ ngu si sử đối với bất khổ bất lạc thọ, nên ở nơi Ta mà tu phạm hạnh.</p>
+<p class="viet">“Này La hầu la, nếu Tỳ-kheo nào đối với kết sử tham nơi lạc thọ đã dứt trừ, đã biết; đối với kết sử sân nhuế nơi khổ thọ đã dứt trừ, đã biết; và đối với kết sử si nơi bất khổ bất lạc thọ đã dứt trừ, đã biết, thì đó gọi là Tỳ-kheo đã đoạn trừ ái dục, bứt các kết buộc, diệt kiêu mạn, đến tột cùng của mé khổ.”</p>
+<p class="viet">Sau đó, Đức Thế Tôn nói bài kệ:</p>
+<p class="viet">Khi cảm nhận lạc thọ,</p>
+<p class="viet">Thì không biết lạc thọ</p>
+<p class="viet">Bị tham sử sai khiến,</p>
+<p class="viet">Không thấy đường xuất ly.</p>
+<p class="viet">Lúc cảm nhận khổ thọ,</p>
+<p class="viet">Thì không biết khổ thọ</p>
+<p class="viet">Bị sân nhuế sai sử,</p>
+<p class="viet">Không thấy đường xuất ly.</p>
+<p class="viet">Thọ không vui không khổ,</p>
+<p class="viet">Đấng Chánh Giác đã nói,</p>
+<p class="viet">Nếu không khéo quán sát,</p>
+<p class="viet">Quyết không qua bờ kia.</p>
+<p class="viet">Tỳ-kheo cần tinh tấn,</p>
+<p class="viet">Chánh tri không động chuyển,</p>
+<p class="viet">Như tất cả thọ nàyï,</p>
+<p class="viet">Người trí thường hiểu biết.</p>
+<p class="viet">Người hiểu biết các thọ,</p>
+<p class="viet">Hiện tại hết các lậu,</p>
+<p class="viet">Người trí sáng mạng chung,</p>
+<p class="viet">Không rơi vào các số,</p>
+<p class="viet">Các số đã dứt tuyệt,</p>
+<p class="viet">Thường nhập Niết-bàn lạc.</p>
+<p class="viet">Phật nói kinh này xong, Tôn giả La-hầu-la nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 468 - T99 0119b12–c06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa468/vi/tue_sy-thang" target="_blank" rel="noopener">sa468/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Đức Phật dạy La-hầu-la: vì muốn dứt tham sử nơi lạc thọ, dứt sân sử nơi khổ thọ, dứt si sử nơi không khổ không lạc thọ mà theo Ngài tu phạm hạnh. Dứt được các sử ấy thì không còn kết sử ngã, ngã sở, ngã mạn.
+
+## 7. SA469 - Biển sâu hiểm thật sự
 
 <div class="kinh"><div class="kinh-head">Biển sâu hiểm thật sự - SA 469 1-25</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住王舍城迦蘭陀竹園。爾時，世尊告諸比丘：「大海深嶮者，此世間愚夫所說深嶮，非賢聖法、律所說深嶮。世間所說者，是大水積聚數耳，若從身生諸受，眾苦逼迫，或惱、或死，是名大海極深嶮處。愚癡無聞凡夫於此身生諸受，苦痛逼迫，或惱、或死，憂悲稱怨，啼哭號呼，心亂發狂，長淪沒溺，無止息處。多聞聖弟子於身生諸受，苦痛逼迫，或惱、或死，不生憂悲、啼哭號呼、心生狂亂，不淪生死，得止息處。」爾時，世尊即說偈言：「身生諸苦受，逼迫乃至死，憂悲不息忍，號呼發狂亂，心自生障礙，招集眾苦增，永淪生死海，莫知休息處。能捨身諸受，身所生苦惱，切迫乃至死，不起憂悲想。不啼哭號呼，能自忍眾苦，心不生障礙，招集眾苦增。不淪沒生死，永得安隱處。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -143,7 +223,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 
 Thế Tôn dạy: biển lớn mà người đời gọi là sâu hiểm chỉ là chỗ tụ nước; thân khổ thọ mới thật là sâu hiểm theo pháp luật Hiền thánh. Phàm phu gặp khổ thọ thì sầu than mê loạn, chìm đắm; Thánh đệ tử nhẫn chịu khổ thọ, tâm không chướng ngại, quyết được an ổn.
 
-## 5. SA470 - Mũi tên thứ hai
+## 8. SA470 - Mũi tên thứ hai
 
 <div class="kinh"><div class="kinh-head">Mũi tên thứ hai - SA 470 1-29</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住王舍城迦蘭陀竹園。爾時，世尊告諸比丘：「愚癡無聞凡夫生苦樂受、不苦不樂受，多聞聖弟子亦生苦樂受、不苦不樂受。諸比丘！凡夫、聖人有何差別？」諸比丘白佛：「世尊是法根、法眼、法依。善哉！世尊！唯願廣說，諸比丘聞已，當受奉行。」佛告諸比丘：「愚癡無聞凡夫身觸生諸受，苦痛逼迫，乃至奪命，憂愁啼哭，稱怨號呼。」佛告諸比丘：「諦聽，善思，當為汝說。諸比丘！愚癡無聞凡夫身觸生諸受，增諸苦痛，乃至奪命，愁憂稱怨，啼哭號呼，心生狂亂，當於爾時，增長二受，若身受、若心受。「譬如士夫身被雙毒箭，極生苦痛，愚癡無聞凡夫亦復如是。增長二受，身受、心受，極生苦痛。所以者何？以彼愚癡無聞凡夫不了知故，於諸五欲生樂受觸，受五欲樂，受五欲樂故，為貪使所使；苦受觸故，則生瞋恚，生瞋恚故，為恚使所使。於此二受，若集、若滅、若味、若患、若離不如實知；不如實知故，生不苦不樂受，為癡使所使。為樂受所繫終不離，苦受所繫終不離，不苦不樂受所繫終不離。云何繫？謂為貪、恚、癡所繫，為生、老、病、死、憂、悲、惱、苦所繫。「多聞聖弟子身觸生苦受，大苦逼迫，乃至奪命，不起憂悲稱怨、啼哭號呼、心亂發狂，當於爾時，唯生一受，所謂身受，不生心受。「譬如士夫被一毒箭，不被第二毒箭，當於爾時，唯生一受，所謂身受，不生心受。為樂受觸，不染欲樂，不染欲樂故，於彼樂受，貪使不使。於苦觸受不生瞋恚，不生瞋恚故，恚使不使。於彼二使，集、滅、味、患、離如實知，如實知故，不苦不樂受癡使不使，於彼樂受解脫不繫，苦受、不苦不樂受解脫不繫。於何不繫？謂貪、恚、癡不繫，生、老、病、死、憂、悲、惱、苦不繫。」爾時，世尊即說偈言：「多聞於苦樂，非不受覺知，彼於凡夫人，其實大有聞。樂受不放逸，苦觸不增憂，苦樂二俱捨，不順亦不違。比丘勤方便，正智不傾動，於此一切受，黠慧能了知。了知諸受故，現法盡諸漏，身死不墮數，永處般涅槃。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -181,7 +261,77 @@ Thế Tôn dạy: biển lớn mà người đời gọi là sâu hiểm chỉ l
 
 Thế Tôn hỏi: phàm phu và Thánh đệ tử đều có ba thọ, vậy khác nhau ở đâu. Phàm phu gặp khổ thọ thì sầu lo, như bị hai mũi tên; Thánh đệ tử chỉ chịu thọ nơi thân, không sanh thọ nơi tâm, như chỉ trúng một mũi tên. Biết rõ các thọ thì hiện tại dứt lậu, an trú Niết-bàn.
 
-## 6. SA473 - Mọi thọ đều là khổ (1)
+## 9. SA471 - Thọ như gió giữa hư không
+
+<div class="kinh"><div class="kinh-head">Thọ như gió giữa hư không - SA 471 1-25</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住王舍城迦蘭陀竹園。爾時，世尊告諸比丘：「譬如空中狂風卒起，從四方來，有塵土風、無塵土風、毘濕波風、鞞嵐婆風、薄風、厚風，乃至風輪起風。身中受風亦復如是，種種受起——樂受、苦受、不苦不樂受，樂身受、苦身受、不苦不樂身受，樂心受、苦心受、不苦不樂心受，樂食受、苦食受、不苦不樂食受，樂無食、苦無食、不苦不樂無食受，樂貪受、苦貪受、不苦不樂貪受，樂出要受、苦出要受、不樂不苦出要受。」爾時，世尊即說偈言：「譬如虛空中，種種狂風起，東西南北風，四維亦如是。有塵及無塵，乃至風輪起，如是此身中，諸受起亦然。若樂若苦受，及不苦不樂，有食與無食，貪著不貪著。比丘勤方便，正智不傾動，於此一切受，黠慧能了知。了知諸受故，現法盡諸漏，身死不墮數，永處般涅槃。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật trú trong vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ, Thế Tôn bảo các Tỳ-kheo:</p>
+<p class="viet">“Như giữa hư không, gió lộng từ bốn phương thổi đến như gió có bụi bặm, gió không bụi bặm, gió tỳ-thấp-ba, gió tỳ-lam-bà, gió mỏng, gió dày, cho đến phong luân gió dậy. Gió cảm thọ trong thân cũng như vậy. Đủ các thứ thọ khởi lên như lạc thọ, khổ thọ, không khổ không lạc thọ. Đó là những cảm thọ lạc của thân, cảm thọ khổ của thân, cảm thọ không khổ không lạc của thân; cảm thọ lạc của tâm, cảm thọ khổ của tâm, cảm thọ không khổ không lạc của tâm; cảm thọ thực vị lạc, cảm thọ thực vị khổ, cảm thọ thực vị không khổ không lạc; cảm lạc thọ phi thực vị, cảm thọ khổ phi thực vị, cảm thọ không khổ không lạc phi thực vị; cảm thọ lạc do tham, cảm thọ khổ do tham, cảm thọ không khổ không lạc do tham; cảm thọ lạc xuất ly, cảm thọ khổ xuất ly, cảm thọ không khổ không lạc xuất ly.”</p>
+<p class="viet">Bấy giờ, Đức Thế Tôn nói bài kệ:</p>
+<p class="viet">Như ở giữa hư không,</p>
+<p class="viet">Các gió cuồng nổi dậy;</p>
+<p class="viet">Gió Đông, Tây, Nam, Bắc,</p>
+<p class="viet">Bốn phương đều như vậy.</p>
+<p class="viet">Có bụi và không bụi,</p>
+<p class="viet">Cho đến phong luân khởi.</p>
+<p class="viet">Cũng vậy trong thân này,</p>
+<p class="viet">Các thọ cũng dấy lên.</p>
+<p class="viet">Hoặc lạc, hoặc khổ thọ,</p>
+<p class="viet">Và không khổ không lạc,</p>
+<p class="viet">Có ăn cùng không ăn,</p>
+<p class="viet">Tham trước không tham trước.</p>
+<p class="viet">Tỳ-kheo siêng phương tiện,</p>
+<p class="viet">Chánh trí không lay động,</p>
+<p class="viet">Đối với các thọ này,</p>
+<p class="viet">Trí tuệ thường biết rõ.</p>
+<p class="viet">Vì biết rõ các thọ,</p>
+<p class="viet">Hiện tại sạch các lậu,</p>
+<p class="viet">Khi chết không đọa lạc,</p>
+<p class="viet">An trụ Bát-niết-bàn.</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 471 - T99 0120b16–c07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa471/vi/tue_sy-thang" target="_blank" rel="noopener">sa471/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Như giữa hư không gió từ bốn phương thổi đến, gió có bụi, không bụi, gió mỏng, gió dày, cảm thọ trong thân cũng vậy: các thọ lạc, khổ, không khổ không lạc của thân và của tâm thay nhau khởi lên.
+
+## 10. SA472 - Thân như nhà khách
+
+<div class="kinh"><div class="kinh-head">Thân như nhà khách - SA 472 1-27</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住王舍城迦蘭陀竹園。爾時，世尊告諸比丘：「譬如客舍種種人住，若剎利、婆羅門、長者居士、野人獵師、持戒犯戒、在家出家，悉於中住。此身亦復如是，種種受生——苦受、樂受、不苦不樂受，樂身受、苦身受、不苦不樂身受，樂心受、苦心受、不苦不樂心受，樂食受、苦食受、不苦不樂食受，樂無食受、苦無食受、不苦不樂無食受，樂貪著受、苦貪著受、不苦不樂貪著受，樂出要受、苦出要受、不苦不樂出要受。」爾時，世尊即說偈言：「譬如客舍中，種種人住止，剎利婆羅門，長者居士等，旃陀羅野人，持戒犯戒者，在家出家人，如是等種種，此身亦如是。種種諸受生，若樂若苦受，及不苦不樂，有食與無食，貪著不貪著，比丘勤方便，正智不傾動，於此一切受，黠慧能了知，了知諸受故，現法盡諸漏，身死不墮數，永處般涅槃。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật trú trong vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ, Đức Thế Tôn bảo các Tỳ-kheo:</p>
+<p class="viet">“Như nhà khách có đủ hạng người đến ở. Hoặc Sát-đế-lợi, Bà-la-môn, gia chủ, cư sĩ, người nhà quê, thợ săn, người trì giới, người phạm giới, người tại gia, người xuất gia. Tất cả đều trọ ở trong đó. Thân này cũng lại như vậy. Đủ các thứ thọ sanh khởi như khổ thọ, lạc thọ, không khổ không lạc thọ; thân thọ lạc, thân thọ khổ, thân thọ không khổ không lạc; tâm thọ lạc, tâm thọ khổ, tâm thọ không khổ không lạc; cảm thọ thực vị lạc, cảm thọ thực vị khổ, cảm thọ thực vị không khổ không lạc; cảm thọ phi thực vị lạc, cảm thọ phi thực vị khổ, cảm thọ phi thực vị không khổ không lạc; cảm thọ lạc do tham trước, cảm thọ khổ do tham trước, cảm thọ không khổ không lạc do tham trước; cảm thọ lạc xuất ly, cảm thọ khổ xuất ly, cảm thọ không khổ không lạc xuất ly.”</p>
+<p class="viet">Bấy giờ, Đức Thế Tôn nói bài kệ:</p>
+<p class="viet">Như ở trong nhà khách,</p>
+<p class="viet">Đủ hạng người ở trọ,</p>
+<p class="viet">Sát-lợi, Bà-la-môn,</p>
+<p class="viet">Gia chủ và cư sĩ,</p>
+<p class="viet">Chiên-đà-la, dân quê,</p>
+<p class="viet">Người trì giới, phạm giới,</p>
+<p class="viet">Kẻ tại gia, xuất gia,</p>
+<p class="viet">Nhiều hạng người như vậy.</p>
+<p class="viet">Thân này cũng như vậy,</p>
+<p class="viet">Các thứ cảm thọ sanh,</p>
+<p class="viet">Hoặc vui, hoặc khổ thọ,</p>
+<p class="viet">Và không khổ không lạc,</p>
+<p class="viet">Thực vị, phi thực vị,</p>
+<p class="viet">Tham đắm, không tham đắm.</p>
+<p class="viet">Tỳ-kheo siêng phương tiện,</p>
+<p class="viet">Chánh trí không lay động,</p>
+<p class="viet">Đối với các thọ này,</p>
+<p class="viet">Trí tuệ thường biết rõ,</p>
+<p class="viet">Vì biết rõ các thọ,</p>
+<p class="viet">Hiện tại hết các lậu,</p>
+<p class="viet">Khi chết không đọa lạc,</p>
+<p class="viet">An trụ Bát-niết-bàn.</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 472 - T99 0120c09–0121a01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa472/vi/tue_sy-thang" target="_blank" rel="noopener">sa472/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Như nhà khách có đủ hạng người đến trọ: Sát-đế-lợi, Bà-la-môn, gia chủ, thợ săn, người trì giới, người phạm giới; thân này cũng vậy, đủ các thọ khổ, lạc, không khổ không lạc của thân và tâm sanh khởi.
+
+## 11. SA473 - Mọi thọ đều là khổ (1)
 
 <div class="kinh"><div class="kinh-head">Mọi thọ đều là khổ (1) - SA 473 1-20</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住王舍城迦蘭陀竹園。時，有異比丘獨一靜處禪思，念言：「世尊說三受——樂受、苦受、不苦不樂受，又說諸所有受悉皆是苦，此有何義？」是比丘作是念已，從禪起，往詣佛所，稽首禮足，退住一面，白佛言：「世尊！我於靜處禪思，念言：『世尊說三受——樂受、苦受、不苦不樂受，又說諸所有受悉皆是苦，此有何義？』」佛告比丘：「我以一切行無常故，一切諸行變易法故，說諸所有受悉皆是苦。」爾時，世尊即說偈言：「知諸行無常，皆是變易法，故說受悉苦，正覺之所知。比丘勤方便，正智不傾動，於諸一切受，黠慧能了知。悉知諸受已，現法盡諸漏，身死不墮數，永處般涅槃。」佛說是經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -210,7 +360,7 @@ Thế Tôn hỏi: phàm phu và Thánh đệ tử đều có ba thọ, vậy kh�
 
 Một Tỳ-kheo thắc mắc: Thế Tôn nói có ba thọ, sao lại nói mọi thọ đều là khổ. Đức Phật dạy: vì tất cả hành là vô thường, là pháp biến dịch, nên Ngài nói những gì thuộc về thọ đều là khổ. Kinh kết bằng kệ: biết rõ các thọ thì hiện tại hết lậu, khi chết không đọa lạc, an trụ Bát-niết-bàn.
 
-## 7. SA474 - Mọi thọ đều là khổ (2) và các bậc tĩnh chỉ
+## 12. SA474 - Mọi thọ đều là khổ (2) và các bậc tĩnh chỉ
 
 <div class="kinh"><div class="kinh-head">Mọi thọ đều là khổ (2) và các bậc tĩnh chỉ - SA 474 1-23</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住王舍城迦蘭陀竹園。爾時，尊者阿難獨一靜處禪思，念言：「世尊說三受——樂受、苦受、不苦不樂受，又復說諸所有受悉皆是苦，此有何義？」作是念已，從禪起，詣世尊所，稽首禮足，退住一面，白佛言：「世尊！我獨一靜處禪思，念言：『如世尊說三受——樂受、苦受、不苦不樂受，又說一切諸受悉皆是苦，此有何義？』」佛告阿難：「我以一切行無常故，一切行變易法故，說諸所有受悉皆是苦。又復，阿難！我以諸行漸次寂滅故說，以諸行漸次止息故說，一切諸受悉皆是苦。」阿難白佛言：「云何？世尊！以諸受漸次寂滅故說？」佛告阿難：「初禪正受時，言語寂滅，第二禪正受時，覺觀寂滅，第三禪正受時，喜心寂滅，第四禪正受時，出入息寂滅；空入處正受時，色想寂滅，識入處正受時，空入處想寂滅，無所有入處正受時，識入處想寂滅，非想非非想入處正受時，無所有入處想寂滅，想受滅正受時，想受寂滅，是名漸次諸行寂滅。」阿難白佛言：「世尊！云何漸次諸行止息？」佛告阿難：「初禪正受時，言語止息，二禪正受時，覺觀止息，三禪正受時，喜心止息，四禪正受時，出入息止息；空入處正受時，色想止息，識入處正受時，空入處想止息，無所有入處正受時，識入處想止息，非想非非想入處正受時，無所有入處想止息，想受滅正受時，想受止息，是名漸次諸行止息。」阿難白佛：「世尊！是名漸次諸行止息。」佛告阿難：「復有勝止息、奇特止息、上止息、無上止息。如是止息，於餘止息無過上者。」阿難白佛：「何等為勝止息、奇特止息、上止息、無上止息，諸餘止息無過上者？」佛告阿難：「於貪欲心不樂、解脫，恚、癡心不樂、解脫，是名勝止息、奇特止息、上止息、無上止息，諸餘止息無過上者。」佛說此經已，尊者阿難聞佛所說，歡喜奉行。</p>
@@ -242,7 +392,37 @@ Một Tỳ-kheo thắc mắc: Thế Tôn nói có ba thọ, sao lại nói mọi
 
 Tôn giả A-nan cũng hỏi câu ấy và được dạy như trên: vì các hành vô thường nên mọi thọ là khổ. Thế Tôn còn giảng sự tịch diệt và tĩnh chỉ lần lượt của các hành qua các tầng thiền, đến sự tĩnh chỉ tối thượng khi tâm giải thoát khỏi tham, sân, si, không gì hơn được.
 
-## 8. SA477 - Kinh A-nan Sở Vấn (<span class="han">禪思</span>)
+## 13. SA475 - Phật Tỳ-bà-thi quán sát các thọ
+
+<div class="kinh"><div class="kinh-head">Phật Tỳ-bà-thi quán sát các thọ - SA 475 1-5</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住王舍城迦蘭陀竹園。爾時，世尊告諸比丘：「毘婆尸如來未成佛時，獨一靜處，禪思思惟，作如是觀，觀察諸受。云何為受？云何受集？云何受滅？云何受集道跡？云何受滅道跡？云何受味？云何受患？云何受離？如是觀察，有三受——樂受、苦受、不苦不樂受。觸集是受集，觸滅是受滅。若於受愛樂、讚歎、染著、堅住，是名受集道跡。若於受不愛樂、讚歎、染著、堅住，是名受滅道跡。若受因緣生樂喜，是名受味，若受無常變易法，是名受患。若於受斷欲貪、越欲貪，是名受離。」佛說此經已，諸比丘聞佛所說，歡喜奉行。如毘婆尸佛，如是式棄佛、毘濕波浮佛、迦羅迦孫提佛、迦那迦牟尼佛、迦葉佛，及我釋迦文佛，未成佛時思惟觀察諸受，亦復如是。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật trú trong vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ, Đức Thế Tôn bảo các Tỳ-kheo:</p>
+<p class="viet">“Phật Tỳ-bà-thi, khi chưa thành đạo, một mình ở chỗ thanh vắng thiền tịnh tư duy, bằng quán sát thọ như vầy mà quán sát các thọ: ‘Thế nào là thọ? Thế nào là sự tập khởi thọ? Thế nào là sự diệt tận của thọ? Thế nào là con đường đưa đến sự diệt tận của thọ? Thế nào là vị ngọt của thọ? Thế nào là sự tai hại của thọ? Thế nào là sự xuất ly thọ?’ Như vậy quán sát, có ba thọ: khổ thọ, lạc thọ, không khổ không lạc thọ. Khi xúc tập khởi thì thọ tập khởi, khi xúc diệt thì thọ diệt. Nếu đối với thọ mà ham muốn, khen ngợi, đắm nhiễm, hệ lụy, đó gọi là con đường đưa đến sự tập khởi của thọ. Nếu đối với thọ mà không ham muốn, khen ngợi, không đắm nhiễm, không hệ lụy, đó gọi là con đường đưa đến sự diệt tận của thọ. Hỷ lạc nếu do nhân duyên thọ mà sanh, đó gọi là vị ngọt của thọ. Nếu cảm thọ là vô thường, là pháp biến dịch, đó gọi là sự tai hại của thọ. Nếu đối với cảm thọ mà đoạn trừ dục tham, vượt qua dục tham, gọi đó là xuất ly thọ.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<p class="viet">“Giống như Phật Tỳ-bà-thi; Phật Thi-khí, Phật Tỳ-thấp-bà-phù, Phật Ca-la-ca Tôn-đề, Phật Ca-na-ca Mâu-ni, Phật Ca-diếp và Ta là Phật Thích-ca Văn, khi chưa thành Phật, cũng lại tư duy quán sát các thọ như vậy.”</p>
+<span class="kinh-cite">SA 475 - T99 0121b27–c12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa475/vi/tue_sy-thang" target="_blank" rel="noopener">sa475/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Đức Phật kể Phật Tỳ-bà-thi khi chưa thành đạo, một mình thiền tịnh, quán sát thọ là gì, tập khởi, diệt tận, con đường diệt tận, vị ngọt, tai hại và xuất ly của thọ; thấy ba thọ do xúc mà khởi và do xúc diệt mà diệt.
+
+## 14. SA476 - Tỳ-kheo thiền tịnh quán sát các thọ
+
+<div class="kinh"><div class="kinh-head">Tỳ-kheo thiền tịnh quán sát các thọ - SA 476 1-7</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住王舍城迦蘭陀竹園。爾時，有異比丘獨一靜處禪思。如是觀察諸受。云何受？云何受集？云何受滅？云何受集道跡？云何受滅道跡？云何受味？云何受患？云何受離？時，彼比丘從禪覺已，詣世尊所，稽首禮足，退住一面，白佛言：「世尊！我獨一靜處禪思，觀察諸受。云何為受？云何受集？云何受滅？云何受集道跡？云何受滅道跡？云何受味？云何受患？云何受離？」佛告比丘：「有三受——樂受、苦受、不苦不樂受。觸集是受集，觸滅是受滅。若於受愛樂、讚歎、染著、堅住，是名受集道跡。若於受不愛樂、讚歎、染著、堅住，是名受滅道跡。若受因緣生樂喜，是名受味，若受無常變易法，是名受患。若於受斷欲貪、越欲貪，是名受離。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật trú trong vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ, có Tỳ-kheo, một mình ở chỗ vắng vẻ, thiền tịnh, tư duy, quán sát các thọ như vầy: Thế nào là thọ? Thế nào là sự tập khởi của thọ? Thế nào là sự diệt tận của thọ? Thế nào là con đường đưa đến sự tập khởi của thọ? Thế nào là con đường đưa đến sự diệt tận của thọ? Thế nào là vị ngọt của thọ? Thế nào là sự tai hại của thọ? Thế nào là xuất ly thọ?</p>
+<p class="viet">Bấy giờ, Tỳ-kheo này sau khi từ thiền tịnh tỉnh giấc, đi đến chỗ Phật, cúi đầu đảnh lễ dưới chân Phật, rồi ngồi lui qua một bên, bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, con một mình ở nơi chỗ vắng thiền tịnh, tư duy, quán sát các thọ: Thế nào là thọ? Thế nào là sự tập khởi của thọ? Thế nào là sự diệt tận của thọ? Thế nào là con đường đưa đến sự tập khởi của thọ? Thế nào là con đường đưa đến sự diệt tận của thọ? Thế nào là vị ngọt của thọ? Thế nào là sự tai hại của thọ? Thế nào là sự xuất ly thọ?</p>
+<p class="viet">Phật bảo Tỳ-kheo:</p>
+<p class="viet">“Có ba thọ: khổ thọ, lạc thọ, không khổ không lạc thọ. Khi xúc tập khởi thì thọ tập khởi, khi xúc diệt tận thì thọ diệt tận. Nếu đối với thọ mà ham muốn, khen ngợi, đắm nhiễm, hệ lụy, đó gọi là con đường đưa đến sự tập khởi của thọ. Nếu đối với thọ mà không ham muốn, khen ngợi, đắm nhiễm, hệ lụy, đó gọi là con đường đưa đến sự diệt tận của thọ. Hỷ lạc nếu do nhân duyên thọ mà sanh, đó gọi là vị ngọt của thọ. Nếu cảm thọ là vô thường, là pháp biến dịch, đó gọi đó là sự tai hại của thọ. Nếu đối với cảm thọ mà đoạn trừ dục tham, vượt qua dục tham, gọi đó là xuất ly thọ.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 476 - T99 0121c14–c28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa476/vi/tue_sy-thang" target="_blank" rel="noopener">sa476/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Một Tỳ-kheo ở chỗ vắng quán sát thọ, tập khởi, diệt tận, con đường, vị ngọt, tai hại, xuất ly của thọ, rồi đến hỏi Phật. Đức Phật giảng giải lần lượt từng điều ấy cho vị Tỳ-kheo.
+
+## 15. SA477 - Kinh A-nan Sở Vấn (<span class="han">禪思</span>)
 
 <div class="kinh"><div class="kinh-head">A-nan cũng hỏi như vậy - SA 477 ¶1</div><div class="kinh-body">
 <p class="han">如異比丘問經，尊者阿難所問經亦如是。</p>
@@ -251,7 +431,25 @@ Tôn giả A-nan cũng hỏi câu ấy và được dạy như trên: vì các h
 <span class="kinh-cite">SA 477 - T99 0122a01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa477/vi/tue_sy-thang" target="_blank" rel="noopener">sa477/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 9. SA479 - Kinh Giải Thoát (<span class="han">如實知</span>)
+## 16. SA478 - Thế nào là thọ, tập khởi và diệt tận
+
+<div class="kinh"><div class="kinh-head">Thế nào là thọ, tập khởi và diệt tận - SA 478 1-9</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住王舍城迦蘭陀竹園。爾時，世尊告諸比丘：「云何為受？云何受集？云何受滅？云何受集道跡？云何受滅道跡？」諸比丘白佛言：「世尊是法根、法眼、法依。善哉！世尊！唯願廣說，諸比丘聞已，當受奉行。」佛告諸比丘：「諦聽，善思，當為汝說。」佛告比丘：「有三受——樂受、苦受、不苦不樂受。觸集是受集、觸滅是受滅。若於受愛樂、讚歎、染著、堅住，是名受集道跡；若於受不愛樂、讚歎、染著、堅住，是名受滅道跡。若受因緣生樂喜，是名受味；若受無常變易，是名受患；若於受斷欲貪、越欲貪，是名受離。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật trú trong vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ, Đức Thế Tôn bảo các Tỳ-kheo:</p>
+<p class="viet">“Thế nào là thọ? Thế nào là sự tập khởi của thọ? Thế nào là sự diệt tận của thọ? Thế nào là con đường đưa đến sự tập khởi của thọ? Thế nào là con đường đưa đến sự diệt tận của thọ?”</p>
+<p class="viet">Các Tỳ-kheo bạch Phật:</p>
+<p class="viet">“Thế Tôn là căn bản của pháp, là con mắt của pháp, là sở y của pháp. Lành thay, Thế Tôn! Cúi xin nói đầy đủ, các Tỳ-kheo sau khi nghe xong sẽ lãnh thọ thực hành.”</p>
+<p class="viet">Phật bảo các Tỳ-kheo:</p>
+<p class="viet">“Hãy lắng nghe và suy nghĩ kỹ, Ta sẽ vì các ông mà nói.</p>
+<p class="viet">“Này các Tỳ-kheo, có ba thọ: khổ thọ, lạc thọ, không khổ không lạc thọ. Khi xúc tập khởi thì thọ tập khởi; khi xúc diệt tận, thọ diệt tận. Nếu đối với thọ mà ham muốn, khen ngợi, đắm nhiễm, hệ lụy, đó gọi là con đường đưa đến sự tập khởi của thọ. Nếu đối với thọ mà không ham muốn, khen ngợi, đắm nhiễm, hệ lụy, đó gọi là con đường đưa đến sự diệt tận của thọ. Hỷ lạc nếu do nhân duyên thọ mà sanh, đó gọi là vị ngọt của thọ. Nếu cảm thọ là vô thường, là pháp biến dịch, đó gọi đó là sự tai hại của thọ. Nếu đối với cảm thọ mà đoạn trừ dục tham, vượt qua dục tham, gọi đó là xuất ly thọ.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 478 - T99 0122a03–a14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa478/vi/tue_sy-thang" target="_blank" rel="noopener">sa478/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Đức Phật nêu câu hỏi về thọ, sự tập khởi, sự diệt tận và các con đường của thọ; các Tỳ-kheo thưa Thế Tôn là căn bản của pháp, xin Ngài nói đầy đủ. Đức Phật bèn giảng giải từng điều cho đại chúng.
+
+## 17. SA479 - Kinh Giải Thoát (<span class="han">如實知</span>)
 
 <div class="kinh"><div class="kinh-head">Biết như thật các thọ - SA 479 ¶1-3</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住王舍城迦蘭陀竹園。爾時，世尊告諸比丘：「若我於諸受不如實知，受集、受滅、受集道跡、受滅道跡、受味、受患、受離不如實知，我於諸天世間、魔、梵、沙門、婆羅門、天、人眾中，不得解脫、出離、脫諸顛倒，亦非阿耨多羅三藐三菩提。以我於諸受、受集、受滅、受集道跡、受滅道跡、受味、受患、受離如實知故，於諸天世間、魔、梵、沙門、婆羅門、天、人眾中，為脫、為出、為脫諸顛倒，得阿耨多羅三藐三菩提。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -263,7 +461,22 @@ Tôn giả A-nan cũng hỏi câu ấy và được dạy như trên: vì các h
 <span class="kinh-cite">SA 479 - T99 0122a16–a25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa479/vi/tue_sy-thang" target="_blank" rel="noopener">sa479/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 10. SA481 - Kinh Nhất-xa-năng-già-la (<span class="han">壹奢能伽羅</span>)
+## 18. SA480 - Biết như thật các thọ mới là Sa-môn
+
+<div class="kinh"><div class="kinh-head">Biết như thật các thọ mới là Sa-môn - SA 480 1-6</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住王舍城迦蘭陀竹園。爾時，世尊告諸比丘：「若沙門、婆羅門於諸受不如實知，受集、受滅、受集道跡、受滅道跡、受味、受患、受離不如實知者；非沙門、非婆羅門，不同沙門、不同婆羅門，非沙門義、非婆羅門義，現法自知作證：『我生已盡，梵行已立，所作已作，自知不受後有。』「若沙門、婆羅門於諸受如實知，受集、受滅、受集道跡、受滅道跡、受味、受患、受離如實知者，彼是沙門之沙門、婆羅門之婆羅門，同沙門、同婆羅門，沙門義、婆羅門義，現法自知作證：『我生已盡，梵行已立，所作已作，自知不受後有。』」佛說此經已，諸比丘聞佛所說，歡喜奉行。如沙門、非沙門，如是沙門數、非沙門數亦如是。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật trú trong vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ, Đức Thế Tôn bảo các Tỳ-kheo:</p>
+<p class="viet">“Nếu Sa-môn, Bà-la-môn nào mà không biết như thật đối với các thọ; không biết như thật đối với sự tập khởi của thọ, sự diệt tận của thọ, con đường đưa đến sự tập khởi của thọ, con đường đưa đến sự diệt tận của thọ, vị ngọt của thọ, sự tai hại của thọ, xuất ly thọ, người này không phải là Sa-môn, không phải là Bà-la-môn, không đồng với Sa-môn, Bà-la-môn, cũng không phải nghĩa Sa-môn, cũng không phải nghĩa Bà-la-môn, ngay trong đời hiện tại không tự tri tự tác chứng: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
+<p class="viet">“Nếu Sa-môn, Bà-la-môn nào mà biết như thật đối với các thọ; biết như thật đối với sự tập khởi của thọ, sự diệt tận của thọ, con đường đưa đến sự tập khởi của thọ, con đường đưa đến sự diệt tận của thọ, vị ngọt của thọ, sự tai hại của thọ, xuất ly thọ, người này là Sa-môn của Sa-môn, Bà-la-môn của Bà-la-môn, đồng với Sa-môn, đồng với Bà-la-môn, đúng nghĩa Sa-môn, đúng nghĩa Bà-la-môn, ngay trong đời hiện tại tự tri tự tác chứng: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<p class="viet">“Như Sa-môn, không phải Sa-môn. Cũng vậy, Sa-môn số và không phải Sa-môn số cũng đều như vậy.”</p>
+<span class="kinh-cite">SA 480 - T99 0122a27–b12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa480/vi/tue_sy-thang" target="_blank" rel="noopener">sa480/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Sa-môn, Bà-la-môn nào không biết như thật về thọ, tập khởi, diệt tận, con đường, vị ngọt, tai hại và xuất ly của thọ thì không phải Sa-môn, Bà-la-môn, không có nghĩa Sa-môn. Ai biết như thật những điều ấy mới đúng là Sa-môn, Bà-la-môn.
+
+## 19. SA481 - Kinh Nhất-xa-năng-già-la (<span class="han">壹奢能伽羅</span>)
 
 <div class="kinh"><div class="kinh-head">Nửa tháng thiền tại Nhất-xa-năng-già-la - SA 481 ¶1-14</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住壹奢能伽羅國壹奢能伽羅林中。爾時，世尊告諸比丘：「我欲於此中半月坐禪。諸比丘！勿復遊行，唯除乞食及布薩，即便坐禪，不復遊行，唯除乞食及布薩。」爾時，世尊半月過已，敷坐具，於眾前坐，告諸比丘：「我以初成佛時所思惟禪法少許禪分，於今半月，思惟作是念：『諸有眾生，生受皆有因緣，非無因緣。云何因緣？欲是因緣、覺是因緣、觸是因緣。』「諸比丘！於欲不寂滅、覺不寂滅、觸不寂滅，彼因緣故，眾生生受，以不寂滅因緣故，眾生生受。彼欲寂滅、覺不寂滅、觸不寂滅，以彼因緣故，眾生生受，以不寂滅因緣故，眾生生受。彼欲寂滅、覺寂滅、觸不寂滅，以彼因緣故，眾生生受，以不寂滅因緣故，眾生生受。彼欲寂滅、覺寂滅、觸寂滅，以彼因緣故，眾生生受，以彼寂滅因緣故，眾生生受。邪見因緣故，眾生生受，邪見不寂滅因緣故，眾生生受。邪志、邪語、邪業、邪命、邪方便、邪念、邪定、邪解脫、邪智因緣故，眾生生受，邪智不寂滅因緣故，眾生生受。正見因緣故，眾生生受，正見寂滅因緣故，眾生生受。正志、正語、正業、正命、正方便、正念、正定、正解脫、正智因緣故，眾生生受，正智寂滅因緣故，眾生生受。若彼欲不得者得、不獲者獲、不證者證生，以彼因緣故，眾生生受，以彼寂滅因緣故，眾生生受。是名不寂滅因緣，眾生生受，寂滅因緣，眾生生受。「若沙門、婆羅門如是緣緣、緣緣集、緣緣滅、緣緣集道跡、緣緣滅道跡不如實知者，彼非沙門之沙門、非婆羅門之婆羅門，不同沙門之沙門、不同婆羅門之婆羅門，非沙門義、非婆羅門義，現法自知作證：『我生已盡，梵行已立，所作已作，自知不受後有。』「若沙門、婆羅門於此緣緣、緣緣集、緣緣滅、緣緣集道跡、緣緣滅道跡如實知者，當知是沙門之沙門、婆羅門之婆羅門，同沙門、同婆羅門，以沙門義、婆羅門義，現法自知作證：『我生已盡，梵行已立，所作已作，自知不受後有。』」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
