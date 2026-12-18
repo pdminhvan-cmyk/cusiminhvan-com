@@ -85,6 +85,8 @@ const tg = (() => {
   const works = refs.filter((r) => isT(r, ['tac-pham']));
   const keys = (r: any) => [r.data.term, ...(r.data.aliases || [])].filter((k: string) => k && k.length > 3).map(nz);
   const people = refs.filter((r) => isT(r, ['tac-gia', 'giang-su', 'nhan-vat']));
+  // Khớp tên nhầm: tên kinh Lăng Nghiêm có chữ "Vạn Hạnh" (Bồ Tát vạn hạnh) ≠ Thiền sư Vạn Hạnh
+  const notAuthorOf: Record<string, string[]> = { 'kinh-thu-lang-nghiem': ['van-hanh'] };
   const workAuthors = (w: any): string[] => {
     const out = new Set<string>(); const wk = keys(w); const ws = nz(w.data.summary || '');
     const cand = new Set<any>();
@@ -92,6 +94,7 @@ const tg = (() => {
     for (const p of people) if (keys(p).some((k) => ws.includes(k))) cand.add(p);
     for (const r of cand) {
       if (!isT(r, ['tac-gia', 'giang-su', 'nhan-vat'])) continue;
+      if ((notAuthorOf[w.slug] || []).includes(r.slug)) continue;
       const isAuthor = isT(r, ['tac-gia', 'giang-su']);
       if (!isAuthor && !wk.some((k) => nz(r.data.summary || '').includes(k))) continue; // nhân vật: chỉ nhận khi tiểu sử nêu tác phẩm
       out.add(r.slug); authors.set(r.slug, r);
@@ -103,6 +106,12 @@ const tg = (() => {
       ...(r.data.related || []).map((l: any) => (/^\/blog\/([^/]+)\/?$/.exec(l.url || '') || [])[1]).filter(Boolean)];
     return [...new Set(sl)].map((x) => bySl.get(x)).filter(Boolean) as any[];
   };
+  // Bảng alias: gom các cách ghi tên khác nhau của cùng một tác phẩm (không sửa nội dung bài)
+  const workAlias = (lb: string) => {
+    if (/^(Madhyama Āgama|Madhyamāgama|Trung A-hàm)\b/i.test(lb)) return 'Trung A-hàm';
+    if (/^Toàn tập Trần Nhân Tông\b/i.test(lb)) return 'Toàn tập Trần Nhân Tông';
+    return lb.replace(/\s*[-–,]\s*(phẩm|phần|tụng|quyển|chương)\b.*$/i, '').replace(/\s*\([^)]*\)\s*$/, '').trim() || lb;
+  };
   const groups = new Map<string, Map<string, { label: string; ref?: any; ps: any[] }>>();
   const g = (a: string) => groups.get(a) || (groups.set(a, new Map()), groups.get(a)!);
   for (const w of works) { const ps = postsOf(w); for (const a of workAuthors(w)) g(a).set('w:' + w.slug, { label: w.data.term, ref: w, ps }); }
@@ -111,7 +120,7 @@ const tg = (() => {
     const ak = keys(a);
     const own = [...postsOf(a), ...posts.filter((p) => p.data.author && ak.some((k) => nz(p.data.author).includes(k)))];
     for (const p of own) { if (inW.has(p.slug)) continue; inW.add(p.slug);
-      const lb = (p.data.work || 'Bài viết khác').replace(/\s*\([^)]*\)\s*$/, '').trim();
+      const lb = workAlias((p.data.work || 'Bài viết khác').replace(/\s*\([^)]*\)\s*$/, '').trim());
       const k = 'p:' + lb; (m.get(k) || (m.set(k, { label: lb, ps: [] }), m.get(k)!)).ps.push(p); }
   }
   const ord = (r: any) => { const o = r?.data.readingOrder; return o ? (p: any) => { const i = o.indexOf(p.slug); return i < 0 ? 1e6 : i; } : () => 0; };
