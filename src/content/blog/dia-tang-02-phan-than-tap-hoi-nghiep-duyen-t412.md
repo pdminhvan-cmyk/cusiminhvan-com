@@ -92,6 +92,29 @@ Các nghiệp được kể: bất hiếu với cha mẹ, làm thân Phật ch�
 <span class="kinh-cite">Hán: CBETA, T13, no. 412, p. 780a06-a08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0412_001" target="_blank" rel="noopener">CBETA T0412</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daibaothapmandalataythien.org/kinh-dia-tang-bo-tat-bon-nguyen-viet-nghia-ht-thich-tri-tinh" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
 
+## Ngục Vô Gián ở đâu, rộng lớn thế nào
+
+<div class="kinh"><div class="kinh-head">Ngục Vô Gián trong núi Đại Thiết Vi - T412 phần 2</div><div class="kinh-body">
+<p class="han">摩耶夫人重白地藏菩薩言：「云何名為無間地獄？」</p>
+<p class="han">地藏白言：「聖母！諸有地獄，在大鐵圍山之內。其大地獄，有一十八所。次有五百，名號各別。次有千百，名字亦別。無間獄者，其獄城，周匝八萬餘里，其城純鐵，高一萬里，城上火聚，少有空缺。其獄城中，諸獄相連，名號各別。</p>
+<p class="han">「獨有一獄，名曰無間。其獄周匝萬八千里，獄墻高一千里，悉是鐵為，上火徹下，下火徹上，鐵蛇鐵狗，吐火馳逐，獄墻之上，東西而走。獄中有床，遍滿萬里。一人受罪，自見其身，遍臥滿床。千萬人受罪，亦各自見，身滿床上。眾業所感，獲報如是。又諸罪人，備受眾苦。千百夜叉，及以惡鬼，口牙如劍，眼如電光，手復銅爪，拖拽罪人。復有夜叉，執大鐵戟，中罪人身，或中口鼻，或中腹背，拋空翻接，或置床上。復有鐵鷹，啗罪人目。復有鐵蛇，繳罪人頸。百肢節內，悉下長釘，拔舌耕犁，抽腸剉斬，洋銅灌口，熱鐵纏身。萬死千生，業感如是。動經億劫，求出無期。此界壞時，寄生他界。他界次壞，轉寄他方。他方壞時，展轉相寄。此界成後，還復而來。無間罪報，其事如是。</p>
+<p class="viet">Ma Da Phu Nhân lại bạch cùng Bồ Tát Ðịa Tạng: "Thế nào gọi là địa ngục Vô Gián?"</p>
+<p class="viet">Ngài Ðịa Tạng thưa rằng: "Thánh Mẫu! Tất cả địa ngục đều ở trong núi Ðại Thiết Vi. Ðịa ngục lớn có mười tám chỗ; thứ kế có năm trăm chỗ, danh hiệu đều khác nhau; thứ kế nữa lại có đến ngàn trăm, danh hiệu cũng đều khác nhau.</p>
+<p class="viet">Ngục Vô Gián có ngục thành giáp vòng hơn tám vạn dặm; thành đó thuần bằng sắt, cao một vạn dặm; trên thành có lửa tụ, không chỗ nào hở trống. Trong ngục thành đó, các nhà ngục nối tiếp nhau, danh hiệu đều sai khác.</p>
+<p class="viet">Chỉ có một ngục tên là Vô Gián. Ngục này chu vi một vạn tám ngàn dặm; tường ngục cao một ngàn dặm, toàn bằng sắt và có lửa cháy suốt trên suốt dưới. Trên tường ngục có rắn sắt, chó sắt phun lửa đuổi nhau chạy bên này sang bên kia.</p>
+<p class="viet">Trong ngục có giường rộng khắp muôn dặm; một người thọ tội thì tự thấy thân mình nằm chật cả giường, ngàn muôn người thọ tội thì mỗi người cũng đều tự thấy thân mình đầy chật cả giường. Ðó là do các nghiệp chiêu cảm mà gặt lấy quả báo như thế.</p>
+<p class="viet">Lại nữa, các tội nhân còn phải chịu đủ sự khổ sở; như có cả ngàn trăm Dạ-xoa cùng các ác quỷ, răng nanh như đao kiếm, mắt như ánh điện chớp, tay có móng đồng, lôi kéo người tội.</p>
+<p class="viet">Lại có quỷ Dạ-xoa cầm cây kích sắt lớn đâm vào mình người tội, hoặc đâm trúng miệng mũi, hoặc đâm trúng bụng lưng, rồi hất tung lên trên không và hứng lấy, hoặc để lại trên giường.</p>
+<p class="viet">Lại có chim ưng bằng sắt mổ ăn mắt người tội.</p>
+<p class="viet">Lại có rắn sắt quấn cổ người tội.</p>
+<p class="viet">Tội nhân còn bị đóng đinh dài vào các khớp xương và lóng đốt trong thân, kéo lưỡi cày bừa, móc ruột bằm chặt, rót nước đồng vào miệng, quấn sắt nóng quanh thân; muôn lần chết đi sống lại.</p>
+<p class="viet">Nghiệp cảm như thế, trải qua ức kiếp không lúc nào mong ra khỏi được.</p>
+<p class="viet">Lúc thế giới này hư hoại thì sanh nhờ qua thế giới khác; thế giới khác đó hư hoại thì chuyển sang phương khác; lúc phương khác đó hư hoại thì lại lần lượt chuyển đi; rồi sau khi thế giới này thành thì trở về lại. Những sự tội báo trong ngục Vô Gián là như thế.</p>
+<span class="kinh-cite">Hán: CBETA, T13, no. 412, p. 780a08-780a29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0412_001" target="_blank" rel="noopener">CBETA T0412</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daibaothapmandalataythien.org/kinh-dia-tang-bo-tat-bon-nguyen-viet-nghia-ht-thich-tri-tinh" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+Thánh mẫu Ma-da hỏi tiếp thế nào gọi là ngục Vô Gián, và Bồ-tát Địa Tạng mô tả: mọi địa ngục đều nằm trong núi Đại Thiết Vi, trong đó riêng một ngục tên Vô Gián, tường sắt lửa cháy suốt trên dưới. Hình ảnh "một người hay ngàn muôn người đều thấy thân mình đầy chật cả giường" cho thấy khổ báo ở đây không giảm đi vì chia sẻ: mỗi người tự gánh trọn nghiệp của mình. Ngay sau đó, Ngài mới giải thích năm nghĩa của chữ "Vô Gián".
+
 ## Vì sao gọi là Vô Gián
 
 <div class="kinh"><div class="kinh-head">Năm nghĩa của chữ Vô Gián - T412 phần 2</div><div class="kinh-body">

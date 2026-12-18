@@ -46,122 +46,122 @@ Dưới đây là trọn bài kinh chia theo từng đoạn, mỗi đoạn tríc
 
 ### Đoạn 1
 
-<div class="kinh"><div class="kinh-head">Đoạn 1 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Đoạn 1 - MA 82 ¶4–6</div><div class="kinh-body">
 <p class="viet">Một thời Đức Phật trú tại thành Vương xá, trong rừng Trúc, vườn Ca-lan-đa.</p>
 <p class="viet">Bấy giờ một số đông các Tỳ-kheo sau giờ ăn trưa, có ít việc cần làm nên tụ họp ngồi ở giảng đường để giải quyết một vụ tranh chấp, tức thảo luận điều này có phải là pháp luật, điều này có phải là lời Phật dạy. Lúc bấy giờ Tỳ-kheo Chất-đa-la Tượng Tử cũng hiện diện trong chúng.</p>
 <p class="viet">Trong khi một số đông các Tỳ-kheo đang thảo luận điều này có phải là pháp luật, điều này có phải là lời Phật dạy, thì ngay trong lúc đang bàn luận ấy, Tỳ-kheo Chất-đa-la Tượng Tử không đợi cho các Tỳ-kheo nói pháp xong, mà dành nói nửa chừng, lại không có thái độ cung kính, không quan sát cẩn thận để thưa hỏi các bậc Tỳ-kheo Thượng tôn Trưởng lão.</p>
-<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+<span class="kinh-cite">MA 82 - T26 0557c19–0559b26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma82/vi/tue_sy" target="_blank" rel="noopener">ma82/vi/tue_sy</a>)</span></div></div>
 
 Tại rừng Trúc, thành Vương xá, các Tỳ-kheo họp ở giảng đường thảo luận điều gì là pháp luật, là lời Phật dạy. Tỳ-kheo Chất-đa-la Tượng Tử không đợi người khác nói xong mà chen ngang, thiếu cung kính với các bậc Thượng tôn Trưởng lão.
 
 ### Đoạn 2
 
-<div class="kinh"><div class="kinh-head">Đoạn 2 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Đoạn 2 - MA 82 ¶7–8</div><div class="kinh-body">
 <p class="viet">Bấy giờ, Tôn giả Đại Câu-hi-la cũng đang có mặt trong chúng. Tôn giả nói với Tỳ-kheo Chất-đa-la Tượng Tử rằng:</p>
 <p class="viet">“Hiền giả nên biết, trong khi một số đông Tỳ-kheo đang thảo luận điều này có phải là pháp luật, điều này có phải là lời Phật dạy, Hiền giả chớ có dành nói nửa chừng. Đợi các Tỳ-kheo nói xong, nhiên hậu Hiền giả mới nói. Hiền giả hãy có thái độ cung kính và quán sát cẩn thận để thưa hỏi các bậc Tỳ-kheo Thượng tôn Trưởng lão. Chớ đem sự không cung kính, không khéo quán sát để thưa hỏi các ngài”.</p>
-<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+<span class="kinh-cite">MA 82 - T26 0557c19–0559b26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma82/vi/tue_sy" target="_blank" rel="noopener">ma82/vi/tue_sy</a>)</span></div></div>
 
 Tôn giả Đại Câu-hi-la nhắc vị ấy đừng chen ngang, hãy đợi các Tỳ-kheo nói xong, và hỏi các bậc Trưởng lão với thái độ cung kính, quán sát cẩn thận.
 
 ### Đoạn 3
 
-<div class="kinh"><div class="kinh-head">Đoạn 3 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Đoạn 3 - MA 82 ¶9–10</div><div class="kinh-body">
 <p class="viet">Khi đó, bạn bè quen thân của Tỳ-kheo Chất-đa-la Tượng Tử hiện có trong chúng, nói với Tôn giả Đại Câu-hi-la rằng:</p>
 <p class="viet">“Này Hiền giả Đại Câu-hi-la, ngài chớ nặng lời quở trách Tỳ-kheo Chất-đa-la Tượng Tử. Lý do vì sao? Vì Tỳ-kheo Chất-đa-la Tượng Tử có giới đức, đa văn, trông giống như người giải đãi nhưng không cống cao, ngã mạn. Này Hiền giả Đại Câu-hi-la, bất cứ lúc nào, các Tỳ-kheo làm việc gì, Tỳ-kheo Chất-đa-la Tượng Tử đều có thể giúp đỡ cả”.</p>
-<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+<span class="kinh-cite">MA 82 - T26 0557c19–0559b26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma82/vi/tue_sy" target="_blank" rel="noopener">ma82/vi/tue_sy</a>)</span></div></div>
 
 Bạn bè của Chất-đa-la Tượng Tử bênh vực rằng vị ấy có giới đức, đa văn, không cống cao, và luôn giúp đỡ các Tỳ-kheo.
 
 ### Đoạn 4
 
-<div class="kinh"><div class="kinh-head">Đoạn 4 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Đoạn 4 - MA 82 ¶11–12</div><div class="kinh-body">
 <p class="viet">Tôn giả Đại Câu-hi-la khi ấy nói với bạn bè quen thuộc của Tỳ-kheo Chất-đa-la Tượng Tử rằng:</p>
 <p class="viet">“Này Chư Hiền, nếu không biết tâm của kẻ khác thì đừng vội nói là người ấy xứng đáng hay không xứng đáng. Lý do vì sao? Vì hoặc có một người lúc ở trước Đức Thế Tôn và trước các đồng phạm hạnh Thượng tôn Trưởng lão, khả tàm, khả quý, khả ái, khả kính, thì người ấy khéo léo thủ hộ, nhưng sau đó, khi không còn ở trước Đức Thế Tôn và trước các đồng phạm hạnh Thượng tôn Trưởng lão khả tàm, khả quý, khả ái, khả kính, thì người ấy thường cùng với bạch y tụ họp, cười cợt, cống cao, bàn tán ồn ào đủ chuyện. Người ấy thường cùng với bạch y tụ họp, cười cợt, cống cao, bàn tán ồn ào đủ chuyện, rồi tâm sanh tham dục. Tâm sanh tham dục rồi thì thân nhiệt, tâm nhiệt. Thân nhiệt, tâm nhiệt rồi thì xả giới, bỏ đạo.</p>
-<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+<span class="kinh-cite">MA 82 - T26 0557c19–0559b26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma82/vi/tue_sy" target="_blank" rel="noopener">ma82/vi/tue_sy</a>)</span></div></div>
 
 Tôn giả Đại Câu-hi-la đáp: không biết tâm người thì đừng vội nói người ấy xứng đáng hay không. Có người trước Thế Tôn và các Trưởng lão thì khéo thủ hộ, nhưng vắng mặt thì tụ họp, cười cợt với bạch y, sanh tham dục, thân tâm nóng bức rồi xả giới bỏ đạo.
 
 ### Đoạn 5
 
-<div class="kinh"><div class="kinh-head">Đoạn 5 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Đoạn 5 - MA 82 ¶13–15</div><div class="kinh-body">
 <p class="viet">“Này Chư Hiền, giống như con bò vào trong ruộng lúa của người, người giữ ruộng bắt được, hoặc lấy dây cột lại, hoặc nhốt trong chuồng. Này Chư Hiền, nếu có người nói rằng: ‘Con bò này không vào ruộng lúa của người khác nữa đâu’. Người kia nói như vậy có đúng chăng?”</p>
 <p class="viet">“Không đúng. Vì sao? Vì nếu con bò bị trói kia, hoặc làm đứt, hoặc làm sút sợi dây trói, hoặc nhảy ra khỏi chuồng, nó cũng lại vào trong ruộng lúa của người khác như trước, chứ không khác gì cả”.</p>
 <p class="viet">“Này Chư Hiền, hoặc có một người lúc ở trước Đức Thế Tôn và trước các đồng phạm hạnh Thượng tôn Trưởng lão khả tàm, khả quý, khả ái, khả kính thì người ấy khéo léo thủ hộ. Nhưng sau đó, khi không còn ở trước Đức Thế Tôn và trước các đồng phạm hạnh Thượng tôn Trưởng lão khả tàm, khả quý, khả ái, khả kính, thì người ấy thường cùng với bạch y tụ họp, cười cợt, cống cao, bàn tán ồn ào đủ chuyện, rồi thì tâm sanh tham dục, tâm sanh ham muốn, rồi thì thân nhiệt, tâm nhiệt. Thân nhiệt tâm nhiệt rồi thì xả giới, bỏ đạo. Này Chư Hiền, có một hạng người như vậy.</p>
-<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+<span class="kinh-cite">MA 82 - T26 0557c19–0559b26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma82/vi/tue_sy" target="_blank" rel="noopener">ma82/vi/tue_sy</a>)</span></div></div>
 
 Như con bò vào ruộng lúa bị cột hay nhốt, ai nói nó sẽ không vào ruộng nữa là không đúng; dây đứt hay ra khỏi chuồng thì nó lại vào. Người khéo thủ hộ chỉ khi có mặt Thế Tôn và các Trưởng lão cũng như vậy.
 
 ### Đoạn 6
 
-<div class="kinh"><div class="kinh-head">Đoạn 6 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Đoạn 6 - MA 82 ¶16–19</div><div class="kinh-body">
 <p class="viet">“Lại nữa, này Chư Hiền, hoặc có một người vừa được Sơ thiền; được Sơ thiền rồi, người ấy liền an trú chứ không mong cầu thêm, không mong được những gì chưa được, không mong thu hoạch những gì chưa thu hoạch, không mong tác chứng những gì chưa tác chứng. Người ấy, sau đó thường cùng với bạch y tụ họp, cười cợt, cống cao, bàn tán ồn ào đủ chuyện. Người ấy thường cùng với bạch y tụ họp, cười cợt, cống cao, bàn tán ồn ào đủ chuyện rồi thì tâm sanh tham dục. Tâm sanh tham dục rồi thì thân nhiệt, tâm nhiệt. Thân nhiệt tâm nhiệt rồi thì xả giới, bỏ đạo.</p>
 <p class="viet">“Này Chư Hiền, như lúc mưa to, hồ ao trong thôn xóm đều đầy nước. Có người trước khi chưa mưa, thấy trong hồ ao đó có cát, đá, cỏ cây, một vài loại giáp trùng, cá, rùa, ểnh ương và các loài thủy tánh khác, lúc bơi qua, lúc bơi lại, lúc rượt chạy, lúc đứng yên. Nhưng sau khi trời mưa, ao hồ đầy nước, người đó không còn thấy như thế nữa. Chư Hiền, nếu người kia nói như thế này: ‘Trong hồ ao kia nhất định không thể nào thấy lại được cát, đá, cỏ cây, một vài loại giáp trùng, cá, rùa, ểnh ương và các loài thủy tánh khác, lúc bơi qua, lúc bơi lại, lúc rượt chạy, lúc đứng yên’. Người ấy nói như vậy có đúng chăng?”</p>
 <p class="viet">“Không đúng. Vì sao? Vì hồ ao đầy nước kia, hoặc voi uống, ngựa uống, lạc đà, bò, lừa, heo, nai, trâu uống, hoặc người lấy dùng, gió thổi, mặt trời rọi, thì nước sẽ cạn. Người kia khi nước đầy hồ ao không thấy cát, đá, cỏ cây, một vài loại giáp trùng, cá, rùa, ểnh ương và các loài thủy tánh khác, lúc bơi qua, lúc bơi lại, lúc rượt chạy, lúc đứng yên, nhưng sau khi nước đã cạn rồi thì vẫn thấy như cũ”.</p>
 <p class="viet">“Cũng vậy, này Chư Hiền, hoặc có một người vừa được Sơ thiền; được Sơ thiền rồi, người ấy liền an trụ chứ không mong cầu thêm, không mong được những gì chưa được, thu hoạch những gì chưa thu hoạch, tác chứng những gì chưa tác chứng. Sau đó người ấy thường cùng với bạch y tụ họp, cười cợt, cống cao, bàn tán ồn ào đủ chuyện. Người ấy thường cùng với bạch y tụ họp, cười cợt, cống cao, bàn tán ồn ào đủ chuyện rồi thì tâm sanh tham dục. Tâm sanh tham dục rồi thì thân nhiệt, tâm nhiệt. Thân nhiệt, tâm nhiệt rồi thì xả giới, bỏ đạo. Này Chư Hiền, có một hạng người như vậy.</p>
-<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+<span class="kinh-cite">MA 82 - T26 0557c19–0559b26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma82/vi/tue_sy" target="_blank" rel="noopener">ma82/vi/tue_sy</a>)</span></div></div>
 
 Có người vừa được Sơ thiền liền an trụ, không cầu tiến thêm, rồi tụ họp với bạch y mà xả giới bỏ đạo. Như ao hồ đầy nước sau mưa che khuất cát đá, cá rùa, nhưng nước cạn thì chúng lại hiện ra.
 
 ### Đoạn 7
 
-<div class="kinh"><div class="kinh-head">Đoạn 7 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Đoạn 7 - MA 82 ¶16–23</div><div class="kinh-body">
 <p class="viet">“Lại nữa, này Chư Hiền, hoặc có một người được Nhị thiền; được Nhị thiền rồi, người ấy liền an trụ chứ không mong cầu thêm, không mong được những gì chưa được, thu hoạch những gì chưa thu hoạch, tác chứng những gì chưa tác chứng. Sau đó người ấy thường cùng với bạch y tụ họp, cười cợt, cống cao, bàn tán ồn ào đủ chuyện, rồi thì sanh tâm tham dục. Tâm sanh tham dục rồi thì thân nhiệt, tâm nhiệt. Thân nhiệt, tâm nhiệt rồi liền xả giới bỏ đạo.</p>
 <p class="viet">“Này Chư Hiền, như lúc mưa to, đất bụi ở nơi ngã tư đường đều thành bùn. Này Chư Hiền, nếu có người nói như thế này: ‘Bùn ở nơi ngã tư đường này nhất định không khô ráo, không thể trở lại thành bụi đất được nữa’. Người ấy nói như vậy có đúng chăng?”</p>
 <p class="viet">“Không đúng. Vì sao? Vì ngã tư đường này hoặc voi đi, ngựa đi, lạc đà, bò, lừa, heo, nai, trâu và người đi, gió thổi, mặt trời rọi, thì con đường kia bùn sẽ khô và khô rồi sẽ trở thành đất bụi trở lại”.</p>
 <p class="viet">“Cũng như vậy, này Chư Hiền, hoặc có người được Nhị thiền; được đệ Nhị thiền rồi, người ấy liền an trụ không mong cầu thêm, không mong được những gì chưa được, thu hoạch những gì chưa thu hoạch, tác chứng những gì chưa tác chứng. Sau đó người ấy thường cùng với bạch y tụ họp, cười cợt, cống cao, bàn tán ồn ào đủ chuyện. Người ấy thường cùng với bạch y tụ họp, cười cợt, cống cao, bàn tán ồn ào đủ chuyện rồi thì tâm sanh tham dục. Tâm sanh tham dục rồi thì thân nhiệt, tâm nhiệt. Thân nhiệt, tâm nhiệt rồi thì xả giới, bỏ đạo. Này Chư Hiền, có một hạng người như vậy.</p>
-<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+<span class="kinh-cite">MA 82 - T26 0557c19–0559b26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma82/vi/tue_sy" target="_blank" rel="noopener">ma82/vi/tue_sy</a>)</span></div></div>
 
 Có người được Nhị thiền rồi dừng lại, rồi cũng xả giới bỏ đạo. Như bùn ở ngã tư đường sau mưa, gặp người vật qua lại, gió và nắng thì khô lại thành bụi.
 
 ### Đoạn 8
 
-<div class="kinh"><div class="kinh-head">Đoạn 8 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Đoạn 8 - MA 82 ¶24–27</div><div class="kinh-body">
 <p class="viet">“Này Chư Hiền, lại nữa, hoặc có một người được Tam thiền; được Tam thiền rồi, người ấy liền an trụ chứ không mong cầu thêm, không mong được những gì chưa được, thu hoạch những gì chưa thu hoạch, tác chứng những gì chưa tác chứng. Sau đó người ấy thường cùng với bạch y tụ họp, cười cợt, cống cao, bàn tán ồn ào đủ chuyện. Người ấy thường cùng với bạch y tụ họp, cười cợt, cống cao, bàn tán ồn ào đủ chuyện rồi thì tâm sanh tham dục. Tâm sanh tham dục rồi thì thân nhiệt, tâm nhiệt. Thân nhiệt, tâm nhiệt rồi thì xả giới, bỏ đạo.</p>
 <p class="viet">“Này Chư Hiền, như nước suối, nước hồ lặng trong, ngang bờ đứng yên, không xao động và cũng không có sóng. Này Chư Hiền, nếu có người nói như thế này: ‘Nước suối, nước hồ kia nhất định không bao giờ xao động và nổi sóng nữa’. Người ấy nói như vậy có đúng chăng?”</p>
 <p class="viet">“Không đúng. Vì sao? Vì hoặc ở phương Đông gió lớn chợt thổi đến làm cho nước trong hồ xao động nổi sóng. Cũng vậy, phương Nam, phương Tây, phương Bắc, gió lớn chợt thổi đến làm cho nước trong hồ xao động nổi sóng”.</p>
 <p class="viet">“Cũng như vậy, này Chư Hiền, hoặc có một người được Tam thiền; được Tam thiền rồi, người ấy liền an trụ chứ không mong cầu thêm, không mong được những gì chưa được, thu hoạch những gì chưa thu hoạch, tác chứng những gì chưa tác chứng. Sau đó người ấy thường cùng với bạch y tụ họp, cười cợt, cống cao, bàn tán ồn ào đủ chuyện. Người ấy thường cùng với bạch y tụ họp, cười cợt, cống cao, bàn tán ồn ào đủ chuyện rồi thì tâm sanh tham dục. Tâm sanh tham dục rồi thì thân nhiệt, tâm nhiệt. Thân nhiệt, tâm nhiệt rồi thì xả giới, bỏ đạo. Này Chư Hiền, một hạng người như vậy.</p>
-<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+<span class="kinh-cite">MA 82 - T26 0557c19–0559b26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma82/vi/tue_sy" target="_blank" rel="noopener">ma82/vi/tue_sy</a>)</span></div></div>
 
 Có người được Tam thiền rồi dừng lại cũng thế. Như nước hồ lặng trong không sóng, nhưng gió lớn từ các phương thổi đến thì lại nổi sóng.
 
 ### Đoạn 9
 
-<div class="kinh"><div class="kinh-head">Đoạn 9 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Đoạn 9 - MA 82 ¶16–29</div><div class="kinh-body">
 <p class="viet">“Lại nữa, này Chư Hiền, hoặc có một người được Tứ thiền; được Tứ thiền rồi, người ấy liền an trụ chứ không mong cầu thêm, không mong được những gì chưa được, thu hoạch những gì chưa thu hoạch, tác chứng những gì chưa tác chứng. Sau đó người ấy thường cùng với bạch y tụ họp, cười cợt, cống cao, bàn tán ồn ào đủ chuyện. Người ấy thường cùng với bạch y tụ họp, cười cợt, cống cao, bàn tán ồn ào đủ chuyện rồi thì tâm sanh tham dục. Tâm sanh tham dục rồi thì thân nhiệt, tâm nhiệt. Thân nhiệt, tâm nhiệt rồi thì xả giới, bỏ đạo.</p>
 <p class="viet">“Này Chư Hiền, ví như cư sĩ hoặc con cư sĩ ăn đồ ăn vi diệu, sau khi ăn uống no nê đầy bụng rồi thì những món ăn mà họ đã ăn trước kia, bây giờ không còn muốn ăn nữa. Này Chư Hiền, nếu có lời nói như thế này: ‘Cư sĩ hoặc con của cư sĩ nhất định không bao giờ muốn ăn lại nữa’. Người ấy nói như vậy có đúng chăng?” “Không đúng. Vì sao? Vì cư sĩ hoặc con của cư sĩ kia qua một đêm đã thấy đói, thì những gì khi no bụng họ không muốn ăn, bây giờ lại có thể ăn như trước”.</p>
 <p class="viet">“Cũng vậy, này Chư Hiền, hoặc có một người được Tứ thiền; được Tứ thiền rồi, người ấy liền an trụ chứ không mong cầu thêm, không mong được những gì chưa được, thu hoạch những gì chưa thu hoạch, tác chứng những gì chưa tác chứng. Sau đó người ấy thường cùng với bạch y tụ họp, cười cợt, cống cao, bàn tán ồn ào đủ chuyện. Người ấy thường cùng với bạch y tụ họp, cười cợt, cống cao, bàn tán ồn ào đủ chuyện rồi thì tâm sanh tham dục. Tâm sanh tham dục rồi thì thân nhiệt, tâm nhiệt. Thân nhiệt, tâm nhiệt rồi thì xả giới, bỏ đạo. Này Chư Hiền, một hạng người như vậy.</p>
-<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+<span class="kinh-cite">MA 82 - T26 0557c19–0559b26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma82/vi/tue_sy" target="_blank" rel="noopener">ma82/vi/tue_sy</a>)</span></div></div>
 
 Có người được Tứ thiền rồi dừng lại cũng vậy. Như cư sĩ ăn no không muốn ăn nữa, nhưng qua một đêm đói thì lại ăn như trước.
 
 ### Đoạn 10
 
-<div class="kinh"><div class="kinh-head">Đoạn 10 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Đoạn 10 - MA 82 ¶16–34</div><div class="kinh-body">
 <p class="viet">“Lại nữa, này Chư Hiền, hoặc có một người được Vô tưởng tâm định; được vô tưởng tâm định rồi thì người ấy liền an trụ, không mong cầu thêm, không mong được những gì chưa được, thu hoạch những gì chưa thu hoạch, tác chứng những gì chưa tác chứng. Sau đó người ấy thường cùng với bạch y tụ họp, cười cợt, cống cao, bàn tán ồn ào đủ chuyện. Người ấy thường cùng với bạch y tụ họp, cười cợt, cống cao, bàn tán ồn ào đủ chuyện rồi thì tâm sanh tham dục. Tâm sanh tham dục rồi thì thân nhiệt, tâm nhiệt. Thân nhiệt, tâm nhiệt rồi thì xả giới, bỏ đạo.</p>
 <p class="viet">“Này Chư Hiền, ví như ở một khu rừng vắng, người ta nghe tiếng dế kêu. Khi vua hoặc đại thần ngủ đêm tại khu rừng vắng đó, bấy giờ người ta nghe nào là tiếng voi, tiếng ngựa, tiếng xe cộ, tiếng đi bộ, tiếng trống, tiếng trống cơm, tiếng trống kịch, tiếng múa, tiếng hát, tiếng đàn cầm, tiếng ăn uống, chứ không nghe tiếng dế kêu như trước tại khu rừng này nữa. Này Chư Hiền, nếu có lời nói như thế này: ‘Khu rừng kia nhất định không bao giờ nghe được tiếng dế kêu nữa’. Người ấy nói như vậy có đúng chăng?”</p>
 <p class="viet">“Không đúng. Vì sao? Vì vua hoặc đại thần ấy khi qua đã đêm, trời sáng, thảy đều trở về. Nếu chỗ đó vì nghe các tiếng voi, ngựa, xe cộ, đi bộ, tiếng ốc, tiếng trống, trống cơm, trống múa, tiếng múa, ca, tiếng đàn, ăn uống nên không nghe tiếng dế kêu, nhưng khi họ đã đi rồi thì nghe lại như cũ.</p>
 <p class="viet">“Cũng vậy, này Chư Hiền, có một người được Vô tưởng tâm định; được Vô tưởng tâm định rồi liền an trụ chứ không mong cầu thêm, không mong được những gì chưa được, thu hoạch những gì chưa thu hoạch, tác chứng những gì chưa tác chứng. Sau đó người ấy thường cùng với bạch y tụ họp, cười cợt, cống cao, bàn tán ồn ào đủ chuyện. Người ấy thường cùng với bạch y tụ họp, cười cợt, cống cao, bàn tán ồn ào đủ chuyện rồi thì tâm sanh tham dục. Tâm sanh tham dục rồi thì thân nhiệt, tâm nhiệt. Thân nhiệt, tâm nhiệt rồi thì xả giới, bỏ đạo. Này Chư Hiền, có một hạng người như vậy”.</p>
-<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+<span class="kinh-cite">MA 82 - T26 0557c19–0559b26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma82/vi/tue_sy" target="_blank" rel="noopener">ma82/vi/tue_sy</a>)</span></div></div>
 
 Có người được Vô tưởng tâm định rồi an trụ, không cầu thêm, cũng có thể xả giới bỏ đạo. Như rừng vắng có tiếng dế; khi vua quan nghỉ đêm với ồn ào thì không nghe tiếng dế, nhưng họ đi rồi thì lại nghe như cũ.
 
 ### Đoạn 11
 
-<div class="kinh"><div class="kinh-head">Đoạn 11 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Đoạn 11 - MA 82 ¶35–38</div><div class="kinh-body">
 <p class="viet">Bấy giờ Tỳ-kheo Chất-đa-la Tượng Tử sau đó chẳng bao lâu xả giới, bỏ đạo. Bạn bè quen thân của Tỳ-kheo Chất-đa-la Tượng Tử nghe ông xả giới bỏ đạo, qua đến chỗ Tôn giả Đại Câu-hi-la, đến nơi rồi, bạch rằng:</p>
 <p class="viet">“Bạch Tôn giả Đại Câu-hi-la, ngài biết rõ tâm của Tỳ-kheo Chất-đa-la Tượng Tử hay nhờ các việc khác mà biết? Lý do vì sao? Vì nay Tỳ-kheo Chất-đa-la Tượng Tử đã xả giới bỏ đạo”.</p>
 <p class="viet">Tôn giả Đại Câu-hi-la bảo các bạn bè quen thân kia rằng:</p>
 <p class="viet">“Này Chư Hiền, việc ấy phải như vậy. Lý do vì sao? Vì do không biết như thật, không thấy như chân nên xảy ra như vậy”.</p>
-<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+<span class="kinh-cite">MA 82 - T26 0557c19–0559b26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma82/vi/tue_sy" target="_blank" rel="noopener">ma82/vi/tue_sy</a>)</span></div></div>
 
 Không lâu sau, Chất-đa-la Tượng Tử xả giới bỏ đạo. Bạn bè vị ấy hỏi Tôn giả biết trước nhờ biết tâm hay nhờ việc khác; Tôn giả đáp việc ấy phải như vậy, vì không biết như thật, không thấy như chân.
 
 ### Đoạn 12
 
-<div class="kinh"><div class="kinh-head">Đoạn 12 - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Đoạn 12 - MA 82 ¶39–41</div><div class="kinh-body">
 <p class="viet">Tôn giả Đại Câu-hi-la thuyết như vậy, các Tỳ-kheo nghe Tôn giả dạy xong, hoan hỷ phụng hành.</p>
 <p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
-<span class="kinh-cite">Việt: HT. Thích Tuệ Sỹ; trích nguyên văn trọn đoạn</span></div></div>
+<span class="kinh-cite">MA 82 - T26 0557c19–0559b26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma82/vi/tue_sy" target="_blank" rel="noopener">ma82/vi/tue_sy</a>)</span></div></div>
 
 Tôn giả Đại Câu-hi-la thuyết xong, các Tỳ-kheo hoan hỷ phụng hành.
 
@@ -184,7 +184,7 @@ Tôn giả Đại Câu-hi-la thuyết xong, các Tỳ-kheo hoan hỷ phụng hà
 
 <details class="toan-van" open>
 <summary>Toàn văn bản Việt (HT. Thích Tuệ Sỹ) và Hán văn (CBETA) (bấm để thu gọn)</summary>
-<div class="kinh"><div class="kinh-head">Bản Việt - HT. Thích Tuệ Sỹ</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Toàn văn bản Việt - MA 82 ¶1–41</div><div class="kinh-body">
 <p class="viet">Một thời Đức Phật trú tại thành Vương xá, trong rừng Trúc, vườn Ca-lan-đa.</p>
 <p class="viet">Bấy giờ một số đông các Tỳ-kheo sau giờ ăn trưa, có ít việc cần làm nên tụ họp ngồi ở giảng đường để giải quyết một vụ tranh chấp, tức thảo luận điều này có phải là pháp luật, điều này có phải là lời Phật dạy. Lúc bấy giờ Tỳ-kheo Chất-đa-la Tượng Tử cũng hiện diện trong chúng.</p>
 <p class="viet">Trong khi một số đông các Tỳ-kheo đang thảo luận điều này có phải là pháp luật, điều này có phải là lời Phật dạy, thì ngay trong lúc đang bàn luận ấy, Tỳ-kheo Chất-đa-la Tượng Tử không đợi cho các Tỳ-kheo nói pháp xong, mà dành nói nửa chừng, lại không có thái độ cung kính, không quan sát cẩn thận để thưa hỏi các bậc Tỳ-kheo Thượng tôn Trưởng lão.</p>
@@ -222,8 +222,9 @@ Tôn giả Đại Câu-hi-la thuyết xong, các Tỳ-kheo hoan hỷ phụng hà
 <p class="viet">“Này Chư Hiền, việc ấy phải như vậy. Lý do vì sao? Vì do không biết như thật, không thấy như chân nên xảy ra như vậy”.</p>
 <p class="viet">Tôn giả Đại Câu-hi-la thuyết như vậy, các Tỳ-kheo nghe Tôn giả dạy xong, hoan hỷ phụng hành.</p>
 <p class="viet">Prepared for SuttaCentral by Ayya Vimala .</p>
+<span class="kinh-cite">MA 82 - T26 0557c19–0559b26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma82/vi/tue_sy" target="_blank" rel="noopener">ma82/vi/tue_sy</a>)</span>
 </div></div>
-<div class="kinh"><div class="kinh-head">Hán văn - CBETA T01 no. 26, kinh 82</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Toàn văn Hán văn - MA 82 ¶1–41</div><div class="kinh-body">
 <p class="han">（八二）支離彌梨經我聞如是：一時，佛遊王舍城，在竹林加蘭哆園。</p>
 <p class="han">爾時，眾多比丘於中食後少有所為，集坐講堂，欲斷諍事，謂論此法、律，此佛之教。彼時，質多羅象子比丘亦在眾中。於是，質多羅象子比丘，眾多比丘論此法、律，此佛教時，於其中間競有所說，不待諸比丘說法訖竟，又不以恭敬、不以善觀問諸上尊長老比丘。</p>
 <p class="han">是時，尊者大拘絺羅在彼眾中。於是，尊者大拘絺羅告質多羅象子比丘曰：「賢者！當知眾多比丘說此法、律，此佛教時，汝莫於中競有所說，若諸比丘所說訖已，然後可說。汝當以恭敬，當以善觀問諸上尊長老比丘，莫不恭敬，莫不善觀問諸上尊長老比丘。」</p>
@@ -250,6 +251,7 @@ Tôn giả Đại Câu-hi-la thuyết xong, các Tỳ-kheo hoan hỷ phụng hà
 <p class="han">尊者大拘絺羅告彼親朋友曰：「諸賢！此事正應爾。所以者何？以不知如真，不見如真。所以者何？因不知如真，不見如真故。」</p>
 <p class="han">尊者大拘絺羅所說如是。彼諸比丘聞尊者大拘絺羅所說，歡喜奉行。</p>
 <p class="han">支離彌梨經第十一竟（二千四百四十七字）</p>
+<span class="kinh-cite">MA 82 - T26 0557c19–0559b26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma82/vi/tue_sy" target="_blank" rel="noopener">ma82/vi/tue_sy</a>)</span>
 </div></div>
 </details>
 <!-- TOANVAN:END -->

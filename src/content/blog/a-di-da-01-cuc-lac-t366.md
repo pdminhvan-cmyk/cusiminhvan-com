@@ -1,5 +1,11 @@
 ---
-title: "Kinh A-di-đà (T366) - Bài 1: Cõi Cực Lạc và danh hiệu A-di-đà"
+title: "Kin<div class="kinh"><div class="kinh-head">Pháp hội ở vườn Kỳ Thọ - T366</div><div class="kinh-body">
+<p class="han">一時，佛在舍衛國祇樹給孤獨園，與大比丘僧千二百五十人俱，皆是大阿羅漢，眾所知識。長老舍利弗、摩訶目乾連、摩訶迦葉、摩訶迦栴延、摩訶拘絺羅、離婆多、周梨槃陀迦、難陀、阿難陀、羅睺羅、憍梵波提、賓頭盧頗羅墮、迦留陀夷、摩訶劫賓那、薄俱羅、阿㝹樓馱，如是等諸大弟子，并諸菩薩摩訶薩——文殊師利法王子、阿逸多菩薩、乾陀訶提菩薩、常精進菩薩——與如是等諸大菩薩，及釋提桓因等無量諸天大眾俱。</p>
+<p class="viet">Ta nghe như vầy: Một thuở nọ Đức Phật ở nơi vườn Kỳ Thọ, cấp Cô Độc nước Xá-Vệ, cùng với một nghìn hai trăm năm mươi vị đại Tỳ kheo câu hội: đều là bậc A La Hán mọi người đều quen biết, như là: Trưởng lão Xá-Lợi-Phất, Đại Mục-Kiền-Liên, Đại Ca-Diếp, Ma-Ha Ca-Chiên-Diên, Ma-Ha Câu-Hy-La, Ly-Bà-Đa, Châu-Lợi-Bàn-Đà-Già, Nan-Đà, A-Nan-Đà, La-Hầu-La, Kiều-Phạm-Ba-Đề, Tân Đầu-Lư-Phả-La-Đọa, Ca-Lưu-Đà-Di, Ma-Ha Kiếp Tân Na, Bạc-Câu-La, A-Nâu-Lầu-Đà, những vị đại đệ tử như thế. Và hàng Đại Bồ Tát, Văn-Thù-Sư-Lợi: Pháp-Vương-Tử, A-Dật-Đa Bồ Tát, Càn-Đà-Ha-Đề Bồ Tát, Thường-Tinh-Tấn Bồ tát… cùng với các vị Đại Bồ tát như thế và với vô lượng chư Thiên như ông Thích-Đề-Hoàn-Nhơn..v..v.. đại chúng cùng đến dự hội.</p>
+<span class="kinh-cite">Hán: CBETA, T12, no. 366, p. 346b28–346c09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0366_001" target="_blank" rel="noopener">CBETA T0366</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://gdptvietnam.org/kinh-a-di-da.gdpt" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+h A-di-đà (T366) - Bài 1: Cõi Cực Lạc và danh hiệu A-di-đà"
 seoTitle: "Kinh A-di-đà - Bài 1: Cõi Cực Lạc và danh hiệu A-di-đà"
 description: "Phần đầu Kinh A-di-đà (Ngài Cưu-ma-la-thập dịch): cõi Cực Lạc với ao bảy báu, chim nói pháp, và vì sao Đức Phật ấy hiệu A-di-đà. Hán, bản HT. Trí Tịnh."
 pubDate: 2026-11-26T04:40:00-06:00
@@ -57,6 +63,15 @@ Ba điểm đáng chú ý trong đoạn mở đầu:
 <p class="viet">Xá Lợi Phất! Cõi nước Cực Lạc thành tựu công đức trang nghiêm dường ấy.</p>
 <span class="kinh-cite">Hán: CBETA, T12, no. 366, p. 346c16–347a06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0366_001" target="_blank" rel="noopener">CBETA T0366</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://gdptvietnam.org/kinh-a-di-da.gdpt" target="_blank" rel="noopener">bản gốc</a>)</span>
 </div></div>
+
+<div class="kinh"><div class="kinh-head">Nhạc trời, đất vàng, mưa hoa - T366</div><div class="kinh-body">
+<p class="han">又舍利弗！彼佛國土，常作天樂，黃金為地，晝夜六時，天雨曼陀羅華。其國眾生，常以清旦，各以衣裓盛眾妙華，供養他方十萬億佛；即以食時，還到本國，飯食經行。舍利弗！極樂國土成就如是功德莊嚴。</p>
+<p class="viet">Xá Lợi Phất! Lại trong cõi nước của đức Phật đó, thường trổi nhạc trời, đất bằng vàng ròng, ngày đêm sáu thời rưới hoa trời mạn đà la. Chúng sanh trong cõi đó thường vào lúc sáng sớm, đều lấy đãy hoa đựng những hoa tốt đem cúng dường mười muôn ức đức Phật ở phương khác, đến giờ ăn liền trở về bổn quốc ăn cơm xong đi kinh hành.</p>
+<p class="viet">Xá Lợi Phất! Cõi nước Cực Lạc thành tựu công đức trang nghiêm dường ấy.</p>
+<span class="kinh-cite">Hán: CBETA, T12, no. 366, p. 347a07–347a11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0366_001" target="_blank" rel="noopener">CBETA T0366</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://gdptvietnam.org/kinh-a-di-da.gdpt" target="_blank" rel="noopener">bản gốc</a>)</span>
+</div></div>
+
+Ngoài ao báu, kinh kể thêm cảnh sống thường ngày ở Cực Lạc: nhạc trời thường trổi, đất bằng vàng, sáu thời mưa hoa mạn-đà-la. Chi tiết đáng chú ý là chúng sanh nơi ấy mỗi sáng mang hoa đi cúng dường mười muôn ức Đức Phật phương khác rồi trở về trước giờ ăn: cõi Cực Lạc không khép kín mà là nơi tiếp tục gần gũi chư Phật và tu tập.
 
 Hình ảnh trong đoạn này rất cụ thể: nước "tám công đức" (<span class="han">八功德水</span>), cát vàng làm đáy, thềm bằng vàng bạc, hoa sen lớn như bánh xe. Câu tả hoa sen có một nhịp rất đặc trưng: **màu nào thì ánh sáng ấy** — xanh thì ánh xanh, vàng thì ánh vàng, đỏ thì ánh đỏ, trắng thì ánh trắng. Mỗi hoa tỏa sáng đúng với màu của nó, không hoa nào phải đổi màu cho giống hoa khác.
 
