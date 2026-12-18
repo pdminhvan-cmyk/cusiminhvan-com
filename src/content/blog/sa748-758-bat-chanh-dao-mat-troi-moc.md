@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tap-a-ham", "sa748", "sa750", "sa751", "sa753", "sa754", "sa755", "sa756", "sa757", "sa758", "bat-chanh-dao", "chanh-kien", "vo-minh", "cam-lo", "chanh-dinh", "xa-loi-phat", "han-tang", "tuong-duong-pali"]
 work: "Saṃyukta Āgama (Tạp A-hàm 雜阿含), T99 - nhóm kinh số 748, 750, 751, 753, 754, 755, 756, 757, 758"
-uids: ["sa748", "sa750", "sa751", "sa753", "sa754", "sa755", "sa756", "sa757", "sa758"]
+uids: ["sa748", "sa749", "sa750", "sa751", "sa752", "sa753", "sa754", "sa755", "sa756", "sa757", "sa758"]
 heroImage: "/images/posts/sa748-758-hero-v1.webp"
 heroAlt: "Bầu trời rạng đông trên cánh đồng, ánh sáng đầu tiên ló sau dãy núi, một người mẹ dắt con nhỏ đi trên bờ ruộng - Bát chánh đạo: ánh sáng trước bình minh và nỗi sợ mẹ con lạc nhau, Tạp A-hàm 748-758"
 faq:
@@ -46,7 +46,21 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 748 - T99 0198b05–b13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa748/vi/tue_sy-thang" target="_blank" rel="noopener">sa748/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 2. SA750 - Kinh Vô Minh (<span class="han">無明</span>)
+## 2. SA749 - Vô minh làm tiền tướng
+
+<div class="kinh"><div class="kinh-head">Vô minh làm tiền tướng - SA 749 1-5</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「若無明為前相，故生諸惡不善法。時，隨生無慚、無愧；無慚、無愧生已，隨生邪見；邪見生已，能起邪志、邪語、邪業、邪命、邪方便、邪念、邪定。若起明為前相，生諸善法。時，慚愧隨生，慚愧生已，能生正見，正見生已，起正志、正語、正業、正命、正方便、正念、正定，次第而起。正定起已，聖弟子得正解脫貪欲、瞋恚、愚癡。如是聖弟子得正解脫已，得正知見：『我生已盡，梵行已立，所作已作，自知不受後有。』」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
+<p class="viet">“Vô minh làm tiền tướng nên sanh ra các pháp ác bất thiện. Rồi theo đó sanh ra vô tàm, vô quý. Vô tàm, vô quý đã sanh ra rồi, theo đó sanh ra tà kiến. Tà kiến đã sanh ra rồi, có thể khởi lên tà chí, tà ngữ, tà nghiệp, tà mạng, tà phương tiện, tà niệm, tà định.</p>
+<p class="viet">“Nếu khởi lên minh làm tiền tướng sanh ra các pháp thiện, thì theo đó sanh ra tàm quý. Tàm quý đã sanh ra rồi, có thể sanh ra chánh kiến. Chánh kiến đã sanh ra rồi, sẽ theo thứ tự khởi lên chánh chí, chánh ngữ, chánh nghiệp, chánh mạng, chánh phương tiện, chánh niệm, chánh định. Chánh định đã khởi lên rồi, Thánh đệ tử được chánh giải thoát tham dục, sân nhuế, ngu si. Như vậy, Thánh đệ tử khi đã được chánh giải thoát rồi sẽ được chánh tri kiến: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những việc cần làm đã làm xong, tự biết không còn tái sanh vào đời sau’.”</p>
+<p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 749 - T99 0198b15–b25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa749/vi/tue_sy-thang" target="_blank" rel="noopener">sa749/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Đức Phật dạy vô minh là tiền tướng sanh ra các pháp ác bất thiện, theo đó sanh vô tàm, vô quý rồi tà kiến cho đến tà định. Ngược lại, minh làm tiền tướng thì sanh tàm quý, chánh kiến cho đến chánh định, đưa đến chỗ tự biết không còn tái sanh.
+
+## 3. SA750 - Kinh Vô Minh (<span class="han">無明</span>)
 
 <div class="kinh"><div class="kinh-head">Ác lấy vô minh làm gốc, thiện lấy minh làm gốc - SA 750 ¶1-4</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「若比丘！諸惡不善法，比丘，一切皆以無明為根本，無明集、無明生、無明起。所以者何？無明者無知，於善、不善法不如實知，有罪、無罪，下法、上法，染污，不染污，分別、不分別，緣起、非緣起不如實知；不如實知故，起於邪見，起於邪見已，能起邪志、邪語、邪業、邪命、邪方便、邪念、邪定。「若諸善法生，一切皆明為根本，明集、明生、明起。明，於善、不善法如實知者，罪、無罪，親近、不親近，卑法、勝法，穢污、白淨，有分別、無分別，緣起、非緣起悉如實知，如實知者，是則正見。正見者，能起正志、正語、正業、正命、正方便、正念、正定。正定起已，聖弟子得正解脫貪、恚、癡，貪、恚、癡解脫已，是聖弟子得正智見：『我生已盡，梵行已立，所作已作，自知不受後有。』」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -61,7 +75,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 
 "Vô minh" ở đây không phải là thiếu kiến thức sách vở, mà là không thấy rõ điều gì thiện, điều gì bất thiện, điều gì có tội, điều gì nên gần, điều gì nên tránh.
 
-## 3. SA751 - Kinh Tại Gia Xuất Gia (<span class="han">起</span>)
+## 4. SA751 - Kinh Tại Gia Xuất Gia (<span class="han">起</span>)
 
 <div class="kinh"><div class="kinh-head">Tại gia hay xuất gia, khởi việc chánh thì vui với Chánh pháp - SA 751 ¶1-6</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「若在家、若出家而起邪事者，我所不說。所以者何？若在家、出家而起邪事者，則不樂正法。何等為邪事？謂邪見，乃至邪定，若在家、出家而起正事，我所讚歎。所以者何？起正事者，則樂正法，善於正法。何等為正事？謂正見，乃至正定。」爾時，世尊即說偈言：「在家及出家，  而起邪事者，<br> 彼則終不樂，  無上之正法，<br> 在家及出家，  而起正事者，<br> 彼則常心樂，  無上之正法。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -76,7 +90,33 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 751 - T99 0198c15–c26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa751/vi/tue_sy-thang" target="_blank" rel="noopener">sa751/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 4. SA753 - Kinh A-lê-sắt-tra (<span class="han">阿黎吒</span>)
+## 5. SA752 - Tỳ-kheo Ca-ma hỏi về dục
+
+<div class="kinh"><div class="kinh-head">Tỳ-kheo Ca-ma hỏi về dục - SA 752 1-17</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，迦摩比丘詣佛所，稽首佛足，退坐一面，白佛言：「世尊！所謂欲者。云何為欲？」佛告迦摩：「欲，謂五欲功德。何等為五？謂眼識明色，可愛、可意、可念，長養欲樂。如是耳、鼻、舌、身識觸，可愛、可意、可念，長養欲樂，是名為欲。然彼非欲，於彼貪著者，是名為欲。」爾時，世尊即說偈言：「世間雜五色，彼非為愛欲，貪欲覺想者，是則士夫欲，眾色常住世，行者斷心欲。」迦摩比丘白佛言：「世尊！寧有道有跡，斷此愛欲不？」佛告比丘：「有八正道，能斷愛欲，謂正見、正志、正語、正業、正命、正方便、正念、正定。」佛說此經已，迦摩比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Tỳ-kheo Ca-ma đến chỗ Phật, cúi đầu đảnh lễ dưới chân Phật, rồi ngồi lui qua một bên, bạch Phật rằng:</p>
+<p class="viet">“Bạch Thế Tôn, gọi là dục; thế nào là dục?”</p>
+<p class="viet">Phật bảo Ca-ma:</p>
+<p class="viet">“Dục là chỉ cho năm công năng của dục. Những gì là năm? Sắc được thấy bởi mắt, đáng yêu, đáng thích ý, đáng nhớ, khiến nuôi lớn dục lạc. Cũng vậy, tai, mũi, lưỡi; xúc biết bởi thân thức đáng yêu, vừa ý, đáng nhớ, khiến nuôi lớn dục lạc. Đó gọi là dục. Nhưng chúng không phải là dục, sự tham đắm nơi chúng, đó gọi là dục.</p>
+<p class="viet">Bấy giờ, Thế Tôn liền nói kệ rằng:</p>
+<p class="viet">Năm sắc tạp thế gian,</p>
+<p class="viet">Tự chúng phi ái dục.</p>
+<p class="viet">Cái giác tưởng tham dục,</p>
+<p class="viet">Là dục của con người.</p>
+<p class="viet">Các sắc thường ở đời,</p>
+<p class="viet">Hành giả đoạn tâm dục.</p>
+<p class="viet">Tỳ-kheo Ca-ma bạch Phật rằng:</p>
+<p class="viet">“Bạch Thế Tôn, có con đường đưa đến đoạn trừ ái dục này không?”</p>
+<p class="viet">Phật bảo Tỳ-kheo:</p>
+<p class="viet">“Có tám Thánh đạo, có thể đoạn trừ ái dục, đó là chánh kiến, chánh chí, chánh ngữ, chánh nghiệp, chánh mạng, chánh phương tiện, chánh niệm, chánh định.”</p>
+<p class="viet">Sau khi Phật nói kinh này xong, Tỳ-kheo Ca-ma nghe những gì Phật đã dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 752 - T99 0198c28–0199a12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa752/vi/tue_sy-thang" target="_blank" rel="noopener">sa752/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Tỳ-kheo Ca-ma hỏi thế nào là dục. Đức Phật dạy dục là năm công năng của dục, và con đường để đoạn dục là tám Thánh đạo: chánh kiến, chánh chí, chánh ngữ, chánh nghiệp, chánh mạng, chánh phương tiện, chánh niệm, chánh định.
+
+## 6. SA753 - Kinh A-lê-sắt-tra (<span class="han">阿黎吒</span>)
 
 <div class="kinh"><div class="kinh-head">Cam lộ là gì, đường nào đến cam lộ - SA 753 ¶1-6</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。時，有比丘名阿梨瑟吒，詣佛所，稽首佛足，退坐一面，白佛言：「世尊！所謂甘露者。云何名為甘露？」佛告阿梨瑟吒：「甘露者，界名說，然我為有漏盡者，現說此名。」阿梨瑟吒比丘白佛言：「世尊！有道有跡，修習多修習，得甘露法不？」佛告比丘：「有，所謂八聖道分——謂正見乃至正定。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -94,7 +134,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 753 - T99 0199a14–a21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa753/vi/tue_sy-thang" target="_blank" rel="noopener">sa753/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 5. SA754 - Kinh Tư Cụ Của Chánh Định (<span class="han">舍利弗</span>)
+## 7. SA754 - Kinh Tư Cụ Của Chánh Định (<span class="han">舍利弗</span>)
 
 <div class="kinh"><div class="kinh-head">Bảy chi đạo là nền tảng của chánh định - SA 754 ¶1-4</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，尊者舍利弗詣佛所，稽首佛足，退坐一面，白佛言：「世尊！所謂賢聖等三昧根本眾具。云何為賢聖等三昧根本眾具？」佛告舍利弗：「謂七正道分為賢聖等三昧，為根本，為眾具。何等為七？謂正見、正志、正語、正業、正命、正方便、正念。舍利弗！於此七道分為基業已，得一其心，是名賢聖等三昧根本眾具。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -110,7 +150,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 
 Định của bậc Thánh không đứng một mình: nó cần nền của thấy đúng, nghĩ đúng, nói đúng, làm đúng, sống đúng, nỗ lực đúng và nhớ đúng.
 
-## 6. SA755 - Kinh Phật Hỏi Các Tỳ-kheo (1) (<span class="han">比丘</span>)
+## 8. SA755 - Kinh Phật Hỏi Các Tỳ-kheo (1) (<span class="han">比丘</span>)
 
 <div class="kinh"><div class="kinh-head">Kinh lược (1) - SA 755 ¶1</div><div class="kinh-body">
 <p class="han">如上三經。如是佛問諸比丘三經亦如是說。</p>
@@ -120,7 +160,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 755 - T99 0199b04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa755/vi/tue_sy-thang" target="_blank" rel="noopener">sa755/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 7. SA756 - Kinh Phật Hỏi Các Tỳ-kheo (2) (<span class="han">畏</span>)
+## 9. SA756 - Kinh Phật Hỏi Các Tỳ-kheo (2) (<span class="han">畏</span>)
 
 <div class="kinh"><div class="kinh-head">Kinh lược (2) - SA 756 ¶1</div><div class="kinh-body">
 <p class="han">如上三經。如是佛問諸比丘三經亦如是說。</p>
@@ -130,7 +170,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 756 - T99 0199b04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa756/vi/tue_sy-thang" target="_blank" rel="noopener">sa756/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 8. SA757 - Kinh Phật Hỏi Các Tỳ-kheo (3) (<span class="han">受</span>)
+## 10. SA757 - Kinh Phật Hỏi Các Tỳ-kheo (3) (<span class="han">受</span>)
 
 <div class="kinh"><div class="kinh-head">Kinh lược (3) - SA 757 ¶1</div><div class="kinh-body">
 <p class="han">如上三經。如是佛問諸比丘三經亦如是說。</p>
@@ -140,7 +180,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 757 - T99 0199b04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa757/vi/tue_sy-thang" target="_blank" rel="noopener">sa757/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 9. SA758 - Kinh Nỗi Sợ Mẹ Con (<span class="han">三法</span>)
+## 11. SA758 - Kinh Nỗi Sợ Mẹ Con (<span class="han">三法</span>)
 
 <div class="kinh"><div class="kinh-head">Không ai già, bệnh, chết thay ai - SA 758 ¶1-12</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「無母子畏，有母子畏。愚癡無聞凡夫所說，而不能知無母子畏，有母子畏。「諸比丘！有三種無母子畏，愚癡無聞凡夫所說。何等為三？諸比丘！有時兵兇亂起，殘害國土，隨流波迸，子失其母，母失其子，是名第一無母子畏，愚癡無聞凡夫所說。「復次，比丘！有時大火卒起，焚燒城邑聚落，人民馳走，母子相失，是名第二無母子畏，愚癡無聞凡夫所說。「復次，比丘！有時山中大雨，洪水流出，漂沒聚落，人民馳走，母子相失，是名第三無母子畏，愚癡無聞凡夫所說。「然此等畏，是有母子畏，愚癡無聞凡夫說名無母子畏。彼有時兵兇亂起，殘害國土，隨流波迸，母子相失，或時於彼母子相見，是名第一有母子畏，愚癡無聞凡夫說名無母子畏。「復次，大火卒起，焚燒城邑聚落，人民馳走，母子相失，或復相見，是名第二有母子畏，愚癡無聞凡夫說名無母子畏。「復次，山中大雨，洪水流出，漂沒聚落，此人馳走，母子相失，或尋相見，是名第三有母子畏，愚癡無聞凡夫說名無母子畏。「比丘！有三種無母子畏，是我自覺成三菩提之所記說。何等為三？若比丘！子若老時，無母能語：『子！汝莫老，我當代汝。』其母老時，亦無子語：『母！令莫老，我代之老。』是名第一無母子畏，我自覺成三菩提之所記說。「復次，比丘！有時子病，母不能語：『子！令莫病，我當代汝。』母病之時，子亦不能語：『母！莫病，我當代母。』是名第二無母子畏，我自覺成三菩提之所記說。「復次，子若死時，無母能語：『子！令莫死，我今代汝。』母若死時，無子能語：『母！令莫死，我當代母。』是名第三無母子畏，我自覺成三菩提之所記說。」諸比丘白佛：「有道有跡，修習多修習，斷前三種有母子畏，斷後三種無母子畏不？」佛告比丘：「有道有跡，斷彼三畏。何等為道。何等為跡，修習多修習，斷前三種有母子畏，斷後三種無母子畏？謂八聖道分，正見、正志、正語、正業、正命、正方便、正念、正定。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>

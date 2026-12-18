@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tap-a-ham", "sa798", "sa800", "sa801", "sa802", "sa804", "sa806", "sa807", "sa808", "niem-hoi-tho", "sa-mon", "bat-chanh-dao", "thien-dinh", "ma-ha-nam", "ngu-cai", "han-tang", "tuong-duong-pali"]
 work: "Saṃyukta Āgama (Tạp A-hàm 雜阿含), T99 - nhóm kinh số 798, 800, 801, 802, 804, 806, 807, 808"
-uids: ["sa798", "sa800", "sa801", "sa802", "sa804", "sa806", "sa807", "sa808"]
+uids: ["sa798", "sa799", "sa800", "sa801", "sa802", "sa803", "sa804", "sa805", "sa806", "sa807", "sa808"]
 heroImage: "/images/posts/sa798-808-hero-v1.webp"
 heroAlt: "Một người ngồi thiền thẳng lưng dưới gốc cây lớn trong rừng thưa, ánh nắng lọt qua tán lá - Pháp Sa-môn và niệm hơi thở: hai tháng thiền của Phật, Tạp A-hàm 798-808"
 faq:
@@ -47,7 +47,21 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 798 - T99 0205c09–c14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa798/vi/tue_sy-thang" target="_blank" rel="noopener">sa798/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 2. SA800 - Kinh Pháp Bà-la-môn Và Phạm Hạnh (<span class="han">婆羅門</span>)
+## 2. SA799 - Quả Sa-môn
+
+<div class="kinh"><div class="kinh-head">Quả Sa-môn - SA 799 1-5</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘……如上說。差別者：「有沙門果。何等為沙門果？謂須陀洹果、斯陀含果、阿那含果、阿羅漢果。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
+<p class="viet">Như đã nói trên, nhưng có một vài sai biệt.</p>
+<p class="viet">“Có quả Sa-môn. Những gì là quả Sa-môn? Đó là quả Tu-đà-hoàn, quả Tư-đà-hàm, quả A-na-hàm, quả A-la-hán.”</p>
+<p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 799 - T99 0205c16–c19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa799/vi/tue_sy-thang" target="_blank" rel="noopener">sa799/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Kinh rất ngắn, cùng khuôn với kinh trước nhưng có sai biệt: Đức Phật nêu bốn quả Sa-môn là Tu-đà-hoàn, Tư-đà-hàm, A-na-hàm, A-la-hán. Đây là phần quả tương ứng với pháp Sa-môn đã nói ở kinh trước.
+
+## 3. SA800 - Kinh Pháp Bà-la-môn Và Phạm Hạnh (<span class="han">婆羅門</span>)
 
 <div class="kinh"><div class="kinh-head">Kinh lược: pháp Bà-la-môn, pháp phạm hạnh - SA 800 ¶1</div><div class="kinh-body">
 <p class="han">如是婆羅門法、婆羅門、婆羅門義、婆羅門果。梵行法、梵行者、梵行義、梵行果亦如上說。</p>
@@ -56,7 +70,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 800 - T99 0205c21–c22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa800/vi/tue_sy-thang" target="_blank" rel="noopener">sa800/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 3. SA801 - Kinh Năm Pháp (<span class="han">饒益</span>)
+## 4. SA801 - Kinh Năm Pháp (<span class="han">饒益</span>)
 
 <div class="kinh"><div class="kinh-head">Năm điều hỗ trợ niệm hơi thở - SA 801 ¶1-7</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「有五法，多所饒益修安那般那念。何等為五？住於淨戒波羅提木叉律儀，威儀行處具足，於微細罪能生怖畏，受持學戒，是名第一多所饒益修習安那般那念。復次，比丘！少欲、少事、少務，是名二法多所饒益修習安那般那念。復次，比丘！飲食知量，多少得中，不為飲食起求欲想，精勤思惟，是名三法多所饒益修安那般那念。復次，比丘！初夜、後夜不著睡眠，精勤思惟，是名四法多所饒益修安那般那念。復次，比丘！空閑林中，離諸憒閙，是名五法多種饒益修習安那般那念。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -74,7 +88,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 
 Năm điều này rất gần với người trẻ: sống ngay thẳng, bớt ôm việc, ăn uống vừa phải, ngủ đủ mà không ngủ nướng, có một góc yên tĩnh. Thiếu những điều kiện ấy thì ngồi thở cũng khó yên.
 
-## 4. SA802 - Kinh Tu Niệm Hơi Thở (<span class="han">一明</span>)
+## 5. SA802 - Kinh Tu Niệm Hơi Thở (<span class="han">一明</span>)
 
 <div class="kinh"><div class="kinh-head">Thân tâm lắng dịu, tưởng phân minh - SA 802 ¶1-3</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「當修安那般那念。若比丘修習安那般那念多修習者，得身止息及心止息，有覺有觀，寂滅、純一，明分想修習滿足。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -86,7 +100,21 @@ Năm điều này rất gần với người trẻ: sống ngay thẳng, bớt �
 <span class="kinh-cite">SA 802 - T99 0206a09–a13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa802/vi/tue_sy-thang" target="_blank" rel="noopener">sa802/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 5. SA804 - Kinh Đoạn Giác Tưởng (<span class="han">斷覺想</span>)
+## 6. SA803 - Kinh An-Na-Ban-Na Niệm (3) (<span class="han">一明</span>)
+
+<div class="kinh"><div class="kinh-head">Tu tập An-na-ban-na niệm - SA 803 1-5</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「修習安那般那念。若比丘修習安那般那念，多修習者，得身心止息，有覺有觀，寂滅、純一，明分想修習滿足。何等為修習安那般那念多修習已，身心止息，有覺有觀，寂滅、純一，明分想修習滿足？是比丘若依聚落、城邑止住，晨朝著衣持鉢，入村乞食，善護其身，守諸根門，善繫心住。乞食已，還住處，舉衣鉢，洗足已，或入林中、閑房、樹下，或空露地，端身正坐，繫念面前，斷世貪愛，離欲清淨，瞋恚、睡眠、掉悔、疑斷，度諸疑惑，於諸善法心得決定。遠離五蓋煩惱於心，令慧力羸，為障礙分，不趣涅槃。念於內息，繫念善學，念於外息，繫念善學。息長息短，覺知一切身入息，於一切身入息善學，覺知一切身出息，於一切身出息善學。覺知一切身行息入息，於一切身行息入息善學，覺知一切身行息出息，於一切身行息出息善學。覺知喜，覺知樂，覺知心行，覺知心行息入息，於覺知心行息入息善學；覺知心行息出息，於覺知心行息出息善學。覺知心，覺知心悅，覺知心定，覺知心解脫入息，於覺知心解脫入息善學，覺知心解脫出息，於覺知心解脫出息善學，觀察無常，觀察斷，觀察無欲，觀察滅入息，於觀察滅入息善學；觀察滅出息，於觀察滅出息善學，是名修安那般那念，身止息、心止息，有覺有觀，寂滅、純一，明分想修習滿足。」佛說此經已，諸比丘聞佛所說，歡喜奉行。ThisChinesetranslationoftheSaṁyuktāgamaoftheSarvāstivāda(說一切有部)schoolwasdonebyGuṇabhadra(求那跋陀羅)intheSongstate(宋),datedto435–443CE.ThetextisfromCBETA,whichisbasedontheTaishōeditionoftheChinesecanon.PreparedforSuttaCentralbyBhikkhuSujato.</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
+<p class="viet">“Hãy tu tập An-na-ban-na niệm. Nếu Tỳ-kheo tu tập An-na-ban-na niệm, tu tập nhiều, thân chỉ tức và tâm chỉ tức, có giác, có quán, tịch diệt, thuần nhất, phân minh tưởng, tu tập đầy đủ. Thế nào là tu tập An-na-ban-na niệm, tu tập nhiều, thân chỉ tức và tâm chỉ tức, có giác, có quán, tịch diệt, thuần nhất, phân minh tưởng, tu tập đầy đủ? Tỳ-kheo, nương vào xóm làng, thành ấp mà ở; sáng sớm đắp y, mang bát, vào thôn khất thực, nên khéo hộ trì thân, giữ gìn các căn, khéo cột tâm an trụ; khất thực xong trở về chỗ ở, cất y bát, rửa chân xong, hoặc vào trong rừng, trong phòng vắng, dưới bóng cây, hoặc nơi đất trống, thân ngồi ngay thẳng, cột niệm trước mặt, cắt đứt mọi tham ái thế gian, ly dục thanh tịnh, đoạn trừ sân nhuế, thùy miên, trạo hối và nghi, vượt qua các nghi hoặc, đối với các pháp lành, tâm được quyết định; viễn ly năm triền cái vốn làm phiền não tâm, khiến tuệ lực suy giảm, là phần chướng ngại, không hướng đến Niết-bàn.</p>
+<p class="viet">“Niệm hơi thở vào, cột niệm, hãy khéo học. Niệm hơi thở ra, cột niệm, hãy khéo học. Hơi thở dài, hơi thở ngắn. Cảm giác biết toàn thân khi thở vào, khắp toàn thân thở vào, hãy khéo học; cảm giác biết toàn thân khi thở ra, khắp toàn thân thở ra, hãy khéo học. Giác tri tất cả sự an tịnh của tất cả thân hành khi thở vào, tất cả thân hành an tịnh thở vào, hãy khéo học; giác tri tất cả sự an tịnh của tất cả thân hành khi thở ra, tất cả thân hành an tịnh thở vào, hãy khéo học. Giác tri hỷ, giác tri lạc, giác tri tâm hành, giác tri sự an tịnh của tâm hành khi thở vào, giác tri tâm hành an tịnh thở vào, hãy khéo học. Giác tri sự an tịnh của tâm hành khi thở ra, giác tri tâm hành an tịnh thở ra, hãy khéo học. Giác tri tâm, giác tri tâm hoan hỷ, giác tri tâm định, giác tri tâm giải thoát khi thở vào, giác tri tâm giải thoát thở vào, hãy khéo học. Giác tri tâm giải thoát khi hơi thở ra, giác tri tâm giải thoát thở ra, hãy khéo học. Quán sát vô thường, quán sát đoạn, quán sát vô dục, quán sát diệt khi hơi thở vào, quán sát diệt thở vào, phải khéo học. Quán sát diệt khi hơi thở ra, quán sát diệt thở ra, phải khéo học. Đó gọi là tu An-na-ban-na niệm, thân chỉ tức và tâm chỉ tức, có giác, có quán, tịch diệt, thuần nhất, phân minh tưởng, tu tập đầy đủ.”</p>
+<p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 803 - T99 0206a15–b15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa803/vi/tue_sy-thang" target="_blank" rel="noopener">sa803/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Đức Phật dạy tu tập An-na-ban-na niệm thì thân chỉ tức và tâm chỉ tức, có giác, có quán, tịch diệt, thuần nhất, phân minh tưởng, tu tập đầy đủ. Kinh trình bày tuần tự các bước theo dõi hơi thở vào, hơi thở ra.
+
+## 7. SA804 - Kinh Đoạn Giác Tưởng (<span class="han">斷覺想</span>)
 
 <div class="kinh"><div class="kinh-head">Niệm hơi thở đoạn các tạp niệm - SA 804 ¶1-4</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「當修安那般那念。安那般那念修習多修習者，斷諸覺想。云何安那般那念修習多修習斷諸覺想？若比丘依止聚落、城邑住……」如上廣說，乃至「於出息滅善學，是名安那般那念修習多修習斷諸覺想。」佛說此經已，諸比丘聞佛所說，歡喜奉行。如斷覺想，如是不動搖，得大果大福利，如是得甘露、究竟甘露，得二果、四果、七果，一一經亦如上說。</p>
@@ -99,7 +127,28 @@ Năm điều này rất gần với người trẻ: sống ngay thẳng, bớt �
 <span class="kinh-cite">SA 804 - T99 0206b16–b24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa804/vi/tue_sy-thang" target="_blank" rel="noopener">sa804/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 6. SA806 - Kinh Kế-tân-na (<span class="han">罽賓那</span>)
+## 8. SA805 - A-lê-sắt-tra và An-na-ban-na niệm vi diệu hơn
+
+<div class="kinh"><div class="kinh-head">A-lê-sắt-tra và An-na-ban-na niệm vi diệu hơn - SA 805 1-12</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「如我所說安那般那念，汝等修習不？」時，有比丘名阿梨瑟吒，於眾中坐，即從座起，整衣服，為佛作禮，右膝著地，合掌白佛言：「世尊！世尊所說安那般那念，我已修習。」佛告阿梨瑟吒比丘：「汝云何修習我所說安那般那念？」比丘白佛：「世尊！我於過去諸行不顧念，未來諸行不生欣樂，於現在諸行不生染著，於內外對礙想善正除滅。我已如是修世尊所說安那般那念。」佛告阿梨瑟吒比丘：「汝實修我所說安那般那念，非不修，然其比丘於汝所修安那般那念所，更有勝妙過其上者。何等是勝妙過阿梨瑟吒所修安那般那念者？是比丘依止城邑、聚落……」如前廣說，乃至「於滅出息觀察善學，是名，阿梨瑟吒比丘！勝妙過汝所修安那般那念者。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
+<p class="viet">“Như An-na-ban-na niệm mà Ta đã giảng dạy, các ông có tu tập không?”</p>
+<p class="viet">Lúc ấy, có Tỳ-kheo tên là A-lê-sắt-tra, đang ngồi ở trong chúng, liền từ chỗ ngồi đứng dậy, sửa lại y phục, làm lễ Phật, quỳ gối phải sát đất, chắp tay bạch Phật rằng:</p>
+<p class="viet">“Bạch Thế Tôn, con đã tu tập An-na-ban-na niệm mà Thế Tôn đã giảng dạy.”</p>
+<p class="viet">Phật bảo Tỳ-kheo A-lê-sắt-tra:</p>
+<p class="viet">“Ông tu tập thế nào An-na-ban-na niệm mà Ta đã giảng dạy?”</p>
+<p class="viet">Tỳ-kheo bạch Phật:</p>
+<p class="viet">“Đối các hành quá khứ con không luyến tiếc, các hành vị lai không sanh ra hoan lạc, đối với các hành hiện tại không sanh ra đắm nhiễm; khéo chân chánh trừ diệt những tưởng về đối ngại bên trong và bên ngoài. Con đã tu tập An-na-ban-na niệm mà Thế Tôn đã giảng dạy như vậy.”</p>
+<p class="viet">Phật bảo Tỳ-kheo A-lê-sắt-tra:</p>
+<p class="viet">“Ông thật sự đã tu An-na-ban-na niệm mà Ta đã giảng dạy, chứ chẳng phải không tu. Song có Tỳ-kheo đối với chỗ tu tập An-na-ban-na niệm của ông lại còn có phần vi diệu hơn, vượt trội hơn. Những gì là An-na-ban-na niệm vi diệu hơn, vượt trội hơn những gì An-na-ban-na niệm tu tập? Tỳ-kheo nương vào làng xóm, thành ấp mà ở, như đã nói ở trên… cho đến, quán sát diệt thở ra, phải khéo học. Này Tỳ-kheo A-lê-sắt-tra, đó gọi là An-na-ban-na niệm vi diệu hơn, vượt trội hơn những gì An-na-ban-na niệm mà ông tu tập.”</p>
+<p class="viet">Sau khi Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật đã dạy, đều hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 805 - T99 0206b26–c13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa805/vi/tue_sy-thang" target="_blank" rel="noopener">sa805/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Tỳ-kheo A-lê-sắt-tra bạch Phật về cách mình tu An-na-ban-na niệm. Đức Phật không bác bỏ, nhưng chỉ ra một An-na-ban-na niệm vi diệu hơn, vượt trội hơn cách ông đang tu tập.
+
+## 9. SA806 - Kinh Kế-tân-na (<span class="han">罽賓那</span>)
 
 <div class="kinh"><div class="kinh-head">Tôn giả Kế-tân-na ngồi thiền bất động - SA 806 ¶1-9</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊於晨朝時著衣持鉢，入舍衛城乞食。食已，還精舍，舉衣鉢，洗足已，持尼師檀入安陀林，坐一樹下，晝日禪思。時，尊者罽賓那亦晨朝時著衣持鉢，入舍衛城乞食。還，舉衣鉢，洗足已，持尼師檀入安陀林，於樹下坐禪，去佛不遠，正身不動，身心正直，勝妙思惟。爾時，眾多比丘晡時從禪覺，往詣佛所，稽首禮佛足，退坐一面。佛語諸比丘：「汝等見尊者罽賓那不？去我不遠，正身端坐，身心不動，住勝妙住。」諸比丘白佛：「世尊！我等數見彼尊者正身端坐，善攝其身，不傾不動，專心勝妙。」佛告諸比丘：「若比丘修習三昧，身心安住，不傾不動，住勝妙住者，此比丘得此三昧，不勤方便，隨欲即得。」諸比丘白佛：「何等三昧，比丘得此三昧，身心不動，住勝妙住？」佛告諸比丘：「若比丘依止聚落，晨朝著衣持鉢，入村乞食已，還精舍，舉衣鉢，洗足已，入林中，若閑房、露坐，思惟繫念，乃至息滅觀察善學，是名三昧，若比丘端坐思惟，身心不動，住勝妙住。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -122,7 +171,7 @@ Năm điều này rất gần với người trẻ: sống ngay thẳng, bớt �
 
 Ghi chú bản dịch: bản Việt viết Phật và Tôn giả vào "thành Vương xá" khất thực, trong khi bản Hán ghi 舍衛城 (thành Xá-vệ), phù hợp với bối cảnh vườn Cấp Cô Độc. Bài giữ nguyên văn; nên hiểu là thành Xá-vệ.
 
-## 7. SA807 - Kinh Nhất-xa-năng-già-la (<span class="han">一奢能伽羅</span>)
+## 10. SA807 - Kinh Nhất-xa-năng-già-la (<span class="han">一奢能伽羅</span>)
 
 <div class="kinh"><div class="kinh-head">Hai tháng Phật an trú niệm hơi thở - SA 807 ¶1-8</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住一奢能伽羅林中。爾時，世尊告諸比丘：「我欲二月坐禪，諸比丘勿復往來，唯除送食比丘及布薩時。」爾時，世尊作是語已，即二月坐禪，無一比丘敢往來者，唯除送食及布薩時。爾時，世尊坐禪二月過已，從禪覺，於比丘僧前坐，告諸比丘：「若諸外道出家來問汝等：『沙門瞿曇於二月中云何坐禪？』汝應答言：『如來二月以安那般那念坐禪思惟住。』所以者何？我於此二月念安那般那，多住思惟，入息時念入息如實知，出息時念出息如實知。若長若短，一切身覺入息念如實知，一切身覺出息念如實知。身行休息入息念如實知，乃至滅出息念如實知。我悉知已，我時作是念：『此則麁思惟住，我今於此思惟止息已，當更修餘微細修住而住。』「爾時，我息止麁思惟已，即更入微細思惟，多住而住。時，有三天子，極上妙色，過夜來至我所。一天子作是言：『沙門瞿曇時到。』復有一天子言：『此非時到，是時向至。』第三天子言：『非為時到，亦非時向至，此則修住，是阿羅訶寂滅耳！』」佛告諸比丘：「若有正說，聖住、天住、梵住、學住、無學住、如來住，學人所不得當得，不到當到，不證當證，無學人現法樂住者，謂安那般那念，此則正說。所以者何？安那般那念者，是聖住、天住、梵住，乃至無學現法樂住。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -141,7 +190,7 @@ Ghi chú bản dịch: bản Việt viết Phật và Tôn giả vào "thành V�
 
 Chi tiết đáng chú ý: Phật mô tả chính mình cũng đi từ "tư duy thô" sang "tư duy vi tế". Niệm hơi thở không phải pháp dành riêng cho người mới, mà là chỗ an trú cả của bậc giác ngộ.
 
-## 8. SA808 - Kinh Ca-ma (<span class="han">迦摩</span>)
+## 11. SA808 - Kinh Ca-ma (<span class="han">迦摩</span>)
 
 <div class="kinh"><div class="kinh-head">An trú của bậc hữu học và của Như Lai - SA 808 ¶1-5</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住迦毘羅越尼拘律樹園中。爾時，釋氏摩訶男詣尊者迦磨比丘所，禮迦磨比丘足已，退坐一面，語迦磨比丘言：「云何？尊者迦磨！學住者為即是如來住耶？為學住異、如來住異？」迦磨比丘答言：「摩訶男！學住異、如來住異。摩訶男！學住者，斷五蓋多住。如來住者，於五蓋已斷已知，斷其根本，如截多羅樹頭，更不生長，於未來世成不生法。「一時，世尊住一奢能伽羅林中。爾時，世尊告諸比丘：『我欲於此一奢能伽羅林中二月坐禪，汝諸比丘勿使往來，唯除送食比丘及布薩時……』廣說如前，乃至『無學現法樂住。以是故知，摩訶男！學住異、如來住異。』」釋氏摩訶男聞迦磨比丘所說歡喜，從座起去。</p>

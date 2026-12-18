@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tap-a-ham", "sa59", "sa60", "sa61", "sa62", "sa67", "ngu-uan", "thien-dinh", "nga-kien", "tu-da-hoan", "niet-ban", "han-tang"]
 work: "Saṃyukta Āgama (Tạp A-hàm 雜阿含), T99 - nhóm kinh số 59, 60, 61, 62, 67"
-uids: ["sa59", "sa60", "sa61", "sa62", "sa64", "sa67"]
+uids: ["sa59", "sa60", "sa61", "sa62", "sa63", "sa64", "sa65", "sa66", "sa67"]
 heroImage: "/images/posts/sa59-67-hero-v1.webp"
 heroAlt: "Mặt hồ phẳng lặng phản chiếu bầu trời lúc chạng vạng, vài gợn sóng nhỏ, không có người - Năm thọ ấm: tập khởi, diệt tận và tu thiền tư cho tâm tĩnh lặng, Tạp A-hàm 59-67"
 faq:
@@ -102,7 +102,22 @@ Kinh cho thấy con đường có nhiều bậc: người tin theo, người hi�
 <span class="kinh-cite">SA 62 - T99 0016a20–b12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa62/vi/tue_sy-thang" target="_blank" rel="noopener">sa62/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 5. SA64 - Kệ Ưu-đà-na: không tôi, không của tôi
+## 5. SA63 - Chủ trương có ngã đều y nơi năm thọ ấm
+
+<div class="kinh"><div class="kinh-head">Chủ trương có ngã đều y nơi năm thọ ấm - SA 63 1-6</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「有五受陰？謂色受陰，受、想、行、識受陰。比丘！若沙門、婆羅門計有我，一切皆於此五受陰計有我。何等為五？諸沙門、婆羅門於色見是我、異我、相在；如是受、想、行、識，見是我、異我、相在。如是愚癡無聞凡夫，計我、無明、分別如是觀，不離我所；不離我所者，入於諸根；入於諸根已，而生於觸；六觸入所觸，愚癡無聞凡夫生苦樂，從是生此等及餘。謂六觸身，云何為六？謂眼觸入處，耳、鼻、舌、身、意觸入處。比丘！有意界、法界、無明界，無明觸所觸。愚癡無聞凡夫言有、言無、言有無、言非有非無、言我最勝、言我相似，我知、我見。「復次，比丘！多聞聖弟子住六觸入處，而能厭離無明，能生於明。彼於無明離欲而生於明，不有、不無、非有無、非不有無、非有我勝、非有我劣、非有我相似，我知、我見。作如是知、如是見已，所起前無明觸滅，後明觸集起。」佛說是經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp-cô-độc, rừng cây Kỳ-đà, nước Xá vệ. Bấy giờ, Thế Tôn nói với các Tỳ kheo:</p>
+<p class="viet">“Có năm thọ ấm. Ðó là, sắc thọ ấm; thọ, tưởng, hành, thức thọ ấm. Này Tỳ kheo, nếu có Sa-môn, Bà-la-môn nào chủ trương có ngã, thì tất cả y trên năm thọ ấm này mà chủ trương có ngã. Những gì là năm? Các Sa-môn, Bà-la-môn, ở nơi sắc thấy là ngã, khác ngã, hay ở trong nhau. Cũng vậy, ở nơi thọ, tưởng, hành, thức thấy là ngã, khác ngã, hay ở trong nhau. Như vậy, kẻ phàm phu ngu si không học, chấp ngã, vô minh, phân biệt mà quán sát như vậy, không lìa ngã sở Do không lìa nga sở, nhập vào các căn Khi nhập vào các căn rồi thì sẽ sanh ra xúc. Sáu xúc duyên vào những gì được xúc? Phàm phu ngu si không học sanh ra khổ vui, từ đó phát sanh ra cái này và những cái khác, đó là sáu xúc thân. Những gì là sáu? Xúc nhập xứ của mắt; xúc nhập xứ của tai, mũi, lưỡi, thân, ý.</p>
+<p class="viet">“Này Tỳ kheo, có ý giới, pháp giới, vô minh giới được chạm bởi vô minh xúc, phàm phu ngu si không học nói là hữu, nói là vô, nói là vừa hữu vừa vô, nói là chẳng phải hữu chẳng phải vô, nói là ta hơn hết, nói là tương tợ, ta biết, ta thấy.</p>
+<p class="viet">“Lại nữa, này Tỳ kheo, Ða văn Thánh đệ tử, khi trụ vào sáu xúc nhập xứ mà có thể nhàm chán xa lìa vô minh, có thể sanh ra minh. Người đó đối với vô minh mà ly dục, sanh ra minh, chẳng hữu, chẳng vô, chẳng phải vừa hữu vừa vô, chẳng phải chẳng hữu, chẳng vô, chẳng phải có ta hơn, chẳng phải có ta kém, chẳng phải có ta bằng, ta biết, ta thấy. Khi biết như vậy, thấy như vậy rồi thì vô minh xúc khởi lên trước kia sẽ diệt, và minh xúc sau sẽ tập khởi.”</p>
+<p class="viet">Bấy giờ, các Tỳ kheo sau khi nghe những điều Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 63 - T99 0016b14–c03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa63/vi/tue_sy-thang" target="_blank" rel="noopener">sa63/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Đức Phật dạy: sa-môn, bà-la-môn nào chủ trương có ngã thì đều y nơi năm thọ ấm mà chủ trương, thấy sắc là ngã, khác ngã, hay ở trong nhau, cho đến thức. Khi biết như vậy, thấy như vậy thì vô minh xúc trước kia diệt, minh xúc sau tập khởi.
+
+## 6. SA64 - Kệ Ưu-đà-na: không tôi, không của tôi
 
 <div class="kinh"><div class="kinh-head">Kệ Ưu-đà-na: không tôi, không của tôi - SA 64 1-25</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國東園鹿子母講堂。爾時，世尊晡時從禪起，出講堂，於堂陰中大眾前，敷座而坐。爾時，世尊歎優陀那偈：「法無有吾我，亦復無我所；我既非當有，我所何由生？比丘解脫此，則斷下分結。」時，有一比丘從座起，偏袒右肩，右膝著地，合掌白佛言：「世尊！云何『無吾我，亦無有我所；我既非當有，我所何由生？比丘解脫此，則斷下分結。』？」佛告比丘：「愚癡無聞凡夫計色是我、異我、相在；受、想、行、識，是我、異我、相在。多聞聖弟子不見色是我、異我、相在，不見受、想、行、識，是我、異我、相在；亦非知者，亦非見者。此色是無常，受、想、行、識是無常；色是苦，受、想、行、識是苦；色是無我，受、想、行、識是無我；此色非當有，受、想、行、識非當有；此色壞有，受、想、行、識壞有；故非我、非我所，我、我所非當有。如是解脫者，則斷五下分結。」時，彼比丘白佛言：「世尊！斷五下分結已，云何漏盡，無漏心解脫、慧解脫，現法自知作證具足住：『我生已盡，梵行已立，所作已作，自知不受後有。』？」佛告比丘：「愚癡凡夫、無聞眾生於無畏處而生恐畏。愚癡凡夫、無聞眾生怖畏無我、無我所，二俱非當生，佛說此經已，諸比丘聞佛所說，歡喜奉行。生滅以不樂及三種分別貪著等觀察是名優陀那</p>
@@ -136,7 +151,42 @@ Kinh cho thấy con đường có nhiều bậc: người tin theo, người hi�
 
 Thế Tôn nói kệ Ưu-đà-na: pháp không có tôi ta, cũng không của ta, Tỳ-kheo hiểu vậy thì đoạn hạ phần kết. Ngài giải: phàm phu chấp năm uẩn là ngã nên bị trói; Thánh đệ tử thấy năm uẩn vô thường, khổ, vô ngã, không ngã sở, nên đoạn năm hạ phần kết. Sau đó Ngài dạy tiếp về sự đoạn lậu, đạt tịch tĩnh, thanh lương.
 
-## 6. SA67 - Kinh Lục Nhập Xứ (<span class="han">六入處</span>)
+## 7. SA65 - Tu phương tiện thiền tư, quán sát như thật
+
+<div class="kinh"><div class="kinh-head">Tu phương tiện thiền tư, quán sát như thật - SA 65 1-7</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「常當修習方便禪思，內寂其心。所以者何？比丘常當修習方便禪思，內寂其心，如實觀察。云何如實觀察？此是色、此是色集、此是色滅；此是受、想、行、識，此是識集、此是識滅。「云何色集，受、想、行、識集？愚癡無聞凡夫於苦、樂、不苦不樂受，不如實觀察；此受集、受滅、受味、受患、受離不如實觀察故，於受樂著生取，取緣有，有緣生，生緣老、病、死、憂、悲、惱、苦。如是純大苦聚從集而生，是名色集，是名受、想、行、識集。「云何色滅，受、想、行、識滅？多聞聖弟子受諸苦、樂、不苦不樂受，如實觀察，受集、受滅、受味、受患、受離如實觀察故，於受樂著滅，著滅故取滅，取滅故有滅，有滅故生滅，生滅故老、病、死、憂、悲、惱、苦滅，如是純大苦聚皆悉得滅，是名色滅，受、想、行、識滅。「是故，比丘！常當修習方便禪思，內寂其心。比丘！禪思住，內寂其心，精勤方便，如實觀察。」佛說此經已，諸比丘聞佛所說，歡喜奉行。如觀察，如是分別、種種分別、知、廣知、種種知、親近、親近修習、入、觸、證二經，亦如是廣說。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp-cô-độc, rừng cây Kỳ-đà, nước Xá vệ. Bấy giờ, Thế Tôn nói với các Tỳ kheo:</p>
+<p class="viet">“Nên luôn luôn tu tập phương tiện thiền tư , cho trong tâm mình tĩnh lặng. Vì sao? Vì Tỳ kheo luôn tu tập phương tiện thiền tư, thì trong tâm mình sẽ được tĩnh lặng, nên quán sát như thật. Thế nào là quán sát như thật? Ðây là sắc, đây là sự tập khởi của sắc, đây là sự diệt tận của sắc; đây là thọ, tưởng, hành, thức, đây là sự tập khởi của …… thức, đây là sự đoạn tận của …… thức.</p>
+<p class="viet">“Thế nào là sự tập khởi của sắc? sự tập khởi của thọ, tưởng, hành, thức? Phàm phu ngu si vô học nên đối với các thọ khổ, vui, không khổ-không vui, không quán sát như thật rằng đây là sự tập khởi của thọ, sự diệt tận của thọ, vị ngọt của thọ, sự tai hại của thọ, sự xuất ly của thọ. Vì không biết quán sát như thật, nên đối với thọ lại ưa thích tham đắm mà sanh ra chấp thủ, và thủ duyên hữu, hữu duyên sanh, sanh duyên lão, bệnh, tử, ưu, bi, khổ, não; khối lớn đau khổ như vậy từ tập mà sanh. Ðó gọi là sự tập khởi của sắc. Ðó là sự tập khởi của thọ, tưởng, hành, thức.</p>
+<p class="viet">“Thế nào là sự diệt tận của sắc? Sự diệt tận của thọ, tưởng, hành, thức? Ða văn Thánh đệ tử đối với các thọ khổ, vui, không khổ-không vui, quán sát như thật rằng đây là sự tập khởi của thọ, sự diệt tận của thọ, vị ngọt của thọ, sự tai hại của thọ, sự xuất ly của thọ. Vì quán sát như thật nên đối với thọ sự ưa thích đắm trước bị đọan trừ. Vì sự đắm trước đã bị đọan trừ, nên chấp thủ cũng bị diệt. Vì thủ đã bị diệt, nên hữu cũng bị diệt. vì hữu đã bị diệt, nên sanh cũng bị diệt. Vì sanh đã bị diệt, cho nên lão, bệnh, tử, ưu, bi, khổ, não cũng bị diệt; khối lớn đau khổ như vậy tất cả đều diệt. Ðó gọi là sắc diệt. Ðó gọi là thọ, tưởng, hành, thức diệt. Cho nên này Tỳ kheo, hãy luôn luôn tu tập phương tiện thiền tư, cho tâm mình luôn tĩnh lặng. Tỳ kheo nào trụ vào thiền tư, thì bên trong tâm luôn tĩnh lặng. Hãy nổ lực siêng năng phương tiện quán sát như thật.”</p>
+<p class="viet">Bấy giờ, các Tỳ kheo sau khi nghe những điều Phật dạy, hoan hỷ phụng hành.</p>
+<p class="viet">Cũng như Kinh quán sát, cũng vậy, có 12 kinh tiếp theo là Phân biệt, Chủng chủng phân biệt, Tri, Quảng tri, Chủng chủng tri, Thân cận, Thân cận tu tập, Nhập, Xúc, và Chứng.</p>
+<span class="kinh-cite">SA 65 - T99 0017a24–b15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa65/vi/tue_sy-thang" target="_blank" rel="noopener">sa65/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Đức Phật dạy Tỳ-kheo nên luôn tu tập phương tiện thiền tư cho tâm tĩnh lặng, nhờ đó quán sát như thật: đây là sắc, đây là sự tập khởi, sự diệt tận của sắc, cho đến thức. Cuối kinh ghi có mười hai kinh tiếp theo cùng khuôn: Phân biệt, Tri, Quảng tri, Thân cận, Xúc, Chứng...
+
+## 8. SA66 - Thiền tư cho tâm tịch lặng
+
+<div class="kinh"><div class="kinh-head">Thiền tư cho tâm tịch lặng - SA 66 1-10</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「常當修習方便禪思，內寂其心。所以者何？修習方便禪思，內寂其心已，如實觀察。云何如實觀察？如實觀察此色、此色集、此色滅，此受、想、行、識，此識集、此識滅。「云何色集？云何受、想、行、識集？比丘！愚癡無聞凡夫不如實觀察色集、色味、色患、色離故，樂彼色，讚歎愛著，於未來世色復生。」受、想、行、識亦如是廣說。「彼色生，受、想、行、識生已，不解脫於色，不解脫於受、想、行、識。我說彼不解脫生、老、病、死、憂、悲、惱、苦，純大苦聚，是名色集，受、想、行、識集。「云何色滅，受、想、行、識滅？多聞聖弟子如實觀察色集、色滅、色味、色患、色離，如實知。如實知故，不樂於色，不讚歎色，不樂著色，亦不生未來色。」受、想、行、識亦如是廣說。「色不生，受、想、行、識不生故，於色得解脫，於受、想、行、識得解脫。我說彼解脫生、老、病、死、憂、悲、惱、苦聚，是名色滅，受、想、行、識滅。「是故，比丘！常當修習方便禪思，內寂其心，精勤方便，如實觀察。」佛說此經已，諸比丘聞佛所說，歡喜奉行。如觀察，如是乃至作證十二經，亦應廣說。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp-cô-độc, rừng cây Kỳ-đà, nước Xá vệ. Bấy giờ, Thế Tôn nói với các Tỳ kheo:</p>
+<p class="viet">“Nên luôn luôn tu tập phương tiện thiền tư, cho trong tâm mình tịch lặng. Vì sao? Vì nhờ tu tập phương tiện thiền tư, trong tâm mình đã tịch lặng, để quán sát như thật. Thế nào là quán sát như thật? Quán sát như thật rằng đây là sắc ; đây là sự tập khởi của sắc, sự diệt tận của sắc. Ðây là thọ, tưởng, hành, thức, sự tập khởi của …… thức , sự diệt tận của …… thức.</p>
+<p class="viet">“Thế nào là sự tập khởi của sắc? sự tập khởi của thọ, tưởng, hành, thức?</p>
+<p class="viet">“Này Tỳ kheo, phàm phu ngu si không học, không quán sát như thật về sự tập khởi của sắc, về vị ngọt của sắc, về sự tai hại của sắc, về sự xuất ly sắc, nên ưa muốn sắc kia, khen ngợi yêu đắm, nên sắc sẽ tái sanh lại vào đời vị lai. Ðối với thọ, tưởng, hành, thức cũng nói rộng như vậy. Khi sắc kia sanh; thọ, tưởng, hành, thức sanh, mà đối với sắc không giải thóat; đối với thọ, tưởng, hành, thức không giải thóat, Ta nói người đó sẽ không giải thóat sanh, lão, bệnh, tử, ưu, bi, khổ, não; thuần khối lớn đau khổ. Ðó gọi là sự tập khởi của sắc; là sự tập khởi của thọ, tưởng, hành, thức.</p>
+<p class="viet">“Thế nào là sự diệt tận của sắc, và sự diệt tận của thọ, tưởng, hành, thức?</p>
+<p class="viet">“Ða văn Thánh đệ tử quán sát như thật về sự tập khởi của sắc, sự diệt tận của sắc, vị ngọt của sắc, sự tai hại của sắc, sự xa lìa sắc, biết như thật. Do biết như thật nên không thích sắc, không khen ngợi sắc, không ưa đắm sắc, cũng không sanh ra sắc vị lai. Ðối với thọ, tưởng, hành, thức cũng nói rộng như vậy. Sắc không sanh; thọ, tưởng, hành, thức không sanh, do đó đối với sắc được giải thóat, đối với thọ, tưởng, hành, thức được giải thóat. Ta nói người này giải thóat sanh, lão, bệnh, tử, ưu, bi, khổ, não, thuần khối lớn đau khổ. Ðó gọi là sự diệt tận của sắc; là sự diệt tận của thọ, tưởng, hành, thức.</p>
+<p class="viet">“Cho nên, Tỳ kheo, nên luôn luôn tu tập phương tiện thiền tư, để bên trong tâm mình tịch lặng, và tinh tấn siệng năng phương tiện quán sát như thật.”</p>
+<p class="viet">Bấy giờ, các Tỳ kheo sau khi nghe những điều Phật dạy, hoan hỷ phụng hành.</p>
+<p class="viet">Cũng như Kinh quán sát, cũng vậy, cho đến Kinh Tác chứng, gồm 12, cũng cần diễn rộng.</p>
+<span class="kinh-cite">SA 66 - T99 0017b17–c09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa66/vi/tue_sy-thang" target="_blank" rel="noopener">sa66/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Kinh lặp lại lời dạy SA65 với nhấn mạnh tâm tịch lặng là nền để quán sát như thật sự tập khởi và diệt tận của năm uẩn. Kinh cũng ghi rằng từ Kinh quán sát cho đến Kinh Tác chứng gồm mười hai kinh cần diễn rộng như vậy.
+
+## 9. SA67 - Kinh Lục Nhập Xứ (<span class="han">六入處</span>)
 
 <div class="kinh"><div class="kinh-head">Tu thiền tư để quán như thật - SA 67 ¶1-7</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「常當修習方便禪思，內寂其心。所以者何？比丘！修習方便禪思，內寂其心已，如實觀察。云何如實觀察？如實知此色、此色集、此色滅；此受、想、行、識，此識集、此識滅。「云何色集，受、想、行、識集？愚癡無聞凡夫不如實知色集、色滅、色味、色患、色離。不如實知故，樂著彼色，讚歎於色；樂著於色，讚歎色故取；取緣有，有緣生，生緣老、死、憂、悲、惱、苦。如是純大苦聚生，是名色集，受、想、行、識集。「云何色滅，受、想、行、識滅？多聞聖弟子如實知色集、色滅、色味、色患、色離。如實知故，不樂著色，不讚歎色；不樂著、讚歎色故，愛樂滅；愛樂滅故取滅，取滅故有滅，有滅故生滅，生滅故老、病、死、憂、悲、惱、苦滅，如是純大苦聚滅。云何多聞聖弟子如實知受、想、行、識？識集、識滅、識味、識患、識離如實知？知彼故不樂著彼識，不讚歎於識；不樂著、讚歎識故，樂愛滅；樂愛滅故取滅，取滅故有滅，有滅故生滅，生滅故老、病、死、憂、悲、惱、苦滅，如是純大苦聚滅，皆悉得滅。比丘！是名色滅，受、想、行、識滅。「比丘！常當修習方便禪思，內寂其心。」佛說此經已，諸比丘聞佛所說，歡喜奉行。如觀察，乃至作證十二經，亦如是廣說。</p>

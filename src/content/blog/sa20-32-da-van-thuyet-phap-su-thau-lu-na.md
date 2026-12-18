@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tap-a-ham", "sa20", "sa25", "sa28", "sa29", "sa32", "da-van", "ngu-uan", "niet-ban", "vo-nga", "sariputta", "han-tang"]
 work: "Saṃyukta Āgama (Tạp A-hàm 雜阿含), T99 - nhóm kinh số 20, 25, 28, 29, 32"
-uids: ["sa20", "sa21", "sa22", "sa23", "sa24", "sa25", "sa28", "sa29", "sa32"]
+uids: ["sa20", "sa21", "sa22", "sa23", "sa24", "sa25", "sa26", "sa27", "sa28", "sa29", "sa30", "sa31", "sa32"]
 heroImage: "/images/posts/sa20-32-hero-v1.webp"
 heroAlt: "Chồng sách cũ đặt cạnh cửa sổ gỗ mở ra rừng trúc, ánh nắng sớm, không có người - Thế nào là đa văn, Thuyết pháp sư và Niết-bàn ngay hiện tại, Tạp A-hàm 20-32"
 faq:
@@ -161,7 +161,48 @@ Lần này Thế Tôn tự nêu câu hỏi ấy cho La-hầu-la, và La-hầu-la
 
 Đa văn ở đây không đo bằng số kinh đã nghe, mà bằng việc nghe xong tâm có bớt dính mắc hay không.
 
-## 7. SA28 - Kinh Kiến Pháp Niết-bàn (<span class="han">見法涅槃</span>)
+## 7. SA26 - Thế nào gọi là Pháp sư
+
+<div class="kinh"><div class="kinh-head">Thế nào gọi là Pháp sư - SA 26 1-12</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，有異比丘來詣佛所，頭面禮足，却住一面，白佛言：「如世尊所說法師，云何名為法師？」佛告比丘：「善哉！善哉！汝今欲知如來所說法師義耶？」比丘白佛：「唯然，世尊！」佛告比丘：「諦聽，善思，當為汝說。」佛告比丘：「若於色說是生厭、離欲、滅盡、寂靜法者，是名法師；若於受、想、行、識，說是生厭、離欲、滅盡、寂靜法者，是名法師，是名如來所說法師。」時，彼比丘聞佛所說，踊躍歡喜，作禮而去。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, có một Tỳ-kheo kia, đến chỗ Phật, đầu mặt lạy sát chân Phật, rồi đứng qua một bên, bạch Phật rằng:</p>
+<p class="viet">“Như Thế Tôn nói ‘Pháp sư.’ Vậy thế nào gọi là Pháp sư?”</p>
+<p class="viet">Phật bảo Tỳ-kheo:</p>
+<p class="viet">“Lành thay! Lành thay! Nay ngươi muốn biết những gì mà Như Lai đã nói về nghĩa Pháp sư phải không?”</p>
+<p class="viet">Tỳ-kheo bạch Phật:</p>
+<p class="viet">“Thưa vâng, bạch Thế Tôn.”</p>
+<p class="viet">Phật bảo Tỳ-kheo:</p>
+<p class="viet">“Hãy lắng nghe và suy nghĩ kỹ, Ta sẽ vì ngươi mà nói.”</p>
+<p class="viet">Phật bảo Tỳ-kheo:</p>
+<p class="viet">“Nếu người nào đối với sắc mà nói pháp khiến sanh ra yểm ly, ly dục, diệt tận, tịch tĩnh, thì đó gọi là Pháp sư. Nếu người nào đối với thọ, tưởng, hành, thức mà nói pháp khiến sanh yểm ly, ly dục, diệt tận, tịch tĩnh, thì gọi đó là Pháp sư. Đó cũng gọi là những gì mà Như Lai đã nói về Pháp sư.”</p>
+<p class="viet">Tỳ-kheo kia sau khi nghe những lời Phật dạy, phấn khởi vui mừng, lạy Phật mà lui.</p>
+<span class="kinh-cite">SA 26 - T99 0005c10–c19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa26/vi/tue_sy-thang" target="_blank" rel="noopener">sa26/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Một Tỳ-kheo hỏi Phật thế nào gọi là Pháp sư. Đức Phật dạy: ai đối với sắc, thọ, tưởng, hành, thức mà nói pháp hướng đến yểm ly, ly dục, diệt tận, tịch tĩnh, người ấy gọi là Pháp sư. Danh xưng Pháp sư ở đây không đo bằng tài thuyết giảng, mà bằng chỗ lời nói có dẫn người nghe đến xa lìa năm uẩn hay không.
+
+## 8. SA27 - Pháp thứ pháp hướng
+
+<div class="kinh"><div class="kinh-head">Pháp thứ pháp hướng - SA 27 1-11</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，有異比丘來詣佛所，頭面作禮，却住一面，白佛言：「如世尊說法次法向，云何法次法向？」佛告比丘：「善哉！善哉！汝今欲知法次法向耶？」比丘白佛：「唯然，世尊！」佛告比丘：「諦聽，善思，當為汝說。比丘！於色向厭、離欲、滅盡，是名法次法向；如是受、想、行、識，於識向厭、離欲、滅盡，是名法次法向。」時，彼比丘聞佛所說，踊躍歡喜，作禮而去。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, có một Tỳ-kheo kia, đến chỗ Đức Phật, đầu mặt làm lễ, rồi đứng qua một bên, bạch Phật rằng:</p>
+<p class="viet">“Như Đức Thế Tôn nói ‘Pháp thứ pháp hướng.’ Vậy thế nào là Pháp thứ pháp hướng?”</p>
+<p class="viet">Phật bảo Tỳ-kheo:</p>
+<p class="viet">“Lành thay! Lành thay! Nay ngươi muốn biết Pháp thứ pháp hướng phải không?”</p>
+<p class="viet">Tỳ-kheo bạch Phật:</p>
+<p class="viet">“Thưa vâng, bạch Thế Tôn.”</p>
+<p class="viet">Phật bảo Tỳ-kheo:</p>
+<p class="viet">“Hãy lắng nghe và suy nghĩ kỹ, Ta sẽ vì ngươi mà nói.</p>
+<p class="viet">“Này Tỳ-kheo, đối với sắc mà hướng đến yểm ly, ly dục, diệt tận, thì gọi đó là Pháp thứ pháp hướng. Cũng vậy đối với thọ, tưởng, hành, thức mà hướng đến yểm ly, ly dục, diệt tận, thì đó gọi là Pháp thứ pháp hướng.”</p>
+<p class="viet">Tỳ-kheo kia sau khi nghe những lời Phật dạy, phấn khởi vui mừng, lạy Phật mà lui.</p>
+<span class="kinh-cite">SA 27 - T99 0005c21–c28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa27/vi/tue_sy-thang" target="_blank" rel="noopener">sa27/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Cùng khuôn với SA26, kinh này định nghĩa "Pháp thứ pháp hướng": hướng đến yểm ly, ly dục, diệt tận đối với sắc, thọ, tưởng, hành, thức. Tức là sự thực hành đi đúng thứ lớp theo pháp, lấy chỗ buông lìa năm uẩn làm hướng đi.
+
+## 9. SA28 - Kinh Kiến Pháp Niết-bàn (<span class="han">見法涅槃</span>)
 
 <div class="kinh"><div class="kinh-head">Niết-bàn ngay trong hiện tại - SA 28 ¶1-6</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，有異比丘來詣佛所，頭面禮足，却住一面，白佛言：「世尊！如世尊所說，得見法涅槃，云何比丘得見法涅槃？」佛告比丘：「善哉！善哉！汝今欲知見法涅槃耶？」比丘白佛：「唯然，世尊！」佛告比丘：「諦聽，善思，當為汝說。」佛告比丘：「於色生厭、離欲、滅盡，不起諸漏，心正解脫，是名比丘見法涅槃；如是受、想、行、識，於識生厭、離欲、滅盡，不起諸漏，心正解脫，是名比丘見法涅槃。」時，彼比丘聞佛所說，踊躍歡喜，作禮而去。</p>
@@ -181,7 +222,7 @@ Lần này Thế Tôn tự nêu câu hỏi ấy cho La-hầu-la, và La-hầu-la
 <span class="kinh-cite">SA 28 - T99 0006a01–a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa28/vi/tue_sy-thang" target="_blank" rel="noopener">sa28/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 8. SA29 - Kinh Tam-mật-ly-đề (<span class="han">三密離提</span>)
+## 10. SA29 - Kinh Tam-mật-ly-đề (<span class="han">三密離提</span>)
 
 <div class="kinh"><div class="kinh-head">Thuyết pháp sư - SA 29 ¶1-7</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，有異比丘名三蜜離提，來詣佛所，頭面禮足，却住一面，白佛言：「如世尊說說法師。云何名為說法師？」佛告比丘：「汝今欲知說法師義耶？」比丘白佛：「唯然，世尊！」佛告比丘：「諦聽，善思，當為汝說。若比丘於色說厭、離欲、滅盡，是名說法師。如是於受、想、行、識，於識說厭、離欲、滅盡，是名說法師。」時，彼比丘聞佛所說，踊躍歡喜，作禮而去。多聞、善說法  向法及涅槃<br> 三蜜離提問  云何說法師</p>
@@ -203,7 +244,86 @@ Lần này Thế Tôn tự nêu câu hỏi ấy cho La-hầu-la, và La-hầu-la
 <span class="kinh-cite">SA 29 - T99 0006a13–a23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa29/vi/tue_sy-thang" target="_blank" rel="noopener">sa29/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 9. SA32 - Kinh Thâu-lũ-na (<span class="han">輸屢那</span>)
+## 11. SA30 - Tôn giả Xá-lợi-phất dạy Thâu-lũ-na về năm uẩn
+
+<div class="kinh"><div class="kinh-head">Tôn giả Xá-lợi-phất dạy Thâu-lũ-na về năm uẩn - SA 30 1-28</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住王舍城迦蘭陀竹園。爾時，尊者舍利弗在耆闍崛山中。時，有長者子名輸屢那。日日遊行，到耆闍崛山，詣尊者舍利弗，問訊起居已，却坐一面，語舍利弗言：「若諸沙門、婆羅門於無常色、變易、不安隱色言：『我勝、我等、我劣。』何故沙門、婆羅門作如是想，而不見真實？若沙門、婆羅門於無常、變易、不安隱受、想、行、識而言：『我勝、我等、我劣。』何故沙門、婆羅門作如是想，而不見真實？「若沙門、婆羅門於無常色、不安隱色、變易言：『我勝、我等、我劣。』何所計而不見真實？於無常、變易、不安隱受、想、行、識言：『我勝、我等、我劣。』何所計而不見真實？」「輸屢那！於汝意云何？色為常、為無常耶？」答言：「無常。」「輸屢那！若無常，為是苦耶？」答言：「是苦。」「輸屢那！若無常、苦，是變易法，於意云何？聖弟子於中見色是我、異我、相在不？」答言：「不也。」「輸屢那！於意云何？受、想、行、識為常、為無常？」答言：「無常。」「若無常，是苦耶？」答言：「是苦。」「輸屢那！識若無常、苦，是變易法，於意云何？聖弟子於中見識是我、異我、相在不？」答言：「不也。」「輸屢那！當知色，若過去、若未來、若現在，若內、若外，若麁、若細，若好、若醜，若遠、若近，彼一切色不是我、不異我、不相在，是名如實知。如是受、想、行、識，若過去、若未來、若現在，若內、若外，若麁、若細，若好、若醜，若遠、若近，彼一切識不是我、不異我、不相在，是名如實知。輸屢那！如是於色、受、想、行、識生厭，離欲、解脫，解脫知見：『我生已盡，梵行已立，所作已作，自知不受後有。』」時，舍利弗說是經已，長者子輸屢那遠塵離垢，得法眼淨。時，長者子輸屢那見法得法，不由於他，於正法中，得無所畏。從坐起，偏袒右肩，胡跪合掌，白舍利弗言：「我今已度，我從今日歸依佛、歸依法、歸依僧，為優婆塞。我從今日已，盡壽命，清淨歸依三寶。」時，長者子輸屢那聞舍利弗所說，歡喜踊躍，作禮而去。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Trúc, khu Ca-lan-đà trong thành Vương xá. Bấy giờ Tôn giả Xá-lợi-phất ở trong núi Kỳ-xà-quật.</p>
+<p class="viet">Lúc ấy có con của một trưởng giả tên là Thâu-lũ-na, hằng ngày du hành đến núi Kỳ-xà-quật và ghé chỗ Tôn giả Xá-lợi-phất, sau khi chào đón thăm hỏi rồi, ngồi qua một bên, nói với Tôn giả Xá-lợi-phất rằng:</p>
+<p class="viet">“Có một số Sa-môn, Bà-la-môn đối với sắc vốn vô thường, biến dịch, không an ổn mà nói rằng, ‘Ta hơn, ta bằng, ta kém.’ Tại sao số Sa-môn, Bà-la-môn này lại có ý tưởng như vậy, mà không thấy cái chân thật? Cũng vậy, một số Sa-môn, Bà-la-môn đối với thọ, tưởng, hành, thức vốn vô thường, biến dịch, không an ổn, mà nói là: ‘Ta hơn, ta bằng, ta kém.’ Tại sao số Sa-môn, Bà-la-môn này lại có ý tưởng như vậy, mà không thấy cái chân thật?</p>
+<p class="viet">“Có một số Sa-môn, Bà-la-môn đối với sắc vốn vô thường, không an ổn, biến dịch mà nói rằng, ‘Ta hơn, ta bằng, ta kém.’ Vậy, do quan điểm gì mà họ không thấy cái chân thật? Cũng vậy đối với thọ, tưởng, hành, thức vốn vô thường, biến dịch, không an ổn, mà nói rằng, ‘Ta hơn, ta bằng, ta kém.’ Vậy, do quan điểm gì mà họ không thấy cái chân thật? Này Thâu-lũ-na, ý ông thế nào? Sắc là thường hay vô thường?”</p>
+<p class="viet">Đáp:</p>
+<p class="viet">“Là vô thường.”</p>
+<p class="viet">“Này Thâu-lũ-na, nếu là vô thường, thì có phải là khổ không?”</p>
+<p class="viet">Đáp:</p>
+<p class="viet">“Là khổ.”</p>
+<p class="viet">“Này Thâu-lũ-na, nếu vô thường là khổ, thì nó là pháp biến dịch. Ý ông thế nào? Là Thánh đệ tử có nên ở trong đó thấy rằng sắc là ngã, khác ngã, hay ở trong nhau không?”</p>
+<p class="viet">Đáp:</p>
+<p class="viet">“Không.”</p>
+<p class="viet">“Này Thâu-lũ-na, ý ông thế nào, thọ, tưởng, hành, thức là thường hay vô thường?”</p>
+<p class="viet">Đáp:</p>
+<p class="viet">“Là vô thường.”</p>
+<p class="viet">“Nếu là vô thường, thì có phải là khổ không?”</p>
+<p class="viet">Đáp:</p>
+<p class="viet">“Là khổ.”</p>
+<p class="viet">“Này Thâu-lũ-na, thức nếu là vô thường là khổ, thì chúng là pháp biến dịch. Ý ông thế nào, Thánh đệ tử có nên ở trong đó thấy rằng thức là ngã, khác ngã, hay ở trong nhau không?”</p>
+<p class="viet">Đáp:</p>
+<p class="viet">“Không.”</p>
+<p class="viet">“Này Thâu-lũ-na, nên biết rằng, sắc quá khứ, hoặc vị lai, hoặc hiện tại; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần; tất cả những sắc ấy đều không phải là ngã, không phải khác ngã, không ở trong nhau. Đó gọi là biết như thật.</p>
+<p class="viet">“Này Thâu-lũ-na, cũng vậy, đối với thọ, tưởng, hành, thức hoặc quá khứ, hoặc vị lai, hoặc hiện tại; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần; tất cả những thứ ấy không phải là ngã, không phải khác ngã, không ở trong nhau. Đó gọi là biết như thật.</p>
+<p class="viet">“Này Thâu-lũ-na, đối với sắc, thọ, tưởng, hành, thức sanh tâm yểm ly, ly dục, giải thoát, giải thoát tri kiến, biết rằng: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
+<p class="viet">Khi Tôn giả Xá-lợi-phất nói kinh này xong, Thâu-lũ-na, con trưởng giả, xa lìa được trần cấu, được mắt pháp thanh tịnh. Bấy giờ, Thâu-lũ-na, con trưởng giả, thấy pháp, chứng đắc pháp, không do từ ai khác, ở trong chánh pháp được vô sở úy, từ nơi chỗ ngồi đứng dậy, trịch áo vai bên phải, quỳ gối chắp tay, bạch Tôn giả Xá-lợi-phất rằng:</p>
+<p class="viet">“Nay, con đã được độ. Từ hôm nay con xin quy y Phật, quy y Pháp, quy y Tăng, làm Ưu-bà-tắc. Từ hôm nay cho đến suốt đời con luôn thanh tịnh quy y Tam bảo.”</p>
+<p class="viet">Khi Thâu-lũ-na con trưởng giả đã được nghe những gì Tôn giả Xá-lợi-phất dạy rồi, phấn khởi vui mừng, làm lễ mà lui.</p>
+<span class="kinh-cite">SA 30 - T99 0006a25–c03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa30/vi/tue_sy-thang" target="_blank" rel="noopener">sa30/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Tại núi Kỳ-xà-quật, Tôn giả Xá-lợi-phất dạy Thâu-lũ-na con trưởng giả rằng sa-môn, bà-la-môn nào y nơi sắc vô thường, biến dịch mà nói "ta hơn, ta bằng, ta kém" là do không thấy như thật. Nghe pháp xong, Thâu-lũ-na thấy pháp, quy y Tam bảo làm Ưu-bà-tắc.
+
+## 12. SA31 - Thâu-lũ-na hỏi về biết như thật năm uẩn
+
+<div class="kinh"><div class="kinh-head">Thâu-lũ-na hỏi về biết như thật năm uẩn - SA 31 1-33</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住王舍城迦蘭陀竹園。爾時，尊者舍利弗在耆闍崛山。時，有長者子名輸屢那，日日遊行，到耆闍崛山，詣舍利弗所，頭面禮足，却坐一面。時，舍利弗謂：「輸屢那！若沙門、婆羅門於色不如實知，色集不如實知，色滅不如實知，色滅道跡不如實知故，輸屢那！當知此沙門、婆羅門不堪能斷色。如是沙門、婆羅門於受、想、行、識不如實知，識集不如實知，識滅不如實知，識滅道跡不如實知故，不堪能斷識。「輸屢那！若沙門、婆羅門於色如實知，色集如實知，色滅如實知，色滅道跡如實知故，輸屢那！當知此沙門、婆羅門堪能斷色。如是，輸屢那！若沙門、婆羅門於受、想、行、識如實知，識集如實知，識滅如實知，識滅道跡如實知故，輸屢那！當知此沙門、婆羅門堪能斷識。「輸屢那！於意云何？色為常、為無常耶？」答言：「無常。」又問：「若無常者，是苦耶？」答言：「是苦。」舍利弗言：「若色無常、苦者，是變易法，聖弟子寧於中見色是我、異我、相在不？」答言：「不也。」「輸屢那！如是受、想、行、識為常、為無常耶？」答言：「無常。」又問：「若無常者，是苦耶？」答言：「是苦。」又問：「若無常、苦者，是變易法，聖弟子寧於中見識是我、異我、相在不？」答曰：「不也。」「輸屢那！當知色，若過去、若未來、若現在，若內、若外，若麁、若細、若好、若醜，若遠、若近，於一切色不是我、不異我、不相在，是名如實知。輸屢那！聖弟子於色生厭、離欲、解脫，解脫生、老、病、死、憂、悲、苦、惱。「如是受、想、行、識，若過去、若未來、若現在，若內、若外，若麁、若細，若好、若醜，若遠、若近，彼一切識不是我、不異我、不相在，是名如實知。輸屢那！聖弟子於識生厭、離欲、解脫，解脫生、老、病、死、憂、悲、苦、惱。」時，輸屢那聞舍利弗所說，歡喜踊躍，作禮已，去。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Trúc, khu Ca-lan-đà trong thành Vương xá. Bấy giờ Tôn giả Xá-lợi-phất ở trong núi Kỳ-xà-quật.</p>
+<p class="viet">Lúc ấy có con của một trưởng giả tên là Thâu-lũ-na, hằng ngày du hành đến núi Kỳ-xà-quật và ghé chỗ Tôn giả Xá-lợi-phất, sau khi chào đón thăm hỏi rồi, ngồi qua một bên.</p>
+<p class="viet">Bấy giờ, Tôn giả Xá-lợi-phất nói với Thâu-lũ-na:</p>
+<p class="viet">“Nếu Sa-môn, Bà-la-môn nào mà không biết như thật về sắc, không biết như thật sự tập khởi của sắc, không biết như thật sự diệt tận của sắc, không biết như thật con đường đưa đến sự diệt tận của sắc; Thâu-lũ-na, nên biết rằng Sa-môn, Bà-la-môn này không đủ khả năng để đoạn trừ sắc. Cũng vậy, nếu Sa-môn, Bà-la-môn nào mà không biết như thật về thọ, tưởng, hành và thức; không biết như thật về sự tập khởi của chúng, không biết như thật về sự diệt tận của chúng, không biết như thật về con đường đưa đến sự diệt tận của chúng, thì họ không đủ khả năng đoạn trừ chúng.</p>
+<p class="viet">“Này Thâu-lũ-na, nếu có Sa-môn, Bà-la-môn nào mà biết như thật về sắc, biết như thật về sự tập khởi của sắc, biết như thật về sự diệt tận của sắc, biết như thật về con đường đưa đến sự diệt tận của sắc; Thâu-lũ-na, nên biết rằng Sa-môn, Bà-la-môn này đủ khả năng đoạn trừ sắc. Cũng vậy, này Thâu-lũ-na nếu Sa-môn, Bà-la-môn nào mà biết như thật về với thọ, tưởng, hành và thức, biết như thật về sự tập khởi của chúng, biết như thật về sự diệt tận của chúng, biết như thật về con đường đưa đến sự diệt tận của chúng; Thâu-lũ-na, nên biết rằng Sa-môn, Bà-la-môn này đủ khả năng đoạn trừ chúng.</p>
+<p class="viet">“Này Thâu-lũ-na, ý ông thế nào? Sắc là thường hay vô thường?”</p>
+<p class="viet">Đáp:</p>
+<p class="viet">“Là vô thường.”</p>
+<p class="viet">Lại hỏi:</p>
+<p class="viet">“Nếu là vô thường, thì có phải là khổ không?”</p>
+<p class="viet">Đáp:</p>
+<p class="viet">“Là khổ.”</p>
+<p class="viet">Tôn giả Xá-lợi-phất bảo:</p>
+<p class="viet">“Nếu sắc là vô thường, là khổ, thì nó là pháp biến dịch. Thánh đệ tử có nên ở trong đó thấy sắc là ngã, khác ngã, hay ở trong nhau không?”</p>
+<p class="viet">Đáp:</p>
+<p class="viet">“Không.”</p>
+<p class="viet">“Này Thâu-lũ-na, cũng vậy, thọ, tưởng, hành, thức là thường hay vô thường?”</p>
+<p class="viet">Đáp:</p>
+<p class="viet">“Là vô thường.”</p>
+<p class="viet">Lại hỏi:</p>
+<p class="viet">“Nếu là vô thường, thì có phải là khổ không?”</p>
+<p class="viet">Đáp:</p>
+<p class="viet">“Là khổ.”</p>
+<p class="viet">Lại hỏi:</p>
+<p class="viet">“Nếu vô thường là khổ, thì nó là pháp biến dịch. Thánh đệ tử có nên ở trong đó thấy chúng là ngã, khác ngã, hay ở trong nhau không?”</p>
+<p class="viet">Đáp:</p>
+<p class="viet">“Không.”</p>
+<p class="viet">“Này Thâu-lũ-na, nên biết sắc quá khứ, hoặc vị lai, hoặc hiện tại; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần; đối với tất cả sắc không là ngã, không khác ngã, không ở trong nhau. Đó gọi là biết như thật.</p>
+<p class="viet">“Này Thâu-lũ-na, Thánh đệ tử đối với sắc nên sanh tâm yểm ly, ly dục, giải thoát, giải thoát sanh, già, bệnh, chết, ưu bi, khổ não.</p>
+<p class="viet">“Cũng vậy, thọ, tưởng, hành, thức quá khứ, hoặc vị lai, hoặc hiện tại; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần; tất cả chúng không phải là ngã, không phải khác ngã, không ở trong nhau. Đó gọi là biết như thật.</p>
+<p class="viet">“Này Thâu-lũ-na, Thánh đệ tử đối với chúng nên sanh tâm yểm ly, ly dục, giải thoát, giải thoát sanh, già, bệnh, chết, ưu bi, khổ não.”</p>
+<p class="viet">Khi Thâu-lũ-na đã nghe những gì từ Tôn giả Xá-lợi-phất dạy rồi, phấn khởi vui mừng, làm lễ mà lui.</p>
+<span class="kinh-cite">SA 31 - T99 0006c05–0007a09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa31/vi/tue_sy-thang" target="_blank" rel="noopener">sa31/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Tiếp nối SA30, Tôn giả Xá-lợi-phất dạy Thâu-lũ-na biết như thật sắc, sự tập khởi, sự diệt và con đường đưa đến diệt của sắc, cho đến thức. Biết như thật như vậy thì sanh tâm yểm ly, ly dục, giải thoát khỏi sanh, già, bệnh, chết, ưu bi, khổ não.
+
+## 13. SA32 - Kinh Thâu-lũ-na (<span class="han">輸屢那</span>)
 
 <div class="kinh"><div class="kinh-head">Biết như thật năm uẩn - SA 32 ¶1-13</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住王舍城迦蘭陀竹園。爾時，尊者舍利弗在耆闍崛山。時，有長者子名輸屢那，日日遊行，到耆闍崛山，詣舍利弗所，頭面禮足，却坐一面。時，舍利弗告輸屢那：「若沙門、婆羅門於色不如實知，色集不如實知，色滅不如實知，色味不如實知，色患不如實知，色離不如實知故，不堪能超越色。若沙門、婆羅門於受、想、行、識不如實知，識集不如實知，識滅不如實知，識味不如實知，識患不如實知，識離不如實知故，此沙門、婆羅門不堪能超越識。「若沙門、婆羅門於色、色集、色滅、色味、色患、色離如實知，此沙門、婆羅門堪能超越色。若沙門、婆羅門於受、想、行、識、識集、識滅、識味、識患、識離如實知，此沙門、婆羅門堪能超越識。「輸屢那！於汝意云何？色為常、為無常耶？」答言：「無常。」「無常者，為苦耶？」答言：「是苦。」「輸屢那！若色無常、苦，是變易法，聖弟子於中寧有是我、異我、相在不？」答言：「不也。」「輸屢那！於汝意云何？如是受、想、行、識為常、為無常？」答言：「無常。」「若無常者，是苦耶？」答言：「是苦。」「輸屢那！若無常、苦，是變易法，聖弟子於中寧有是我、異我、相在不？」答言：「不也。」「輸屢那！當知色，若過去、若未來、若現在，若內、若外，若麁、若細，若好、若醜，若遠、若近，於一切色不是我、不異我、不相在，是名如實知。「輸屢那！受、想、行、識，若過去、若未來、若現在，若內、若外，若麁、若細，若好、若醜，若遠、若近，於一切識不是我、不異我、不相在，是名如實知。「輸屢那！聖弟子於此五受陰正觀非我、非我所。如是正觀，於諸世間無所攝受；無攝受者，則無所著；無所著者，自得涅槃：『我生已盡，梵行已立，所作已作，自知不受後有。』」時，長者子輸屢那聞舍利弗所說，歡喜踊躍，作禮而去。</p>

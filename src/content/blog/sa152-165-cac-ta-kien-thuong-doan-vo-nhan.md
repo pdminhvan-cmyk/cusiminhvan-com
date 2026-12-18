@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tap-a-ham", "sa152", "sa153", "sa154", "sa155", "sa156", "sa157", "sa158", "sa159", "sa160", "sa164", "sa165", "ta-kien", "thuong-kien", "doan-kien", "nhan-qua", "vo-nga", "han-tang", "tuong-duong-pali"]
 work: "Saṃyukta Āgama (Tạp A-hàm 雜阿含), T99 - nhóm kinh số 152, 153, 154, 155, 156, 157, 158, 159, 160, 164, 165"
-uids: ["sa152", "sa153", "sa154", "sa155", "sa156", "sa157", "sa158", "sa159", "sa160", "sa164", "sa165"]
+uids: ["sa152", "sa153", "sa154", "sa155", "sa156", "sa157", "sa158", "sa159", "sa160", "sa161", "sa162", "sa163", "sa164", "sa165"]
 heroImage: "/images/posts/sa152-165-hero-v1.webp"
 heroAlt: "Nhiều lối mòn tỏa ra từ một ngã tư giữa đồng cỏ khô, trời u ám, không có người - Các tà kiến thời Phật: thường còn, chết là hết, không nhân không duyên, Tạp A-hàm 152-165"
 faq:
@@ -162,7 +162,52 @@ Phủ nhận nghiệp báo và cha mẹ, kiến chấp này cắt đứt nền t
 <span class="kinh-cite">SA 160 - T99 0044b12–b15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa160/vi/tue_sy-thang" target="_blank" rel="noopener">sa160/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 10. SA164 - Kinh Phong Bất Xuy (<span class="han">風不吹</span>)
+## 10. SA161 - Tà kiến không bố thí, không quả báo
+
+<div class="kinh"><div class="kinh-head">Tà kiến không bố thí, không quả báo - SA 161 1-6</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「何所有故，何所起？何所繫著，何所見我？令諸眾生作如是見、如是說：『謂七身非作、非作所作，非化、非化所化，不殺、不動、堅實。何等為七？所謂地身、水身、火身、風身、樂、苦、命。此七種身非作、非作所作，非化、非化所化，不殺、不動、堅實、不轉、不變、不相逼迫。若福、若惡、若福惡，若苦、若樂、若苦樂，若士梟、士首，亦不逼迫世間。若命、若身、七身間間容刀往返，亦不害命，於彼無殺、無殺者，無繫、無繫者，無念、無念者，無教、無教者。』？」諸比丘白佛：「世尊是法根、法眼、法依……」如是廣說，次第如上三經。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
+<p class="viet">“Do có cái gì, do khởi cái gì, do hệ lụy cái gì, do đắm đuối cái gì, do thấy ngã nơi cái gì, khiến cho chúng sanh thấy như vầy, nói như vầy: ‘Có bảy thân, chẳng phải tạo tác, chẳng phải là được tạo tác; chẳng phải biến hóa, chẳng phải là được biến hóa, là chắc thật, không dao động, không giết. Những gì là bảy? Đó là: thân đất, thân nước, thân lửa, thân gió, khổ, lạc, mạng. Bảy loại thân này chẳng phải tạo tác, chẳng phải là được tạo tác; chẳng phải biến hóa, chẳng phải là được biến hóa, là chắc thật, không dao động, không giết, không chuyển, không biến, không bức bách nhau; hoặc phước, hoặc ác, hoặc phước ác; hoặc khổ, hoặc vui, hoặc khổ vui; hoặc người bị bêu đầu, hoặc người chém đầu, cũng không bức bách thế gian; hoặc mạng, hoặc thân, trong khoảng bảy thân, chịu đựng đao đâm qua lại cũng không hại mạng; ở đây không giết, không người giết; không trói buộc, không người trói buộc; không nhớ nghĩ, không người nhớ nghĩ; không dạy dỗ, không người dạy dỗ?”</p>
+<p class="viet">Các Tỳ-kheo bạch Phật:</p>
+<p class="viet">“Thế Tôn là gốc pháp, là mắt pháp, là sở y của pháp. (…)”</p>
+<p class="viet">Chi tiết như kinh trên. Theo thứ tự như ba kinh trên (kinh 139, 140, 141).</p>
+<span class="kinh-cite">SA 161 - T99 0044b17–b28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa161/vi/tue_sy-thang" target="_blank" rel="noopener">sa161/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Đức Phật hỏi các Tỳ-kheo: do có cái gì, chấp vào cái gì mà chúng sanh thấy và nói rằng không có bố thí, không có quả báo của nghiệp. Lời đáp được lược theo khuôn các kinh 139-141: chính do chấp vào năm uẩn mà khởi các tà kiến ấy.
+
+## 11. SA162 - Tà kiến làm cũng chẳng phải làm phước
+
+<div class="kinh"><div class="kinh-head">Tà kiến làm cũng chẳng phải làm phước - SA 162 1-6</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「何所有故，何所起？何所繫著，何所見我？令諸眾生作如是見、如是說：『作、教作，斷、教斷，煮、教煮，殺、教殺，害眾生、盜他財、行邪婬、知言妄語、飲酒、穿牆、斷鏁、偷奪，復道害村、害城、害人民，以極利劍輪鈆割，斫截作大肉聚，作如是學：「彼非惡因緣，亦非招惡。於恒水南殺害而去，恒水北作大會而來，彼非因緣福惡，亦非招福惡。惠施、調伏、護持、行利、同利，於此所作，亦非作福。」』？」諸比丘白佛：「世尊是法根、法眼、法依……」如是廣說，次第如上三經。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
+<p class="viet">“Do có cái gì, do khởi cái gì, do hệ lụy cái gì, do đắm đuối cái gì, do thấy ngã nơi cái gì, khiến cho chúng sanh thấy như vầy, nói như vầy: ‘Làm, bảo làm, đoạn mạng, bảo đoạn mạng, nấu, bảo nấu; giết, bảo giết, sát hại chúng sanh; trộm của người; hành tà dâm; biết mà nói dối; uống rượu; khoét tường, bẻ khóa, cướp đoạt; đón đường, phá làng xóm, hại thành ấp, dùng kiếm cực bén chém, chặt, cắt chất thành đống thịt lớn; học tập như vậy, làm như vậy, chẳng phải là nhân duyên ác, cũng chẳng phải chiêu mời quả báo ác. Đi về phía Nam sông Hằng, sát hại. Đi đến phía Bắc sông Hằng mở đại hội cúng tế; làm như vậy, chẳng phải là nhân duyên phước hay là ác và cũng chẳng phải là chiêu mời quả báo phước hay là ác; bố thí, tự chế ngự, hộ trì, hành lợi, đồng lợi, những việc làm ở đây cũng chẳng phải là làm phước’?”</p>
+<p class="viet">Các Tỳ-kheo bạch Phật:</p>
+<p class="viet">“Thế Tôn là gốc pháp, là mắt pháp, là sở y của pháp.(…)”</p>
+<p class="viet">Chi tiết như kinh trên. Theo thứ tự như ba kinh trên (kinh 139, 140, 141).</p>
+<span class="kinh-cite">SA 162 - T99 0044c01–c11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa162/vi/tue_sy-thang" target="_blank" rel="noopener">sa162/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Cùng khuôn hỏi đáp, kinh nêu tà kiến cho rằng việc làm ở đây cũng chẳng phải là làm phước. Gốc của kiến chấp ấy, theo khuôn các kinh trước, là thấy ngã nơi năm uẩn.
+
+## 12. SA163 - Tà kiến luân hồi tám vạn bốn ngàn đại kiếp
+
+<div class="kinh"><div class="kinh-head">Tà kiến luân hồi tám vạn bốn ngàn đại kiếp - SA 163 1-6</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「何所有故，何所起？何所繫著，何所見我？令諸眾生作如是見、如是說：『於此十四百千生門、六十千六百五業、三業、二業、一業、半業、六十二道跡、六十二內劫、百二十泥黎、百三十根、三十六貪界、四十九千龍家、四十九千金翅鳥家、四十九千邪命外道、四十九千外道出家、七想劫、七無想劫、七阿修羅、七毘舍遮、七天、七人、七百海、七夢、七百夢、七嶮、七百嶮、七覺、七百覺、六生、十增進、八大士地，於此八萬四千大劫，若愚若智，往來經歷，究竟苦邊。』彼無有沙門、婆羅門作如是說：『我常持戒，受諸苦行，修諸梵行，不熟業者令熟，已熟業者棄捨，進退不可知。』此苦樂常住，生死定量。譬如縷丸擲著空中，漸漸來下，至地自住。如是八萬四千大劫生死定量，亦復如是。」諸比丘白佛：「世尊是法根、法眼、法依……」如是廣說，次第如上三經。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
+<p class="viet">“Do có cái gì, do khởi cái gì, do hệ lụy cái gì, do đắm đuối cái gì, do thấy ngã nơi cái gì, khiến cho chúng sanh thấy như vầy, nói như vầy: ‘Ở đây có mười bốn trăm ngàn cửa sanh, sáu mươi ngàn, sáu trăm; có năm nghiệp, ba nghiệp, hai nghiệp, một nghiệp, nửa nghiệp; sáu mươi hai đạo tích, sáu mươi hai nội kiếp, một trăm hai mươi Nê-lê, một trăm ba mươi căn, ba mươi sáu tham giới, bốn mươi chín ngàn loại rồng, bốn mươi chín ngàn loại kim sí điểu, bốn mươi chín ngàn loại ngoại đạo tà mạng, bốn mươi chín ngàn loại ngoại đạo xuất gia, bảy kiếp tưởng, bảy kiếp vô tưởng, bảy A-tu-la, bảy Tỳ-xá-giá, bảy trời, bảy người, bảy trăm biển, bảy mộng, bảy trăm mộng, bảy vực thẳm, bảy trăm vực thẳm, bảy giác, bảy trăm giác, sáu sanh, mười tăng tiến, tám đại sĩ địa. Ở trong tám vạn bốn ngàn đại kiếp này, hoặc ngu si, hoặc trí tuệ, qua lại từng trải, rồi mới cùng tận mé khổ. Ở đó không có Sa-môn, Bà-la-môn có thể nói như vầy: ‘Tôi luôn luôn giữ giới, nhận các khổ hạnh, tu các phạm hạnh; để nghiệp chưa chín mùi khiến được chín mùi, nghiệp đã chín mùi rồi thì buông bỏ.’ Tiến thoái, không thể biết. Ở đây, khổ và lạc là thường trụ, sống và chết có giới hạn nhất định. Giống như ống chỉ, ném vào giữa hư không từ từ rơi xuống dần, cho tới đất rồi dừng lại; việc sống chết có giới hạn nhất định, trong tám vạn bốn ngàn đại kiếp cũng như vậy.’”</p>
+<p class="viet">Các Tỳ-kheo bạch Phật:</p>
+<p class="viet">“Thế Tôn là gốc pháp, là mắt pháp, là sở y của pháp. (…)”</p>
+<p class="viet">Chi tiết như kinh trên. Theo thứ tự như ba kinh trên (kinh 139, 140, 141).</p>
+<span class="kinh-cite">SA 163 - T99 0044c13–0045a01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa163/vi/tue_sy-thang" target="_blank" rel="noopener">sa163/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Kinh nêu tà kiến cho rằng chúng sanh trôi lăn tám vạn bốn ngàn đại kiếp rồi tự khắc hết khổ. Đức Phật chỉ ra kiến chấp ấy khởi lên do đắm vào năm uẩn; ai thấy năm uẩn vô thường, khổ thì không còn kẹt nơi đó.
+
+## 13. SA164 - Kinh Phong Bất Xuy (<span class="han">風不吹</span>)
 
 <div class="kinh"><div class="kinh-head">Gió không thổi, lửa không cháy - SA 164 ¶1-4</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「何所有故，何所起？何所繫著，何所見我？令諸眾生作如是見、如是說：『風不吹、火不燃、水不流、箭不射、懷妊不產、乳不搆、日月若出若沒、若明若闇不可知。』？」諸比丘白佛：「世尊是法根、法眼、法依……」如是廣說，次第如上三經。</p>
@@ -176,7 +221,7 @@ Phủ nhận nghiệp báo và cha mẹ, kiến chấp này cắt đứt nền t
 <span class="kinh-cite">SA 164 - T99 0045a03–a08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa164/vi/tue_sy-thang" target="_blank" rel="noopener">sa164/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 11. SA165 - Kinh Đại Phạm (<span class="han">大梵</span>)
+## 14. SA165 - Kinh Đại Phạm (<span class="han">大梵</span>)
 
 <div class="kinh"><div class="kinh-head">Đại Phạm là đấng sáng tạo - SA 165 ¶1-4</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「何所有故，何所起？何所繫著，何所見我？令諸眾生作如是見、如是說：『此大梵自在，造作自然，為眾生父。』？」諸比丘白佛言：「世尊是法根、法眼、法依……」如是廣說，次第如上三經。</p>

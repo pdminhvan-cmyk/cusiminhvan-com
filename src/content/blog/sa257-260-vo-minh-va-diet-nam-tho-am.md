@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tap-a-ham", "sa257", "sa260", "vo-minh", "ngu-uan", "tu-thanh-de", "vo-thuong", "doi-dap", "han-tang"]
 work: "Saṃyukta Āgama (Tạp A-hàm 雜阿含), T99 - nhóm kinh số 257, 260"
-uids: ["sa257", "sa260"]
+uids: ["sa257", "sa258", "sa259", "sa260"]
 heroImage: "/images/posts/sa257-260-hero-v1.webp"
 heroAlt: "Hai chiếc gối thiền đặt đối diện dưới mái hiên tre lúc chiều muộn, không có người - Thế nào là vô minh, thế nào là diệt: hai cuộc đối đáp giữa các Tôn giả, Tạp A-hàm 257-260"
 faq:
@@ -59,7 +59,67 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 257 - T99 0064c21–0065a12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa257/vi/tue_sy-thang" target="_blank" rel="noopener">sa257/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 2. SA260 - Kinh Diệt (<span class="han">滅</span>)
+## 2. SA258 - Câu-hi-la hỏi Xá-lợi-phất về vô minh và minh
+
+<div class="kinh"><div class="kinh-head">Câu-hi-la hỏi Xá-lợi-phất về vô minh và minh - SA 258 1-20</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住王舍城迦蘭陀竹園。爾時，尊者舍利弗、尊者摩訶拘絺羅在耆闍崛山。時，摩訶拘絺羅晡時從禪起，詣舍利弗所，共相問訊，相娛悅已，却坐一面。時，摩訶拘絺羅語舍利弗：「欲有所問，仁者寧有閑暇見答以不？」舍利弗言：「仁者且問，知者當答。」時，摩訶拘絺羅語舍利弗言：「所謂無明，無明者為何謂耶？誰有此無明？」舍利弗言：「不知，是無明。」「不知何等？」「謂色不如實知，色集、色滅、色味、色患、色離不如實知。受、想、行、識，識集、識滅、識味、識患、識離不如實知。摩訶拘絺羅！於此五受陰不如實知、不如實見、不無間等、若闇、若愚，是名無明，成就此法者，名有無明。」又問：「明者。云何為明？誰有此明？」舍利弗言：「知者是明。」「為何所知？」舍利弗言：「色如實知，色集、色滅、色味、色患、色離如實知。如是受、想、行、識如實知，識集、識滅、識味、識患、識離如實知。摩訶拘絺羅！於此五受陰如實知、如實見、明、覺、慧、無間等，是名為明，成就此者，名為有明。」時，二正士各聞所說，歡喜而去。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Trúc, khu Ca-lan-đà trong thành Vương xá. Bấy giờ Tôn giả Xá-lợi-phất và Tôn giả Ma-ha Câu-hi-la ở tại núi Kỳ-xà-quật. Vào buổi chiều, sau khi từ thiền tịnh dậy, Tôn giả Câu-hi-la đến chỗ Tôn giả Xá-lợi-phất, cùng chào hỏi và nói những lời tốt đẹp làm hài lòng, rồi ngồi qua một bên, hỏi Tôn giả Xá-lợi-phất:</p>
+<p class="viet">“Tôi có những việc muốn hỏi, Nhân giả có rảnh thì giờ vì tôi mà nói cho không?”</p>
+<p class="viet">Tôn giả Xá-lợi-phất đáp:</p>
+<p class="viet">“Tùy theo những gì Nhân giả hỏi, nếu biết tôi sẽ trả lời.”</p>
+<p class="viet">Tôn giả Ma-ha Câu-hi-la hỏi Tôn giả Xá-lợi-phất:</p>
+<p class="viet">“Gọi là vô minh, vậy thế nào là vô minh? Ai có vô minh này?”</p>
+<p class="viet">Tôn giả Xá-lợi-phất đáp:</p>
+<p class="viet">“Không biết là vô minh.</p>
+<p class="viet">“Không biết những gì?”</p>
+<p class="viet">“Không biết như thật về sắc. Không biết như thật về sự tập khởi của sắc, về sự diệt tận của sắc, về vị ngọt của sắc, về sự tai hại của sắc, về sự xuất ly của sắc. Không biết như thật về thọ, tưởng, hành, thức. Không biết như thật về sự tập khởi của thọ, tưởng, hành, thức, về sự diệt tận của thọ, tưởng, hành, thức, về vị ngọt của thọ, tưởng, hành, thức, về sự tai hại của thọ, tưởng, hành, thức, về sự xuất ly của thọ, tưởng, hành, thức. Này Ma-ha Câu-hi-la, đối với năm thọ ấm này, mà không biết như thật, không thấy như thật, không có vô gián đẳng, mờ tối, hay ngu si, thì gọi là vô minh. Ai thành tựu những điều này, thì gọi là vô minh.”</p>
+<p class="viet">Lại hỏi:</p>
+<p class="viet">“Gọi là minh, vậy thế nào là minh? Ai có minh này?”</p>
+<p class="viet">Tôn giả Xá-lợi-phất đáp:</p>
+<p class="viet">“Biết tức là minh.</p>
+<p class="viet">Lại hỏi:</p>
+<p class="viet">“Biết những gì?”</p>
+<p class="viet">Tôn giả Xá-lợi-phất đáp:</p>
+<p class="viet">“Biết như thật về sắc; biết như thật về sự tập khởi của sắc, về sự diệt tận của sắc, về vị ngọt của sắc, về sự tai hại của sắc, về sự xuất ly của sắc. Biết như thật về thọ, tưởng, hành, thức; biết như thật về sự tập khởi của thọ, tưởng, hành, thức, về sự diệt tận của thọ, tưởng, hành, thức, về vị ngọt của thọ, tưởng, hành, thức, về sự tai hại của thọ, tưởng, hành, thức, về sự xuất ly của thọ, tưởng, hành, thức. Này Câu-hi-la, đối với năm thọ ấm này, biết như thật, thấy như thật, sáng tỏ, có giác, có quán, có vô gián đẳng, thì đó gọi là minh. Ai thành tựu những điều này thì gọi là người có minh.”</p>
+<p class="viet">Sau khi hai vị Chánh sĩ này, mỗi người nghe những điều được nói, tùy hỷ lẫn nhau, từ chỗ ngồi đứng dậy về chỗ ở của mình.</p>
+<span class="kinh-cite">SA 258 - T99 0065a14–b04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa258/vi/tue_sy-thang" target="_blank" rel="noopener">sa258/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Tôn giả Ma-ha Câu-hi-la hỏi thế nào là vô minh, thế nào là minh. Tôn giả Xá-lợi-phất đáp: không biết như thật năm uẩn là vô minh; biết như thật năm uẩn là minh, và ai thành tựu điều ấy gọi là người có minh.
+
+## 3. SA259 - Câu-hi-la hỏi Xá-lợi-phất về pháp cần tư duy
+
+<div class="kinh"><div class="kinh-head">Câu-hi-la hỏi Xá-lợi-phất về pháp cần tư duy - SA 259 1-22</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住王舍城迦蘭陀竹園。爾時，尊者舍利弗共摩訶拘絺羅在耆闍崛山。摩訶拘絺羅晡時從禪起，詣舍利弗所，共相問訊，相娛悅已，却坐一面。時，摩訶拘絺羅語舍利弗：「欲有所問，仁者寧有閑暇見答以不？」舍利弗言：「仁者且問，知者當答。」時，摩訶拘絺羅問舍利弗言：「若比丘未得無間等法，欲求無間等法，云何方便求？思惟何等法？」舍利弗言：「若比丘未得無間等法，欲求無間等法，精勤思惟：『五受陰為病、為癰、為刺、為殺、無常、苦、空、非我。』所以者何？是所應處故。若比丘於此五受陰精勤思惟，得須陀洹果證。」又問：「舍利弗！得須陀洹果證已，欲得斯陀含果證者，當思惟何等法？」舍利弗言：「拘絺羅！已得須陀洹果證已，欲得斯陀含果證者，亦當精勤思惟：『此五受陰法為病、為癰、為刺、為殺、無常、苦、空、非我。』所以者何？是所應處故。若比丘於此五受陰精勤思惟，得斯陀含果證。」摩訶拘絺羅又問舍利弗言：「得斯陀含果證已，欲得阿那含果證者，當思惟何等法？」舍利弗言：「拘絺羅！得斯陀含果證已，欲得阿那含果證者，當復精勤思惟：『此五受陰法為病、為癰、為刺、為殺、無常、苦、空、非我。』所以者何？是所應處故。若比丘於此五受陰精勤思惟，得阿那含果證。」摩訶拘絺羅又問舍利弗言：「得阿那含果證已，欲得阿羅漢果證者，當思惟何等法？」舍利弗言：「拘絺羅！得阿那含果證已，欲得阿羅漢果證者，當復精勤思惟：『此五受陰法為病、為癰、為刺、為殺、無常、苦、空、非我。』所以者何？是所應處故。若比丘於此五受陰法精勤思惟，得阿羅漢果證。」摩訶拘絺羅又問舍利弗：「得阿羅漢果證已，復思惟何等法？」舍利弗言：「摩訶拘絺羅！阿羅漢亦復思惟：『此五受陰法為病、為癰、為刺、為殺、無常、苦、空、非我。』所以者何？為得未得故，證未證故，見法樂住故。」時，二正士各聞所說，歡喜而去。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Trúc, khu Ca-lan-đà trong thành Vương xá. Bấy giờ Tôn giả Xá-lợi-phất và Tôn giả Ma-ha Câu-hi-la ở tại núi Kỳ-xà-quật. Vào buổi chiều, sau khi từ thiền tịnh dậy, Tôn giả Câu-hi-la đến chỗ Tôn giả Xá-lợi-phất, cùng chào hỏi và nói những lời tốt đẹp làm hài lòng, rồi ngồi qua một bên, hỏi Tôn giả Xá-lợi-phất:</p>
+<p class="viet">“Tôi có những việc muốn hỏi, Nhân giả có rảnh thì giờ vì tôi mà nói cho không?”</p>
+<p class="viet">Tôn giả Xá-lợi-phất đáp:</p>
+<p class="viet">“Tùy theo những gì Nhân giả hỏi, nếu biết tôi sẽ trả lời.”</p>
+<p class="viet">Tôn giả Ma-ha Câu-hi-la hỏi Tôn giả Xá-lợi-phất:</p>
+<p class="viet">“Nếu có Tỳ-kheo nào, chưa đạt được pháp vô gián đẳng mà muốn cầu pháp vô gián đẳng, thì phải dùng phương tiện nào mà tìm cầu; phải tư duy những pháp nào?”</p>
+<p class="viet">Tôn giả Xá-lợi-phất đáp:</p>
+<p class="viet">“Nếu có Tỳ-kheo nào, chưa đạt được pháp vô gián đẳng, mà muốn tìm cầu pháp vô gián đẳng, thì phải tinh cần tư duy, năm thọ ấm là bệnh, là ung nhọt, là gai nhọn, là sát hại, là vô thường, khổ, không, phi ngã. Vì sao? Vì đó là chỗ cần tư duy. Nếu Tỳ-kheo nào, đối với năm thọ ấm này mà tinh cần tư duy, thì sẽ chứng được quả Tu-đà-hoàn.”</p>
+<p class="viet">Lại hỏi:</p>
+<p class="viet">“Xá-lợi-phất, khi đã chứng được quả Tu-đà-hoàn rồi, mà muốn chứng được quả Tư-đà-hàm, thì phải tư duy những pháp nào?”</p>
+<p class="viet">Tôn giả Xá-lợi-phất nói:</p>
+<p class="viet">“Câu-hi-la, khi đã chứng được quả Tu-đà-hoàn rồi, mà muốn chứng được quả Tư-đà-hàm, thì cũng phải tinh cần tư duy năm thọ ấm này là bệnh, là ung nhọt, là gai nhọn, là sát hại, là vô thường, khổ, không, phi ngã. Vì sao? Vì đây là chỗ cần tư duy. Nếu Tỳ-kheo nào, đối với năm thọ ấm này mà tinh cần tư duy, thì sẽ chứng được quả Tư-đà-hàm.”</p>
+<p class="viet">Tôn giả Ma-ha Câu-hi-la lại hỏi:</p>
+<p class="viet">“Xá-lợi-phất, khi đã chứng được quả Tư-đà-hàm rồi, mà muốn chứng được quả A-na-hàm, thì phải tư duy những pháp nào?”</p>
+<p class="viet">Tôn giả Xá-lợi-phất nói:</p>
+<p class="viet">“Câu-hi-la, khi đã chứng được quả Tư-đà-hàm rồi, mà muốn chứng được quả A-na-hàm, thì phải tinh cần tư duy năm pháp thọ ấm này là bệnh, là ung nhọt, là gai nhọn, là sát hại, là vô thường, khổ, không, phi ngã. Vì sao? Vì đây là chỗ cần tư duy. Nếu Tỳ-kheo nào, đối với năm thọ ấm này mà tinh cần tư duy, thì cũng sẽ chứng được quả A-na-hàm. Sau khi đã chứng được quả A-na-hàm, mà muốn chứng được quả A-la-hán, cần phải tinh tấn tư duy về năm pháp thọ ấm này là bệnh, là ung nhọt, là gai nhọn, là sát hại, là vô thường, khổ, không, phi ngã. Vì sao? Vì đây là chỗ cần tư duy. Nếu Tỳ-kheo nào, đối với năm thọ ấm này mà tinh cần tư duy, thì cũng sẽ chứng được quả A-la-hán.”</p>
+<p class="viet">Tôn giả Ma-ha Câu-hi-la lại hỏi Tôn giả Xá-lợi-phất:</p>
+<p class="viet">“Xá-lợi-phất, khi đã chứng được quả A-la-hán rồi, thì còn phải tư duy những pháp nào nữa?”</p>
+<p class="viet">Tôn giả Xá-lợi-phất nói:</p>
+<p class="viet">“Ma-ha Câu-hi-la, A-la-hán lại cũng tư duy năm thọ ấm này là bệnh, là ung nhọt, là gai nhọn, là sát hại, là vô thường, khổ, không, phi ngã. Vì sao? Vì để được điều chưa được, để chứng pháp chưa chứng, để có hiện pháp lạc trú.</p>
+<p class="viet">Hai vị Chánh sĩ nghe lẫn nhau những điều được nói, hoan hỷ ra về.</p>
+<span class="kinh-cite">SA 259 - T99 0065b06–c11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa259/vi/tue_sy-thang" target="_blank" rel="noopener">sa259/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Câu-hi-la hỏi Tỳ-kheo chưa đạt vô gián đẳng pháp nên tư duy pháp gì. Tôn giả Xá-lợi-phất dạy hãy tư duy năm uẩn là bệnh, là ung nhọt, là gai nhọn, là sát hại, là vô thường, khổ, không, phi ngã, để được điều chưa được, chứng pháp chưa chứng, có hiện pháp lạc trú.
+
+## 4. SA260 - Kinh Diệt (<span class="han">滅</span>)
 
 <div class="kinh"><div class="kinh-head">Xá-lợi-phất hỏi A-nan thế nào là diệt - SA 260 ¶1-8</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，尊者舍利弗詣尊者阿難所，共相問訊已，却坐一面。時，尊者舍利弗問尊者阿難言：「欲有所問，仁者寧有閑暇見答以不？」阿難言：「仁者且問，知者當答。」舍利弗言：「阿難！所謂滅者。云何為滅？誰有此滅？」阿難言：「舍利弗！五受陰是本行所作、本所思願，是無常、滅法，彼法滅故，是名為滅。云何為五？所謂色受陰是本行所作、本所思願，是無常、滅法，彼法滅故，是名為滅。如是受、想、行、識，是本行所作、本所思願，是無常、滅法，彼法滅故，是名為滅。」舍利弗言：「如是，如是。阿難！如汝所說，此五受陰是本行所作、本所思願，是無常、滅法，彼法滅故，是名為滅。云何為五？所謂色受陰是本行所作、本所思願，是無常、滅法，彼法滅故，是名為滅。如是受、想、行、識，是本行所作、本所思願，是無常、滅法，彼法滅故，是名為滅。阿難！此五受陰，若非本行所作、本所思願者。云何可滅？阿難！以五受陰是本行所作、本所思願，是無常、滅法，彼法滅故，是名為滅。」時，二正士各聞所說，歡喜而去。</p>

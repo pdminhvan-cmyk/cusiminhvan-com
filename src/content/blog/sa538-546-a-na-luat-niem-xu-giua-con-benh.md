@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tap-a-ham", "sa538", "sa540", "sa542", "sa543", "sa544", "sa545", "sa546", "tu-niem-xu", "chanh-niem", "benh-tat", "tham-duc", "ta-kien", "han-tang", "tuong-duong-pali"]
 work: "Saṃyukta Āgama (Tạp A-hàm 雜阿含), T99 - nhóm kinh số 538, 540, 542, 543, 544, 545, 546"
-uids: ["sa538", "sa540", "sa542", "sa543", "sa544", "sa545", "sa546"]
+uids: ["sa538", "sa539", "sa540", "sa541", "sa542", "sa543", "sa544", "sa545", "sa546"]
 heroImage: "/images/posts/sa538-546-hero-v1.webp"
 heroAlt: "Chiếc giường tre đơn sơ trong tịnh thất nhỏ, ánh sáng sớm qua khung cửa, không có người - A-na-luật giữ chánh niệm giữa cơn bệnh, và vì sao người ta tranh giành, Tạp A-hàm 538-546"
 faq:
@@ -50,7 +50,24 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 538 - T99 0140a08–a25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa538/vi/tue_sy-thang" target="_blank" rel="noopener">sa538/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 2. SA540 - Kinh Sở Hoạn (1) (<span class="han">所患</span>)
+## 2. SA539 - A-na-luật và oai đức của bốn Niệm xứ
+
+<div class="kinh"><div class="kinh-head">A-na-luật và oai đức của bốn Niệm xứ - SA 539 1-8</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。尊者舍利弗、尊者大目犍連、尊者阿難、尊者阿那律住舍衛國手成浴池側。爾時，尊者阿難往尊者阿那律所，共相問訊慰勞已，於一面坐。尊者阿難問尊者阿那律：「於何功德修習多修習，成就如是大德大力大神通？」尊者阿那律語尊者阿難：「我於四念處修習多修習，成此大德大力。何等為四？內身身觀念處繫心住，精勤方便，正念正知，除世間貪憂。如是外身、內外身，內受、外受、內外受，內心、外心、內外心，內法、外法、內外法觀念處繫心住，精勤方便，除世間貪憂。如是，尊者阿難！我於此四念處修習多修習，少方便，以淨天眼過天、人眼，見諸眾生，死時、生時，好色、惡色，上色、下色，善趣、惡趣，隨業受生，皆如實見。此諸眾生身惡行，口、意惡行，誹謗賢聖，邪見因緣，身壞命終，生地獄中。如是眾生，身善行，口，意善行，不謗賢聖，正見成就，以是因緣，身壞命終，得生天上。「譬如明目士夫住四衢道，見諸人民若來、若去、若坐、若臥，我亦如是，於四念處修習多修習，成此大德大力神通，見諸眾生，死時、生時，善趣、惡趣。如是眾生身惡行，口、意惡行，誹謗賢聖，邪見因緣，生地獄中。如是眾生身善行，口、意善行，不謗賢聖，正見因緣，身壞命終，得生天上。如是，尊者阿難！我於四念處修習多修習，成此大德大力神通。」時，二正士共論議已，各從座起而去。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Tôn giả Xá-lợi-phất, Tôn giả Đại Mục-kiền-liên và Tôn giả A-na-luật ở bên hồ tắm Thủ thành, nước Xá-vệ.</p>
+<p class="viet">Bấy giờ, Tôn giả A-nan đi đến chỗ Tôn giả A-na-luật, cùng thăm hỏi sức khỏe nhau, rồi ngồi lui qua một bên. Tôn giả A-nan hỏi Tôn giả A-na-luật:</p>
+<p class="viet">“Nhờ công đức gì, tu tập, tu tập nhiều, mà được thành tựu oai đức, oai lực và thần thông lớn như vậy?”</p>
+<p class="viet">Tôn giả A-na-luật trả lời Tôn giả A-nan:</p>
+<p class="viet">“Đối với pháp bốn Niệm xứ tu tập, tu tập nhiều, nhờ đó nên thành tựu oai đức, thần lực lớn này. Bốn Niệm xứ là gì? Niệm xứ quán thân trên nội thân, tinh cần phương tiện, chánh niệm, chánh tri, điều phục tham ưu thế gian. Cũng vậy, niệm xứ quán thân trên ngoại thân, nội ngoại thân; nội thọ, ngoại thọ, nội ngoại thọ; nội tâm, ngoại tâm, nội ngoại tâm; nội pháp, ngoại pháp, nội ngoại pháp; tinh cần phương tiện, chánh niệm, chánh tri, điều phục tham ưu thế gian. Như vậy, Tôn giả A-nan, đối với bốn Niệm xứ này tôi tu tập, tu tập nhiều, nên chỉ cần chút phương tiện, bằng thiên nhãn thanh tịnh vượt hơn mắt người, xem thấy các chúng sanh lúc sanh, lúc chết, tướng mạo hoặc đẹp hoặc xấu, sắc cao quý, sắc hạ tiện, cõi lành, cõi ác, tùy theo nghiệp mà thọ sanh, tất cả đều thấy như thật. Chúng sanh như vậy do thân, miệng, ý đều tạo việc ác, phỉ báng Hiền thánh; do nhân duyên tà kiến hủy báng Hiền thánh, nên khi thân hoại mạng chung, sanh vào trong địa ngục. Chúng sanh như vậy do thân, miệng, ý làm việc lành, không phỉ báng Hiền thánh, thành tựu chánh kiến, do nhân duyên này nên khi chết được sanh lên cõi trời. Thí như người mắt sáng đứng nơi ngã tư đường thấy mọi người qua lại, hoặc nằm ngồi. Tôi cũng vậy, đối với bốn Niệm xứ tu tập, tu tập nhiều, nên thành tựu được oai đức, oai lực thần thông lớn này; thấy tất cả chúng sanh lúc sanh, lúc chết, cõi lành, cõi ác. Chúng sanh như vậy do thân, miệng, ý làm ác, phỉ báng Hiền thánh, do nhân duyên tà kiến mà sanh vào địa ngục. Chúng sanh như vậy do thân, miệng, ý làm việc lành, không phỉ báng Hiền thánh, thì vì nhân duyên chánh kiến này, khi thân hoại mạng chung sẽ được sanh lên cõi trời.</p>
+<p class="viet">“Như vậy, Tôn giả A-nan, đối với bốn Niệm xứ tôi tu tập, tu tập nhiều, nên thành tựu được oai đức, oai lực, thần thông lớn này.”</p>
+<p class="viet">Hai vị Tôn giả bàn luận xong, mỗi người từ chỗ ngồi đứng dậy mà đi.</p>
+<span class="kinh-cite">SA 539 - T99 0140a27–b25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa539/vi/tue_sy-thang" target="_blank" rel="noopener">sa539/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Bên hồ tắm Thủ thành, Tôn giả A-nan hỏi Tôn giả A-na-luật nhờ tu pháp gì mà được oai đức, thần thông lớn. Tôn giả A-na-luật đáp chính nhờ tu tập, tu tập nhiều bốn Niệm xứ.
+
+## 3. SA540 - Kinh Sở Hoạn (1) (<span class="han">所患</span>)
 
 <div class="kinh"><div class="kinh-head">Chánh niệm giữa cơn bệnh - SA 540 ¶1-9</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，尊者阿那律在舍衛國松林精舍，身遭病苦。時，有眾多比丘詣尊者阿那律所，問訊慰勞已，於一面住，語尊者阿那律言：「尊者阿那律！所患增損可安忍不？病勢漸損不轉增耶？」尊者阿那律言：「我病不安，難可安忍，身諸苦痛，轉增無損。」即說三種譬，如上叉摩經說。「然我身已遭此苦痛，且當安忍，正念正知。」諸比丘問尊者阿那律：「心住何所，而能安忍如是大苦，正念正知？」尊者阿那律語諸比丘言：「住四念處，我於所起身諸苦痛能自安忍，正念正知。何等為四念處？謂內身身觀念處，乃至受、心、法觀念處，是名住於四念處，身諸苦痛能自安忍，正念正知。」時，諸正士共論議已，歡喜隨喜，各從座起而去。</p>
@@ -71,7 +88,27 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 540 - T99 0140b27–c12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa540/vi/tue_sy-thang" target="_blank" rel="noopener">sa540/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 3. SA542 - Kinh Hữu Học Lậu Tận (<span class="han">盡諸漏</span>)
+## 4. SA541 - A-na-luật an trụ Niệm xứ khi bệnh
+
+<div class="kinh"><div class="kinh-head">A-na-luật an trụ Niệm xứ khi bệnh - SA 541 1-11</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。時，尊者阿那律在舍衛國松林精舍，病差未久。時，有眾多比丘往詣阿那律所，問訊慰勞已，於一面坐，問尊者阿那律：「安隱樂住不？」阿那律言：「安隱樂住，身諸苦痛漸已休息。」諸比丘問尊者阿那律：「住何所住，身諸苦痛得安隱？」尊者阿那律言：「住四念處，身諸苦痛漸得安隱。何等為四？謂內身身觀念處，乃至法法觀念處，是名四念處。住此四念處故，身諸苦痛漸得休息。」時，諸正士共論議已，歡喜隨喜，各從座起而去。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ Tôn giả A-na-luật đang ở tại tinh xá Tòng lâm, nước Xá-vệ, bệnh mới vừa giảm bớt chưa bao lâu.</p>
+<p class="viet">Lúc ấy, có nhiều Tỳ-kheo đến hỏi thăm sức khỏe, rồi ngồi lui qua một bên, hỏi Tôn giả A-na-luật:</p>
+<p class="viet">“Tôn giả có được an ổn, cảm thấy an lạc không?”</p>
+<p class="viet">Tôn giả A-na-luật đáp:</p>
+<p class="viet">“Tôi được an ổn, cảm thấy an lạc. Các thứ đau đớn nơi thân thể đều đã bớt dần.”</p>
+<p class="viet">Các Tỳ-kheo lại hỏi Tôn giả A-na-luật:</p>
+<p class="viet">“Tâm trụ ở chỗ nào mà những đau nhức của thân dần dần được an ổn?”</p>
+<p class="viet">Tôn giả A-na-luật đáp:</p>
+<p class="viet">“An trụ bốn Niệm xứ, nên những đau nhức của thân dần dần được an ổn. Những gì là bốn Niệm xứ? Đó là, niệm xứ quán thân trên nội thân cho đến niệm xứ quán thọ, tâm, pháp. Đó gọi là trụ bốn Niệm xứ. Do an trụ bốn Niệm xứ này nên những đau nhức của thân dần dần được an ổn.”</p>
+<p class="viet">Các Tôn giả bàn luận xong, tùy hỷ vui vẻ, mỗi người từ chỗ ngồi đứng dậy mà đi.</p>
+<span class="kinh-cite">SA 541 - T99 0140c14–c24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa541/vi/tue_sy-thang" target="_blank" rel="noopener">sa541/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Tôn giả A-na-luật bệnh vừa giảm, các Tỳ-kheo đến thăm hỏi. Tôn giả cho biết nhờ an trụ bốn Niệm xứ nơi thân, thọ, tâm, pháp mà những đau nhức của thân dần dần được an ổn.
+
+## 5. SA542 - Kinh Hữu Học Lậu Tận (<span class="han">盡諸漏</span>)
 
 <div class="kinh"><div class="kinh-head">Người hữu học tu niệm xứ - SA 542 ¶1-4</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。時，尊者阿那律在舍衛國松林精舍。時，有眾多比丘詣尊者阿那律所，共相問訊慰勞已，於一面坐，問尊者阿那律：「若比丘在於學地，上求安隱涅槃住，聖弟子云何修習多修習，於此法、律得盡諸漏，無漏心解脫、慧解脫，現法自知作證：『我生已盡，梵行已立，所作已作，自知不受後有。』？」尊者阿那律語諸比丘言：「若比丘在於學地，上求安隱涅槃心住，聖弟子云何修習多修習？於此法、律得盡諸漏，無漏心解脫、慧解脫，現法自知作證：『我生已盡，梵行已立，所作已作，自知不受後有。』者？當住四念處。何等為四？謂內身身觀念處，乃至法法觀念處。如是四念處修習多修習，於此法、律得盡諸漏，無漏心解脫、慧解脫，現法自知作證：『我生已盡，梵行已立，所作已作，自知不受後有。』」時，諸比丘共聞尊者阿那律所說，歡喜隨喜，各從座起而去。</p>
@@ -85,7 +122,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 542 - T99 0140c26–0141a14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa542/vi/tue_sy-thang" target="_blank" rel="noopener">sa542/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 4. SA543 - Kinh A-la-hán Tỳ-kheo (<span class="han">阿漢羅比丘</span>)
+## 6. SA543 - Kinh A-la-hán Tỳ-kheo (<span class="han">阿漢羅比丘</span>)
 
 <div class="kinh"><div class="kinh-head">Bậc lậu tận cũng tu niệm xứ - SA 543 ¶1-5</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。時，尊者阿那律在舍衛國松林精舍住。時，有眾多比丘詣尊者阿那律所，與尊者阿那律共相問訊慰勞已，於一面坐。語尊者阿那律言：「若阿羅漢比丘諸漏已盡，所作已作，捨離重擔，離諸有結，正智心善解脫，亦修四念處耶？」尊者阿那律語比丘言：「若比丘諸漏已盡，所作已作，捨離重擔，離諸有結，正智心善解脫，彼亦修四念處也。所以者何？不得者得，不證者證，為現法樂住故。所以者何？我亦離諸有漏，得阿羅漢，所作已作，心善解脫，亦修四念處故。不得者得，不到者到，不證者證，乃至現法安樂住。」時，諸正士共論議已，歡喜隨喜，各從座起而去。</p>
@@ -100,7 +137,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 543 - T99 0141a16–a29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa543/vi/tue_sy-thang" target="_blank" rel="noopener">sa543/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 5. SA544 - Kinh Hà Cố Xuất Gia (<span class="han">何故出家</span>)
+## 7. SA544 - Kinh Hà Cố Xuất Gia (<span class="han">何故出家</span>)
 
 <div class="kinh"><div class="kinh-head">Vì sao xuất gia? - SA 544 ¶1-7</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。時，尊者阿那律在舍衛國松林精舍。時，有眾多外道出家詣尊者阿那律所，共相問訊慰勞已，於一面坐。語尊者阿那律：「尊者何故於沙門瞿曇法中出家？」尊者阿那律言：「為修習故。」復問：「何所修習？」答言：「謂修諸根、修諸力、修諸覺分、修諸念處，汝欲聞何等修？」復問：「根、力、覺分，我不知其名字，況復問義，然我欲聞念處。」尊者阿那律言：「諦聽，善思，當為汝說。若比丘內身身觀念處，乃至法法觀念處。」時，眾多外道出家聞尊者阿那律所說，歡喜隨喜，各從座起而去。</p>
@@ -122,7 +159,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 544 - T99 0141b02–b13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa544/vi/tue_sy-thang" target="_blank" rel="noopener">sa544/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 6. SA545 - Kinh Hướng Niết-bàn (<span class="han">松林</span>)
+## 8. SA545 - Kinh Hướng Niết-bàn (<span class="han">松林</span>)
 
 <div class="kinh"><div class="kinh-head">Cây nghiêng về một hướng - SA 545 ¶1-3</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，尊者阿那律在舍衛國住松林精舍。時，尊者阿那律語諸比丘：「譬如大樹，生而順下，隨浚隨輸，若伐其根，樹必當倒，隨所而順下。如是比丘修四念處，長夜順趣浚輸，向於遠離；順趣浚輸，向於出要，順趣浚輸，向於涅槃。」尊者阿那律說此經已，諸比丘聞其所說，歡喜奉行。</p>
@@ -134,7 +171,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 545 - T99 0141b15–b21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa545/vi/tue_sy-thang" target="_blank" rel="noopener">sa545/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 7. SA546 - Kinh Tháo Quán Trượng (<span class="han">澡灌杖</span>)
+## 9. SA546 - Kinh Tháo Quán Trượng (<span class="han">澡灌杖</span>)
 
 <div class="kinh"><div class="kinh-head">Gốc của tranh giành - SA 546 ¶1-10</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，尊者摩訶迦旃延在跋蘭那聚落烏泥池側。時，有執澡灌杖梵志詣摩訶迦旃延所，共相問訊慰勞已，於一面坐，問摩訶迦旃延言：「何因何緣王、王共諍，婆羅門居士、婆羅門居士共諍？」摩訶迦旃延答梵志言：「貪欲繫著因緣故，王、王共諍，婆羅門居士、婆羅門居士共諍。」梵志復問：「何因何緣出家、出家而復共諍？」摩訶迦旃延答言：「以見欲繫著故，出家、出家而復共諍。」梵志復問：「摩訶迦旃延！頗有能離貪欲繫著及離此見欲繫著不？」尊者摩訶迦旃延答言：「梵志！有，我大師如來、應、等正覺、明行足、善逝、世間解、無上士、調御丈夫、天人師、佛世尊能離此貪欲繫著及見欲繫著。」梵志復問：「佛世尊今在何所？」答言：「佛世尊今在婆羅耆人中，拘薩羅國舍衛城祇樹給孤獨園。」爾時，梵志從座起，整衣服，偏袒右肩，右膝著地，向佛所住處合掌讚歎。「南無南無佛世尊、如來、應供、等正覺，能離欲貪諸繫著，悉能遠離貪欲縛及諸見欲，淨根本。」時，持澡灌杖梵志聞尊者摩訶迦旃延所說，歡喜隨喜，從座起去。</p>
