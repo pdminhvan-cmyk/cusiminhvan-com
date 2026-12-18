@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tap-a-ham", "sa204", "sa205", "sa207", "sa214", "sa219", "sa220", "sa221", "sa225", "sa226", "sa227", "sa228", "sa229", "sau-can", "niet-ban", "vo-nga", "duyen-khoi", "huu-lau", "han-tang", "tuong-duong-pali"]
 work: "Saṃyukta Āgama (Tạp A-hàm 雜阿含), T99 - nhóm kinh số 204, 205, 207, 214, 219, 220, 221, 225, 226, 227, 228, 229"
-uids: ["sa204", "sa205", "sa207", "sa209", "sa211", "sa212", "sa213", "sa214", "sa215", "sa219", "sa220", "sa221", "sa225", "sa226", "sa227", "sa228", "sa229"]
+uids: ["sa204", "sa205", "sa206", "sa207", "sa208", "sa209", "sa210", "sa211", "sa212", "sa213", "sa214", "sa215", "sa216", "sa217", "sa218", "sa219", "sa220", "sa221", "sa222", "sa223", "sa224", "sa225", "sa226", "sa227", "sa228", "sa229"]
 heroImage: "/images/posts/sa204-229-hero-v1.webp"
 heroAlt: "Con đường mòn đất xuyên qua rừng thông sáng sớm có sương mỏng, không có người - Con đường đến Niết-bàn và sự đoạn trừ kế chấp nơi sáu căn, Tạp A-hàm 204-229"
 faq:
@@ -58,7 +58,20 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 205 - T99 0052b10–b19 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa205/vi/tue_sy-thang" target="_blank" rel="noopener">sa205/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 3. SA207 - Kinh Tam-ma-đề (<span class="han">耆婆菴羅園</span>)
+## 3. SA206 - Thiền tư được nội tâm tịch tĩnh
+
+<div class="kinh"><div class="kinh-head">Thiền tư được nội tâm tịch tĩnh - SA 206 1-4</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住毘舍離城耆婆拘摩羅藥師菴羅園。爾時，世尊告諸比丘：「當勤方便禪思，內寂其心。所以者何？比丘！方便禪思，內寂其心，如是如實知顯現。於何如實知顯現？於眼如實知顯現，若色、眼識、眼觸、眼觸因緣生受，若苦、若樂、不苦不樂，彼亦如實知顯現。耳、鼻、舌、身、意亦復如是。此諸法無常、有為，亦如是如實知顯現。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở trong vườn Am-la của thầy thuốc Kỳ-bà Câu-ma-la tại Tỳ-xá-ly. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
+<p class="viet">“Hãy chuyên cần phương tiện thiền tư để được nội tâm tịch tĩnh.Vì sao? Này các Tỳ-kheo, do phương tiện thiền tư, được nội tâm tịch tĩnh, nên tri kiến như thật, như vậy được hiển hiện. Hiển hiện như thật tri về cái gì? Hiển hiện như thật tri đối với mắt. Hiển hiện như thật tri đối với sắc, nhãn thức, nhãn xúc, cảm thọ với khổ thọ, lạc thọ, không khổ không lạc thọ, phát sanh bởi nhân duyên là nhãn xúc. Đối với tai, mũi, lưỡi, thân, ý lại cũng như vậy. Các pháp này là vô thường, hữu vi cũng được hiển hiện như thật tri như vậy.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 206 - T99 0052b21–b28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa206/vi/tue_sy-thang" target="_blank" rel="noopener">sa206/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Tại vườn Am-la ở Tỳ-xá-ly, Đức Phật dạy chuyên cần phương tiện thiền tư để nội tâm tịch tĩnh, nhờ đó tri kiến như thật hiển hiện đối với mắt, sắc, nhãn thức, nhãn xúc, cảm thọ; sáu căn cũng như vậy, và biết các pháp ấy là vô thường, hữu vi.
+
+## 4. SA207 - Kinh Tam-ma-đề (<span class="han">耆婆菴羅園</span>)
 
 <div class="kinh"><div class="kinh-head">Tu vô lượng Tam-ma-đề - SA 207 ¶1-4</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住毘舍離耆婆拘摩羅藥師菴羅園。爾時，世尊告諸比丘：「當修無量三摩提，精勤繫念。所以者何？修無量三摩提，精勤繫念已，則如實顯現。於何如實顯現？於眼如實顯現……」如是廣說，乃至「此諸法無常、有為，此如實顯現。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -72,7 +85,22 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 207 - T99 0052c01–c06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa207/vi/tue_sy-thang" target="_blank" rel="noopener">sa207/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 4. SA209 - Sáu xúc nhập xứ
+## 5. SA208 - Mắt quá khứ vị lai còn vô thường
+
+<div class="kinh"><div class="kinh-head">Mắt quá khứ vị lai còn vô thường - SA 208 1-6</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住毘舍離耆婆拘摩羅藥師菴羅園。爾時，世尊告諸比丘：「過去、未來眼無常，況現在眼。多聞聖弟子如是觀者，不顧過去眼，不欣未來眼，於現在眼厭、不樂、離欲、向厭。耳、鼻、舌、身、意亦復如是。」佛說此經已，諸比丘聞佛所說，歡喜奉行。如無常，苦、空、無我，亦如是說。如內入處四經，如是外入處色、聲、香、味、觸、法四經，內外入處四經，亦如是說。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở trong vườn Am-la của thầy thuốc Kỳ-bà Câu-ma-la tại Tỳ-xá-ly. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
+<p class="viet">“Mắt quá khứ, vị lai là vô thường, huống chi là mắt hiện tại. Đa văn Thánh đệ tử quán sát như vậy, sẽ không hoài niệm mắt quá khứ, không ham cầu mắt vị lai và đối với mắt hiện tại thì nhàm tởm, không ham muốn, ly dục, hướng đến chán bỏ. Đối với tai, mũi, lưỡi, thân, ý cũng lại như vậy.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<p class="viet">Như vô thường, đối với khổ, không, vô ngã cũng thuyết như vậy.</p>
+<p class="viet">Như bốn kinh nội nhập xứ, thì bốn kinh ngoại nhập xứ, sắc, thanh, hương, vị, xúc, pháp và bốn kinh nội ngoại nhập xứ cũng thuyết như vậy.</p>
+<span class="kinh-cite">SA 208 - T99 0052c08–c16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa208/vi/tue_sy-thang" target="_blank" rel="noopener">sa208/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Mắt quá khứ, vị lai là vô thường, huống chi mắt hiện tại. Thánh đệ tử quán như vậy thì không hoài niệm quá khứ, không ham cầu vị lai, đối với hiện tại thì nhàm tởm, ly dục. Kinh ghi các kinh về khổ, không, vô ngã và nội, ngoại nhập xứ cũng thuyết như vậy.
+
+## 6. SA209 - Sáu xúc nhập xứ
 
 <div class="kinh"><div class="kinh-head">Sáu xúc nhập xứ - SA 209 1-17</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住毘舍離耆婆拘摩羅藥師菴羅園。爾時，世尊告諸比丘：「有六觸入處。云何為六？眼觸入處，耳、鼻、舌、身、意觸入處。沙門、婆羅門於此六觸入處集、滅、味、患、離不如實知，當知是沙門、婆羅門去我法、律遠，如虛空與地。」時，有異比丘從坐起，整衣服，為佛作禮，合掌白佛言：「我具足如實知此六觸入處集、滅、味、患、離。」佛告比丘：「我今問汝，汝隨問答我。比丘！汝見眼觸入處是我、異我、相在不？」答言：「不也，世尊！」佛告比丘：「善哉！善哉！於此眼觸入處非我、非異我、不相在，如實知見者，不起諸漏、心不染著、心得解脫，是名初觸入處已斷、已知，斷其根本，如截多羅樹頭，於未來法永不復起，所謂眼識及色。汝見耳、鼻、舌、身、意觸入處是我、異我、相在不？」答言：「不也，世尊！」佛告比丘：「善哉！善哉！於耳、鼻、舌、身、意觸入處非我、非異我、不相在，作如是如實知見者，不起諸漏、心不染著，以得解脫，是名比丘六觸入處已斷、已知，斷其根本，如截多羅樹頭，於未來世欲不復生，謂意識、法。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -98,7 +126,21 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 
 Thế Tôn dạy có sáu xúc nhập xứ: nhãn, nhĩ, tỷ, thiệt, thân, ý xúc. Ai không biết như thật sự tập khởi, diệt tận, vị ngọt, tai hoạn và xuất ly của chúng thì còn xa pháp luật này; ai biết rõ thì đoạn được cội gốc như chặt ngọn cây đa-la, không còn sanh trở lại ở đời vị lai.
 
-## 5. SA211 - Tâm chạy theo năm dục quá khứ
+## 7. SA210 - Địa ngục Sáu xúc nhập xứ
+
+<div class="kinh"><div class="kinh-head">Địa ngục Sáu xúc nhập xứ - SA 210 1-5</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住毘舍離耆婆拘摩羅藥師菴羅園。爾時，世尊告諸比丘：「莫樂莫苦。所以者何？有六觸入處地獄，眾生生彼地獄中者，眼所見不可愛色、不見可愛色，見不可念色、不見可念色，見不善色、不見善色，以是因緣故，一向受憂苦。耳聲、鼻香、舌味、身觸、意識法，見不可愛、不見可愛，見不可念、不見可念，見不善法、不見善法，以是因緣故，長受憂苦。「諸比丘！有六觸入處，其有眾生生彼處者，眼見可愛、不見不可愛，見可念色、非不可念色，見善色、非不善色，以是因緣故，一向長受喜樂。耳聲、鼻香、舌味、身觸、意所識法，可愛非不可愛、可念非不可念、見善非不善。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở trong vườn Am-la của thầy thuốc Kỳ-bà Câu-ma-la tại Tỳ-xá-ly. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
+<p class="viet">“Chớ lạc, chớ khổ. Vì sao? Có địa ngục gọi là Sáu xúc nhập xứ. Chúng sanh sanh ở trong địa ngục này, mắt chỉ thấy sắc không đáng ưa, chứ không thấy sắc đáng ưa; chỉ thấy sắc không đáng tưởng nhớ, chứ không thấy sắc đáng được tưởng nhớ; chỉ thấy sắc không lành, chứ không thấy sắc lành. Vì những nhân duyên này nên chỉ một mực nhận lãnh buồn khổ mà thôi. Tai đối với âm thanh, mũi đối với mùi, lưỡi đối với vị, thân đối với xúc, ý thức đối pháp cũng chỉ thấy không đáng yêu, chứ không thấy đáng yêu; chỉ thấy việc không đáng nhớ, chứ không thấy đáng nhớ; chỉ thấy pháp không lành, chứ không thấy pháp lành. Vì những nguyên nhân này nên luôn luôn phải chịu buồn khổ.</p>
+<p class="viet">“Này các Tỳ-kheo, có cõi trời gọi là Sáu xúc nhập xứ. Chúng sanh sanh vào nơi này, mắt chỉ thấy sắc đáng yêu, chứ không thấy sắc không đáng yêu; chỉ thấy sắc đáng nhớ, chứ không thấy sắc không đáng nhớ; chỉ thấy sắc lành, chứ không thấy sắc không lành. Vì những nguyên nhân này, nên luôn luôn chỉ cảm nhận vui thích mà thôi. Và tai đối với âm thanh, mũi đối với mùi, lưỡi đối với vị, thân đối với xúc, ý thức đối với pháp là đáng yêu, chứ không phải không đáng yêu; là đáng nhớ, chứ không phải không đáng nhớ; là lành, chứ không phải là không lành.</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 210 - T99 0053a12–a25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa210/vi/tue_sy-thang" target="_blank" rel="noopener">sa210/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Đức Phật nói có địa ngục tên Sáu xúc nhập xứ, nơi chúng sanh chỉ thấy sắc không đáng ưa, không đáng nhớ, không lành. Đối lại, có cõi trời Sáu xúc nhập xứ, nơi những gì cảm nhận đều đáng yêu, đáng nhớ, là lành.
+
+## 8. SA211 - Tâm chạy theo năm dục quá khứ
 
 <div class="kinh"><div class="kinh-head">Tâm chạy theo năm dục quá khứ - SA 211 1-16</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住毘舍離耆婆拘摩羅藥師菴羅園。爾時，世尊告諸比丘：「我昔未成正覺時，獨一靜處，禪思思惟：『自心多向何處觀察？』自心多逐過去五欲功德，少逐現在五欲功德，逐未來世轉復微少；我觀多逐過去五欲心已，極生方便，精勤自護，不復令隨過去五欲功德。「我以是精勤自護故，漸漸近阿耨多羅三藐三菩提。汝等諸比丘亦復多逐過去五欲功德，現在、未來亦復微少，汝今亦當以心多逐過去五欲功德故，增加自護，亦當不久得盡諸漏，無漏心解脫、慧解脫，現法自知作證：『我生已盡，梵行已立，所作已作，自知不受後有。』「所以者何？眼見色因緣生內受，若苦、若樂、不苦不樂。耳、鼻、舌、身、意法因緣生內受，若苦、若樂、不苦不樂。是故，比丘！於彼入處當覺知，若眼滅，色想則離。耳、鼻、舌、身、意滅，法想則離。」佛說：「當覺六入處。」言已，入室坐禪。時，有眾多比丘，世尊去後，作此論議：「世尊為我等略說法要，不廣分別，而入室坐禪。世尊說言：『當覺六入處，若彼眼滅，色想則離；耳、鼻、舌、身、意滅，法想則離。』我等今日於世尊略說法中猶故不解，今此眾中，誰有慧力，能為我等於世尊略說法中廣為我等演說其義？」復作是念：「唯有尊者阿難，常侍世尊，常為大師之所讚歎，聰慧梵行。唯有尊者阿難堪能為我等於世尊略說法中演說其義，我等今日皆共往詣尊者阿難所，問其要義，如阿難所說，悉當奉持。」爾時，眾多比丘往詣尊者阿難所，共相問訊已，於一面坐。白尊者阿難言：「尊者！當知世尊為我等略說法要，如上所說，具問阿難，當為我等廣說其義。」尊者阿難語諸比丘：「諦聽，善思，於世尊略說法中，當為汝等廣說其義，世尊略說者，即是滅六入處有餘之說，故言：『眼處滅，色想則離；耳、鼻、舌、身、意入處滅，法想則離。』世尊略說此法已，入室坐禪，我今已為汝等分別說義。」尊者阿難說此義已，諸比丘聞其所說，歡喜奉行。</p>
@@ -123,7 +165,7 @@ Thế Tôn dạy có sáu xúc nhập xứ: nhãn, nhĩ, tỷ, thiệt, thân, �
 
 Thế Tôn kể khi chưa thành Chánh giác, Ngài quán thấy tự tâm phần nhiều chạy theo năm công đức của dục quá khứ, phần ít theo hiện tại và vị lai, nên Ngài tinh cần tự phòng hộ. Ngài khuyên các Tỳ-kheo cũng vậy; sau đó Tôn giả A-nan phân tích rộng nghĩa của lời dạy gọn này cho đại chúng.
 
-## 6. SA212 - Không buông lung
+## 9. SA212 - Không buông lung
 
 <div class="kinh"><div class="kinh-head">Không buông lung - SA 212 1-6</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「我不為一切比丘說不放逸行，亦非不為一切比丘說不放逸行。「不向何等像類比丘說不放逸行？若比丘得阿羅漢，盡諸有漏，離諸重擔，逮得己利，盡諸有結，心正解脫。如是像類比丘，我不為說不放逸行。所以者何？彼諸比丘已作不放逸故，不復堪能作放逸事，我今見彼諸尊者得不放逸果，是故不為彼說不放逸行。「為何等像類比丘說不放逸行？若諸比丘在學地者，未得心意增上安隱，向涅槃住，如是像類比丘，我為其說不放逸行。所以者何？以彼比丘習學諸根，心樂隨順資生之具，親近善友，不久當得盡諸有漏，無漏心解脫、慧解脫，現法自知作證：『我生已盡，梵行已立，所作已作，自知不受後有。』所以者何？彼眼識所可愛樂、染著之色，彼比丘見已，不喜、不讚歎、不染、不繫著住；以不喜、不讚歎、不染、不著住故，專精勝進，身心止息，心安極住不忘，常定一心，無量法喜，但逮得第一三昧正受，終不退滅隨於眼色。於耳、鼻、舌、身、意識法亦復如是。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -138,7 +180,7 @@ Thế Tôn kể khi chưa thành Chánh giác, Ngài quán thấy tự tâm ph�
 
 Thế Tôn nói Ngài không vì tất cả Tỳ-kheo mà dạy hạnh không buông lung: bậc A-la-hán đã xong việc thì không cần nói; còn Tỳ-kheo ở học địa, tâm ý chưa được tăng thượng an ổn, thì Ngài vì họ mà nói hành không buông lung đối với mắt và sắc cho đến ý và pháp, không để thoái thất.
 
-## 7. SA213 - Hai pháp
+## 10. SA213 - Hai pháp
 
 <div class="kinh"><div class="kinh-head">Hai pháp - SA 213 1-6</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「當為汝等演說二法。諦聽，善思。何等為二？眼、色為二。耳聲、鼻香、舌味、身觸、意法為二，是名二法。「若有沙門、婆羅門作如是說：『是非二者，沙門瞿曇所說二法，此非為二。』彼自以意說二法者，但有言說，聞已不知，增其疑惑，以非其境界故。「所以者何？緣眼、色，眼識生，三事和合，緣觸觸生受，若苦、若樂、不苦不樂。若於此受集、受滅、受味、受患、受離不如實知者，種貪欲身觸、種瞋恚身觸、種戒取身觸、種我見身觸，亦種殖增長諸惡不善法。如是純大苦集皆從集生，如是耳、鼻、舌、身，意、法緣，生意識，三事和合觸……」廣說如上。「復次，眼緣色，生眼識，三事和合觸，觸緣受，若苦、若樂、不苦不樂，於此諸受集、滅、味、患、離如是知。如是知已，不種貪欲身觸、不種瞋恚身觸、不種戒取身觸、不種我見身觸、不種諸惡不善法。如是諸惡不善法滅，純大苦聚滅。耳、鼻、舌、身、意法亦復如是。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -153,7 +195,7 @@ Thế Tôn nói Ngài không vì tất cả Tỳ-kheo mà dạy hạnh không bu
 
 Thế Tôn dạy hai pháp là mắt và sắc, cho đến ý và pháp. Nhân duyên nơi hai pháp ấy mà sanh thức, xúc, thọ; ai biết như thật thì vô minh diệt, cho đến thuần một tụ khổ lớn cũng bị tiêu diệt.
 
-## 8. SA214 - Kinh Nhị Pháp (<span class="han">二法</span>)
+## 11. SA214 - Kinh Nhị Pháp (<span class="han">二法</span>)
 
 <div class="kinh"><div class="kinh-head">Hai nhân duyên sanh ra thức - SA 214 ¶1-4</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「有二因緣生識。何等為二？謂眼色、耳聲、鼻香、舌味、身觸、意法……」如是廣說，乃至「非其境界故。所以者何？眼、色因緣生眼識，彼無常、有為、心緣生，色若眼、識，無常、有為、心緣生，此三法和合觸，觸已受，受已思，思已想，此等諸法無常、有為、心緣生，所謂觸、想、思。耳、鼻、舌、身、意亦復如是。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -166,7 +208,7 @@ Thế Tôn dạy hai pháp là mắt và sắc, cho đến ý và pháp. Nhân d
 <span class="kinh-cite">SA 214 - T99 0054a23–b01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa214/vi/tue_sy-thang" target="_blank" rel="noopener">sa214/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 9. SA215 - Phú-lưu-na hỏi pháp hiện thấy
+## 12. SA215 - Phú-lưu-na hỏi pháp hiện thấy
 
 <div class="kinh"><div class="kinh-head">Phú-lưu-na hỏi pháp hiện thấy - SA 215 1-9</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，尊者富留那比丘往詣佛所，稽首佛足，退住一面，白佛言：「世尊說現法、說滅熾然、說不待時、說正向、說即此見、說緣自覺。世尊！云何為現法，乃至緣自覺？」佛告富留那：「善哉！富留那！能作此問。富留那！諦聽，善思，當為汝說。富留那！比丘眼見色已，覺知色、覺知色貪，我此內有眼識色貪，我此內有眼識色貪如實知。富留那！若眼見色已，覺知色、覺知色貪，我此內有眼識色貪如實知者，是名現見法。「云何滅熾然？云何不待時？云何正向？云何即此見？云何緣自覺？富留那！比丘眼見色已，覺知色，不起色貪覺，我無有內眼識色貪，不起色貪覺，如實知。若，富留那！比丘眼見色已，覺知已，不起色貪覺，如實知色，不起色貪覺如實知，是名滅熾然、不待時、正向、即此見、緣自覺。耳、鼻、舌、身、意亦復如是。」佛說此經已，富留那比丘聞佛所說，歡喜奉行。</p>
@@ -184,7 +226,59 @@ Thế Tôn dạy hai pháp là mắt và sắc, cho đến ý và pháp. Nhân d
 
 Tôn giả Phú-lưu-na hỏi thế nào là pháp hiện thấy, không đợi thời, hướng đạo chân chánh, ngay nơi đây mà thấy, duyên tự tâm mà giác ngộ. Đức Phật dạy: mắt thấy sắc, giác tri sắc và sắc tham; bên trong có tham ái thì biết như thật là có, không có thì biết như thật là không, đó là pháp hiện thấy; tai, mũi, lưỡi, thân, ý cũng vậy.
 
-## 10. SA219 - Kinh Niết-bàn Đạo Tích (<span class="han">趣</span>)
+## 13. SA216 - Biển mà bậc Thánh nói
+
+<div class="kinh"><div class="kinh-head">Biển mà bậc Thánh nói - SA 216 1-6</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛在舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「言大海者，愚夫所說，非聖所說，此大小水耳。云何聖所說海？謂眼識色已，愛念、深著，貪樂身、口、意業，是名為海。一切世間阿修羅眾，乃至天、人，悉於其中貪樂沈沒，如狗肚藏，如亂草蘊，此世、他世絞結纏鎖，亦復如是。耳識聲、鼻識香、舌識味、身識觸，此世、他世絞結纏鏁，亦復如是。」佛說此經已，諸比丘聞佛所說，歡喜奉行。如身、口、意業，如是貪、恚、癡，老、病、死，亦如是說。如五根三經，六根三經，亦如是說。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
+<p class="viet">“Nói biển lớn, đó là lời nói của người ngu nói, chứ không phải là lời nói của bậc Thánh. Biển lớn này chỉ là một ít nước thôi. Biển mà Thánh nói là cái gì? Đó là, sắc được nhận thức bởi mắt, đáng mong muốn, đáng yêu thích, chìm đắm tham lạc liên hệ nghiệp thân, khẩu, ý; đó gọi là biển. Tất cả thế gian bao gồm chúng A-tu-la, cho đến trời, người tham lạc chìm đắm trong đó. Như trong ruột chó, như đống cỏ loạn; đời này và đời khác được nối kết chằng chịt lại cũng như vậy. Đối với tiếng được nhận thức bởi tai, mùi được nhận thức bởi mũi, vị được nhận thức bởi lưỡi, xúc được nhận thức bởi thân, đời này và đời khác được nối kết chằng chịt lại cũng như vậy.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<p class="viet">Như nói về nghiệp thân, miệng, ý; tham, nhuế, si, già, bệnh, chết cũng nói chi tiết như vậy.</p>
+<p class="viet">Giống như ba kinh nói về năm căn, ba kinh nói về sáu căn cũng như vậy.</p>
+<span class="kinh-cite">SA 216 - T99 0054b23–c04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa216/vi/tue_sy-thang" target="_blank" rel="noopener">sa216/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Đức Phật dạy biển lớn người ngu nói chỉ là một ít nước; biển mà bậc Thánh nói là sắc được nhận thức bởi mắt, đáng mong muốn, đáng yêu thích, khiến chìm đắm tham lạc. Cuối kinh ghi các kinh về nghiệp thân khẩu ý, tham nhuế si, già bệnh chết cũng nói như vậy.
+
+## 14. SA217 - Mắt là biển lớn, sắc là sóng cả
+
+<div class="kinh"><div class="kinh-head">Mắt là biển lớn, sắc là sóng cả - SA 217 1-13</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「所謂海者，世間愚夫所說，非聖所說。海大小水耳，眼是人大海，彼色為濤波。若能堪色濤波者，得度眼大海，竟於濤波迴澓諸水、惡蟲、羅剎女鬼。耳、鼻、舌、身、意是人大海，聲、香、味、觸、法為濤波，若堪忍彼法濤波，得度於意海，竟於濤波迴澓、惡蟲、羅剎女鬼。」爾時，世尊以偈頌曰：「大海巨濤波，惡蟲羅剎怖，難度而能度，集離永無餘，能斷一切苦，不復受餘有，永之般涅槃，不復還放逸。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
+<p class="viet">“Nói biển lớn, đó là lời nói của người ngu nói, chứ không phải là lời nói của bậc Thánh. Bậc Thánh nói mắt là biển lớn của con người và sắc kia là sóng cả. Nếu người nào chịu nổi sắc ba đào, thì sẽ vượt qua bờ bên kia của biển cả của mắt, với các sóng cả, các dòng xoáy, sâu trùng độc hại và nữ quỷ La-sát. Tai, mũi, lưỡi, thân, ý; chúng là biển cả của con người, âm thanh, mùi hương, vị, xúc chạm và pháp là sóng cả. Nếu ai kham chịu nổi pháp ba đào này, thì sẽ vượt qua bờ bên kia của biển cả của mắt, với các sóng cả, các dòng xoáy, sâu trùng độc hại và nữ quỷ La-sát.”</p>
+<p class="viet">Bấy giờ, Đức Thế Tôn đọc bài kệ:</p>
+<p class="viet">Biển cả sóng cuồn cuộn,</p>
+<p class="viet">Quỷ, ác trùng, ghê sợ.</p>
+<p class="viet">Khó vượt nhưng vượt được;</p>
+<p class="viet">Vĩnh viễn đoạn tập khởi,</p>
+<p class="viet">Dứt trừ tất cả khổ,</p>
+<p class="viet">Không tái sanh đời khác.</p>
+<p class="viet">Vĩnh viễn trụ Niết-bàn,</p>
+<p class="viet">Không còn buông lung nữa.</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 217 - T99 0054c06–c18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa217/vi/tue_sy-thang" target="_blank" rel="noopener">sa217/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Bậc Thánh nói mắt là biển lớn của con người và sắc là sóng cả; ai chịu nổi sóng sắc thì vượt qua bờ bên kia, thoát dòng xoáy, sâu trùng độc hại và nữ quỷ La-sát. Kinh kết bằng bài kệ: dứt trừ tất cả khổ, vĩnh viễn trụ Niết-bàn.
+
+## 15. SA218 - Con đường tập khởi và diệt tận khổ
+
+<div class="kinh"><div class="kinh-head">Con đường tập khởi và diệt tận khổ - SA 218 1-6</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「我今當為汝等說苦集道跡、苦滅道跡。諦聽，善思，當為汝說。「云何苦集道跡？緣眼、色，生眼識，三事和合觸，緣觸受，緣受愛，緣愛取，緣取有，緣有生，緣生老、病、死、憂、悲、惱、苦集，如是。耳、鼻、舌、身、意亦復如是。是名苦集道跡。「云何苦滅道跡？緣眼、色，生眼識，三事和合觸，觸滅則受滅，受滅則愛滅，愛滅則取滅，取滅則有滅，有滅則生滅，生滅則老、病、死、憂、悲、惱、苦滅，如是純大苦聚滅。耳、鼻、舌、身、意亦如是說，是名苦滅道跡。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
+<p class="viet">“Nay Ta sẽ vì các ông mà nói về con đường dẫn đến tập khởi của khổ và con đường dẫn đến diệt tận khổ. Hãy lắng nghe và suy nghĩ kỹ, Ta sẽ vì các ông mà nói.</p>
+<p class="viet">“Thế nào là con đường dẫn đến tập khởi khổ? Do duyên con mắt và sắc, nhãn thức phát sanh; ba sự hòa hợp sanh ra xúc; xúc duyên thọ, thọ duyên ái, ái duyên thủ, thủ duyên hữu, hữu duyên sanh, sanh duyên già, bệnh, chết, ưu, bi, khổ, não. Khổ tập khởi như vậy. Đối với tai, mũi, lưỡi, thân, ý lại cũng như vậy. Đó gọi là con đường tập khởi của khổ.</p>
+<p class="viet">“Thế nào là con đường dẫn đến diệt tận khổ? Do duyên con mắt và sắc, nhãn thức phát sanh; ba sự hòa hợp sanh ra xúc. Xúc diệt thì thọ diệt, thọ diệt thì ái diệt, ái diệt thì thủ diệt, thủ diệt thì hữu diệt, hữu diệt thì sanh diệt, sanh diệt thì già, bệnh, chết, ưu, bi, khổ, não cũng diệt luôn, thuần một tụ khổ lớn như vậy bị tiêu diệt. Đối với tai, mũi, lưỡi, thân, ý cũng như vậy. Đó gọi là con đường đưa đến sự diệt tận của khổ.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 218 - T99 0054c20–0055a02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa218/vi/tue_sy-thang" target="_blank" rel="noopener">sa218/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Đức Phật giảng con đường tập khởi khổ: duyên mắt và sắc sanh nhãn thức, ba sự hòa hợp sanh xúc, xúc duyên thọ, thọ duyên ái, cho đến khổ uẩn tập khởi. Con đường diệt khổ là chiều ngược lại: diệt xúc thì thọ diệt, cho đến khổ uẩn diệt.
+
+## 16. SA219 - Kinh Niết-bàn Đạo Tích (<span class="han">趣</span>)
 
 <div class="kinh"><div class="kinh-head">Con đường đưa đến Niết-bàn - SA 219 ¶1-3</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「我今當說涅槃道跡。云何為涅槃道跡？謂觀察眼無常，若色、眼識、眼觸因緣生受，內覺若苦、若樂、不苦不樂，彼亦無常。耳、鼻、舌、身、意亦復如是，是名涅槃道跡。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -196,7 +290,7 @@ Tôn giả Phú-lưu-na hỏi thế nào là pháp hiện thấy, không đợi 
 <span class="kinh-cite">SA 219 - T99 0055a04–a09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa219/vi/tue_sy-thang" target="_blank" rel="noopener">sa219/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 11. SA220 - Kinh Tợ Thú Niết-bàn Đạo Tích (<span class="han">趣</span>)
+## 17. SA220 - Kinh Tợ Thú Niết-bàn Đạo Tích (<span class="han">趣</span>)
 
 <div class="kinh"><div class="kinh-head">Con đường tương tợ - SA 220 ¶1-3</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「有似趣涅槃道跡。云何為似趣涅槃道跡？觀察眼非我，若色、眼識、眼觸因緣生受，若內覺若苦、若樂、不苦不樂，彼亦觀察無常。耳、鼻、舌、身、意亦復如是，是名似趣涅槃道跡。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -208,7 +302,7 @@ Tôn giả Phú-lưu-na hỏi thế nào là pháp hiện thấy, không đợi 
 <span class="kinh-cite">SA 220 - T99 0055a11–a16 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa220/vi/tue_sy-thang" target="_blank" rel="noopener">sa220/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 12. SA221 - Kinh Thủ (<span class="han">取</span>)
+## 18. SA221 - Kinh Thủ (<span class="han">取</span>)
 
 <div class="kinh"><div class="kinh-head">Con đường đưa đến và đoạn tận thủ - SA 221 ¶1-4</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「有趣一切取道跡。云何為趣一切取道跡？緣眼、色，生眼識，三事和合觸，觸緣受，受緣愛，愛緣取，取所取故。耳、鼻、舌、身、意亦復如是。取所取故，是名趣一切取道跡。「云何斷一切取道跡？緣眼、色，生眼識，三事和合觸，觸滅則受滅，受滅則愛滅，愛滅則取滅；如是知耳、鼻、舌、身、意亦復如是。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -221,7 +315,47 @@ Tôn giả Phú-lưu-na hỏi thế nào là pháp hiện thấy, không đợi 
 <span class="kinh-cite">SA 221 - T99 0055a18–a26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa221/vi/tue_sy-thang" target="_blank" rel="noopener">sa221/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 13. SA225 - Kinh Đoạn (3) (<span class="han">斷</span>)
+## 19. SA222 - Tất cả pháp được liễu tri
+
+<div class="kinh"><div class="kinh-head">Tất cả pháp được liễu tri - SA 222 1-5</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「當知一切知法、一切識法。諦聽，善思，當為汝說。「云何一切知法、一切識法？諸比丘！眼是知法、識法，若色、眼識、眼觸、眼觸因緣生受，內覺若苦、若樂、不苦不樂，彼一切是知法、識法。耳、鼻、舌、身、意亦復如是。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
+<p class="viet">“Nên biết tất cả pháp được liễu tri, tất cả pháp được nhận thức. Hãy lắng nghe và suy nghĩ kỹ, Ta sẽ vì các ông mà nói.</p>
+<p class="viet">Thế nào là tất cả pháp được liễu tri? Tất cả pháp được nhận thức? Này các Tỳ-kheo, mắt là pháp được liễu tri, được nhận thức. Sắc, nhãn thức và cảm thọ với khổ thọ, lạc thọ và phi khổ phi lạc thọ được cảm thọ bên trong phát sanh bởi nhân duyên nhãn xúc, tất cả chúng đều là pháp được liễu tri, được nhận thức. Đối với tai, mũi, lưỡi, thân, ý cũng lại như vậy.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 222 - T99 0055a28–b05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa222/vi/tue_sy-thang" target="_blank" rel="noopener">sa222/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Đức Phật dạy nên biết tất cả pháp được liễu tri, được nhận thức: đó là mắt, sắc, nhãn thức và các cảm thọ khổ, lạc, phi khổ phi lạc do nhãn xúc sanh; tai cho đến ý cũng như vậy.
+
+## 20. SA223 - Không liễu tri thì không dứt khổ
+
+<div class="kinh"><div class="kinh-head">Không liễu tri thì không dứt khổ - SA 223 1-4</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「我不說一法不知、不識而得究竟苦邊。云何不說一法不知、不識而得究竟苦邊？謂不說於眼不知、不識而得究竟苦邊，若色、眼識、眼觸、眼觸因緣生受，內覺若苦、若樂、不苦不樂亦復不說，不知不見而得究竟苦邊。耳、鼻、舌、身、意亦復如是。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
+<p class="viet">“Ta không nói có một pháp không được liễu tri, không được nhận thức, mà có thể cứu cánh biên tế khổ. Thế nào là không nói có một pháp không được liễu tri, không được nhận thức, mà cứu cánh biên tế khổ? Ta không nói, đối với mắt không được liễu tri, không được nhận thức, mà có thể cứu cánh biên tế khổ. Sắc, nhãn thức và cảm thọ với khổ thọ, lạc thọ và phi khổ phi lạc thọ được cảm thọ bên trong phát sanh bởi nhân duyên nhãn xúc, Ta không nói không được liễu tri, không được nhận thức, mà có thể cứu cánh biên tế khổ. Đối với tai, mũi, lưỡi, thân, ý lại cũng như vậy.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 223 - T99 0055b07–b14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa223/vi/tue_sy-thang" target="_blank" rel="noopener">sa223/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Đức Phật nói không có một pháp nào chưa được liễu tri, chưa được nhận thức mà có thể đạt cứu cánh biên tế khổ. Mắt, sắc, nhãn thức và các cảm thọ, cho đến ý, đều phải được liễu tri thì mới dứt khổ.
+
+## 21. SA224 - Tất cả pháp dục cần đoạn trừ
+
+<div class="kinh"><div class="kinh-head">Tất cả pháp dục cần đoạn trừ - SA 224 1-4</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「一切欲法應當斷。云何一切欲法應當斷？謂眼是一切欲法應當斷，若色、眼識、眼觸、眼觸因緣生受，內覺若苦、若樂、不苦不樂，彼一切欲法應當斷。耳、鼻、舌、身、意亦復如是。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
+<p class="viet">“Tất cả pháp dục cần phải đoạn trừ. Vậy, thế nào là tất cả pháp dục cần phải đoạn trừ? Mắt là tất cả pháp dục cần phải đoạn trừ. Sắc, nhãn thức và cảm thọ với khổ thọ, lạc thọ và phi khổ phi lạc thọ được cảm thọ bên trong phát sanh bởi nhân duyên nhãn xúc, chúng là tất cả pháp dục cần phải đoạn trừ. Đối với tai, mũi, lưỡi, thân, ý lại cũng như vậy.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 224 - T99 0055b16–b21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa224/vi/tue_sy-thang" target="_blank" rel="noopener">sa224/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Đức Phật dạy tất cả pháp dục cần phải đoạn trừ: mắt, sắc, nhãn thức và các cảm thọ khổ, lạc, phi khổ phi lạc do nhãn xúc sanh đều là pháp dục cần đoạn; tai cho đến ý cũng như vậy.
+
+## 22. SA225 - Kinh Đoạn (3) (<span class="han">斷</span>)
 
 <div class="kinh"><div class="kinh-head">Biết rõ và đoạn trừ - SA 225 ¶1-3</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「我不說一法不知、不斷而究竟苦邊。云何不說一法不知、不斷而究竟苦邊？謂不說眼不知、不斷而究竟苦邊，若色、眼識、眼觸、眼觸因緣生受，內覺若苦、若樂、不苦不樂，彼一切不說不知、不斷而究竟苦邊。耳、鼻、舌、身、意亦復如是。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -233,7 +367,7 @@ Tôn giả Phú-lưu-na hỏi thế nào là pháp hiện thấy, không đợi 
 <span class="kinh-cite">SA 225 - T99 0055b23–b29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa225/vi/tue_sy-thang" target="_blank" rel="noopener">sa225/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 14. SA226 - Kinh Kế (1) (<span class="han">計</span>)
+## 23. SA226 - Kinh Kế (1) (<span class="han">計</span>)
 
 <div class="kinh"><div class="kinh-head">Đoạn trừ tất cả kế chấp - SA 226 ¶1-5</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「我今當說斷一切計。諦聽，善思，當為汝說。「云何不計？謂不計我見色，不計眼我所，不計相屬，若色、眼識、眼觸、眼觸因緣生受，內覺若苦、若樂、不苦不樂，彼亦不計樂我、我所，不計樂相屬；不計耳、鼻、舌、身、意亦復如是。「如是不計者，於諸世間常無所取，無所取故無所著，無所著故自覺涅槃：『我生已盡，梵行已立，所作已作，自知不受後有。』」佛說此經已，諸比丘聞佛所說，歡喜奉行。如上所說，眼等不計，一切事不計亦如是。</p>
@@ -247,7 +381,7 @@ Tôn giả Phú-lưu-na hỏi thế nào là pháp hiện thấy, không đợi 
 <span class="kinh-cite">SA 226 - T99 0055c02–c12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa226/vi/tue_sy-thang" target="_blank" rel="noopener">sa226/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 15. SA227 - Kinh Kế (2) (<span class="han">計</span>)
+## 24. SA227 - Kinh Kế (2) (<span class="han">計</span>)
 
 <div class="kinh"><div class="kinh-head">Kế chấp là bệnh, ung nhọt, gai nhọn - SA 227 ¶1-5</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「計者是病，計者是癰，計者是刺，如來以不計住故，離病、離癰、離刺。「是故，比丘欲求不計住，離病、離癰、離刺者，彼比丘莫計眼我、我所，莫計眼相屬，莫計色、眼識、眼觸、眼觸因緣生受，內覺若苦、若樂、不苦不樂，彼亦莫計是我、我所、相在。耳、鼻、舌、身、意亦復如是。「比丘！如是不計者，則無所取，無所取故無所著，無所著故自覺涅槃：『我生已盡，梵行已立，所作已作，自知不受後有。』」佛說此經已，諸比丘聞佛所說，歡喜奉行。如眼等所說，餘一一事亦如是。</p>
@@ -261,7 +395,7 @@ Tôn giả Phú-lưu-na hỏi thế nào là pháp hiện thấy, không đợi 
 <span class="kinh-cite">SA 227 - T99 0055c14–c25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa227/vi/tue_sy-thang" target="_blank" rel="noopener">sa227/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 16. SA228 - Kinh Tăng Trưởng (<span class="han">增長</span>)
+## 25. SA228 - Kinh Tăng Trưởng (<span class="han">增長</span>)
 
 <div class="kinh"><div class="kinh-head">Pháp tăng trưởng và pháp tổn diệt - SA 228 ¶1-5</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「我今當說增長法、滅法。云何增長法？謂緣眼、色、生眼識，三事和合觸，觸緣受……」廣說乃至「純大苦聚集，是名增長法。耳、鼻、舌、身、意亦復如是，是名增長法。「云何滅法，緣眼、色，生眼識，三事和合觸，觸滅則受滅……」廣說乃至「純大苦聚滅。耳、鼻、舌、身、意亦復如是，是名損減法。」佛說此經已，諸比丘聞佛所說，歡喜奉行。如增長、損減，如是起法、處變易法、集法、滅法，亦如上說。</p>
@@ -275,7 +409,7 @@ Tôn giả Phú-lưu-na hỏi thế nào là pháp hiện thấy, không đợi 
 <span class="kinh-cite">SA 228 - T99 0055c27–0056a07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa228/vi/tue_sy-thang" target="_blank" rel="noopener">sa228/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 17. SA229 - Kinh Hữu Lậu Vô Lậu (<span class="han">有漏無漏</span>)
+## 26. SA229 - Kinh Hữu Lậu Vô Lậu (<span class="han">有漏無漏</span>)
 
 <div class="kinh"><div class="kinh-head">Pháp hữu lậu và pháp vô lậu - SA 229 ¶1-4</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「我今當說有漏、無漏法。云何有漏法？謂眼色、眼識、眼觸、眼觸因緣生受，內覺若苦、若樂、不苦不樂。耳、鼻、舌、身、意法、意識、意觸、意觸因緣生受，內覺若苦、若樂、不苦不樂，世俗者，是名有漏法。「云何無漏法？謂出世間意，若法、若意識、意觸、意觸因緣生受，內覺若苦、若樂、不苦不樂，出世間者，是名無漏法。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>

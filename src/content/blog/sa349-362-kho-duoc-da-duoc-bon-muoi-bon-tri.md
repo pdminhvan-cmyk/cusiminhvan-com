@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tap-a-ham", "sa349", "sa350", "sa356", "sa362", "duyen-khoi", "thap-nhi-nhan-duyen", "da-van", "tri-tue", "tu-thanh-de", "han-tang", "tuong-duong-pali"]
 work: "Saṃyukta Āgama (Tạp A-hàm 雜阿含), T99 - nhóm kinh số 349, 350, 356, 362"
-uids: ["sa349", "sa350", "sa351", "sa352", "sa353", "sa354", "sa355", "sa356", "sa357", "sa362"]
+uids: ["sa349", "sa350", "sa351", "sa352", "sa353", "sa354", "sa355", "sa356", "sa357", "sa358", "sa359", "sa360", "sa361", "sa362"]
 heroImage: "/images/posts/sa349-362-hero-v1.webp"
 heroAlt: "Cuốn kinh cũ mở trên bàn gỗ cạnh cửa sổ có nắng sớm chiếu vào, không có người - Chỗ khó được đã được, bốn mươi bốn thứ trí và thế nào là đa văn, Tạp A-hàm 349-362"
 faq:
@@ -191,7 +191,66 @@ Nói như kinh trên, chỉ khác ở chỗ: không biết như thật về sáu
 
 Bảy mươi bảy thứ trí là: trí về sanh duyên nên có già chết, trí về không phải ngoài sanh mà có già chết; cũng vậy đối với sanh quá khứ và sanh vị lai; cùng với trí về pháp trụ, là trí về vô thường, hữu vi, tâm duyên sanh, là pháp đoạn tận, biến dịch, ly dục, diệt. Mỗi chi từ già chết đến hành đều có bảy trí như vậy.
 
-## 10. SA362 - Kinh Đa Văn Đệ Tử (<span class="han">多聞</span>)
+## 10. SA358 - Pháp tăng, pháp giảm
+
+<div class="kinh"><div class="kinh-head">Pháp tăng, pháp giảm - SA 358 1-8</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「有增法、減法。諦聽，善思，當為汝說。云何增法？所謂此有故彼有，此起故彼起，謂緣無明行，緣行識，乃至純大苦聚集，是名增法。云何減法？謂此無故彼無，此滅故彼滅，所謂無明滅則行滅，乃至純大苦聚滅，是名減法。」佛說此經已，諸比丘聞佛所說，歡喜奉行。如增法、減法。如是生法、變易法、集法、滅法如上說。如當說三經，有應當知三經如上說。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
+<p class="viet">“Có pháp tăng, pháp giảm, hãy lắng nghe, khéo tư duy, Ta sẽ vì các ông mà nói.</p>
+<p class="viet">“Thế nào là pháp tăng? Vì cái này có nên cái kia có, vì cái này khởi nên cái kia khởi, là do duyên vô minh nên có hành, duyên hành nên có thức… cho đến thuần một khối khổ lớn tụ tậpï. Đó gọi là pháp tăng.</p>
+<p class="viet">“Thế nào là pháp giảm? Vì cái này không nên cái kia không, do cái này diệt nên cái kia diệt, là vì vô minh diệt nên hành diệt… cho đến thuần một khối khổ lớn diệt. Đó gọi là pháp giảm.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<p class="viet">Như pháp tăng và pháp giảm. Cũng vậy, pháp sanh, pháp biến dịch, pháp tập khởi, pháp diệt tận cũng nói như trên.</p>
+<p class="viet">Như ba kinh đang nói, nên biết có ba kinh cũng nói như trên.</p>
+<span class="kinh-cite">SA 358 - T99 0100a13–a22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa358/vi/tue_sy-thang" target="_blank" rel="noopener">sa358/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Đức Phật giảng pháp tăng là chiều duyên khởi: vì cái này có nên cái kia có, duyên vô minh có hành, cho đến thuần một khối khổ lớn tụ tập; pháp giảm là chiều hoàn diệt. Cuối kinh ghi pháp sanh, biến dịch, tập khởi, diệt tận cũng nói như vậy.
+
+## 11. SA359 - Suy lường khiến thức duyên níu
+
+<div class="kinh"><div class="kinh-head">Suy lường khiến thức duyên níu - SA 359 1-5</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「若思量、若妄想生，彼使攀緣識住；有攀緣識住故，有未來世生、老、病、死、憂、悲、惱、苦。如是純大苦聚集。若不思量、不妄想，無使無攀緣識住；無攀緣識住故，於未來世生、老、病、死、憂、悲、惱、苦滅，如是純大苦聚滅。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
+<p class="viet">“Nếu để cho suy lường, để cho vọng tưởng sanh khởi, để cho kia sai sử, thì thức duyên níu mà tồn tại. Vì có chỗ duyên níu cho thức trụ nên trong đời vị lai có sanh, lão, tử, ưu, bi, khổ, não và tập hợp thuần một khối khổ lớn như vậy.</p>
+<p class="viet">“Nếu không suy lường, không vọng tưởng, không để cho kia sai sử thì thức không có chỗ duyên níu mà tồn tại. Vì thức không có chỗ duyên níu mà tồn tại nên sanh, lão, bệnh, tử, ưu, bi, khổ, não ở đời vị lai đều bị diệt và thuần một khối khổ lớn như vậy bị diệt.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 359 - T99 0100a24–b01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa359/vi/tue_sy-thang" target="_blank" rel="noopener">sa359/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Nếu suy lường, để vọng tưởng sanh khởi và bị sai sử thì thức có chỗ duyên níu mà tồn tại, nên đời vị lai có sanh, lão, tử, ưu, bi, khổ, não. Không suy lường, không vọng tưởng thì thức không chỗ duyên níu, khối khổ lớn ấy bị diệt.
+
+## 12. SA360 - Thức trụ thì nhập vào danh sắc
+
+<div class="kinh"><div class="kinh-head">Thức trụ thì nhập vào danh sắc - SA 360 1-5</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「若思量、若妄想者，則有使攀緣識住；有攀緣識住故，入於名色；入名色故，有未來世生、老、病、死、憂、悲、惱、苦。如是純大苦聚集，若不思量、無妄想，無使無攀緣識住；無攀緣識住故，不入名色，不入名色故，生、老、病、死、憂、悲、惱、苦滅，如是純大苦聚滅。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
+<p class="viet">“Nếu suy lường, vọng tưởng thì chắc chắn sẽ bị sai sử khiến thức duyên níu mà tồn tại. Vì có chỗ duyên níu cho thức tồn tại nên nó nhập vào danh sắc. Vì nhập vào danh sắc nên có sanh, lão, bệnh, tử, ưu, bi, khổ, não ở đời vị lai và tập hợp thuần một khối khổ lớn.</p>
+<p class="viet">“Nếu không suy lường, không vọng tưởng thì sẽ không bị sai sử khiến thức duyên níu mà tồn tại. Vì không có chỗ duyên níu cho thức tồn tại nên nó không nhập vào danh sắc; vì không nhập vào danh sắc nên sanh, lão, bệnh, tử, ưu, bi, khổ, não ở đời vị lai bị diệt và thuần một khối khổ lớn như vậy bị diệt.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 360 - T99 0100b03–b10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa360/vi/tue_sy-thang" target="_blank" rel="noopener">sa360/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Kinh nối tiếp kinh trước: thức có chỗ duyên níu thì nhập vào danh sắc, vì nhập vào danh sắc nên đời vị lai có sanh, lão, bệnh, tử và khối khổ lớn. Không suy lường thì thức không trụ, không nhập danh sắc, khổ ấy bị diệt.
+
+## 13. SA361 - Nhập danh sắc nên có qua lại, sanh tử
+
+<div class="kinh"><div class="kinh-head">Nhập danh sắc nên có qua lại, sanh tử - SA 361 1-5</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「若有思量、有妄想，則有使攀緣識住；有攀緣識住故，入於名色；入名色故，則有往來；有往來故，則有生死；有生死故，則有未來世生、老、病、死、憂、悲、惱、苦。如是純大苦聚集，若不思量、無妄想，無使無攀緣識住；無攀緣識住故，不入名色；不入名色故，則無往來；無往來故，則無生死；無生死故，於未來世生、老、病、死、憂、悲、惱、苦滅，如是純大苦聚滅。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
+<p class="viet">“Nếu suy lường, vọng tưởng thì chắc chắn sẽ bị sai sử khiến thức duyên níu mà tồn tại. Vì có chỗ duyên níu cho thức tồn tại nên nó nhập vào danh sắc. Vì nhập vào danh sắc nên có qua lại. Vì có qua lại nên có sanh tử. Vì có sanh tử nên có sanh, lão, bệnh, tử, ưu, bi, khổ, não ở đời vị lai và tập hợp thuần một khối khổ lớn như vậy.</p>
+<p class="viet">“Nếu không suy lường, không vọng tưởng thì sẽ không bị sai sử khiến thức duyên níu mà tồn tại. Vì không có chỗ duyên níu cho thức tồn tại nên nó không nhập vào danh sắc. Vì không nhập vào danh sắc nên không qua lại. Vì không qua lại nên không sanh tử. Vì không sanh tử nên sanh, lão, bệnh, tử, ưu, bi, khổ, não ở đời vị lai đều bị diệt và thuần một khối khổ lớn như vậy cũng bị diệt.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 361 - T99 0100b12–b21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa361/vi/tue_sy-thang" target="_blank" rel="noopener">sa361/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Kinh thêm các mắt xích: thức trụ thì nhập danh sắc, nhập danh sắc nên có qua lại, có qua lại nên có sanh tử, từ đó có sanh, lão, bệnh, tử, ưu, bi, khổ, não. Không suy lường, không vọng tưởng thì cả chuỗi ấy đều diệt.
+
+## 14. SA362 - Kinh Đa Văn Đệ Tử (<span class="han">多聞</span>)
 
 <div class="kinh"><div class="kinh-head">Thế nào là Tỳ-kheo đa văn - SA 362 ¶1-6</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「有多聞比丘。云何如來施設多聞比丘？」諸比丘白佛：「世尊是法根、法眼、法依。唯願為說『多聞比丘』，諸比丘聞已，當受奉行。」佛告比丘：「諦聽，善思，當為汝說。諸比丘！若有比丘聞老、病、死，生厭、離欲、滅盡法，是名多聞比丘。如是生、有、取、愛、受、觸、六入處、名色、識、行，生厭、離欲、滅盡法，是名多聞比丘，是名如來所施設多聞比丘。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>

@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tap-a-ham", "sa3", "sa4", "sa5", "sa6", "sa11", "sa15", "ngu-uan", "vo-thuong", "giai-thoat", "ly-duc", "tuy-mien", "han-tang"]
 work: "Saṃyukta Āgama (Tạp A-hàm 雜阿含), T99 - nhóm kinh số 3, 4, 5, 6, 11, 15"
-uids: ["sa3", "sa4", "sa5", "sa6", "sa11", "sa13", "sa14", "sa15"]
+uids: ["sa3", "sa4", "sa5", "sa6", "sa7", "sa8", "sa9", "sa10", "sa11", "sa12", "sa13", "sa14", "sa15"]
 heroImage: "/images/posts/sa3-15-hero-v1.webp"
 heroAlt: "Năm hòn sỏi nhẵn xếp hàng trên mặt đá ướt bên dòng suối buổi sáng, không có người - Biết rõ năm uẩn thì vượt qua sợ hãi sanh, già, bệnh, chết, Tạp A-hàm 3-15"
 faq:
@@ -100,7 +100,73 @@ Kinh nối hai ý: ưa thích năm uẩn và không thoát khổ là một chuy�
 <span class="kinh-cite">SA 6 - T99 0001c03–c10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa6/vi/tue_sy-thang" target="_blank" rel="noopener">sa6/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 5. SA11 - Kinh Nhân Duyên (1) (<span class="han">因</span>)
+## 5. SA7 - Yêu thích sắc là yêu thích khổ
+
+<div class="kinh"><div class="kinh-head">Yêu thích sắc là yêu thích khổ - SA 7 1-12</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「於色愛喜者，則於苦愛喜；於苦愛喜者，則於苦不得解脫。如是受、想、行、識愛喜者，則愛喜苦，愛喜苦者，則於苦不得解脫。「諸比丘！於色不愛喜者，則不喜於苦；不喜於苦者，則於苦得解脫。如是受、想、行、識不愛喜者，則不喜於苦；不喜於苦者，則於苦得解脫。」時，諸比丘聞佛所說，歡喜奉行。無常及苦、空非我、正思惟無知等四種及於色喜樂</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
+<p class="viet">“Ai yêu thích sắc, thì cũng yêu thích khổ. Ai yêu thích khổ thì đối với khổ không được giải thoát.</p>
+<p class="viet">“Cũng vậy, ai yêu thích thọ, tưởng, hành và thức, thì cũng yêu thích khổ. Ai yêu thích khổ thì đối với khổ không được giải thoát.</p>
+<p class="viet">“Này các Tỳ-kheo, ai không yêu thích sắc, thì sẽ không thích khổ. Ai không yêu thích khổ, thì đối với khổ sẽ được giải thoát.</p>
+<p class="viet">“Cũng vậy, ai không yêu thích thọ, tưởng, hành, thức thì sẽ không thích khổ. Ai không thích khổ, thì đối với khổ sẽ được giải thoát.”</p>
+<p class="viet">Bấy giờ, các Tỳ-kheo sau khi nghe những điều Phật dạy, hoan hỷ phụng hành.</p>
+<p class="viet">Kệ tóm tắt:</p>
+<p class="viet">Vô thường và khổ không,</p>
+<p class="viet">Phi ngã, chánh tư duy.</p>
+<p class="viet">Có bốn kinh vô tri,</p>
+<p class="viet">Cùng hỷ lạc nơi sắc.</p>
+<span class="kinh-cite">SA 7 - T99 0001c12–c21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa7/vi/tue_sy-thang" target="_blank" rel="noopener">sa7/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Đức Phật dạy ai yêu thích sắc, thọ, tưởng, hành, thức thì cũng yêu thích khổ, và không được giải thoát khỏi khổ; ai không yêu thích năm uẩn thì đối với khổ sẽ được giải thoát. Cuối kinh có kệ tóm tắt nhóm kinh: vô thường, khổ, không, phi ngã, chánh tư duy, bốn kinh vô tri và hỷ lạc nơi sắc.
+
+## 6. SA8 - Sắc ba thời đều vô thường
+
+<div class="kinh"><div class="kinh-head">Sắc ba thời đều vô thường - SA 8 1-6</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「過去、未來色無常，況現在色！聖弟子！如是觀者，不顧過去色，不欲未來色，於現在色厭、離欲、正向滅盡。如是，過去、未來受、想、行、識無常，況現在識！聖弟子！如是觀者，不顧過去識，不欣未來識，於現在識厭、離欲、正向滅盡。如無常，苦、空、非我亦復如是。」時，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
+<p class="viet">“Sắc quá khứ, vị lai là vô thường huống chi là sắc hiện tại. Thánh đệ tử hãy quán sát như vầy: ‘Không hồi tưởng sắc quá khứ, không tìm cầu sắc vị lai, đối với sắc hiện tại thì nên nhàm tởm, ly dục, hướng thẳng đến diệt tận.’</p>
+<p class="viet">“Cũng vậy, thọ, tưởng, hành, thức quá khứ, vị lai là vô thường huống chi là… thức hiện tại. Thánh đệ tử hãy quán sát như vầy: ‘Không hồi tưởng thức quá khứ, không mong cầu thức vị lai và đối với thức hiện tại thì nên nhàm chán, ly dục, hướng thẳng đến diệt tận.’</p>
+<p class="viet">“Vô thường, khổ, không, phi ngã cũng lại như vậy.”</p>
+<p class="viet">Bấy giờ, các Tỳ-kheo sau khi nghe những điều Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 8 - T99 0001c23–0002a01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa8/vi/tue_sy-thang" target="_blank" rel="noopener">sa8/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Sắc quá khứ, vị lai còn vô thường, huống chi sắc hiện tại. Thánh đệ tử không hồi tưởng quá khứ, không tìm cầu vị lai, đối với hiện tại thì nhàm tởm, ly dục, hướng thẳng đến diệt tận; bốn uẩn kia và các quán khổ, không, phi ngã cũng như vậy.
+
+## 7. SA9 - Vô thường tức là khổ
+
+<div class="kinh"><div class="kinh-head">Vô thường tức là khổ - SA 9 1-6</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「色無常，無常即苦，苦即非我，非我者亦非我所。如是觀者，名真實正觀。如是受、想、行、識無常，無常即苦，苦即非我，非我者亦非我所。如是觀者，名真實觀。「聖弟子！如是觀者，厭於色，厭受、想、行、識，厭故不樂，不樂故得解脫。解脫者真實智生：『我生已盡，梵行已立，所作已作，自知不受後有。』」時，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
+<p class="viet">“Sắc là vô thường. Vô thường tức là khổ. Khổ tức là chẳng phải ta. Cái gì chẳng phải ta thì cũng chẳng phải sở hữu của ta. Quán sát như vậy gọi là chân thật chánh quán.</p>
+<p class="viet">“Cũng vậy, thọ, tưởng, hành, thức là vô thường. Vô thường tức là khổ. Khổ tức chẳng phải ta. Cái gì chẳng phải ta thì cũng chẳng phải sở hữu của ta. Quán sát như vậy gọi là chân thật chánh quán.</p>
+<p class="viet">“Thánh đệ tử quán sát như vậy thì sẽ nhàm tởm sắc, thọ, tưởng, hành, thức. Do nhàm tởm nên không ham muốn, vì không ham muốn nên được giải thoát. Đối với giải thoát, trí chân thật phát sanh, biết rằng: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những việc cần làm đã làm xong, tự biết sẽ không tái sanh đời sau nữa.’”</p>
+<p class="viet">Bấy giờ, các Tỳ-kheo sau khi nghe những điều Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 9 - T99 0002a03–a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa9/vi/tue_sy-thang" target="_blank" rel="noopener">sa9/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Sắc là vô thường, vô thường tức là khổ, khổ tức chẳng phải ta, chẳng phải của ta; quán như vậy gọi là chân thật chánh quán. Bốn uẩn kia cũng thế; Thánh đệ tử quán như vậy thì nhàm chán, ly dục, giải thoát, tự biết không còn tái sanh.
+
+## 8. SA10 - Chánh quán vô thường khổ vô ngã
+
+<div class="kinh"><div class="kinh-head">Chánh quán vô thường khổ vô ngã - SA 10 1-6</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「色無常，無常即苦，苦即非我，非我者即非我所。如是觀者，名真實觀。如是受、想、行、識無常，無常即苦，苦即非我，非我者即非我所。如是觀者，名真實觀。「聖弟子！如是觀者，於色解脫，於受、想、行、識解脫。我說是等解脫於生、老、病、死、憂、悲、苦、惱。」時，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
+<p class="viet">“Sắc là vô thường. Vô thường tức là khổ. Khổ tức là chẳng phải ta. Cái gì chẳng phải ta thì cũng chẳng phải sở hữu của ta. Quán sát như vậy gọi là chân thật chánh quán.</p>
+<p class="viet">“Cũng vậy, thọ, tưởng, hành, thức là vô thường. Vô thường tức là khổ. Khổ tức chẳng phải ta. Chẳng phải ta tức chẳng phải sở hữu của ta. Quán sát như vậy gọi là chân thật chánh quán.</p>
+<p class="viet">“Thánh đệ tử quán sát như vậy giải thoát khỏi sắc, giải thoát khỏi thọ, tưởng, hành, thức. Ta nói, đó cũng là sự giải thoát khỏi sanh, già, bệnh, chết, ưu, bi, khổ, não.”</p>
+<p class="viet">Bấy giờ, các Tỳ-kheo sau khi nghe những điều Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 10 - T99 0002a13–a20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa10/vi/tue_sy-thang" target="_blank" rel="noopener">sa10/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Cùng mở đầu như kinh trước, kinh này nhấn mạnh quả của chánh quán: giải thoát khỏi sắc, thọ, tưởng, hành, thức, và Đức Phật nói đó cũng là giải thoát khỏi sanh, già, bệnh, chết, ưu, bi, khổ, não.
+
+## 9. SA11 - Kinh Nhân Duyên (1) (<span class="han">因</span>)
 
 <div class="kinh"><div class="kinh-head">Nhân duyên vô thường sanh ra sắc - SA 11 ¶1-5</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「色無常，若因、若緣生諸色者，彼亦無常。無常因、無常緣所生諸色，云何有常？如是受、想、行、識無常，若因、若緣生諸識者，彼亦無常。無常因、無常緣所生諸識，云何有常？如是，諸比丘！色無常，受、想、行、識無常。無常者則是苦，苦者則非我，非我者則非我所。「聖弟子！如是觀者，厭於色，厭於受、想、行、識。厭者不樂，不樂則解脫，解脫知見：『我生已盡，梵行已立，所作已作，自知不受後有。』」時，諸比丘聞佛所說，歡喜奉行。</p>
@@ -114,7 +180,22 @@ Kinh nối hai ý: ưa thích năm uẩn và không thoát khổ là một chuy�
 <span class="kinh-cite">SA 11 - T99 0002a22–b03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa11/vi/tue_sy-thang" target="_blank" rel="noopener">sa11/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 6. SA13 - Vị ngọt của năm uẩn (1)
+## 10. SA12 - Nhân duyên sanh sắc cũng vô thường
+
+<div class="kinh"><div class="kinh-head">Nhân duyên sanh sắc cũng vô thường - SA 12 1-6</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「色無常，若因、若緣生諸色者，彼亦無常。無常因、無常緣所生諸色，云何有常？受、想、行、識無常，若因、若緣生諸識者，彼亦無常。無常因、無常緣所生諸識。云何有常？「如是，比丘！色無常，受、想、行、識無常，無常者則是苦，苦者則非我，非我者則非我所。如是觀者，名真實觀。聖弟子！如是觀者，於色解脫，於受、想、行、識解脫。我說是等為解脫生、老、病、死、憂、悲、苦、惱。」時，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
+<p class="viet">“Sắc là vô thường. Nhân và duyên sanh ra các sắc cũng vô thường. Vậy, các sắc được sanh từ nhân và duyên vô thường, làm sao có thể là thường được?</p>
+<p class="viet">“Cũng vậy, đối với thọ, tưởng, hành, thức cũng là vô thường. Vậy, các thức được sanh ra từ nhân và duyên vô thường làm sao có thể là thường được?</p>
+<p class="viet">“Như vậy, các Tỳ-kheo, sắc là vô thường, thọ, tưởng, hành, thức là vô thường. Cái gì là vô thường thì cái đó là khổ. Cái gì khổ thì chúng chẳng phải ta. Cái gì chẳng phải ta thì không phải là sở hữu của ta. Quán sát như vậy gọi là chân thật chánh quán. Thánh đệ tử quán sát như vậy thì sẽ giải thoát khỏi sắc, giải thoát khỏi thọ, tưởng, hành và thức. Ta nói, đó cũng là giải thoát khỏi sanh, già, bệnh, chết, ưu, bi, khổ, não như vậy.”</p>
+<p class="viet">Bấy giờ, các Tỳ-kheo sau khi nghe những điều Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 12 - T99 0002b05–b14 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa12/vi/tue_sy-thang" target="_blank" rel="noopener">sa12/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Sắc là vô thường, nhân và duyên sanh ra sắc cũng vô thường; sắc sanh từ nhân duyên vô thường thì làm sao là thường được. Bốn uẩn kia cũng vậy; quán như thế thì giải thoát khỏi năm uẩn, cũng là giải thoát khỏi sanh, già, bệnh, chết, ưu, bi, khổ, não.
+
+## 11. SA13 - Vị ngọt của năm uẩn (1)
 
 <div class="kinh"><div class="kinh-head">Vị ngọt của năm uẩn (1) - SA 13 1-11</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「若眾生於色不味者，則不染於色；以眾生於色味故，則有染著。如是眾生於受、想、行、識不味者，彼眾生則不染於識；以眾生味受、想、行、識故，彼眾生染著於識。「諸比丘！若色於眾生不為患者，彼諸眾生不應厭色，以色為眾生患故，彼諸眾生則厭於色。如是受、想、行、識不為患者，彼諸眾生不應厭識；以受、想、行、識為眾生患故，彼諸眾生則厭於識。「諸比丘！若色於眾生無出離者，彼諸眾生不應出離於色；以色於眾生有出離故，彼諸眾生出離於色。如是受、想、行、識於眾生無出離者，彼諸眾生不應出離於識。以受、想、行、識於眾生有出離故，彼諸眾生出離於識。「諸比丘！若我於此五受陰不如實知味是味、患是患、離是離者，我於諸天、若魔、若梵、沙門、婆羅門、天、人眾中，不脫、不出、不離，永住顛倒，亦不能自證得阿耨多羅三藐三菩提。「諸比丘！我以如實知此五受陰味是味、患是患、離是離故，我於諸天、若魔、若梵、沙門、婆羅門、天、人眾中，自證得脫、得出、得離、得解脫結縛，永不住顛倒，亦能自證得阿耨多羅三藐三菩提。」時，諸比丘聞佛所說，歡喜奉行。</p>
@@ -134,7 +215,7 @@ Kinh nối hai ý: ưa thích năm uẩn và không thoát khổ là một chuy�
 
 Thế Tôn dạy: nếu năm uẩn không có vị ngọt thì chúng sanh không nhiễm đắm; không có tai hoạn thì không nhàm chán; không có xuất ly thì không thể ra khỏi. Biết như thật vị ngọt, tai hoạn và xuất ly của năm uẩn thì vượt khỏi điên đảo, chứng Vô thượng Chánh đẳng Chánh giác.
 
-## 7. SA14 - Vị ngọt của năm uẩn (2)
+## 12. SA14 - Vị ngọt của năm uẩn (2)
 
 <div class="kinh"><div class="kinh-head">Vị ngọt của năm uẩn (2) - SA 14 1-16</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「我昔於色味有求有行，若於色味隨順覺，則於色味以智慧如實見。如是於受、想、行、識味有求有行，若於受、想、行、識味隨順覺，則於識味以智慧如實見。「諸比丘！我於色患有求有行，若於色患隨順覺，則於色患以智慧如實見；如是受、想、行、識患有求有行，若於識患隨順覺，則於識患以智慧如實見。「諸比丘！我於色離有求有行，若於色離隨順覺，則於色離以智慧如實見；如是受、想、行、識離有求有行，若於受、想、行、識離隨順覺，則於受、想、行、識離以智慧如實見。「諸比丘！我於五受陰不如實知味是味、患是患、離是離者，我於諸天、若魔、若梵、沙門、婆羅門、天、人眾中，不脫、不離、不出，永住顛倒，不能自證得阿耨多羅三藐三菩提。「諸比丘！我以如實知五受陰味是味、患是患、離是離，我於諸天人、若魔、若梵、沙門、婆羅門、天、人眾中，以脫、以離、以出，永不住顛倒，能自證得阿耨多羅三藐三菩提。」時，諸比丘聞佛所說，歡喜奉行。過去四種說厭離及解脫二種說因緣味亦復二種</p>
@@ -159,7 +240,7 @@ Thế Tôn dạy: nếu năm uẩn không có vị ngọt thì chúng sanh khôn
 
 Thế Tôn kể trước kia Ngài từng đi tìm vị ngọt, tai hoạn và sự xuất ly của sắc, thọ, tưởng, hành, thức, và dùng trí tuệ thấy rõ như thật từng điều. Chính nhờ thấy như vậy mà Ngài tự chứng Vô thượng Chánh đẳng Chánh giác. Kinh kết bằng kệ tóm tắt các kinh trong phẩm.
 
-## 8. SA15 - Kinh Sử (<span class="han">使</span>)
+## 13. SA15 - Kinh Sử (<span class="han">使</span>)
 
 <div class="kinh"><div class="kinh-head">Sai sử theo sử, chết theo sử - SA 15 ¶1-18</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，有異比丘來詣佛所，稽首佛足，却住一面，白佛言：「善哉！世尊！今當為我略說法要，我聞法已，當獨一靜處，修不放逸。修不放逸已，當復思惟：『所以善男子出家，剃除鬚髮，身著法服，信家非家出家，為究竟無上梵行，現法作證：「我生已盡，梵行已立，所作已作，自知不受後有。」』」爾時，世尊告彼比丘：「善哉！善哉！比丘快說此言，云：『當為我略說法要，我聞法已，獨一靜處，修不放逸，乃至自知不受後有。』如是說耶？」比丘白佛：「如是，世尊！」佛告比丘：「諦聽！諦聽！善思念之，當為汝說。比丘！若隨使使者，即隨使死；若隨死者，為取所縛。比丘！若不隨使使，則不隨使死；不隨使死者，則於取解脫。」比丘白佛：「知已，世尊！知已，善逝！」佛告比丘：「汝云何於我略說法中，廣解其義？」比丘白佛言：「世尊！色隨使使、色隨使死；隨使使、隨使死者，則為取所縛。如是受、想、行、識，隨使使、隨使死；隨使使、隨使死者，為取所縛。「世尊！若色不隨使使、不隨使死；不隨使使、不隨使死者，則於取解脫。如是受、想、行、識，不隨使使、不隨使死；不隨使使、不隨使死者，則於取解脫。如是，世尊！略說法中，廣解其義。」佛告比丘：「善哉！善哉！比丘！於我略說法中，廣解其義。所以者何？色隨使使、隨使死；隨使使、隨使死者，則為取所縛。如是受、想、行、識，隨使使、隨使死；隨使使、隨使死者，則為取所縛。「比丘！色不隨使使、不隨使死；不隨使使、不隨使死者，則於取解脫。如是受、想、行、識，不隨使使、不隨使死；不隨使使、不隨使死者，則於取解脫。」時，彼比丘聞佛所說，心大歡喜，禮佛而退。獨在靜處，精勤修習，住不放逸。精勤修習，住不放逸已，思惟：「所以善男子出家，剃除鬚髮，身著法服，信家非家出家，乃至自知不受後有。」時，彼比丘即成羅漢，心得解脫。</p>

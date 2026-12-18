@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tap-a-ham", "sa368", "sa369", "sa370", "sa375", "sa376", "sa377", "sa378", "duyen-khoi", "thap-nhi-nhan-duyen", "bon-thuc", "thuc-vinnana", "chu-phat-qua-khu", "han-tang", "tuong-duong-pali"]
 work: "Saṃyukta Āgama (Tạp A-hàm 雜阿含), T99 - nhóm kinh số 368, 369, 370, 375, 376, 377, 378"
-uids: ["sa368", "sa369", "sa370", "sa373", "sa375", "sa376", "sa377", "sa378"]
+uids: ["sa368", "sa369", "sa370", "sa371", "sa372", "sa373", "sa374", "sa375", "sa376", "sa377", "sa378"]
 heroImage: "/images/posts/sa368-378-hero-v1.webp"
 heroAlt: "Nắng sớm chiếu qua cửa sổ phía Đông rọi lên vách tường trắng phía Tây, không có người - Phật Tỳ-bà-thi quán mười hai duyên và bốn loại thức ăn, Tạp A-hàm 368-378"
 faq:
@@ -77,7 +77,56 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 370 - T99 0101c22–c24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa370/vi/tue_sy-thang" target="_blank" rel="noopener">sa370/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 4. SA373 - Bốn loại thức ăn và ví dụ ăn thịt con
+## 4. SA371 - Bốn loại thức ăn do ái mà có
+
+<div class="kinh"><div class="kinh-head">Bốn loại thức ăn do ái mà có - SA 371 1-4</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「有四食資益眾生，令得住世攝受長養。何等為四？謂一、麤摶食，二、細觸食，三、意思食，四、識食。「此四食何因、何集、何生、何觸？謂此諸食愛因、愛集、愛生、愛觸。此愛何因、何集、何生、何觸？謂愛受因、受集、受生、受觸。此受何因、何集、何生、何觸？謂受觸因、觸集、觸生、觸觸，此觸何因、何集、何生、何觸？謂觸六入處因、六入處集、六入處生、六入處觸。六入處集是觸集，觸集是受集，受集是愛集，愛集是食集，食集故未來世生、老、病、死、憂、悲、惱、苦集，如是純大苦聚集。「如是六入處滅則觸滅，觸滅則受滅，受滅則愛滅，愛滅則食滅，食滅故於未來世生、老、病、死、憂、悲、惱、苦滅，如是純大苦聚滅。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
+<p class="viet">“Có bốn loại thức ăn giúp ích cho chúng sanh, khiến được nuôi lớn và sống còn ở đời. Những gì là bốn? Một là thức ăn thô từng nắm; hai là thức ăn tế bằng xúc chạm; ba là thức ăn bằng ý chí; bốn là thức ăn của thức. Bốn loại thức ăn này do nhân gì, tập gì, sanh gì, xúc gì? Bốn loại thức ăn này do ái là nhân, ái là tập, ái là sanh, ái là xúc. Ái này do nhân gì, tập gì, sanh gì, xúc gì? Ái do thọ là nhân, thọ là tập, thọ là sanh, thọ là xúc. Thọ này do nhân gì, tập gì, sanh gì, xúc gì? Thọ do xúc là nhân, xúc là tập, xúc là sanh, xúc là xúc. Xúc này do nhân là gì, tập gì, sanh gì, xúc gì? Xúc do sáu nhập xứ là nhân, sáu nhập xứ là tập, sáu nhập xứ là sanh, sáu nhập xứ là xúc. Khi sáu nhập xứ tụ tập thì xúc tụ tập, xúc tụ tập thì thọ tụ tập, thọ tụ tập thì ái tụ tập, ái tụ tập thì thức ăn tụ tập. Vì thức ăn tụ tập nên sanh, lão, bệnh, tử, ưu, bi, khổ, não ở đời vị lai tụ tập và thuần một khối khổ lớn tụ tập như vậy. Ngược lại nếu sáu nhập xứ diệt thì xúc diệt, xúc diệt thì thọ diệt, thọ diệt thì ái diệt, ái diệt thì thức ăn diệt. Vì thức ăn diệt nên sanh, lão, bêïnh, tử, ưu, bi, khổ, não ở đời vị lai cũng diệt và thuần một khối khổ lớn đã tụ tập cũng bị diệt.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 371 - T99 0101c26–0102a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa371/vi/tue_sy-thang" target="_blank" rel="noopener">sa371/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Đức Phật nêu bốn loại thức ăn nuôi lớn chúng sanh: thức ăn thô từng nắm, xúc chạm, ý chí và thức, rồi hỏi chúng do nhân gì, tập gì, sanh gì, xúc gì. Kinh chỉ ra gốc nơi ái, và khi ái diệt thì bốn loại thức ăn diệt, cho đến thuần một khối khổ lớn bị diệt.
+
+## 5. SA372 - Phả-cầu-na hỏi ai ăn
+
+<div class="kinh"><div class="kinh-head">Phả-cầu-na hỏi ai ăn - SA 372 1-27</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「有四食資益眾生，令得住世攝受長養。何等為四？一、麤摶食，二、細觸食，三、意思食，四、識食。」時，有比丘名曰頗求那，住佛後扇佛，白佛言：「世尊！誰食此識？」佛告頗求那：「我不言有食識者，我若言有食識者，汝應作是問，我說識是食。汝應問言：『何因緣故有識食？』我則答言：『能招未來有，令相續生，有有故有六入處，六入處緣觸。』」頗求那復問：「為誰觸？」佛告頗求那：「我不言有觸者，我若言有觸者，汝應作是問：『為誰觸？』汝應如是問：『何因緣故生觸？』我應如是答：『六入處緣觸，觸緣受。』」復問：「為誰受？」佛告頗求那：「我不說有受者，我若言有受者，汝應問：『為誰受？』汝應問言：『何因緣故有受？』我應如是答：『觸緣故有受，受緣愛。』」復問：「世尊！為誰愛？」佛告頗求那：「我不說有愛者，我若說言有愛者，汝應作是問：『為誰愛？』汝應問言：『何緣故有愛？』我應如是答：『緣受故有愛，愛緣取。』」復問：「世尊！為誰取？」佛告頗求那：「我不說言有取者，我若說言有取者，汝應問言：『為誰取？』汝應問言：『何緣故有取？』我應答言：『愛緣故有取，取緣有。』」復問：「世尊！為誰有？」佛告頗求那：「我不說有有者，我若說有有者，汝應問言：『為誰有？』汝今應問：『何緣故有有？』我應答言：『緣取故有有，能招當來有觸生是名有，有六入處，六入處緣觸，觸緣受，受緣愛，愛緣取，取緣有，有緣生，生緣老、病、死、憂、悲、惱、苦。如是純大苦聚集，謂六入處滅則觸滅，觸滅則受滅，受滅則愛滅，愛滅則取滅，取滅則有滅，有滅則生滅，生滅則老、病、死、憂、悲、惱、苦滅，如是純大苦聚集滅。』」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
+<p class="viet">“Có bốn loại thức ăn giúp ích cho chúng sanh, khiến được nuôi lớn và sống còn ở đời. Những gì là bốn? Một là thức ăn thô từng nắm; hai là thức ăn tế bằng xúc chạm; ba là thức ăn bằng ý chí; bốn là thức ăn của thức. Khi ấy, có Tỳ-kheo tên là Phả-cầu-na đang đứng sau, quạt hầu, bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn ai ăn thức này?”</p>
+<p class="viet">Phật bảo Phả-cầu-na:</p>
+<p class="viet">“Ta không nói có người ăn thức. Nếu Ta nói có người ăn thức, thì ngươi nên hỏi câu ấy. Ở đây Ta nói thức là thức ăn, vậy ngươi nên hỏi như vầy: ‘Do nhân duyên gì mà có thức ăn của thức?’ Ta sẽ đáp: ‘Thức ăn của thức, có thể chiêu cảm hữu trong vị lai khiến cho nó tiếp tục sanh; do có hữu nên có sáu nhập xứ; do sáu nhập xứ làm duyên nên có xúc.’”</p>
+<p class="viet">Phả-cầu-na lại hỏi:</p>
+<p class="viet">“Ai xúc?”</p>
+<p class="viet">Phật bảo Phả-cầu-na:</p>
+<p class="viet">“Ta không nói có người xúc. Nếu Ta nói có người xúc thì ngươi nên hỏi câu này: ‘Ai xúc?’ Ở đây ngươi nên hỏi như vầy: ‘Do nhân duyên gì mà sanh xúc?’ Ta sẽ đáp như vầy: ‘Do sáu nhập xứ làm duyên nên sanh xúc; do xúc làm duyên nên sanh thọ.’”</p>
+<p class="viet">Lại hỏi:</p>
+<p class="viet">“Ai thọ?”</p>
+<p class="viet">Phật bảo Phả-cầu-na:</p>
+<p class="viet">“Ta không nói có người thọ. Nếu Ta nói có người thọ, thì ngươi nên hỏi: ‘Ai thọ?’ Ở đây ngươi nên hỏi: ‘Do nhân duyên gì nên có thọ?’ Ta sẽ đáp như vầy: ‘Do xúc làm duyên nên có thọ; thọ làm duyên nên có ái.’”</p>
+<p class="viet">Lại hỏi:</p>
+<p class="viet">“Bạch Thế Tôn, ai ái?”</p>
+<p class="viet">Phật bảo Phả-cầu-na:</p>
+<p class="viet">“Ta không nói có người ái. Nếu Ta nói có người ái, thì ngươi nên hỏi: ‘Ai ái?’ Ở đây ngươi nên hỏi: ‘Do nhân duyên gì nên có ái?’ Ta sẽ đáp như vầy: ‘Do duyên thọ nên có ái; do ái làm duyên nên có thủ.’”</p>
+<p class="viet">Lại hỏi:</p>
+<p class="viet">“Bạch Thế Tôn, ai thủ?”</p>
+<p class="viet">Phật bảo Phả-cầu-na:</p>
+<p class="viet">“Ta không nói có người thủ. Nếu Ta nói có người thủ thì ngươi nên hỏi: ‘Ai thủ?’ Ở đây ngươi nên hỏi: ‘Vì duyên gì nên có thủ?’ Ta sẽ đáp: ‘Do duyên ái nên có thủ; do thủ làm duyên nên có hữu.’”</p>
+<p class="viet">Lại hỏi:</p>
+<p class="viet">“Bạch Thế Tôn, ai hữu?”</p>
+<p class="viet">Phật bảo Phả-cầu-na:</p>
+<p class="viet">“Ta không nói có người hữu. Nếu Ta nói có người hữu thì ngươi nên hỏi: ‘Ai hữu?’ Ở đây ngươi nên hỏi: ‘Do duyên gì nên có hữu?’ Ta sẽ đáp: ‘Do duyên thủ nên có hữu; có thể chiêu cảm sự chuyện hiện của hữu trong vị lai.’ Đó gọi là do có hữu nên có sáu nhập xứ; sáu nhập xứ duyên xúc, xúc duyên thọ, thọ duyên ái, ái duyên thủ, thủ duyên hữu, hữu duyên sanh, sanh duyên lão, bệnh, tử, ưu, bi, khổ, não và thuần một khối khổ tụ tập như vậy. Ngược lại nếu lục nhập xứ diệt thì xúc diệt, xúc diệt thì thọ diệt, thọ diệt thì ái diệt, ái diệt thì thủ diệt, thủ diệt thì hữu diệt, hữu diệt thì sanh diệt, sanh diệt thì lão, bệnh, tử, ưu, bi, khổ, não diệt và thuần một khối khổ lớn đã tụ tập bị diệt.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 372 - T99 0102a13–b17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa372/vi/tue_sy-thang" target="_blank" rel="noopener">sa372/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Khi Đức Phật nói về bốn loại thức ăn, Tỳ-kheo Phả-cầu-na hỏi ai ăn thức ăn của thức. Đức Phật dạy câu hỏi ấy không đúng, Ngài không nói có người ăn; câu nên hỏi là thức ăn của thức do duyên gì, và từ đó giảng chuỗi duyên khởi đến chỗ sanh diệt thì khổ diệt.
+
+## 6. SA373 - Bốn loại thức ăn và ví dụ ăn thịt con
 
 <div class="kinh"><div class="kinh-head">Bốn loại thức ăn và ví dụ ăn thịt con - SA 373 1-17</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「有四食資益眾生，令得住世攝受長養。云何為四？謂一、麤摶食，二、細觸食，三、意思食，四、識食。「云何比丘觀察摶食？譬如有夫婦二人，唯有一子，愛念將養，欲度曠野嶮道難處，糧食乏盡，飢餓困極，計無濟理，作是議言：『正有一子，極所愛念，若食其肉，可得度難，莫令在此三人俱死。』作是計已，即殺其子，含悲垂淚，強食其肉，得度曠野。云何？比丘！彼人夫婦共食子肉，寧取其味，貪嗜美樂與不？」答曰：「不也，世尊！」復問：「比丘！彼強食其肉，為度曠野嶮道與不？」答言：「如是，世尊！」佛告比丘：「凡食摶食，當如是觀。如是觀者，摶食斷知，摶食斷知已，於五欲功德貪愛則斷，五欲功德貪愛斷者，我不見彼多聞聖弟子於五欲功德上有一結使而不斷者，有一結繫故，則還生此世。「云何比丘觀察觸食？譬如有牛，生剝其皮，在在處處，諸蟲唼食，沙土坌塵，草木針刺，若依於地，地蟲所食，若依於水，水蟲所食，若依空中，飛蟲所食，臥起常有苦毒此身。如是，比丘！於彼觸食，當如是觀。如是觀者，觸食斷知，觸食斷知者，三受則斷，三受斷者，多聞聖弟子於上無所復作，所作已作故。「云何比丘觀察意思食？譬如聚落城邑邊有火起，無煙無炎，時有士夫聰明黠慧，背苦向樂，厭死樂生，作如是念：『彼有大火，無煙無炎，行來當避，莫令墮中，必死無疑。』作是思惟，常生思願，捨遠而去。觀意思食，亦復如是。如是觀者，意思食斷；意思食斷者，三愛則斷；三愛斷者，彼多聞聖弟子於上更無所作，所作已作故。「諸比丘！云何觀察識食？譬如國王，有防邏者，捉捕劫盜，縛送王所……」如前須深經廣說。「以彼因緣，受三百矛苦覺，晝夜苦痛，觀察識食，亦復如是。如是觀者，識食斷知，識食斷知者，名色斷知，名色斷知者，多聞聖弟子於上更無所作，所作已作故。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -103,7 +152,21 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 
 Thế Tôn nói bốn loại thức ăn: đoàn thực, xúc thực, ý tư thực, thức thực. Ngài dùng ví dụ cha mẹ ăn thịt con để vượt sa mạc để chỉ cách quán đoàn thực, cùng các ví dụ con bò bị lột da sống, làng xóm bốc lửa không khói và kẻ tội chịu ba trăm mũi giáo cho ba thực còn lại. Biết rõ bốn thực thì tham ái đoạn, Thánh đệ tử không còn việc gì cần làm thêm.
 
-## 5. SA375 - Kinh Hữu Tham (2) (<span class="han">有貪</span>)
+## 7. SA374 - Hỷ tham nơi bốn thức ăn
+
+<div class="kinh"><div class="kinh-head">Hỷ tham nơi bốn thức ăn - SA 374 1-5</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「有四食資益眾生，令得住世攝受長養。何等為四？一者摶食，二者觸食，三意思食，四者識食。「若比丘於此四食有喜有貪，則識住增長，識住增長故，入於名色，入名色故，諸行增長，行增長故，當來有增長，當來有增長故，生、老、病、死、憂、悲、惱、苦集，如是純大苦聚集。「若於四食無貪無喜，無貪無喜故，識不住、不增長，識不住、不增長故，不入名色，不入名色故，行不增長，行不增長故，當來有不生不長，當來有不生長故，於未來世生、老、病、死、憂、悲、惱、苦不起。如是純大苦聚滅。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
+<p class="viet">“Có bốn loại thức ăn giúp ích cho chúng sanh, khiến được nuôi lớn và sống còn ở đời. Những gì là bốn? Đó, một là thức ăn thô từng nắm; hai là thức ăn tế bằng xúc chạm; ba là thức ăn bằng ý chí; bốn là thức ăn của thức. Nếu các Tỳ-kheo nào đối với bốn cách ăn này mà có hỷ, có tham thì thức ăn sẽ trụ và tăng trưởng. Do thức trụ và tăng trưởng nó nên nhập vào danh sắc. Vì nó nhập vào danh sắc nên các hành tăng trưởng. Vì hành tăng trưởng nên hữu đời sau sẽ tăng trưởng. Vì hữu đời sau tăng trưởng nên tụ tập sanh, lão, bệnh, tử, ưu, bi, khổ, não và tụ tập thuần một khối khổ lớn.</p>
+<p class="viet">“Nếu đối với bốn loại thức ăn mà không tham, không hỷ thì vì không tham không hỷ nên thức ăn không trụ, không tăng trưởng; vì thức ăn không trụ, không tăng trưởng nên nó không nhập vào danh sắc; vì không nhập vào danh sắc nên hành không tăng trưởng; vì hành không tăng trưởng nên hữu đời sau không sanh, không lớn; vì hữu đời sau không sanh không lớn nên không khởi sanh, lão, bệnh, tử, ưu, bi, khổ, não ở đời vị lai và thuần một khối khổ đã tụ tập sẽ diệt.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 374 - T99 0102c29–0103a12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa374/vi/tue_sy-thang" target="_blank" rel="noopener">sa374/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Tỳ-kheo nào đối với bốn loại thức ăn mà có hỷ tham thì thức trụ, tăng trưởng và đời vị lai có sanh, lão, bệnh, tử. Nếu không có hỷ tham thì thức không trụ, không tăng trưởng, khối khổ lớn sẽ diệt.
+
+## 8. SA375 - Kinh Hữu Tham (2) (<span class="han">有貪</span>)
 
 <div class="kinh"><div class="kinh-head">Bốn loại thức ăn - SA 375 ¶1-3</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「有四食資益眾生，令得住世攝受長養。何等為四？一者摶食，二者觸食，三意思食，四者識食。諸比丘！於此四食有貪有喜，則有憂悲、有塵垢，若於四食無貪無喜，則無憂悲，亦無塵垢。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -115,7 +178,7 @@ Thế Tôn nói bốn loại thức ăn: đoàn thực, xúc thực, ý tư th�
 <span class="kinh-cite">SA 375 - T99 0103a14–a20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa375/vi/tue_sy-thang" target="_blank" rel="noopener">sa375/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 6. SA376 - Kinh Hữu Tham (3) (<span class="han">有貪</span>)
+## 9. SA376 - Kinh Hữu Tham (3) (<span class="han">有貪</span>)
 
 <div class="kinh"><div class="kinh-head">Mặt trời và vách phía Tây - SA 376 ¶1-8</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「有四食資益眾生，令得住世攝受長養。何等為四？一者摶食，二者觸食，三意思食，四者識食。「諸比丘！於此四食有貪有喜，識住增長，乃至純大苦聚集。譬如樓閣宮殿，北西長廣，東西牕牖，日出東方，光照西壁。如是，比丘！於此四食有貪有喜……」如前廣說，乃至「純大苦聚集。「若於四食無貪無喜……」如前廣說，乃至「純大苦聚滅。譬如，比丘！樓閣宮殿，北西長廣，東西牕牖，日出東方，應照何所？」比丘白佛言：「應照西壁。」佛告比丘：「若無西壁，應何所照？」比丘白佛言：「應照虛空，無所攀緣。」「如是，比丘！於此四食無貪無喜，識無所住，乃至如是純大苦聚滅。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -137,7 +200,7 @@ Thế Tôn nói bốn loại thức ăn: đoàn thực, xúc thực, ý tư th�
 <span class="kinh-cite">SA 376 - T99 0103a22–b07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa376/vi/tue_sy-thang" target="_blank" rel="noopener">sa376/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 7. SA377 - Kinh Hữu Tham (4) (<span class="han">有貪</span>)
+## 10. SA377 - Kinh Hữu Tham (4) (<span class="han">有貪</span>)
 
 <div class="kinh"><div class="kinh-head">Họa sư vẽ giữa hư không - SA 377 ¶1-7</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「有四食資益眾生，令得住世攝受長養。何等為四？一者摶食，二者觸食，三意思食，四者識食。諸比丘！於此四食有貪有喜，識住增長，乃至純大苦聚集。譬如。比丘！樓閣宮殿，北西長廣，東西牕牖，日出東方，應照何所？」比丘白佛言：「應照西壁。」佛告比丘：「如是，四食有貪有喜，識住增長，乃至如是大苦聚集。若於四食無貪無喜，亦無識住增長，乃至如是純大苦聚滅。譬如，比丘！畫師、畫師弟子集種種彩色，欲粧畫虛空，寧能畫不？」比丘白佛：「不能。世尊！所以者何？彼虛空者，非色、無對、不可見。」「如是，比丘！於此四食無貪無喜，亦無識住增長，乃至如是純大苦聚滅。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -157,7 +220,7 @@ Thế Tôn nói bốn loại thức ăn: đoàn thực, xúc thực, ý tư th�
 <span class="kinh-cite">SA 377 - T99 0103b09–b23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa377/vi/tue_sy-thang" target="_blank" rel="noopener">sa377/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 8. SA378 - Kinh Hữu Tham (5) (<span class="han">有貪</span>)
+## 11. SA378 - Kinh Hữu Tham (5) (<span class="han">有貪</span>)
 
 <div class="kinh"><div class="kinh-head">Họa sư vẽ trên sắc chất - SA 378 ¶1-7</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「有四食資益眾生，令得住世攝受長養。何等為四？一者摶食，二者觸食，三意思食，四者識食。諸比丘！於此四食有貪有喜，識住增長，乃至純大苦聚集。譬如。比丘！畫師、若畫師弟子集種種彩，欲粧畫於色，作種種像。諸比丘！於意云何？彼畫師、畫師弟子寧能粧於色不？」比丘白佛：「如是，世尊！能粧畫色。」佛告比丘：「於此四食有貪有喜，識住增長，乃至如是純大苦聚集。諸比丘！若於四食無貪無喜，無有識住增長，乃至如是純大苦聚滅。比丘！譬如畫師、畫師弟子集種種彩，欲離於色有所粧畫，作種種像，寧能畫不？」比丘白佛：「不能。世尊！」「如是，比丘！若於四食無貪無喜，無有識住增長，乃至如是純大苦聚滅。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>

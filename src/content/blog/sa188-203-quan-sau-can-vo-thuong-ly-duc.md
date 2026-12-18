@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tap-a-ham", "sa188", "sa189", "sa192", "sa193", "sa196", "sa201", "sa203", "sau-can", "vo-thuong", "giai-thoat", "vo-minh", "chanh-kien", "han-tang"]
 work: "Saṃyukta Āgama (Tạp A-hàm 雜阿含), T99 - nhóm kinh số 188, 189, 192, 193, 196, 201, 203"
-uids: ["sa188", "sa189", "sa192", "sa193", "sa196", "sa198", "sa199", "sa200", "sa201", "sa203"]
+uids: ["sa188", "sa189", "sa190", "sa191", "sa192", "sa193", "sa194", "sa195", "sa196", "sa197", "sa198", "sa199", "sa200", "sa201", "sa202", "sa203"]
 heroImage: "/images/posts/sa188-203-hero-v1.webp"
 heroAlt: "Sáu ô cửa sổ gỗ cũ mở ra khu vườn sáng sớm có sương, không có người - Quán sáu căn vô thường, lìa dục để tâm giải thoát, Tạp A-hàm 188-203"
 faq:
@@ -59,7 +59,33 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 189 - T99 0049b18–b25 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa189/vi/tue_sy-thang" target="_blank" rel="noopener">sa189/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 3. SA192 - Kinh Bất Ly Dục (1) (<span class="han">不離欲</span>)
+## 3. SA190 - Biết rõ sáu căn mới diệt tận khổ
+
+<div class="kinh"><div class="kinh-head">Biết rõ sáu căn mới diệt tận khổ - SA 190 1-4</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「若於眼不識、不知、不斷、不離欲者，不堪任正盡苦。耳、鼻、舌、身、意亦復如是。諸比丘！於眼若識、若知、若斷、若離欲者，堪任正盡苦。於耳、鼻、舌、身、意，若識、若知、若斷、若離欲者，堪任正盡苦。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
+<p class="viet">“Nếu đối với mắt mà không phân biệt, không biết rõ, không đoạn trừ, không ly dục, thì không thể có khả năng hoàn toàn diệt tận khổ. Đối với tai, mũi, lưỡi, thân, ý cũng lại như vậy. Này các Tỳ-kheo, đối với mắt hoặc phân biệt, hoặc biết rõ, hoặc đoạn trừ, hoặc ly dục, thì có thể chân chánh diệt tận khổ. Đối với tai, mũi, lưỡi, thân, ý hoặc phân biệt, hoặc biết rõ, hoặc đoạn trừ, hoặc xa lìa dục, thì có thể có khả năng hoàn toàn diệt tận khổ.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 190 - T99 0049b27–c03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa190/vi/tue_sy-thang" target="_blank" rel="noopener">sa190/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Đức Phật dạy: đối với mắt cho đến ý, nếu không phân biệt, không biết rõ, không đoạn trừ, không ly dục thì không thể diệt tận khổ. Ngược lại, phân biệt, biết rõ, đoạn trừ, ly dục đối với sáu căn thì có thể chân chánh diệt tận khổ.
+
+## 4. SA191 - Biết rõ sáu căn vượt khổ sanh già bệnh chết
+
+<div class="kinh"><div class="kinh-head">Biết rõ sáu căn vượt khổ sanh già bệnh chết - SA 191 1-4</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「於眼若不識、不知、不斷、不離欲者，不堪任越生、老、病、死苦。耳、鼻、舌、身、意，不識、不知、不斷、不離欲者，不堪任越生、老、病、死苦。諸比丘！於眼若識、若知、若斷、若離欲者，堪任越生、老、病、死苦。於耳、鼻、舌、身、意，若識、若知、若斷、若離欲，堪任越生、老、病、死苦。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
+<p class="viet">“Nếu đối với mắt mà không phân biệt, không biết rõ, không đoạn trừ, không ly dục, thì không thể có khả năng vượt qua khỏi cái khổ của sanh, già, bệnh, chết. Đối với tai, mũi, lưỡi, thân, ý cũng lại như vậy. Này các Tỳ-kheo, đối với mắt hoặc phân biệt, hoặc biết rõ, hoặc đoạn trừ, hoặc ly dục, thì có thể vượt qua khỏi cái khổ của sanh, già, bệnh, chết. Đối với tai, mũi, lưỡi, thân, ý hoặc phân biệt, hoặc biết rõ, hoặc đoạn trừ, hoặc xa lìa dục, thì có thể có khả năng vượt qua khỏi cái khổ của sanh, già, bệnh, chết.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 191 - T99 0049c05–c12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa191/vi/tue_sy-thang" target="_blank" rel="noopener">sa191/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Cùng khuôn kinh trước, nhưng quả được nói là vượt qua khổ của sanh, già, bệnh, chết. Không biết rõ, không đoạn trừ, không ly dục đối với sáu căn thì không vượt qua được; biết rõ và ly dục thì vượt qua được.
+
+## 5. SA192 - Kinh Bất Ly Dục (1) (<span class="han">不離欲</span>)
 
 <div class="kinh"><div class="kinh-head">Không ly dục thì không diệt tận khổ - SA 192 ¶1-3</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「若於眼不離欲，心不解脫者，不堪任正盡苦。於耳、鼻、舌、身、意不離欲，心不解脫者，不堪任正盡苦。諸比丘！若於眼色離欲，心解脫者，彼堪任正盡苦。於耳、鼻、舌、身、意離欲，心解脫者，堪任正盡苦。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -71,7 +97,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 192 - T99 0049c14–c20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa192/vi/tue_sy-thang" target="_blank" rel="noopener">sa192/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 4. SA193 - Kinh Bất Ly Dục (2) (<span class="han">不離欲</span>)
+## 6. SA193 - Kinh Bất Ly Dục (2) (<span class="han">不離欲</span>)
 
 <div class="kinh"><div class="kinh-head">Ly dục để vượt sanh già bệnh chết - SA 193 ¶1-3</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「若於眼、色不離欲，心不解脫者，不堪任越生、老、病、死苦。於耳、鼻、舌、身、意不離欲，心不解脫者，不堪任越生、老、病、死苦。諸比丘！若於眼、色離欲，心解脫者，堪任越生、老、病、死苦。於耳、鼻、舌、身、意離欲，心解脫者，堪任越生、老、病、死苦。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -83,7 +109,36 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 193 - T99 0049c22–c29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa193/vi/tue_sy-thang" target="_blank" rel="noopener">sa193/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 5. SA196 - Kinh Vô Thường (2) (<span class="han">無常</span>)
+## 7. SA194 - Sanh hỷ nơi mắt là sanh hỷ nơi khổ
+
+<div class="kinh"><div class="kinh-head">Sanh hỷ nơi mắt là sanh hỷ nơi khổ - SA 194 1-5</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「若於眼生喜者，則於苦生喜，若於苦生喜者，我說彼不解脫於苦。於耳、鼻、舌、身、意生喜者，則於苦生喜，於苦生喜者，我說彼不解脫於苦。「諸比丘！若於眼不生喜者，則於苦不生喜，於苦不生喜者，我說彼解脫於苦。於耳、鼻、舌、身、意不生喜者，則於苦不生喜，於苦不生喜者，我說彼解脫於苦。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
+<p class="viet">“Ai ở nơi mắt mà sanh hỷ, thì đối với khổ cũng sanh hỷ. Ai đối với khổ mà sanh hỷ, Ta nói người đó không thể giải thoát khổ. Đối với tai, mũi, lưỡi, thân, ý mà sanh hỷ, thì đối với khổ cũng sẽ sanh hỷ. Ai đối với khổ mà sanh hỷ, Ta nói người đó không thể giải thoát khổ.</p>
+<p class="viet">“Này các Tỳ-kheo, ai đối với mắt mà không sanh hỷ, thì đối với khổ cũng không sanh hỷ. Ai đối với khổ mà không sanh hỷ, Ta nói người đó có thể giải thoát khổ. Đối với tai, mũi, lưỡi, thân, ý mà không sanh hỷ, thì đối với khổ cũng không sanh hỷ. Ai đối với khổ mà không sanh hỷ, Ta nói người đó có thể giải thoát khổ.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 194 - T99 0050a02–a10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa194/vi/tue_sy-thang" target="_blank" rel="noopener">sa194/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Đức Phật dạy ai ở nơi mắt cho đến ý mà sanh hỷ thì cũng sanh hỷ đối với khổ, và người ấy không thể giải thoát khổ. Ai không sanh hỷ nơi sáu căn thì không sanh hỷ nơi khổ, người ấy có thể giải thoát khổ.
+
+## 8. SA195 - Tất cả đều vô thường
+
+<div class="kinh"><div class="kinh-head">Tất cả đều vô thường - SA 195 1-6</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「一切無常。云何一切無常？謂眼無常，若色、眼識、眼觸，若眼觸因緣生受，苦覺、樂覺、不苦不樂覺，彼亦無常。耳、鼻、舌、身、意亦復如是。多聞聖弟子如是觀者，於眼生厭，若色、眼識、眼觸、眼觸因緣生受，苦覺、樂覺、不苦不樂覺，於彼生厭。耳、鼻、舌、身、意，聲、香、味、觸、法、意識、意觸、意觸因緣生受，苦覺、樂覺、不苦不樂覺，彼亦生厭，厭故不樂，不樂故解脫，解脫知見：『我生已盡，梵行已立，所作已作，自知不受後有。』」佛說此經已，諸比丘聞佛所說，歡喜奉行。如無常經，如是苦、空、無我，亦如是說。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ-kheo:</p>
+<p class="viet">“Tất cả đều vô thường. Thế nào là tất cả đều vô thường? Mắt là vô thường. Sắc, nhãn thức, nhãn xúc và thọ với cảm thọ khổ, cảm thọ lạc, hay cảm thọ không khổ không lạc, phát sanh bởi nhân duyên là nhãn xúc, tất cả chúng đều là vô thường. Đối với tai, mũi, lưỡi, thân, ý lại cũng như vậy.</p>
+<p class="viet">“Đa văn Thánh đệ tử quán sát như vậy thì đối với mắt sẽ sanh nhàm tởm. Đối với sắc, nhãn thức, nhãn xúc và thọ với cảm thọ khổ, cảm thọ lạc, hay cảm thọ không khổ không lạc, phát sanh bởi nhân duyên là nhãn xúc, đối với chúng cũng sanh nhàm tởm. Đối với tai, mũi, lưỡi, thân, ý và thanh, hương, vị, xúc, pháp, ý thức, ý xúc và thọ với cảm thọ khổ, cảm thọ lạc, hay cảm thọ không khổ không lạc, phát sanh bởi nhân duyên là ý xúc, đối với tất cả chúng cũng sanh nhàm tởm. Do nhàm tởm nên không ái lạc, do không ái lạc nên được giải thoát, giải thoát tri kiến, biết rằng: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<p class="viet">Như kinh nói về “vô thường,” các kinh nói về “khổ, không, phi ngã” cũng nói như trên vậy.</p>
+<span class="kinh-cite">SA 195 - T99 0050a12–a23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa195/vi/tue_sy-thang" target="_blank" rel="noopener">sa195/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Đức Phật giảng tất cả đều vô thường: mắt, sắc, nhãn thức, nhãn xúc và các cảm thọ khổ, lạc, không khổ không lạc do nhãn xúc sanh đều vô thường; tai cho đến ý cũng vậy. Thánh đệ tử quán như vậy thì nhàm chán, giải thoát. Kinh ghi các kinh về khổ, không, phi ngã cũng nói như trên.
+
+## 9. SA196 - Kinh Vô Thường (2) (<span class="han">無常</span>)
 
 <div class="kinh"><div class="kinh-head">Tất cả đều là vô thường - SA 196 ¶1-6</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「一切無常。云何一切？謂眼無常，若色、眼識、眼觸、眼觸因緣生受，若苦、若樂、不苦不樂，彼亦無常。如是耳、鼻、舌、身、意，若法、意識、意觸、意觸因緣生受，若苦、若樂、不苦不樂，彼亦無常。多聞聖弟子如是觀者，於眼解脫，若色、眼識、眼觸、眼觸因緣生受，若苦、若樂、不苦不樂，彼亦解脫。如是耳、鼻、舌、身、意、法，意識、意觸、意觸因緣生受，若苦、若樂、不苦不樂，彼亦解脫，我說彼生、老、病、死、憂、悲、惱、苦。」佛說此經已，諸比丘聞佛所說，歡喜奉行。如說一切無常，如是一切苦、一切空、一切非我、一切虛業法、一切破壞法、一切生法、一切老法、一切病法、一切死法、一切愁憂法、一切煩惱法、一切集法、一切滅法、一切知法、一切識法、一切斷法、一切覺法、一切作證、一切魔、一切魔勢、一切魔器、一切然、一切熾然、一切燒，皆如上二經廣說。</p>
@@ -98,7 +153,24 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 196 - T99 0050a25–b13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa196/vi/tue_sy-thang" target="_blank" rel="noopener">sa196/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 6. SA198 - La-hầu-la hỏi về ngã mạn kết sử (1)
+## 10. SA197 - Ba sự thị hiện tại Già-xà
+
+<div class="kinh"><div class="kinh-head">Ba sự thị hiện tại Già-xà - SA 197 1-8</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住迦闍尸利沙支提，與千比丘俱，皆是舊縈髮婆羅門。爾時，世尊為千比丘作三種示現教化。云何為三？神足變化示現、他心示現、教誡示現。神足示現者，世尊隨其所應，而示現入禪定正受，陵虛至東方，作四威儀，行、住、坐、臥，入火三昧，出種種火光，青、黃、赤、白、紅、頗梨色，水火俱現、或身下出火，身上出水，身上出火，身下出水，周圓四方亦復如是。爾時，世尊作種種神變已，於眾中坐，是名神足示現。他心示現者，如彼心、如彼意、如彼識，彼應作如是念、不應作如是念、彼應作如是捨、彼應作如是身證住，是名他心示現。教誡示現者，如世尊說：「諸比丘！一切燒然。云何一切燒然？謂眼燒然，若色、眼識、眼觸、眼觸因緣生受，若苦、若樂、不苦不樂，彼亦燒然。如是耳、鼻、舌、身、意燒然，若法、意識、意觸、意觸因緣生受，若苦、若樂、不苦不樂，彼亦燒然，以何燒然，貪火燒然、恚火燒然、癡火燒然，生、老、病、死、憂、悲、惱、苦火燒然。」爾時，千比丘聞佛所說，不起諸漏，心得解脫，佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật trú trong Chi-đề Thị-lợi-sa, tại Già-xà, cùng với một ngàn vị Tỳ-kheo mà trước kia là những Bà-la-môn bện tóc.</p>
+<p class="viet">Bấy giờ Đức Thế Tôn vì một ngàn vị Tỳ-kheo thị hiện ba sự giáo hóa. Những gì là ba? Đó là, thị hiện thần túc biến hóa, thị hiện tha tâm, thị hiện giáo giới.</p>
+<p class="viet">Thị hiện thần túc là, Đức Thế Tôn tùy theo sự thích hợpï mà thị hiện nhập thiền định chánh thọ; vượt qua hư không đến phương Đông hiện bốn oai nghi đi, đứng, nằm, ngồi; vào hỏa tam-muội, rồi cho ra ánh lửa màu xanh, vàng, đỏ, trắng, hồng, pha lê; cả nước, lửa đều hiện; hoặc dưới thân ra lửa, trên thân ra nước, hoặc trên thân ra lửa, dưới thân ra nước, bốn phía chung quanh lại cũng như vậy. Thế Tôn sau khi thị hiện thần biến rồi, trở lại ngồi giữa đại chúng, đó gọi là thị hiện thần túc.</p>
+<p class="viet">Thị hiện tha tâm là, như tâm người kia, tự thân an trú và chứng nghiệm, biết rằng ý của người kia như vậy, thức của người kia như vậy, người kia đang nghĩ như vậy, hay không đang nghĩ như vậy, đang xả như vậy. Đó gọi là thị hiện tha tâm.</p>
+<p class="viet">Thị hiện giáo giới là, như Thế Tôn nói: ‘Này các Tỳ-kheo, tất cả bị thiêu đốt. Thế nào tất cả bị thiêu đốt? Mắt bị thiêu đốt. Sắc, nhãn thức, nhãn xúc và thọ với cảm thọ khổ, cảm thọ lạc, hay cảm thọ không khổ không lạc, phát sanh bởi nhân duyên là nhãn xúc, tất cả đều bị thiêu đốt. Cũng vậy, tai, mũi, lưỡi, thân, ý, bị thiêu đốt; pháp, ý thức, ý xúc và thọ với cảm thọ khổ, cảm thọ lạc, hay cảm thọ không khổ không lạc, phát sanh bởi nhân duyên là ý xúc tất cả cũng bị thiêu đốt. Bị cái gì thiêu đốt? Bị lửa tham thiêu đốt, lửa nhuế thiêu đốt, lửa si thiêu đốt, lửa sanh, già, bệnh, chết, ưu, bi, khổ, não thiêu đốt.”</p>
+<p class="viet">Bấy giờ, một ngàn vị Tỳ-kheo nghe những gì Đức Phật đã dạy, không còn khởi lên các lậu hoặc, tâm được giải thoát.</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 197 - T99 0050b15–c06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa197/vi/tue_sy-thang" target="_blank" rel="noopener">sa197/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Tại Già-xà, Đức Phật vì một ngàn Tỳ-kheo vốn là Bà-la-môn bện tóc mà thị hiện ba sự giáo hóa: thần túc biến hóa, tha tâm và giáo giới. Nghe lời dạy, một ngàn vị Tỳ-kheo không còn khởi các lậu hoặc, tâm được giải thoát.
+
+## 11. SA198 - La-hầu-la hỏi về ngã mạn kết sử (1)
 
 <div class="kinh"><div class="kinh-head">La-hầu-la hỏi về ngã mạn kết sử (1) - SA 198 1-12</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住王舍城耆闍崛山。爾時，尊者羅睺羅往詣佛所，稽首佛足，退住一面，白佛言：「世尊！云何知、云何見我內識身及外一切相，令我、我所、我慢使繫著不生？」爾時，世尊告羅睺羅：「善哉！羅睺羅！能問如來甚深之義。」佛告羅睺羅：「眼若過去、若未來、若現在，若內、若外，若麁、若細，若好、若醜，若遠、若近，彼一切非我、非異我、不相在如實知。耳、鼻、舌、身、意亦復如是。「羅睺羅！作如是知、如是見我此識身及外一切相，令我、我所、我慢使繫著不生。羅睺羅！如是我、我所、我慢使繫著不生者。羅睺羅！是名斷愛濁見，正無間等，究竟苦邊。」佛說此經已，尊者羅睺羅聞佛所說，歡喜奉行。如內入處，如是外入處，色、聲、香、味、觸、法，眼識，耳、鼻、舌、身、意識，眼觸，耳、鼻、舌、身、意觸，眼觸生受，耳、鼻、舌、身、意觸生受，眼觸生想，耳、鼻、舌、身、意觸生想，眼觸生思，耳、鼻、舌、身、意觸生思，眼觸生愛，耳、鼻、舌、身、意觸生愛，亦如上說。</p>
@@ -119,7 +191,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 
 Tôn giả La-hầu-la hỏi biết thế nào, thấy thế nào để nơi thức thân này và mọi tướng bên ngoài không sanh ngã, ngã sở, ngã mạn kết sử. Đức Phật dạy quán các nhập, xúc, thọ, tưởng, tư, ái phát sanh bởi sáu xúc đều chẳng phải ngã, chẳng khác ngã, không ở trong nhau.
 
-## 7. SA199 - La-hầu-la hỏi về ngã mạn kết sử (2)
+## 12. SA199 - La-hầu-la hỏi về ngã mạn kết sử (2)
 
 <div class="kinh"><div class="kinh-head">La-hầu-la hỏi về ngã mạn kết sử (2) - SA 199 1-15</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住王舍城迦蘭陀竹園。爾時，世尊告羅睺羅：「云何知、云何見，於此識身及外一切相，無有我、我所、我慢使繫著？」羅睺羅白佛言：「世尊是法根、法眼、法依。善哉！世尊！當為諸比丘廣說此義，諸比丘聞已，當受奉行。」佛告羅睺羅：「善哉！諦聽，當為汝說。諸所有眼，若過去、若未來、若現在，若內、若外，若麁、若細，若好、若醜，若遠、若近，彼一切非我、非異我、不相在如實正觀。羅睺羅！耳、鼻、舌、身意亦復如是。「羅睺羅！如是知、如是見我此識身及外一切相，我、我所、我慢使繫著不生。羅睺羅！如是比丘越於二，離諸相，寂滅解脫。羅睺羅！如是比丘斷諸愛欲，轉去諸結，究竟苦邊。」佛說此經已，羅睺羅聞佛所說，歡喜奉行。如內入，如是外入，乃至意觸因緣生受，亦如是廣說。</p>
@@ -143,7 +215,7 @@ Tôn giả La-hầu-la hỏi biết thế nào, thấy thế nào để nơi th�
 
 Lần này chính Thế Tôn nêu câu hỏi cho La-hầu-la, và La-hầu-la thưa Thế Tôn là căn bản của pháp, xin Ngài giảng nói. Nội dung giảng dạy được trình bày tương tự kinh trước, áp dụng cho nội nhập, ngoại nhập, cho đến ái phát sanh bởi nhân duyên là ý xúc.
 
-## 8. SA200 - La-hầu-la thành A-la-hán
+## 13. SA200 - La-hầu-la thành A-la-hán
 
 <div class="kinh"><div class="kinh-head">La-hầu-la thành A-la-hán - SA 200 1-37</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，尊者羅睺羅往詣佛所，稽首佛足，退坐一面，白佛言：「善哉！世尊！為我說法，我聞法已，獨一靜處，專精思惟，不放逸住；獨一靜處，專精思惟，不放逸住已，如是思惟：『所以族姓子剃除鬚髮，正信非家，出家學道，修持梵行，見法自知作證：「我生已盡，梵行已立，所作已作，自知不受後有。」』」爾時，世尊觀察羅睺羅心，解脫慧未熟，未堪任受增上法。問羅睺羅言：「汝以授人五受陰未？」羅睺羅白佛：「未也。世尊！」佛告羅睺羅：「汝當為人演說五受陰。」爾時，羅睺羅受佛教已，於異時為人演說五受陰，說已，還詣佛所，稽首佛足，退住一面，白佛言：「世尊！我已為人說五受陰，唯願世尊為我說法，我聞法已，獨一靜處，專精思惟，不放逸住，乃至自知不受後有。」爾時，世尊復觀察羅睺羅心，解脫智未熟，不堪任受增上法。問羅睺羅言：「汝為人說六入處未？」羅睺羅白佛：「未也。世尊！」佛告羅睺羅：「汝當為人演說六入處。」爾時，羅睺羅於異時為人演說六入處，說六入處已，來詣佛所，稽首禮足，退住一面，白佛言：「世尊！我已為人演說六入處，唯願世尊為我說法，我聞法已，當獨一靜處，專精思惟，不放逸住，乃至自知不受後有。」爾時，世尊觀察羅睺羅心，解脫智未熟，不堪任受增上法。問羅睺羅言：「汝已為人說尼陀那法未？」羅睺羅白佛言：「未也。世尊！」佛告羅睺羅：「汝當為人演說尼陀那法。」爾時，羅睺羅於異時為人廣說尼陀那法已，來詣佛所，稽首禮足，退住一面，白佛言：「世尊！為我說法，我聞法已，獨一靜處，專精思惟，不放逸住，乃至自知不受後有。」爾時，世尊復觀察羅睺羅心，解脫智未熟……廣說乃至告羅睺羅言：「汝當於上所說諸法，獨於一靜處，專精思惟，觀察其義。」爾時，羅睺羅受佛教勅，如上所聞法、所說法思惟稱量，觀察其義，作是念：「此諸法一切皆順趣涅槃、流注涅槃、後住涅槃。」爾時，羅睺羅往詣佛所，稽首禮足，退住一面，白佛言：「世尊！我已於如上所聞法、所說法獨一靜處，思惟稱量，觀察其義，知此諸法皆順趣涅槃、流注涅槃、後住涅槃。」爾時，世尊觀察羅睺羅心，解脫智熟，堪任受增上法。告羅睺羅言：「羅睺羅！一切無常。何等法無常？謂眼無常，若色、眼識、眼觸……」如上無常廣說。爾時，羅睺羅聞佛所說，歡喜隨喜，禮佛而退。爾時，羅睺羅受佛教已，獨一靜處，專精思惟，不放逸住：「所以族姓子剃除鬚髮，著袈裟衣，正信非家，出家學道，純修梵行，乃至見法自知作證：『我生已盡，梵行已立，所作已作，自知不受後有。』」成阿羅漢，心善解脫。佛說此經已，羅睺羅聞佛所說，歡喜奉行。</p>
@@ -189,7 +261,7 @@ Lần này chính Thế Tôn nêu câu hỏi cho La-hầu-la, và La-hầu-la th
 
 La-hầu-la xin pháp để một mình nơi thanh vắng chuyên tinh tư duy. Thế Tôn dạy pháp, La-hầu-la y theo tu tập, biết những gì cần làm đã làm xong, thành bậc A-la-hán, tâm khéo giải thoát.
 
-## 9. SA201 - Kinh Lậu Tận (<span class="han">比丘盡一切結</span>)
+## 14. SA201 - Kinh Lậu Tận (<span class="han">比丘盡一切結</span>)
 
 <div class="kinh"><div class="kinh-head">Biết thế nào để chứng lậu tận - SA 201 ¶1-7</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。時，有異比丘來詣佛所，稽首佛足，退住一面，白佛言：「世尊！云何知、云何見，次第疾得漏盡？」爾時，世尊告彼比丘：「當正觀無常。何等法無常？謂眼無常，若色、眼識、眼觸、眼觸因緣生受，若苦、若樂、不苦不樂，當觀無常。耳、鼻、舌、身、意當觀無常。若法、意識、意觸、意觸因緣生受，若苦、若樂、不苦不樂，彼亦無常。比丘！如是知、如是見，次第盡有漏。」時，彼比丘聞佛所說，歡喜作禮而去。如是，比丘所說經。若差別者：「云何知、云何見，次第盡一切結，斷一切縛、斷一切使、斷一切上煩惱、斷一切結、斷諸流、斷諸軛、斷諸取、斷諸觸、斷諸蓋、斷諸纏、斷諸垢、斷諸愛、斷諸意、斷邪見生正見、斷無明生明。比丘！如是觀眼無常，乃至如是知、如是見，次第無明斷，明生。」時，彼比丘聞佛所說歡喜，歡喜已，作禮而去。</p>
@@ -206,7 +278,22 @@ La-hầu-la xin pháp để một mình nơi thanh vắng chuyên tinh tư duy. 
 <span class="kinh-cite">SA 201 - T99 0051c12–c28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa201/vi/tue_sy-thang" target="_blank" rel="noopener">sa201/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 10. SA203 - Kinh Năng Đoạn Nhất Pháp (<span class="han">能斷一切法</span>)
+## 15. SA202 - Đoạn ngã kiến, sanh vô ngã kiến
+
+<div class="kinh"><div class="kinh-head">Đoạn ngã kiến, sanh vô ngã kiến - SA 202 1-6</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。時，有異比丘往詣佛所，稽首佛足，白佛言：「世尊！云何知、云何見，次第我見斷，無我見生？」佛告彼比丘：「於眼正觀無常，若色、眼識、眼觸、眼觸因緣生受，若苦、若樂、不苦不樂，彼亦正觀無我。如是乃至意觸因緣生受，若苦、若樂、不苦不樂，彼亦正觀無我。比丘！如是知、如是見，次第我見斷，無我見生。」時，彼比丘聞佛所說歡喜，歡喜已，作禮而去。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, có Tỳ-kheo đi đến chỗ Phật, đảnh lễ dưới chân Phật, rồi bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, biết thế nào, thấy thế nào để lần lượt ngã kiến được đoạn trừ, vô ngã kiến phát sanh?”</p>
+<p class="viet">Phật bảo Tỳ-kheo kia:</p>
+<p class="viet">“Đối với mắt mà chánh quán vô thường. Sắc, nhãn thức, nhãn xúc, cảm thọ với khổ thọ, lạc thọ, không khổ không lạc thọ, phát sanh bởi nhân duyên là nhãn xúc, kia cũng chánh quán là vô ngã. Cũng vậy, cho đến, cảm thọ với khổ thọ, lạc thọ, không khổ không lạc thọ, phát sanh bởi nhân duyên là ý xúc, kia cũng chánh quán là vô ngã.</p>
+<p class="viet">“Này Tỳ-kheo, biết như vậy, thấy như vậy, thì sẽ lần lượt ngã kiến được đoạn trừ, vô ngã kiến phát sanh. Khi Tỳ-kheo kia nghe những gì Đức Phật đã dạy, vui mừng làm lễ mà lui.</p>
+<span class="kinh-cite">SA 202 - T99 0052a01–a09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa202/vi/tue_sy-thang" target="_blank" rel="noopener">sa202/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Một Tỳ-kheo hỏi biết thế nào, thấy thế nào để ngã kiến được đoạn trừ, vô ngã kiến phát sanh. Đức Phật dạy chánh quán mắt, sắc, nhãn thức, nhãn xúc và các cảm thọ là vô thường, cho đến chánh quán là vô ngã; sáu căn cũng như vậy.
+
+## 16. SA203 - Kinh Năng Đoạn Nhất Pháp (<span class="han">能斷一切法</span>)
 
 <div class="kinh"><div class="kinh-head">Đoạn trừ một pháp là vô minh - SA 203 ¶1-9</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住毘舍離耆婆拘摩羅藥師菴羅園。爾時，世尊告諸比丘：「若有比丘能斷一法者，則得正智，能自記說：『我生已盡，梵行已立，所作已作，自知不受後有。』」諸比丘白佛言：「世尊是法根、法眼、法依。」唯願演說，諸比丘聞已，當受奉行。佛告諸比丘：「諦聽，善思，當為汝說。諸比丘！云何一法斷故，乃至不受後有？所謂無明，離欲明生，得正智，能自記說：『我生已盡，梵行已立，所作已作，自知不受後有。』」時，有異比丘從坐起，整衣服，偏袒右肩，為佛作禮，右膝著地，合掌白佛言：「世尊！云何知、云何見無明，離欲明生？」佛告比丘：「當正觀察眼無常，若色、眼識、眼觸、眼觸因緣生受，若苦、若樂、不苦不樂，彼亦正觀無常。耳、鼻、舌、身、意亦復如是。比丘！如是知、如是見無明，離欲明生。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>

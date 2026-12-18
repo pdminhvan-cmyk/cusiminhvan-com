@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tap-a-ham", "sa390", "sa391", "sa392", "sa393", "sa394", "sa396", "sa402", "tu-thanh-de", "giai-thoat", "tu-qua", "nhu-lai", "kho", "han-tang", "tuong-duong-pali"]
 work: "Saṃyukta Āgama (Tạp A-hàm 雜阿含), T99 - nhóm kinh số 390, 391, 392, 393, 394, 396, 402"
-uids: ["sa390", "sa391", "sa392", "sa393", "sa394", "sa396", "sa402"]
+uids: ["sa390", "sa391", "sa392", "sa393", "sa394", "sa395", "sa396", "sa397", "sa398", "sa399", "sa400", "sa401", "sa402"]
 heroImage: "/images/posts/sa390-402-hero-v1.webp"
 heroAlt: "Ánh bình minh đầu tiên ló sau dãy đồi phủ sương, bầu trời ửng sáng, không có người - Như mặt trời mọc, ánh sáng hiện trước: biết bốn Thánh đế, Tạp A-hàm 390-402"
 faq:
@@ -118,7 +118,22 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 394 - T99 0106b25–c01 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa394/vi/tue_sy-thang" target="_blank" rel="noopener">sa394/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 6. SA396 - Kinh Thánh Đệ Tử (<span class="han">日月</span>)
+## 6. SA395 - Như mặt trời mặt trăng xuất hiện
+
+<div class="kinh"><div class="kinh-head">Như mặt trời mặt trăng xuất hiện - SA 395 1-6</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住波羅㮈國仙人住處鹿野苑中。爾時，世尊告諸比丘：「若日月不出世間者，一切眾星亦不出於世間，晝夜、半月、一月、時節、歲數、尅數、須臾，皆悉不現，世間常冥，無有明照，唯有長夜，純大闇苦現於世間。若如來、應供、等正覺不出世間時，不說苦聖諦、苦集聖諦、苦滅聖諦、苦滅道跡聖諦現於世間，世間盲冥，無有明照。如是長夜，純大闇冥現於世間。「若日月出於世間，眾星亦現，晝夜、半月、一月、時節、歲數、尅數、須臾，悉現世間，長夜明照，出於世間。如是，如來、應、等正覺出於世間，說苦聖諦現於世間，苦集聖諦、苦滅聖諦、苦滅道跡聖諦現於世間，不復闇冥，長夜照明，純一智慧現於世間。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Khi Đức Phật ở trong vườn Nai, chỗ ở của Tiên nhân, nước Ba-la-nại, thì bấy giờ Thế Tôn bảo các Tỳ-kheo:</p>
+<p class="viet">“Nếu mặt trời, mặt trăng không xuất hiện giữa thế gian, tất cả các vì tinh tú cũng không xuất hiện giữa thế gian này, thì ngày và đêm, nửa tháng, thời tiết, số năm, thời khắc, khoảnh khắc, tất cả đều không xuất hiện. Như thế, thế gian sẽ luôn luôn tối tăm, không có ánh sáng, chỉ có đêm dài, thuần là một khối mù tối lớn hiện ra ở thế gian.</p>
+<p class="viet">“Nếu Như Lai, Ứng Cúng, Đẳng Chánh Giác không xuất hiện ở thế gian, không nói về Khổ Thánh đế, Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế, thế gian này sẽ mù tối, không có ánh sáng chiếu rọi, như thế đêm dài thuần là bóng tối trùm khắp thế gian.</p>
+<p class="viet">“Nếu mặt trời, mặt trăng xuất hiện ở thế gian, các tinh tú cũng xuất hiện, ngày và đêm nửa tháng, thời tiết, số năm, thời khắc, khoảnh khắc, tất cả đều xuất hiện ở thế gian. Cũng thế, Như Lai, Ứng Cúng, Đẳng Chánh Giác xuất hiện ở thế gian nói Khổ Thánh đế, Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế, thì thế gian không còn tối tăm và đêm dài được soi sáng, thuần nhất, trí tuệ sẽ hiện ra ở thế gian.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 395 - T99 0106c03–c17 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa395/vi/tue_sy-thang" target="_blank" rel="noopener">sa395/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Tại vườn Nai, Ba-la-nại, Đức Phật dạy nếu mặt trời, mặt trăng không xuất hiện thì thế gian mãi tối tăm. Cũng vậy, khi chưa nói bốn Thánh đế thì thế gian tối tăm; khi nói Khổ, Tập, Diệt, Đạo thì đêm dài được soi sáng, trí tuệ hiện ra ở thế gian.
+
+## 7. SA396 - Kinh Thánh Đệ Tử (<span class="han">日月</span>)
 
 <div class="kinh"><div class="kinh-head">Mặt trời phá tan tăm tối - SA 396 ¶1-3</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住波羅㮈國仙人住處鹿野苑中。爾時，世尊告諸比丘：「譬如日出，周行空中，壞諸闇冥，光明顯照。如是，聖弟子所有集法，一切滅已，離諸塵垢，得法眼生，與無間等，俱三結斷。所謂身見、戒取、疑，此三結盡，名須陀洹，不墮惡趣法，必定正覺，趣七有天人往生，作苦邊。彼聖弟子中間雖起憂苦，聽彼聖弟子離欲、惡不善法，有覺有觀，離生喜樂，初禪具足住。不見彼聖弟子有一法不斷，能令還生此世者，此則聖弟子得法眼之大義。是故，比丘於此四聖諦未無間等者，當勤方便，起增上欲，精進修學。」佛說是經已，諸比丘聞佛所說，歡喜奉行。</p>
@@ -130,7 +145,77 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 396 - T99 0106c19–0107a02 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa396/vi/tue_sy-thang" target="_blank" rel="noopener">sa396/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 7. SA402 - Kinh Bình Đẳng Chánh Giác (<span class="han">平等正覺</span>)
+## 8. SA397 - Hiện quán Thánh đế theo thứ lớp
+
+<div class="kinh"><div class="kinh-head">Hiện quán Thánh đế theo thứ lớp - SA 397 1-5</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住波羅㮈國仙人住處鹿野苑中。爾時，世尊告諸比丘：「當作是說，我於苦聖諦未無間等，苦集聖諦、苦滅聖諦未無間等。而言我當得苦滅道跡聖諦無間等者，此說不應。所以者何？無是處故。「若苦聖諦、苦集聖諦、苦滅聖諦未無間等，而欲苦滅道跡聖諦無間等者，無有是處。譬如有人言我欲取佉提羅葉，合集作器，盛水持行者，無有是處。所以者何？無是處故。如是言我於苦聖諦、苦集聖諦、苦滅聖諦未無間等，而欲得苦滅道跡聖諦無間等者，無有是處。「若復有言我當於苦聖諦、苦集聖諦、苦滅聖諦無間等已得，復得苦滅道跡聖諦者，斯則善說。所以者何？有是處故。「若苦聖諦、苦集聖諦、苦滅聖諦無間等已，而欲苦滅道跡聖諦無間等者，斯有是處。譬如有言我以純曇摩葉、摩樓迦葉，合集盛水持行者，此則善說。所以者何？有是處故。如是若言我於苦聖諦、苦集聖諦、苦滅聖諦無間等已，而欲苦滅道跡聖諦無間等者，斯則善說。所以者何？有是處故，若於苦聖諦、苦集聖諦、苦滅聖諦無間等已，而欲苦滅道跡聖諦無間等者，斯有是處故。」佛說是經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật trú trong vườn Lộc dã, Tiên nhân trú xứ, nước Ba-la-nại. Bấy giờ Thế Tôn nói với các Tỳ-kheo:</p>
+<p class="viet">“Nếu ai nói như vầy ‘Tôi đối với Khổ Thánh đế chưa hiện quán; đối với Khổ tập Thánh đế, Khổ diệt Thánh đế, chưa hiện quán,’ mà lại nói ‘Tôi sẽ đạt được hiện quán Khổ diệt đạo tích Thánh đế’. Lời nói này không đúng. Vì sao? Vì không có điều này. Nếu Khổ Thánh đế, Khổ tập Thánh đế, Khổ diệt Thánh đế, chưa hiện quán mà muốn hiện quán Khổ diệt đạo tích Thánh đế, thì điều này không thể có được. Ví như có người nói: ‘Tôi muốn lấy lá khư-đề-la kết lại làm thành món đồ đựng nước để mang đi.’ Điều này không thể có được. Vì sao? Vì không có điều này. Hay nói như vầy: ‘Tôi đối với Khổ Thánh đế, Khổ tập Thánh đế, Khổ diệt Thánh đế, chưa hiện quán mà muốn hiện quán Khổ diệt đạo tích Thánh đế chưa hiện quán’, điều này cũng không thể có được.</p>
+<p class="viet">“Nếu lại nói: ‘Tôi sau khi hiện quán Khổ Thánh đế, Khổ tập Thánh đế, Khổ diệt Thánh đế, sẽ chứng đắc hiện quán Khổ diệt đạo tích Thánh đế’, đó là lời nói khéo. Vì sao? Vì việc này có thể có được. Nếu Khổ Thánh đế, Khổ tập Thánh đế, Khổ diệt Thánh đế, đã được hiện quán rồi, mà muốn hiện quán Khổ diệt đạo tích Thánh đế, thì điều này có thể có được. Ví như có người nói: ‘Tôi lấy lá bát-đàm-ma, lá ma-lâu-ca kết lại thành đồ đựng nước mang đi’, đó là lời nói khéo. Vì sao? Vì điều này có thể có được. Như vậy, nếu nói rằng: ‘Tôi sau khi hiện quán Khổ Thánh đế, Khổ tập Thánh đế, Khổ diệt Thánh đế, nay muốn đắc hiện quán Khổ diệt đạo tích Thánh đế’, đó là lời nói khéo. Vì sao? Vì điều này có thể có được. Nếu đối với Khổ Thánh đế, Khổ tập Thánh đế, Khổ diệt Thánh đế, đã hiện quán và muốn hiện quán Khổ diệt đạo tích Thánh đế, thì điều này có thể có được.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 397 - T99 0107a04–a27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa397/vi/tue_sy-thang" target="_blank" rel="noopener">sa397/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Ai nói chưa hiện quán Khổ, Tập, Diệt Thánh đế mà sẽ hiện quán Đạo Thánh đế thì lời ấy không đúng. Phải hiện quán Khổ, Tập, Diệt rồi mới có thể hiện quán Đạo Thánh đế; bốn Thánh đế được hiện quán theo thứ lớp.
+
+## 9. SA398 - Như cục bông trước gió
+
+<div class="kinh"><div class="kinh-head">Như cục bông trước gió - SA 398 1-5</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住波羅㮈國仙人住處鹿野苑中。爾時，世尊告諸比丘：「如小綿丸、小劫貝華丸，置四衢道頭，四方風吹，則隨風去向於一方。如是，若沙門、婆羅門於苦聖諦不如實知，於苦集聖諦、於苦滅聖諦、苦滅道跡聖諦不如實知，當知彼沙門、婆羅門常觀他面，常隨他說，以不如實知故，聞彼所說，趣說而受，當知此人不宿修習智慧故。「譬如因陀羅柱，銅鐵作之，於深入地中，四方猛風不能令動。如是，沙門、婆羅門於苦聖諦如實知，苦集聖諦、苦滅聖諦、苦滅道跡聖諦如實知者，當知是沙門、婆羅門不視他面，不隨他語。是沙門、婆羅門智慧堅固，本隨習故，不隨他語。是故，比丘！於四聖諦當勤方便，起增上欲，精進修學。」佛說是經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật trú trong vườn Lộc dã, Tiên nhân trú xứ, nước Ba-la-nại. Bấy giờ Thế Tôn nói với các Tỳ-kheo:</p>
+<p class="viet">“Như một cục bông gòn nhỏ, hay cục bông kiếp-bối, đặt ở ngã tư đường, khi bốn phương gió thổi, thì tùy theo chiều gió mà bông bay về một hướng. Cũng vậy, nếu Sa-môn, Bà-la-môn nào mà không biết như thật Khổ Thánh đế; không biết như thật Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế, thì nên biết Sa-môn, Bà-la-môn này thường hay nhìn mặt người và thường hay nói theo người. Vì không biết như thật, nên nghe người khác nói, hướng theo lời nói đó mà thọ nhận, nên biết người này đời trước không tu tập trí tuệ.</p>
+<p class="viet">“Giống như cây trụ nhân-đà-la dùng đồng, thiếc làm nên, rồi đem cắm sâu xuống đất, dù bốn phương gió mạnh cũng không thể làm lay động. Cũng vậy, nếu Sa-môn, Bà-la-môn nào biết như thật Khổ Thánh đế; biết như thật biết như thật Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế, nên biết Sa-môn, Bà-la-môn này không xem mặt người, không nói theo người; vì Sa-môn, Bà-la-môn này là người có trí tuệ vững chắc. Vì người này trước kia đã tùy tu tập nên không theo lời nói của người. Cho nên các Tỳ-kheo đối với bốn Thánh đế phải siêng năng tìm phương tiện, khởi ý muốn tăng thượng, tinh tấn tu học.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 398 - T99 0107a29–b15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa398/vi/tue_sy-thang" target="_blank" rel="noopener">sa398/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Sa-môn, Bà-la-môn không biết như thật bốn Thánh đế thì như cục bông gòn đặt ở ngã tư, gió hướng nào bay hướng ấy, chạy theo lời người khác. Vì vậy các Tỳ-kheo đối với bốn Thánh đế phải siêng năng tìm phương tiện, tinh tấn tu học.
+
+## 10. SA399 - Như trụ đá cắm sâu
+
+<div class="kinh"><div class="kinh-head">Như trụ đá cắm sâu - SA 399 1-4</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住波羅㮈國仙人住處鹿野苑中。爾時，世尊告諸比丘：「譬如石柱，長十六肘，八肘入地，四方風吹，不能令動。如是，沙門、婆羅門於苦聖諦如實知，於苦集聖諦，苦滅聖諦，苦滅道跡聖諦如實知，斯等沙門、婆羅門至諸論處，無能屈。其心解脫、慧解脫者，能使餘沙門、婆羅門反生憂苦。如是如實知、如實見，皆是先世宿習故，使智慧不可傾動。是故，比丘！於四聖諦當勤方便，起增上欲，精進修學。」佛說是經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật trú trong vườn Lộc dã, Tiên nhân trú xứ, nước Ba-la-nại. Bấy giờ Thế Tôn nói với các Tỳ-kheo:</p>
+<p class="viet">“Giống như trụ đá dài mười sáu khuỷu tay, được cắm sâu xuống đất tám khuỷu tay, dù bốn phương có gió thổi cũng không thể làm lay động. Cũng vậy, nếu Sa-môn, Bà-la-môn nào mà biết như thật Khổ Thánh đế; biết như thật Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế, Sa-môn, Bà-la-môn này có đến các chỗ luận nghị mà không thể bị khuất phục, tâm người này giải thoát, tuệ giải thoát, có thể khiến cho Sa-môn, Bà-la-môn khác ngược lại sanh ra lo khổ. Biết như thật, thấy như thật như vậy đều là do tập hành của đời trước nên khiến trí tuệ không thể khuynh động. Cho nên, Tỳ-kheo, đối với bốn Thánh đế phải siêng năng tìm phương tiện, khởi ý muốn tăng thượng, tinh tấn tu học.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 399 - T99 0107b17–b26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa399/vi/tue_sy-thang" target="_blank" rel="noopener">sa399/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Đối lại kinh trước: ai biết như thật bốn Thánh đế thì như trụ đá dài mười sáu khuỷu tay cắm sâu tám khuỷu, gió bốn phương không lay động. Do đó Tỳ-kheo phải tinh tấn tu học bốn Thánh đế.
+
+## 11. SA400 - Gác việc lửa cháy đầu
+
+<div class="kinh"><div class="kinh-head">Gác việc lửa cháy đầu - SA 400 1-7</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住波羅㮈國仙人住處鹿野苑中。爾時，世尊告諸比丘：「譬如有人火燒頭衣，當起增上欲，急救令滅。」佛告比丘：「莫作是說！當置頭衣，於四聖諦起增上欲，勤加方便，修無間等。何等四？謂苦聖諦、苦集聖諦、苦滅聖諦、苦滅道跡聖諦未無間等，當勤方便，修無間等。所以者何？比丘！長夜熾然，地獄、畜生、餓鬼。諸比丘！不見極苦，如苦聖諦、苦集聖諦、苦滅聖諦、苦滅道跡聖諦，未無間等者，是比丘當忍苦、樂、憂、悲，於四聖諦勤加精進，方便修習無間等，應當學。」佛說是經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật trú trong vườn Lộc dã, Tiên nhân trú xứ, nước Ba-la-nại. Bấy giờ Thế Tôn nói với các Tỳ-kheo:</p>
+<p class="viet">“Giống như có người bị lửa đốt cháy đầu và áo, liền khởi ý muốn mãnh liệt, khẩn cấp dập tắt.”</p>
+<p class="viet">Phật bảo các Tỳ-kheo:</p>
+<p class="viet">“Chớ nên nói như vậy! Hãy gác qua việc đầu và áo. Đối với bốn Thánh đế phải khởi ý muốn mãnh liệt, tinh tấn, siêng năng tìm phương tiện, tu tập hiện quán. Những gì là bốn? Đó là Khổ Thánh đế, Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế. Nếu chưa được hiện quán, thì phải siêng năng tìm phương tiện, tu tập hiện quán. Vì sao?</p>
+<p class="viet">“Này Tỳ-kheo, vì ở địa ngục, súc sanh, ngạ quỷ, luôn luôn bị thiêu đốt mà các Tỳ-kheo không thấy đó là khổ cùng cực. Nếu như Khổ Thánh đế, Khổ tập Thánh đế, Khổ diệt Thánh đế, Khổ diệt đạo tích Thánh đế mà chưa được hiện quán, Tỳ-kheo này nên nhẫn chịu khổ, lạc, ưu, bi; đối với bốn Thánh đế lại càng siêng năng tinh tấn tìm phương tiện, tu tập hiện quán, cần nên học như vậy.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 400 - T99 0107b28–c10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa400/vi/tue_sy-thang" target="_blank" rel="noopener">sa400/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Người bị lửa cháy đầu và áo thì khẩn cấp dập tắt; Đức Phật dạy hãy gác qua việc đầu và áo, đối với bốn Thánh đế chưa hiện quán phải khởi ý muốn mãnh liệt, tinh tấn tìm phương tiện tu tập hiện quán.
+
+## 12. SA401 - Chịu ba trăm mũi thương để nghe pháp
+
+<div class="kinh"><div class="kinh-head">Chịu ba trăm mũi thương để nghe pháp - SA 401 1-4</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住波羅㮈國仙人住處鹿野苑中。爾時，世尊告諸比丘：「譬如士夫年壽百歲，有人語言：『士夫若欲聞法，當日日三時受苦，晨朝時受百槍苦，日中、晡時亦復如是。於一日中受三百槍苦。如是日日，至於百歲，然後聞法，得無間等，汝寧能不？』「時，彼士夫為聞法故，悉堪能受。所以者何？人生於世，長夜受苦，有時地獄，有時畜生，有時餓鬼，於三惡道空受眾苦，亦不聞法，是故我今為無間等故，不以終身受三百槍為大苦也。是故，比丘！於四聖諦未得無間等者，當勤方便，起增上欲，學無間等。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật trú trong vườn Lộc dã, Tiên nhân trú xứ, nước Ba-la-nại. Bấy giờ Thế Tôn nói với cácTỳ-kheo:</p>
+<p class="viet">“Giống như có người sống lâu trăm tuổi, có người nói với người ấy rằng: ‘Ông nếu muốn nghe pháp thì mỗi ngày ba thời phải chịu khổ: Sáng sớm chịu khổ của trăm mũi thương đâm vào; trưa, chiều lại cũng như vậy. Trong một ngày, chịu khổ ba trăm mũi thương đâm; như vậy ngày nào cũng tiếp tục cho đến trăm năm rồi sau đó nghe pháp, được hiện quán. Ông có thể chịu như vậy được không?’ Bấy giờ, người này vì muốn nghe pháp nên có thể chịu đựng tất cả. Vì sao? Vì con người sanh ra ở thế gian luôn luôn chịu khổ ở trong ba đường ác, khi thì địa ngục, khi thì súc sanh, khi thì ngạ quỷ, mà không cảm nhận các thứ khổ, cũng không nghe pháp. Cho nên nay vì muốn được hiện quán, nên chẳng cho rằng cái khổ ba trăm mũi thương đâm vào người trọn đời là cái khổ lớn. Thế nên các Tỳ-kheo nếu đối với bốn Thánh đế mà chưa được hiện quán, thì phải siêng năng tìm phương tiện, phát khởi ý muốn tăng thượng, tu học hiẹân quán.”</p>
+<p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 401 - T99 0107c12–c24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa401/vi/tue_sy-thang" target="_blank" rel="noopener">sa401/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Đức Phật ví người sống trăm tuổi được bảo mỗi ngày phải chịu ba trăm mũi thương đâm để được nghe pháp. Với bốn Thánh đế chưa hiện quán, người tu cũng phải siêng năng tìm phương tiện, phát khởi ý muốn tăng thượng, tu học hiện quán.
+
+## 13. SA402 - Kinh Bình Đẳng Chánh Giác (<span class="han">平等正覺</span>)
 
 <div class="kinh"><div class="kinh-head">Bình đẳng giác ngộ gọi là Như Lai - SA 402 ¶1-3</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住波羅㮈國仙人住處鹿野苑中。爾時，世尊告諸比丘：「於四聖諦平等正覺，名為如來、應、等正覺。何等為四？所謂苦聖諦、苦集聖諦、苦滅聖諦、苦滅道跡聖諦。於此四聖諦平等正覺，名為如來、應、等正覺。是故，諸比丘！於四聖諦未無間者，當勤方便，起增上欲，學無間等。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>

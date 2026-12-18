@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tap-a-ham", "sa118", "sa119", "sa126", "sa128", "sa129", "sa130", "sa131", "radha", "ngu-uan", "tham-san-si", "giai-thoat", "ma", "han-tang", "tuong-duong-pali"]
 work: "Saṃyukta Āgama (Tạp A-hàm 雜阿含), T99 - nhóm kinh số 118, 119, 126, 128, 129, 130, 131"
-uids: ["sa118", "sa119", "sa123", "sa126", "sa128", "sa129", "sa130", "sa131"]
+uids: ["sa118", "sa119", "sa120", "sa121", "sa122", "sa123", "sa124", "sa125", "sa126", "sa127", "sa128", "sa129", "sa130", "sa131"]
 heroImage: "/images/posts/sa118-131-hero-v1.webp"
 heroAlt: "Ngọn đèn dầu nhỏ cháy trên bàn đá cạnh cửa sổ tối, ánh sáng ấm, không có người - Năm uẩn là pháp chết, pháp đoạn tận; muốn đoạn năm uẩn hãy tìm Đại sư, Tạp A-hàm 118-131"
 faq:
@@ -74,7 +74,84 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <span class="kinh-cite">SA 119 - T99 0039b07–b24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa119/vi/tue_sy-thang" target="_blank" rel="noopener">sa119/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 3. SA123 - La-đà xin pháp yếu tóm lược
+## 3. SA120 - Quán năm uẩn do ma tạo ra
+
+<div class="kinh"><div class="kinh-head">Quán năm uẩn do ma tạo ra - SA 120 1-20</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住摩拘羅山。時，有侍者比丘名曰羅陀。爾時，世尊告羅陀言：「諸所有色，若過去、若未來、若現在，若內、若外，若麁、若細，若好、若醜，若遠、若近，彼一切當觀皆是魔所作；諸所有受、想、行、識，若過去、若未來、若現在，若內、若外，若麁、若細，若好、若醜，若遠、若近，彼一切當觀皆是魔所作。」佛告羅陀：「色為常耶？為無常耶？」答曰：「無常。世尊！」復問：「若無常者，是苦耶？」答曰：「是苦。世尊！」「受、想、行、識亦復如是。」復問：「羅陀！若無常、苦者，是變易法，多聞聖弟子寧於中見色是我、異我、相在不？」答曰：「不也，世尊！」佛告羅陀：「若多聞聖弟子於此五受陰不見是我、是我所故，於諸世間都無所取，無所取故無所著，無所著故自覺涅槃：『我生已盡，梵行已立，所作已作，自知不受後有。』」佛說此經已，羅陀比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại núi Ma-câu-la. Bấy giờ có Tỳ-kheo thị giả tên là La-đà.</p>
+<p class="viet">Bấy giờ Thế Tôn nói với La-đà:</p>
+<p class="viet">“Những gì thuộc về sắc, hoặc quá khứ, hoặc vị lai, hoặc hiện tại; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần, hãy quán sát tất cả chúng do ma tạo ra; và những gì thuộc về thọ, tưởng, hành, thức, hoặc quá khứ, hoặc vị lai, hoặc hiện tại; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần, hãy quán sát tất cả chúng đều do ma tạo ra.”</p>
+<p class="viet">Phật bảo La-đà:</p>
+<p class="viet">“Sắc là thường hay vô thường?”</p>
+<p class="viet">Đáp:</p>
+<p class="viet">“Bạch Thế Tôn, là vô thường.”</p>
+<p class="viet">Lại hỏi:</p>
+<p class="viet">“Nếu là vô thường, thì khổ chăng?”</p>
+<p class="viet">Đáp:</p>
+<p class="viet">“Bạch Thế Tôn, là khổ.”</p>
+<p class="viet">Đối với thọ, tưởng, hành, thức lại cũng như vậy.</p>
+<p class="viet">Lại hỏi:</p>
+<p class="viet">“Này La-đà, nếu vô thường, khổ là pháp biến dịch, đa văn Thánh đệ tử ở trong đó có thấy sắc là ngã, khác ngã, hay ở trong nhau chăng?”</p>
+<p class="viet">Đáp:</p>
+<p class="viet">“Bạch Thế Tôn, không.”</p>
+<p class="viet">Phật bảo La-đà:</p>
+<p class="viet">“Nếu đa văn Thánh đệ tử đối với năm thọ ấm này không thấy là ngã, là ngã sở nên đối với các pháp thế gian không chấp giữ. Vì không có gì chấp giữ nên không có gì để dính mắc. Vì không có gì để dính mắc nên tự giác ngộ Niết-bàn: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
+<p class="viet">Phật nói kinh này xong, Tỳ-kheo La-đà nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 120 - T99 0039b26–c13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa120/vi/tue_sy-thang" target="_blank" rel="noopener">sa120/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Tại núi Ma-câu-la, Đức Phật dạy Tỳ-kheo La-đà quán sát tất cả sắc, thọ, tưởng, hành, thức dù quá khứ, vị lai hay hiện tại, trong hay ngoài, thô hay tế, đều do ma tạo ra. Quán như vậy thì sanh nhàm chán, ly dục, giải thoát và tự biết không còn tái sanh đời sau.
+
+## 4. SA121 - Năm uẩn là pháp chết
+
+<div class="kinh"><div class="kinh-head">Năm uẩn là pháp chết - SA 121 1-20</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住摩拘羅山。時，有侍者比丘名曰羅陀。爾時，世尊告羅陀比丘言：「諸所有色，若過去、若未來、若現在，若內、若外，若麁、若細，若好、若醜，若遠、若近，彼一切皆是死法；所有受、想、行、識，若過去、若未來、若現在，若內、若外，若麁、若細，若好、若醜，若遠、若近，彼一切皆是死法。」佛告羅陀：「色為常耶？為無常耶？」答曰：「無常。世尊！」復問：「若無常者，是苦耶？」答曰：「是苦。世尊！」「受、想、行、識，為常、為無常耶？」答曰：「無常。世尊！」復問：「若無常者，是苦耶？」答曰：「是苦。世尊！」復問：「若無常、苦者，是變易法，多聞聖弟子寧於中見是我、異我、相在不？」答曰：「不也，世尊！」佛告羅陀：「若多聞聖弟子於此五受陰如實觀察非我、非我所者，於諸世間都無所取，無所取者無所著，無所著故自覺涅槃：『我生已盡，梵行已立，所作已作，自知不受後有。』」佛說此經已，羅陀比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại núi Ma-câu-la. Bấy giờ có Tỳ-kheo thị giả tên là La-đà.</p>
+<p class="viet">Bấy giớ Thế Tôn nói với La-đà:</p>
+<p class="viet">“Những gì thuộc về sắc, hoặc quá khứ, hoặc vị lai, hoặc hiện tại; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần; tất cả chúng đều là pháp chết; những gì thuộc về thọ, tưởng, hành, thức, hoặc quá khứ, hoặc vị lai, hoặc hiện tại; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần; tất cả chúng đều là pháp chết.”</p>
+<p class="viet">Phật bảo La-đà:</p>
+<p class="viet">“Sắc là thường hay vô thường?”</p>
+<p class="viet">Đáp:</p>
+<p class="viet">“Bạch Thế Tôn, là vô thường.”</p>
+<p class="viet">Lại hỏi:</p>
+<p class="viet">“Nếu là vô thường, thì khổ chăng?”</p>
+<p class="viet">Đáp:</p>
+<p class="viet">“Bạch Thế Tôn, là khổ.”</p>
+<p class="viet">Đối với thọ, tưởng, hành, thức lại cũng như vậy.</p>
+<p class="viet">Lại hỏi:</p>
+<p class="viet">“Này La-đà, nếu vô thường, khổ là pháp biến dịch, đa văn Thánh đệ tử ở trong đó có thấy sắc là ngã, khác ngã, hay ở trong nhau chăng?”</p>
+<p class="viet">Đáp:</p>
+<p class="viet">“Bạch Thế Tôn, không.”</p>
+<p class="viet">Phật bảo La-đà:</p>
+<p class="viet">“Nếu đa văn Thánh đệ tử đối với năm thọ ấm này không thấy là ngã, là ngã sở nên đối với các pháp thế gian không chấp giữ. Vì không có gì chấp giữ nên không có gì để dính mắc. Vì không có gì để dính mắc nên tự giác ngộ Niết-bàn: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
+<p class="viet">Phật nói kinh này xong, Tỳ-kheo La-đà nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 121 - T99 0039c15–0040a03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa121/vi/tue_sy-thang" target="_blank" rel="noopener">sa121/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Cùng khuôn với kinh trước, ở đây Đức Phật dạy La-đà quán tất cả năm uẩn đều là pháp chết. Thấy rõ như vậy, Thánh đệ tử nhàm chán, ly dục, giải thoát, chứng biết sự sanh đã dứt.
+
+## 5. SA122 - Thế nào là chúng sanh
+
+<div class="kinh"><div class="kinh-head">Thế nào là chúng sanh - SA 122 1-10</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住摩拘羅山。時，有侍者比丘名曰羅陀，白佛言：「世尊！所謂眾生者，云何名為眾生？」佛告羅陀：「於色染著纏綿，名曰眾生；於受、想、行、識染著纏綿，名曰眾生。」佛告羅陀：「我說於色境界當散壞消滅，於受、想、行、識境界當散壞消滅，斷除愛欲，愛盡則苦盡，苦盡者我說作苦邊。譬如聚落中諸小男小女嬉戲，聚土作城郭宅舍，心愛樂著，愛未盡、欲未盡、念未盡、渴未盡，心常愛樂、守護，言：『我城郭，我舍宅。』若於彼土聚愛盡、欲盡、念盡、渴盡，則以手撥足蹴，令其消散。如是，羅陀！於色散壞消滅愛盡，愛盡故苦盡，苦盡故我說作苦邊。」佛說此經已，羅陀比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại núi Ma-câu-la.</p>
+<p class="viet">Bấy giờ có Tỳ-kheo thị giả tên là La-đà, bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, nói: ‘chúng sanh’. Vậy thế nào là chúng sanh?”</p>
+<p class="viet">Phật bảo La-đà:</p>
+<p class="viet">“Ở nơi sắc mà nhiễm đắm triền miên, do đó gọi là chúng sanh. Ở nơi thọ, tưởng, hành, thức mà nhiễm đắm triền miên, nên gọi là chúng sanh.”</p>
+<p class="viet">Phật bảo La-đà:</p>
+<p class="viet">“Ta nói, ở nơi cảnh giới của sắc, hãy phá sập, tiêu diệt. Ở nơi cảnh giới của thọ, tưởng, hành, thức phá sập, tiêu diệt; đoạn tận ái dục. Ái tận thì khổ tận. Khổ tận, Ta nói đó là tận cùng biên tế của khổ.</p>
+<p class="viet">“Giống như trong làng xóm, những trẻ con trai gái chơi đùa, nhóm đất lại tạo thành nhà cửa, thành quách. Tâm chúng yêu thích, say đắm. Khi tâm yêu thích chưa hết, ước muốn chưa tan, nhớ nghĩ chưa dứt, thèm khát chưa tiêu, thì tâm chúng luôn luôn có sự yêu thích, giữ gìn và bảo là thành quách của ta, nhà cửa ta. Đối với những đống đất kia mà lòng yêu thích hết đi, ước muốn không còn, nhớ nghĩ đã dẹp, thèm khát đã tan, thì tay xô, chân đạp, khiến cho tiêu tán. Cũng vậy, này La-đà, đối với sắc mà phá sập, tiêu diệt; đoạn tận ái dục. Ái tận thì khổ tận. Khổ tận, Ta nói đó là tận cùng biên tế của khổ.”</p>
+<p class="viet">Phật nói kinh này xong, Tỳ-kheo La-đà nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 122 - T99 0040a05–a18 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa122/vi/tue_sy-thang" target="_blank" rel="noopener">sa122/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+La-đà hỏi thế nào là chúng sanh. Đức Phật dạy: ở nơi sắc, thọ, tưởng, hành, thức mà nhiễm đắm triền miên nên gọi là chúng sanh; hãy phá sập, tiêu diệt cảnh giới năm uẩn, đoạn tận ái dục. Ái tận thì khổ tận, đó là tận cùng biên tế của khổ.
+
+## 6. SA123 - La-đà xin pháp yếu tóm lược
 
 <div class="kinh"><div class="kinh-head">La-đà xin pháp yếu tóm lược - SA 123 1-14</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住摩拘羅山。時，有侍者比丘名曰羅陀，往詣佛所，稽首禮足，退坐一面，白佛言：「善哉！世尊！為我略說法要，我聞法已，我當獨一靜處，專心思惟，不放逸住：『所以族姓子剃除鬚髮，身著染衣，正信非家，出家學道，增加精進，修諸梵行，見法自知作證：「我生已盡，梵行已立，所作已作，自知不受後有。」』」爾時，世尊告羅陀曰：「善哉！羅陀！能於佛前問如是義。諦聽，善思，當為汝說。羅陀！當知有身、有身集、有身滅、有身滅道跡。何等為有身？謂五受陰——色受陰，受、想、行、識受陰。云何有身集？謂當來有愛，貪、喜俱，於彼彼愛樂，是名有身集。云何有身滅？謂當有愛，喜、貪俱，彼彼愛樂無餘斷、捨、吐、盡、離欲、寂、沒，是名有身盡。云何有身滅道跡？謂八正道——正見、正志、正語、正業、正命、正方便、正念、正定，是名有身滅道跡。有身當知，有身集當斷，有身滅當證，有身滅道跡當修。羅陀！若多聞聖弟子於有身若知、若斷，有身集若知、若斷，有身滅若知、若證，有身滅道跡若知、若修已，羅陀！名斷愛、離愛、轉結，止慢無間等，究竟苦邊。」羅陀比丘聞佛所說，歡喜奉行。從坐起，作禮而去。世尊如是教授已，羅陀比丘獨一靜處，專精思惟。所以善男子剃除鬚髮，著染色衣，正信非家，出家學道，增益精進，修諸梵行，見法自知作證：「我生已盡，梵行已立，所作已作，自知不受後有。」成阿羅漢，心善解脫。佛說此經已，羅陀比丘聞佛所說，歡喜奉行。</p>
@@ -97,7 +174,64 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 
 Thị giả La-đà xin Thế Tôn nói tóm lược pháp yếu để một mình ở nơi vắng vẻ tu tập không buông lung. Sau khi nghe và tinh chuyên tư duy, La-đà biết rõ những gì cần làm đã làm xong, không còn tái sanh đời sau, thành bậc A-la-hán, tâm khéo giải thoát.
 
-## 4. SA126 - Kinh Tử Pháp (<span class="han">死法</span>)
+## 7. SA124 - Quán năm uẩn đều là ma
+
+<div class="kinh"><div class="kinh-head">Quán năm uẩn đều là ma - SA 124 1-18</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住摩拘羅山。時，有侍者比丘名曰羅陀。爾時，世尊告羅陀比丘言：「諸比丘！有色，若過去、若未來、若現在，若內、若外，若麁、若細，若好、若醜，若遠、若近，彼一切當觀皆是魔。受、想、行、識，若過去、若未來、若現在，若內、若外，若麁、若細，若好、若醜，若遠、若近，彼一切當觀皆是魔。羅陀！於意云何？色為常耶？為無常耶？」答曰：「無常。世尊！」「若無常者，是苦耶？」答曰：「是苦。世尊！「若無常、苦者，是變易法，多聞聖弟子寧於中見我不？」答曰：「不也，世尊！」「受、想、行、識亦復如是。是故，羅陀！多聞聖弟子於色生厭，於受、想、行、識生厭，厭故不樂，不樂故解脫，解脫知見：『我生已盡，梵行已立，所作已作，自知不受後有。』」佛說此經已，羅陀比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại núi Ma-câu-la. Khi ấy, có thị giả là Tỳ-kheo La-đà.</p>
+<p class="viet">Bấy giờ, Thế Tôn bảo Tỳ-kheo La-đà:</p>
+<p class="viet">“Tỳ-kheo, những gì là sắc, hoặc quá khứ, hoặc vị lai, hoặc hiện tại; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần; hãy quán sát tất cả chúng đều là ma. Đối với thọ, tưởng, hành, thức, hoặc quá khứ, hoặc là vị lai, hoặc hiện tại; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần; hãy quán sát tất cả chúng đều là ma.</p>
+<p class="viet">“Này La-đà, ý ngươi nghĩ thế nào, sắc là thường hay vô thường?”</p>
+<p class="viet">Đáp:</p>
+<p class="viet">“Bạch Thế Tôn, là vô thường.”</p>
+<p class="viet">Lại hỏi:</p>
+<p class="viet">“Vô thường có phải là khổ chăng?”</p>
+<p class="viet">Đáp:</p>
+<p class="viet">“Bạch Thế Tôn, là khổ.”</p>
+<p class="viet">Lại hỏi:</p>
+<p class="viet">“Nếu vô thường, khổ là pháp biến dịch, đa văn Thánh đệ tử ở trong đó có thấy ngã chăng?”</p>
+<p class="viet">Đáp:</p>
+<p class="viet">“Bạch Thế Tôn, không.”</p>
+<p class="viet">“Đối với thọ, tưởng, hành, thức lại cũng như vậy.</p>
+<p class="viet">“Cho nên này La-đà, đa văn Thánh đệ tử, đối với sắc sanh tâm nhàm chán; và đối với thọ, tưởng, hành, thức sanh tâm nhàm chán. Vì đã nhàm chán nên không thích, vì đã không thích nên giải thoát và giải thoát tri kiến: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
+<p class="viet">Phật nói kinh này xong, Tỳ-kheo La-đà nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 124 - T99 0040b20–c05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa124/vi/tue_sy-thang" target="_blank" rel="noopener">sa124/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Đức Phật dạy Tỳ-kheo La-đà quán sát tất cả năm uẩn trong ba thời, trong ngoài, thô tế đều là ma. Quán như vậy thì nhàm chán, ly dục, giải thoát, tự biết không còn tái sanh.
+
+## 8. SA125 - Năm uẩn là tạo tác của ma
+
+<div class="kinh"><div class="kinh-head">Năm uẩn là tạo tác của ma - SA 125 1-21</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住摩拘羅山。時，有侍者比丘名曰羅陀。爾時，世尊告羅陀比丘言：「諸所有色，若過去、若未來、若現在，若內、若外，若麁、若細，若好、若醜，若遠、若近，彼一切皆是魔所作。受、想、行、識亦復如是。」佛告羅陀：「於意云何？色是常耶？為非常耶？」答曰：「無常。世尊！」復問：「若無常者，是苦耶？」答曰：「是苦。世尊！」復問：「受、想、行、識為是常耶？為無常耶？」答曰：「無常。世尊！」復問：「若無常者，是苦耶？」答曰：「是苦。世尊！」佛告羅陀：「若無常、苦者，是變易法，多聞聖弟子寧於中見我、異我、相在不？」答曰：「不也，世尊！」「是故，羅陀！多聞聖弟子於色生厭，厭故不樂，不樂故解脫，解脫知見：『我生已盡，梵行已立，所作已作，自知不受後有。』」佛說此經已，羅陀比丘聞佛所說，歡喜奉行。第三經亦如是。所異者，佛告羅陀：「多聞聖弟子於此五受陰，陰陰觀察非我、非我所。觀察已，於諸世間都無所取，不取故不著，不著故自覺涅槃：『我生已盡，梵行已立，所作已作，自知不受後有。』」佛說此經已，羅陀比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại núi Ma-câu-la. Khi ấy, có thị giả là Tỳ-kheo La-đà.</p>
+<p class="viet">Bấy giờ, Thế Tôn bảo Tỳ-kheo La-đà:</p>
+<p class="viet">“Tỳ-kheo, những gì là sắc, hoặc quá khứ, hoặc vị lai, hoặc hiện tại; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần tất cả chúng đều là ma, tạo tác của ma. Và đối với thọ, tưởng, hành, thức lại cũng như vậy.”</p>
+<p class="viet">Phật bảo La-đà:</p>
+<p class="viet">“Này La-đà, ý ngươi nghĩ thế nào, sắc là thường hay vô thường?”</p>
+<p class="viet">Đáp:</p>
+<p class="viet">“Bạch Thế Tôn, là vô thường.”</p>
+<p class="viet">Lại hỏi:</p>
+<p class="viet">“Vô thường có phải là khổ chăng?”</p>
+<p class="viet">Đáp:</p>
+<p class="viet">“Bạch Thế Tôn, là khổ.”</p>
+<p class="viet">Lại hỏi:</p>
+<p class="viet">“Nếu vô thường, khổ là pháp biến dịch, đa văn Thánh đệ tử ở trong đó có thấy ngã, khác ngã, hay ở trong nhau không?”</p>
+<p class="viet">Đáp:</p>
+<p class="viet">“Bạch Thế Tôn, không.”</p>
+<p class="viet">“Vì vậy, này La-đà, đa văn Thánh đệ tử, đối với sắc nên sanh tâm nhàm chán. Vì đã nhàm chán nên không thích, vì đã không thích nên giải thoát, giải thoát tri kiến: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
+<p class="viet">Phật nói kinh này xong, Tỳ-kheo La-đà nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
+<p class="viet">Kinh thứ ba cũng như vậy, nhưng có chỗ khác là:</p>
+<p class="viet">Phật bảo La-đà: Đa văn Thánh đệ tử ở nơi năm thọ ấm này mà quán sát là chẳng phải ngã, chẳng phải ngã sở. Khi đã quán sát, thì đối với các pháp trên thế gian đều không có gì để mà chấp giữ. Vì không có gì để chấp giữ nên không dính mắc, vì không dính mắc nên tự giác ngộ Niết-bàn: “Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.”</p>
+<p class="viet">Phật nói kinh này xong, Tỳ-kheo La-đà nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 125 - T99 0040c07–c27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa125/vi/tue_sy-thang" target="_blank" rel="noopener">sa125/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Đức Phật dạy năm uẩn đều là ma, là tạo tác của ma, rồi hỏi La-đà sắc là thường hay vô thường. Qua lối vấn đáp vô thường, khổ, vô ngã, La-đà được dẫn đến chỗ nhàm chán, ly dục và giải thoát.
+
+## 9. SA126 - Kinh Tử Pháp (<span class="han">死法</span>)
 
 <div class="kinh"><div class="kinh-head">Năm uẩn là pháp chết - SA 126 ¶1-2</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住摩拘羅山。時，有侍者比丘名曰羅陀。爾時，世尊告羅陀言：「諸所有色，若過去、若未來、若現在，若內、若外，若麁、若細，若好、若醜，若遠、若近，當觀彼一切皆是死法。受、想、行、識亦復如是。」餘如前說。</p>
@@ -110,7 +244,23 @@ Thị giả La-đà xin Thế Tôn nói tóm lược pháp yếu để một mì
 <span class="kinh-cite">SA 126 - T99 0040c29–0041a04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa126/vi/tue_sy-thang" target="_blank" rel="noopener">sa126/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 5. SA128 - Kinh Đoạn Pháp (1) (<span class="han">斷法</span>)
+## 10. SA127 - Quán năm uẩn là pháp đoạn tận
+
+<div class="kinh"><div class="kinh-head">Quán năm uẩn là pháp đoạn tận - SA 127 1-7</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住摩拘羅山。時，有侍者比丘名曰羅陀。爾時，世尊告羅陀言：「諸所有色，若過去、若未來、若現在，若內、若外，若麁、若細，若好、若醜，若遠、若近，彼一切當觀皆是斷法。受、想、行、識亦復如是。多聞聖弟子如是觀者，於色生厭，於受、想、行、識生厭，厭故不樂，不樂故解脫，解脫知見，自知：『我生已盡，梵行已立，所作已作，自知不受後有。』」佛說此經已，羅陀比丘聞佛所說，歡喜奉行。如是我觀察斷法，如是——觀察滅法，觀察棄捨法，觀察無常法，觀察苦法，觀察空法，觀察非我法，觀察無常、苦、空、非我法，觀察病法，觀察癰法，觀察刺法，觀察殺法，觀察殺根本法，觀察病、癰、刺、殺、殺根本法。——如是諸經，皆如上說。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại núi Ma-câu-la. Khi ấy, có thị giả là Tỳ-kheo La-đà.</p>
+<p class="viet">Bấy giờ, Thế Tôn bảo Tỳ-kheo La-đà:</p>
+<p class="viet">“Tỳ-kheo, những gì là sắc, hoặc quá khứ, hoặc là vị lai, hoặc hiện tại; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần; hãy quán sát tất cả chúng đều là pháp đoạn tận. Đối với thọ, tưởng, hành, thức lại cũng như vậy.</p>
+<p class="viet">“Đa văn Thánh đệ tử quán sát như vậy đối với sắc mà sanh nhàm chán; đối với thọ, tưởng, hành, thức mà sanh nhàm chán. Vì đã nhàm chán nên không thích, vì không thích nên giải thoát, giải thoát tri kiến: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
+<p class="viet">Phật nói kinh này xong, Tỳ-kheo La-đà nghe những gì Đức Phật đã dạy, hoan hỷ phụng hành.</p>
+<p class="viet">Cũng như kinh “Ta quán sát pháp đoạn tận”, các kinh tiếp theo cũng vậy, gồm:</p>
+<span class="kinh-cite">SA 127 - T99 0041a06–a20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa127/vi/tue_sy-thang" target="_blank" rel="noopener">sa127/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Đức Phật dạy La-đà quán tất cả năm uẩn đều là pháp đoạn tận; đa văn Thánh đệ tử quán như vậy thì nhàm chán, ly dục, giải thoát. Cuối kinh ghi các kinh tiếp theo cũng cùng khuôn như kinh Ta quán sát pháp đoạn tận.
+
+## 11. SA128 - Kinh Đoạn Pháp (1) (<span class="han">斷法</span>)
 
 <div class="kinh"><div class="kinh-head">Quán năm uẩn là pháp đoạn tận - SA 128 ¶1-4</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住摩拘羅山。時，有侍者比丘名曰羅陀。爾時，世尊告羅陀言：「諸所有色，若過去、若未來、若現在，若內、若外，若麁、若細，若好、若醜，若遠、若近，彼一切當觀皆是斷法。觀察已，於色欲貪斷，色貪斷已，我說心善解脫。受、想、行、識亦復如是。」佛說此經已，羅陀比丘聞佛所說，歡喜奉行。如是比十四經，亦如上說。</p>
@@ -124,7 +274,7 @@ Thị giả La-đà xin Thế Tôn nói tóm lược pháp yếu để một mì
 <span class="kinh-cite">SA 128 - T99 0041a22–a28 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa128/vi/tue_sy-thang" target="_blank" rel="noopener">sa128/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 6. SA129 - Kinh Đoạn Pháp (2) (<span class="han">斷法</span>)
+## 12. SA129 - Kinh Đoạn Pháp (2) (<span class="han">斷法</span>)
 
 <div class="kinh"><div class="kinh-head">Dục tham đoạn, tâm khéo giải thoát - SA 129 ¶1-3</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住摩拘羅山。時，有侍者比丘名曰羅陀。爾時，世尊告羅陀言：「諸所有色，若過去、若未來、若現在，若內、若外，若麤、若細，若好、若醜，若遠、若近，彼一切當觀皆是斷法。觀察斷法已，於色欲貪斷，我說心善解脫。受、想、行、識亦復如是。」佛說此經已，羅陀比丘聞佛所說，歡喜奉行。</p>
@@ -137,7 +287,7 @@ Thị giả La-đà xin Thế Tôn nói tóm lược pháp yếu để một mì
 <span class="kinh-cite">SA 129 - T99 0041b01–b06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa129/vi/tue_sy-thang" target="_blank" rel="noopener">sa129/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 7. SA130 - Kinh Cầu Đại Sư (<span class="han">求大師</span>)
+## 13. SA130 - Kinh Cầu Đại Sư (<span class="han">求大師</span>)
 
 <div class="kinh"><div class="kinh-head">Muốn đoạn năm thọ ấm, hãy cầu Đại sư - SA 130 ¶1-5</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「欲斷五受陰者，當求大師。何等為五？謂色受陰，受、想、行、識受陰，欲斷此五受陰，當求大師。」佛說此經已，諸比丘聞佛所說，歡喜奉行。如當斷，如是當知、當吐、當息、當捨，亦復如是。如求大師，如是勝師者、順次師者、教誡者、勝教誡者、順次教誡者、通者、廣通者、圓通者、導者、廣導者、究竟導者、說者、廣說者、順次說者、正者、伴者、真知識者、親者、愍者、悲者、崇義者、安慰者、崇樂者、崇觸者、崇安慰者、欲者、精進者、方便者、勤者、勇猛者、固者、強者、堪能者、專者、心不退者、堅執持者、常習者、不放逸者、和合者、思量者、憶念者、覺者、知者、明者、慧者、受者、思惟者、梵行者、念處者、正勤者、如意足者、根者、力者、覺分者、道分者、止者、觀者、念身者、正憶念者，亦復如是。</p>
@@ -150,7 +300,7 @@ Thị giả La-đà xin Thế Tôn nói tóm lược pháp yếu để một mì
 <span class="kinh-cite">SA 130 - T99 0041b08–b24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa130/vi/tue_sy-thang" target="_blank" rel="noopener">sa130/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-## 8. SA131 - Kinh Tập Ư Sắc (<span class="han">習於色</span>)
+## 14. SA131 - Kinh Tập Ư Sắc (<span class="han">習於色</span>)
 
 <div class="kinh"><div class="kinh-head">Tập cận sắc là bị ma trói - SA 131 ¶1-5</div><div class="kinh-body">
 <p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「若沙門、婆羅門習於色者，隨魔自在，入於魔手，隨魔所欲，為魔所縛，不脫魔繫。受、想、行、識亦復如是。若沙門、婆羅門不習色。如是沙門、婆羅門不隨魔自在，不入魔手，不隨魔所欲，解脫魔縛，解脫魔繫。」佛說是經已，諸比丘聞佛所說，歡喜奉行。如是，習近者、習著者、味者、決定著者、止者、使者、往者、撰擇者、不捨者、不吐者，如是等沙門、婆羅門隨魔自在，如上說。</p>
