@@ -64,11 +64,26 @@ Pháp đầu tiên có nhiều tác dụng là không phóng dật trong các th
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/dn34/pli/ms" target="_blank" rel="noopener">dn34:1.3.1–1.3.4</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/dn34/vi/minh_chau" target="_blank" rel="noopener">dn34/vi/minh_chau</a>)</span>
 </div></div>
 
+<div class="kinh" data-bu="l14"><div class="kinh-head">DN34 (đoạn tiếp theo trong kinh)</div><div class="kinh-body">
+<p class="viet">Ii) Thế nào là hai pháp cần phải tu tập? Chỉ và quán. Ðó là hai pháp cần phải tu tập.</p>
+<p class="viet">Iii) Thế nào là hai pháp cần được biến tri? Danh và sắc. Ðó là hai pháp cần được biến tri.</p>
+<p class="viet">Iv) Thế nào là hai pháp cần phải đoạn trừ? Vô minh và hữu ái. Ðó là hai pháp cần phải đoạn trừ.</p>
+<span class="kinh-cite">Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/dn34/vi/minh_chau" target="_blank" rel="noopener">dn34/vi/minh_chau</a>)</span>
+</div></div>
+
 <div class="kinh"><div class="kinh-head">Khó dạy và bạn ác, dễ dạy và bạn lành - DN34 1.3.14–1.3.19</div><div class="kinh-body">
 <p class="pali">Katame dve dhammā hānabhāgiyā? Dovacassatā ca pāpamittatā ca. Ime dve dhammā hānabhāgiyā. Katame dve dhammā visesabhāgiyā? Sovacassatā ca kalyāṇamittatā ca. Ime dve dhammā visesabhāgiyā.</p>
 <p class="viet">V) Thế nào là hai pháp chịu phần tai hại? Ác ngôn và ác hữu. Ðó là hai pháp chịu phần tai hại.</p>
 <p class="viet">Vi) Thế nào là hai pháp hướng đến thù thắng? Thiện ngôn và thiện hữu. Ðó là hai pháp hướng đến thù thắng.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/dn34/pli/ms" target="_blank" rel="noopener">dn34:1.3.14–1.3.19</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/dn34/vi/minh_chau" target="_blank" rel="noopener">dn34/vi/minh_chau</a>)</span>
+</div></div>
+
+<div class="kinh" data-bu="l14"><div class="kinh-head">DN34 (đoạn tiếp theo trong kinh)</div><div class="kinh-body">
+<p class="viet">Vii) Thế nào là hai pháp rất khó thể nhập? Nhơn và duyên làm ác nhiễm các loài hữu tình. Nhân và duyên làm thanh tịnh các loài hữu tình. Ðó là hai pháp rất khó thể nhập.</p>
+<p class="viet">Viii) Thế nào là hai pháp cần được sanh khởi? Tận trí và vô sanh trí. Ðó là hai pháp cần được sanh khởi.</p>
+<p class="viet">Ix) Thế nào là hai pháp cần được thắng tri? Hai giới: hữu vi giới và vô vi giới. Ðó là hai pháp cần được thắng tri.</p>
+<p class="viet">X) Thế nào là hai pháp cần được tác chứng? Minh và giải thoát. Ðó là hai pháp cần được tác chứng.</p>
+<span class="kinh-cite">Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/dn34/vi/minh_chau" target="_blank" rel="noopener">dn34/vi/minh_chau</a>)</span>
 </div></div>
 
 ## Ba pháp
@@ -80,11 +95,26 @@ Pháp đầu tiên có nhiều tác dụng là không phóng dật trong các th
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/dn34/pli/ms" target="_blank" rel="noopener">dn34:1.4.1–1.4.4</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/dn34/vi/minh_chau" target="_blank" rel="noopener">dn34/vi/minh_chau</a>)</span>
 </div></div>
 
+<div class="kinh" data-bu="l14"><div class="kinh-head">DN34 (đoạn tiếp theo trong kinh)</div><div class="kinh-body">
+<p class="viet">Ii) Thế nào là ba pháp cần phải tu tập? Ba định: Hữu tầm hữu tứ định, vô tầm hữu tứ định, vô tầm vô tứ định. Ðó là ba pháp cần phải tu tập.</p>
+<p class="viet">Iii) Thế nào là ba pháp cần phải biến tri? Ba thọ: Lạc thọ, khổ thọ, bất khổ bất lạc thọ. Ðó là ba pháp cần phải biến tri.</p>
+<p class="viet">Iv) Thế nào là ba pháp cần phải đoạn trừ? Ba ái: Dục ái, hữu ái, phi hữu ái. Ðó là ba pháp cần phải đoạn trừ.</p>
+<span class="kinh-cite">Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/dn34/vi/minh_chau" target="_blank" rel="noopener">dn34/vi/minh_chau</a>)</span>
+</div></div>
+
 <div class="kinh"><div class="kinh-head">Ba căn bất thiện, ba căn thiện - DN34 1.4.17–1.4.24</div><div class="kinh-body">
 <p class="pali">Katame tayo dhammā hānabhāgiyā? Tīṇi akusalamūlāni— lobho akusalamūlaṁ, doso akusalamūlaṁ, moho akusalamūlaṁ. Ime tayo dhammā hānabhāgiyā. Katame tayo dhammā visesabhāgiyā? Tīṇi kusalamūlāni— alobho kusalamūlaṁ, adoso kusalamūlaṁ, amoho kusalamūlaṁ. Ime tayo dhammā visesabhāgiyā.</p>
 <p class="viet">V) Thế nào là ba pháp chịu phần tai hại? Ba bất thiện căn: Tham bất thiện căn, sân bất thiện căn, si bất thiện căn. Ðó là ba pháp chịu phần tai hại.</p>
 <p class="viet">Vi) Thế nào là ba pháp đưa đến thù thắng? Ba thiện căn: Vô tham thiện căn, vô sân thiện căn, vô si thiện căn. Ðó là ba pháp đưa đến thù thắng.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/dn34/pli/ms" target="_blank" rel="noopener">dn34:1.4.17–1.4.24</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/dn34/vi/minh_chau" target="_blank" rel="noopener">dn34/vi/minh_chau</a>)</span>
+</div></div>
+
+<div class="kinh" data-bu="l14"><div class="kinh-head">DN34 (đoạn tiếp theo trong kinh)</div><div class="kinh-body">
+<p class="viet">Vii) Thế nào là ba pháp rất khó thể nhập? Ba xuất yếu giới: Xuất ly khỏi các dục vọng, tức là ly dục; xuất ly khỏi các sắc pháp, tức là vô sắc; phàm pháp gì hiện hữu, hữu vi, do duyên khởi, sự xuất ly khỏi pháp ấy tức là diệt. Ðó là ba pháp rất khó thể nhập.</p>
+<p class="viet">Viii) Thế nào là ba pháp cần phải sanh khởi? Ba trí: Trí đối với quá khứ, trí đối với tương lai, trí đối với hiện tại. Ðó là ba pháp cần phải sanh khởi.</p>
+<p class="viet">Ix) Thế nào là ba pháp cần được thắng tri? Ba giới: Dục giới, sắc giới, vô sắc giới. Ðó là ba pháp cần được thắng tri.</p>
+<p class="viet">X) Thế nào là ba pháp cần được tác chứng? Ba minh: Túc mạng trí minh, Hữu tình sanh diệt trí minh, chư Lậu tận trí minh. Ðó là ba pháp cần được tác chứng.</p>
+<span class="kinh-cite">Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/dn34/vi/minh_chau" target="_blank" rel="noopener">dn34/vi/minh_chau</a>)</span>
 </div></div>
 
 Thân cận người lành, nghe chánh pháp, suy nghĩ đúng đắn và thực hành theo pháp: bốn điều này đi chung như một chuỗi. Gần [thiện tri thức](/tra-cuu/thien-tri-thuc/) là bước đầu.
@@ -98,6 +128,19 @@ Thân cận người lành, nghe chánh pháp, suy nghĩ đúng đắn và thự
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/dn34/pli/ms" target="_blank" rel="noopener">dn34:1.5.1–1.5.5</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/dn34/vi/minh_chau" target="_blank" rel="noopener">dn34/vi/minh_chau</a>)</span>
 </div></div>
 
+<div class="kinh" data-bu="l14"><div class="kinh-head">DN34 (đoạn tiếp theo trong kinh)</div><div class="kinh-body">
+<p class="viet">Ii) Thế nào là bốn pháp cần phải tu tập? Bốn niệm xứ. Này các Hiền giả, ở đây vị, Tỳ kheo quán thân trên thân, tinh cần, tỉnh giác, chánh niệm, để diệt trừ tham sân ở đời; quán thọ trên các cảm thọ … quán tâm trên các tâm … quán pháp trên các pháp, tinh cần, tỉnh giác, chánh niệm, để diệt trừ tham sân ở đời. Ðó là bốn pháp cần phải tu tập.</p>
+<p class="viet">Iii) Thế nào là bốn pháp cần phải biến tri? Bốn thực: Ðoàn thực loại cứng hay loại mềm, xúc thực là thứ hai, tư niệm thực là thứ ba, thức thực là thứ tư. Ðó là bốn pháp cần phải biến tri.</p>
+<p class="viet">Iv) Thế nào là bốn pháp cần phải đoạn trừ? Bốn bộc lưu: Dục bộc lưu, hữu bộc lưu, kiến bộc lưu, vô minh bộc lưu. Ðó là bốn pháp cần phải đoạn trừ.</p>
+<p class="viet">V) Thế nào là bốn pháp chịu phần tai hại? Bốn ách: Dục ách, hữu ách, kiến ách, vô minh ách. Ðó là bốn pháp chịu phần tai hại.</p>
+<p class="viet">Vi) Thế nào là bốn pháp hướng đến thù thắng? Bốn ly ách: Ly dục ách, ly hữu ách, ly kiến ách, ly vô minh ách. Ðó là bốn pháp hướng đến thù thắng.</p>
+<p class="viet">Vii) Thế nào là bốn pháp rất khó thể nhập? Bốn định: Xả phần định, chỉ phần định, thắng phần định, quyết trạch phần định. Ðó là bốn pháp rất khó thể nhập.</p>
+<p class="viet">Viii) Thế nào là bốn pháp cần được sanh khởi? Bốn trí: Pháp trí, loại trí, tha tâm trí, thế tục trí. Ðó là bốn pháp cần được sanh khởi.</p>
+<p class="viet">Ix) Thế nào là bốn pháp cần được thắng tri? Bốn Thánh đế: Khổ thánh đế, Khổ tập thánh đế, Khổ diệt thánh đế, Khổ diệt đạo thánh đế. Ðó là bốn pháp cần được thắng tri.</p>
+<p class="viet">X) Thế nào là bốn pháp cần được tác chứng? Bốn Sa-môn quả: Dự lưu quả, Nhất lai quả, Bất lai quả, A-la-hán quả. Ðó là bốn pháp cần được tác chứng.</p>
+<span class="kinh-cite">Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/dn34/vi/minh_chau" target="_blank" rel="noopener">dn34/vi/minh_chau</a>)</span>
+</div></div>
+
 ## Năm pháp
 
 <div class="kinh"><div class="kinh-head">Năm cần chi - DN34 1.6.1-1.6.10</div><div class="kinh-body">
@@ -105,6 +148,27 @@ Thân cận người lành, nghe chánh pháp, suy nghĩ đúng đắn và thự
 <p class="viet">Có năm pháp có nhiều tác dụng, có năm pháp cần phải tu tập, có năm pháp cần phải biến tri, có năm pháp cần phải đoạn trừ, có năm pháp chịu phần tai hại, có năm pháp đưa đến thù thắng, có năm pháp rất khó thể nhập, có năm pháp cần được sanh khởi, có năm pháp cần được thắng tri, có năm pháp cần được tác chứng.</p>
 <p class="viet">I) Thế nào là năm pháp có nhiều tác dụng? Năm cần chi. Này các Hiền giả, ở đây, vị Tỷ kheo có lòng tin, tin tưởng sự giác ngộ của Như Lai: “Ðây là Thế tôn, bậc A la hán, Chánh Ðẳng Giác, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Ðiều Ngự Trượng Phu, Thiên Nhân Sư, Phật, Thế Tôn”. Vị ấy thiểu bệnh, thiểu não, sự tiêu hóa được điều hòa, không lạnh quá, không nóng quá, trung bình hợp với sự tinh tấn. Vị ấy không lường đảo, dối gạt, nêu rõ tự mình như chơn đối với bậc Ðạo Sư, đối với các vị sáng suốt hay đối với các vị đồng phạm hạnh. Vị ấy sống siêng năng, tinh tấn, từ bỏ các ác pháp, thành tựu các thiện pháp, cương quyết, kiên trì, nỗ lực, không tránh né đối với các thiện pháp. Vị ấy có trí tuệ, thành tựu trí tuệ hướng đến sự sanh diệt của các pháp, thành tựu Thánh quyết trạch, đưa đến sự đoạn diệt chơn chánh các khổ đau. Ðó là năm pháp có nhiều tác dụng.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/dn34/pli/ms" target="_blank" rel="noopener">dn34:1.6.1-1.6.10</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/dn34/vi/minh_chau" target="_blank" rel="noopener">dn34/vi/minh_chau</a>)</span>
+</div></div>
+
+<div class="kinh" data-bu="l14"><div class="kinh-head">DN34 (đoạn tiếp theo trong kinh)</div><div class="kinh-body">
+<p class="viet">Ii) Thế nào là năm pháp cần được tu tập? Năm chánh định chi: Hỷ biến mãn, lạc biến mãn, tâm biến mãn, quang biến mãn, quán sát tướng. Ðó là năm pháp cần được tu tập.</p>
+<p class="viet">Iii) Thế nào là năm pháp cần phải biến tri? Năm thủ uẩn: sắc thủ uẩn, thọ thủ uẩn, tưởng thủ uẩn, hành thủ uẩn, thức thủ uẩn. Ðó là năm pháp cần phải biến tri.</p>
+<p class="viet">Iv) Thế nào là năm pháp cần phải đoạn trừ? Năm triền cái: Tham dục triền cái, sân triền cái, thụy miên hôn trầm triền cái, trạo cử hối quá triền cái, nghi triền cái. Ðó là năm pháp cần phải đoạn trừ.</p>
+<p class="viet">V) Thế nào là năm pháp chịu phần tai hại? Năm tâm hoang vu. Này các Hiền giả, ở đây vị Tỷ kheo nghi ngờ, do dự, không quyết đoán, không có thỏa mãn đối với vị Ðạo Sư. Này các Hiền giả, vị Tỷ kheo nào nghi ngờ, do dự, không quyết đoán, không có thỏa mãn đối với vị Ðạo Sư, vị Tỷ kheo ấy không hướng về nỗ lực, hăng hái, kiên trì và tinh tấn. Khi tâm của vị ấy không hướng về nỗ lực, hăng hái, kiên trì và tinh tấn, như vậy gọi là tâm hoang vu thứ nhất. Này các Hiền giả, lại nữa vị Tỷ kheo nghi ngờ … đối với Pháp … đối với Tăng … đối với học Pháp … Lại nữa vị Tỷ kheo tức giận đối với các vị đồng phạm hạnh, không hoan hỷ, tâm dao động, trở thành hoang vu. Này các Hiền giả, khi một vị Tỷ kheo tức giận đối với các vị đồng phạm hạnh, không hoan hỷ, tâm dao động, trở thành hoang vu, vị Tỷ kheo ấy không hướng về nỗ lực, hăng hái, kiên trì và tinh tấn. Như vậy gọi là tâm hoang vu thứ năm.</p>
+<p class="viet">Vi) Thế nào là năm pháp hướng đến thù thắng? Năm căn: Tín căn, tấn căn, niệm căn, định căn, tuệ căn. Ðó là năm pháp hướng đến thù thắng.</p>
+<p class="viet">Vii) Thế nào là năm pháp rất khó thể nhập? Năm giới hướng đến giải thoát. Này các Hiền giả, ở đây vị Tỷ kheo, có tác ý đối với dục vọng, tâm không hướng nhập dục vọng, không tín lạc, không an trú, không bị chi phối bởi dục vọng. Khi vị này có tác ý đối với ly dục, tâm hướng nhập ly dục, tín lạc, an trú và bị chị phối bởi ly dục, tâm của vị ấy khéo ly, khéo tu, khéo khởi, khéo giải thoát, khéo ly hệ đối với các dục lạc. Và các lậu hoặc, các tổn hại, các nhiệt não khởi lên do duyên, các dục lạc, vị ấy đối với chúng được giải thoát, không còn cảm thọ cảm giác ấy. Như vậy được gọi là giải thoát đối với các dục vọng.</p>
+<p class="viet">Này các Hiền giả, lại nữa, vị Tỷ kheo có tác ý đối với sân hận, tâm không hướng nhập sân hận, không tín lạc, không an trú, không bị chi phối bởi sân hận. Khi vị này có tác ý đối với vô sân, tâm hướng nhập vô sân, có tín lạc, có an trú, có bị chi phối bởi vô sân, tâm vị ấy khéo ly, khéo tu, khéo khởi, khéo giải thoát, khéo ly hệ đối với vô sân. Và các lậu hoặc, các tổn hại, các nhiệt não khởi lên do duyên với sân, vị ấy đối với chúng được giải thoát, không còn cảm thọ cảm giác ấy. Như vậy được gọi là giải thoát đối với sân hận.</p>
+<p class="viet">Này các Hiền giả, lại nữa vị Tỷ kheo, có tác ý đối với hại tâm, tâm không hướng nhập hại tâm, không tín lạc, không an trú, không bị chi phối bởi hại tâm. Khi vị này có tác ý đối với ly hại tâm, tâm hướng nhập ly hại tâm, tín lạc, an trú, bị chi phối bởi ly hại tâm. Tâm vị ấy khéo ly, khéo tu, khéo khởi, khéo giải thoát, khéo ly hệ hại tâm. Và các lậu hoặc, các tổn hại, các nhiệt não khởi lên do duyên với hại tâm, vị ấy đối với chúng được giải thoát, không còn cảm thọ cảm giác ấy. Như vậy được gọi là giải thoát đối với hại tâm.</p>
+<p class="viet">Này các Hiền giả, lại nữa, vị Tỷ kheo, có tác ý đối với sắc, tâm không hướng nhập vào sắc, không tín lạc, không an trú, không bị chi phối bởi sắc. Khi vị này có tác ý đối với vô sắc, tâm hướng nhập vô sắc, tín lạc, an trú, bị chi phối bởi vô sắc. Tâm vị ấy khéo ly, khéo tu, khéo khởi, khéo giải thoát, khéo ly hệ đối với sắc. Và các lậu hoặc, các tổn hại, cái nhiệt não khởi lên do duyên với sắc, vị ấy đối với chúng được giải thoát, không còn cảm thọ cảm giác ấy. Như vậy được gọi là giải thoát đối với sắc.</p>
+<p class="viet">Này các Hiền giả, lại nữa, vị Tỷ kheo có tác ý đối với tự thân, tâm không hướng nhập tự thân, không tín lạc, không an trú, không bị chi phối bởi tự thân. Khi vị này có tác ý đối với thân diệt, tâm hướng nhập thân diệt, tín lạc, an trú, bị chi phối bởi thân diệt. Tâm vị ấy khéo ly, khéo tu, khéo khởi, khéo giải thoát, khéo ly hệ thân diệt. Và các lậu hoặc, các tổn hại, các nhiệt não khởi lên do duyên với tự thân, vị ấy đối với chúng được giải thoát, không còn cảm thọ cảm giác ấy. Như vậy được gọi là giải thoát đối với tự thân.</p>
+<p class="viet">Viii) Thế nào là năm pháp cần được sanh khởi? Năm chánh định trí: “Ðây là định đưa đến hiện tại lạc và lạc quả tương lai”, tự mình khởi trí như vậy. “Ðịnh này thuộc bậc Thánh, xuất thế”, tự mình khởi trí như vậy. “Ðịnh này thuộc hàng hiền thiện thực hành”, tự mình khởi trí như vậy. “Ðịnh này là thanh lương, thù thắng, hướng đến an tịnh, quy về nhất tâm, không cần nhắc bảo, không bị chống đối, không bị thất bại”, tự mình khởi trí như vậy. “Tôi với chánh niệm nhập định này, và với chánh niệm xuất định này”, tự mình khởi trí như vậy. Ðó là năm pháp cần được sanh khởi.</p>
+<p class="viet">Ix) Thế nào là năm pháp cần được thắng tri? Năm giải thoát xứ. Này các Hiền giả, ở đây vị Tỷ kheo, khi nghe bậc Ðạo Sư, hay một vị đồng phạm hạnh đáng kính nào thuyết pháp. Này các Hiền giả, khi vị Tỷ kheo nghe bậc Ðạo Sư hay một vị đồng phạm hạnh đáng kính nào thuyết pháp, vị ấy, đối với pháp ấy, hiểu được nghĩa lý và hiểu cả văn cú. Nhờ hiểu được nghĩa lý và hiểu cả văn cú, khoan khoái sanh. Nhờ khoan khoái, hỷ sanh. Nhờ hỷ tâm, thân khinh an sanh. Nhờ thân khinh an, lạc thọ sanh. Nhờ lạc thọ, tâm được định tĩnh. Ðó là giải thoát xứ thứ nhất.</p>
+<p class="viet">Này các Hiền giả, lại nữa, vị Tỷ kheo không nghe bậc Ðạo Sư hay một vị đồng phạm hạnh đáng kính nào thuyết pháp. Như vị ấy, theo điều đã nghe, theo điều đã học, thuyết pháp một cách rộng rãi cho các người khác. Này các Hiền giả, khi vị Tỷ kheo theo điều đã nghe, theo điều đã học, thuyết pháp một cách rộng rãi cho các người khác, vị ấy đối với pháp ấy, hiểu được nghĩa lý và hiểu được văn cú. Nhờ hiểu được nghĩa lý và hiểu được văn cú, khoan khoái sanh. Nhờ khoan khoái, hỷ sanh. Nhờ hỷ tâm, thân khinh an sanh. Nhờ thân khinh an, lạc thọ sanh. Nhờ lạc thọ, tâm được định tĩnh. Ðó là giải thoát xứ thứ hai.</p>
+<p class="viet">Này các Hiền giả, lại nữa vị Tỷ kheo, không được nghe bậc Ðạo Sư hay một vị đồng phạm hạnh đáng kính nào thuyết pháp, cũng không theo điều đã nghe, điều đã học, thuyết pháp một cách rộng rãi cho các người khác. Vị ấy theo điều đã nghe, theo điều đã học, tụng đọc pháp một cách rõ ràng. Này các Hiền giả, vị Tỷ kheo, theo điều đã nghe, theo điều đã học, tụng đọc pháp một các rõ ràng, do vậy đối với pháp ấy, hiểu được nghĩa lý và hiểu được văn cú, thân khinh an sanh. Nhờ thân khinh an, lạc thọ sanh. Nhờ lạc thọ, tâm được định tĩnh. Ðó là giải thoát xứ thứ ba.</p>
+<p class="viet">Này các Hiền giả, lại nữa, vị Tỷ kheo, không nghe bậc Ðạo sư hay một vị đồng phạm hạnh đáng kính thuyết pháp, cũng không theo điều đã nghe, điều đã học, thuyết pháp một cách rộng rãi cho các người khác, cũng không theo điều đã nghe, điều đã học, tụng đọc pháp một cách rõ ràng. Vị ấy, theo điều đã nghe, theo điều đã học, dùng tâm tầm cầu, suy tư, quán sát pháp ấp. Này các Hiền giả, vị Tỷ kheo, theo điều đã nghe, theo điều đã học, dùng tâm tầm cầu, suy tư, quán sát pháp ấy. Này các Hiền giả, vị Tỷ kheo, theo điều đã nghe, theo điều đã học, dùng tâm tầm cầu, suy tư, quán sát pháp ấy nên đối với pháp ấy hiểu được nghĩa lý, hiểu được văn cú. Nhờ hiểu được nghĩa lý, hiểu được văn cú, khoan khoái sanh. Nhờ khoan khoái sanh, hỷ tâm sanh. Nhờ hỷ tâm, thân khinh an sanh. Nhờ khinh an, lạc thọ sanh. Nhờ lạc thọ, tâm được định tĩnh. Ðó là giải thoát xứ thứ tư.</p>
+<p class="viet">Này các Hiền giả, lại nữa, vị Tỷ kheo, không nghe bậc Ðạo Sư hay một vị đồng phạm hạnh đáng kính nào thuyết pháp, cũng không theo điều đã nghe, theo điều đã học, thuyết pháp một cách rộng rãi cho các người khác, cũng không theo điều đã nghe, theo điều đã học dùng tâm tầm cầu, suy tư, quán sát pháp ấy, vị Tỷ kheo đã khéo nắm giữ một định tướng nào, khéo tác ý, khéo thọ trì, khéo thể nhập nhờ trí tuệ. Này các Hiền giả, vị Tỷ kheo nắm giữ một định tướng nào, khéo tác ý, khéo thọ trì, khéo thể nhập nhờ trí tuệ. Này các Hiền giả, vị Tỷ kheo tùy theo khéo nắm giữ một định tướng nào, khéo tác ý, khéo thọ trì, khéo thể nhập nhờ trí tuệ, nên đối với pháp ấy, hiểu được nghĩa lý, hiểu được văn cú. Nhờ hiểu được nghĩa lý, hiểu được văn cú, nên khoan khoái sanh. Nhờ khoan khoái sanh, hỷ tâm sanh. Nhờ hỷ tâm, thân khinh an sanh. Nhờ thân khinh an, lạc thọ sanh. Nhờ lạc thọ, tâm được định tĩnh. Ðó là giải thoát xứ thứ năm.</p>
+<p class="viet">X) Thế nào là năm pháp cần được tác chứng? Năm pháp uẩn: Giới uẩn, định uẩn, tuệ uẩn, giải thoát uẩn, giải thoát tri kiến uẩn. Ðó là năm pháp cần được tác chứng.</p>
+<span class="kinh-cite">Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/dn34/vi/minh_chau" target="_blank" rel="noopener">dn34/vi/minh_chau</a>)</span>
 </div></div>
 
 Năm cần chi (padhāniyaṅga) là năm điều làm cho sự tinh tấn có kết quả: lòng tin nơi sự giác ngộ của Như Lai, thân ít bệnh, không dối gạt, siêng năng từ bỏ ác pháp, và trí tuệ thấy sự sanh diệt.

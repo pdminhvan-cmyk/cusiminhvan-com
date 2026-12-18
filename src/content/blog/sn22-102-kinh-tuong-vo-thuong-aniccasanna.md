@@ -38,6 +38,14 @@ Bản Pāli theo SuttaCentral (Mahāsaṅgīti); bản Việt của **HT. Thích
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/sn22.102/pli/ms" target="_blank" rel="noopener">sn22.102:2.1–2.2</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/sn22.102/vi/minh_chau" target="_blank" rel="noopener">sn22.102/vi/minh_chau</a>)</span>
 </div></div>
 
+<div class="kinh"><div class="kinh-head">Người cắt cỏ lau - SN22.102 3</div><div class="kinh-body">
+<p class="pali">Seyyathāpi, bhikkhave, pabbajalāyako pabbajaṁ lāyitvā agge gahetvā odhunāti niddhunāti nicchoṭeti; evameva kho, bhikkhave, aniccasaññā bhāvitā bahulīkatā sabbaṁ kāmarāgaṁ pariyādiyati …pe… sabbaṁ asmimānaṁ samūhanati.</p>
+<p class="viet">Ví như, này các Tỷ-kheo, một người cắt cỏ cắt đứt cây cỏ, nắm lấy đầu ngọn đập lên, đập xuống, đập tả, đập hữu, rồi quăng một bên. Cũng vậy, này các Tỷ-kheo, do tu tập, làm cho sung mãn vô thường tưởng, tất cả dục tham được đoạn tận … tất cả ngã mạn được tận trừ.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/sn22.102/pli/ms" target="_blank" rel="noopener">sn22.102:3</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/sn22.102/vi/minh_chau" target="_blank" rel="noopener">sn22.102/vi/minh_chau</a>)</span>
+</div></div>
+
+Như người cắt cỏ lau nắm ngọn mà rũ, giũ, đập cho sạch, tưởng vô thường được tu tập thì rũ sạch mọi dục tham, sắc tham, hữu tham, vô minh và ngã mạn.
+
 <div class="kinh"><div class="kinh-head">Chùm xoài đứt cành - SN22.102 4.1–4.2</div><div class="kinh-body">
 <p class="pali">Seyyathāpi, bhikkhave, ambapiṇḍiyā vaṇṭacchinnāya yāni tattha ambāni vaṇṭapaṭibandhāni sabbāni tāni tadanvayāni bhavanti; evameva kho, bhikkhave, aniccasaññā bhāvitā …pe… sabbaṁ asmimānaṁ samūhanati.</p>
 <p class="viet">Ví như, này các Tỷ-kheo, khi một chùm xoài bị cắt đứt từ cành, thời các trái xoài cùng dính vào cành đều bị đứt theo. Cũng vậy, này các Tỷ-kheo, do tu tập, làm cho sung mãn vô thường tưởng, tất cả dục tham được đoạn tận … tất cả ngã mạn được tận trừ.</p>
@@ -49,6 +57,38 @@ Bản Pāli theo SuttaCentral (Mahāsaṅgīti); bản Việt của **HT. Thích
 <p class="viet">Ví như, này các Tỷ-kheo, một ngôi nhà có nóc nhọn, phàm có rui kèo nào, tất cả đều đi đến nóc nhọn, hướng đến nóc nhọn, quy tụ về nóc nhọn, và nóc nhọn là tối thượng hơn chúng. Cũng vậy, này các Tỷ-kheo, do tu tập, làm cho sung mãn vô thường tưởng … tất cả ngã mạn được tận trừ.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/sn22.102/pli/ms" target="_blank" rel="noopener">sn22.102:5.1–5.2</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/sn22.102/vi/minh_chau" target="_blank" rel="noopener">sn22.102/vi/minh_chau</a>)</span>
 </div></div>
+
+<div class="kinh"><div class="kinh-head">Hương rễ - SN22.102 6</div><div class="kinh-body">
+<p class="pali">Seyyathāpi, bhikkhave, ye keci mūlagandhā kāḷānusārigandho tesaṁ aggamakkhāyati; evameva kho, bhikkhave, aniccasaññā …pe… sabbaṁ asmimānaṁ samūhanati.</p>
+<p class="viet">Ví như, này các Tỷ-kheo, phàm có những rễ hương gì, hương anusàri đen là tối thượng. Cũng vậy, này các Tỷ-kheo … tất cả ngã mạn được tận trừ.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/sn22.102/pli/ms" target="_blank" rel="noopener">sn22.102:6</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/sn22.102/vi/minh_chau" target="_blank" rel="noopener">sn22.102/vi/minh_chau</a>)</span>
+</div></div>
+
+<div class="kinh"><div class="kinh-head">Hương lõi cây - SN22.102 7</div><div class="kinh-body">
+<p class="pali">Seyyathāpi, bhikkhave, ye keci sāragandhā, lohitacandanaṁ tesaṁ aggamakkhāyati; evameva kho, bhikkhave, aniccasaññā …pe… sabbaṁ asmimānaṁ samūhanati.</p>
+<p class="viet">Ví như, này các Tỷ-kheo, phàm có những lõi hương gì, hương chiên-đàn đỏ là tối thượng. Cũng vậy, này các Tỷ-kheo … tất cả ngã mạn được tận trừ.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/sn22.102/pli/ms" target="_blank" rel="noopener">sn22.102:7</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/sn22.102/vi/minh_chau" target="_blank" rel="noopener">sn22.102/vi/minh_chau</a>)</span>
+</div></div>
+
+<div class="kinh"><div class="kinh-head">Hương hoa - SN22.102 8</div><div class="kinh-body">
+<p class="pali">Seyyathāpi, bhikkhave, ye keci pupphagandhā, vassikaṁ tesaṁ aggamakkhāyati; evameva kho, bhikkhave, aniccasaññā …pe… sabbaṁ asmimānaṁ samūhanati.</p>
+<p class="viet">Ví như, này các Tỷ-kheo, phàm có những hoa hương gì, hương vassika là tối thượng hơn những hương ấy. Cũng vậy, này các Tỷ-kheo.. tất cả ngã mạn được tận trừ.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/sn22.102/pli/ms" target="_blank" rel="noopener">sn22.102:8</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/sn22.102/vi/minh_chau" target="_blank" rel="noopener">sn22.102/vi/minh_chau</a>)</span>
+</div></div>
+
+<div class="kinh"><div class="kinh-head">Vua Chuyển luân - SN22.102 9</div><div class="kinh-body">
+<p class="pali">Seyyathāpi, bhikkhave, ye keci kuṭṭarājāno, sabbete rañño cakkavattissa anuyantā bhavanti, rājā tesaṁ cakkavatti aggamakkhāyati; evameva kho, bhikkhave, aniccasaññā …pe… sabbaṁ asmimānaṁ samūhanati.</p>
+<p class="viet">Ví như, này các Tỷ-kheo, phàm có những tiểu vương nào, tất cả những vua ấy đều tùy thuộc vua Chuyển luân vương. Vua Chuyển luân vương được gọi là vua tối thượng đối với họ. Cũng vậy, này các Tỷ-kheo … tất cả ngã mạn được tận trừ.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/sn22.102/pli/ms" target="_blank" rel="noopener">sn22.102:9</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/sn22.102/vi/minh_chau" target="_blank" rel="noopener">sn22.102/vi/minh_chau</a>)</span>
+</div></div>
+
+<div class="kinh"><div class="kinh-head">Ánh sáng mặt trăng - SN22.102 10</div><div class="kinh-body">
+<p class="pali">Seyyathāpi, bhikkhave, yā kāci tārakarūpānaṁ pabhā, sabbā tā candimappabhāya kalaṁ nāgghanti soḷasiṁ, candappabhā tāsaṁ aggamakkhāyati; evameva kho, bhikkhave, aniccasaññā …pe… sabbaṁ asmimānaṁ samūhanati.</p>
+<p class="viet">Ví như, này các Tỷ-kheo, ánh sáng các loại sao gì, tất cả ánh sáng ấy không bằng một phần mười sáu ánh sáng của mặt trăng. Ánh sáng mặt trăng được xem là tối thượng trong các ánh sáng ấy. Cũng vậy, này các Tỷ-kheo … tất cả ngã mạn được tận trừ.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/sn22.102/pli/ms" target="_blank" rel="noopener">sn22.102:10</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/sn22.102/vi/minh_chau" target="_blank" rel="noopener">sn22.102/vi/minh_chau</a>)</span>
+</div></div>
+
+Năm ví dụ này đều chỉ cái tối thượng trong loài của nó: hương anusàri đen trong các hương rễ, chiên-đàn đỏ trong các hương lõi, hương vassika trong các hương hoa, vua Chuyển luân giữa các tiểu vương, ánh trăng giữa ánh sao. Cũng vậy, tưởng vô thường được tu tập là pháp đứng đầu trong việc nhổ tận gốc mọi tham ái và ngã mạn.
 
 <div class="kinh"><div class="kinh-head">Mặt trời mùa thu - SN22.102 11.1–11.2</div><div class="kinh-body">
 <p class="pali">Seyyathāpi, bhikkhave, saradasamaye viddhe vigatavalāhake deve ādicco nataṁ abbhussakkamāno, sabbaṁ ākāsagataṁ tamagataṁ abhivihacca bhāsate ca tapate ca virocate ca; evameva kho, bhikkhave, aniccasaññā bhāvitā bahulīkatā sabbaṁ kāmarāgaṁ pariyādiyati, sabbaṁ rūparāgaṁ pariyādiyati, sabbaṁ bhavarāgaṁ pariyādiyati, sabbaṁ avijjaṁ pariyādiyati, sabbaṁ asmimānaṁ samūhanati.</p>

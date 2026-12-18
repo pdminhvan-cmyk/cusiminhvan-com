@@ -32,6 +32,12 @@ Mở đầu kinh là lời tự phụ của ông — cùng một giọng khoác 
 <span class="kinh-cite">SA 110 - T99 0035a18–a24 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa110/vi/tue_sy-thang" target="_blank" rel="noopener">sa110/vi/tue_sy-thang</a>)</span>
 </div></div>
 
+<div class="kinh" data-bu="l14"><div class="kinh-head">SA 110 (đoạn tiếp theo trong kinh)</div><div class="kinh-body">
+<p class="viet">Lúc này, có Tỳ-kheo tên là A-thấp-ba-thệ, sáng sớm đắp y mang bát, oai nghi tề chỉnh, mắt đoan chánh nhìn thẳng bước, vào thành khất thực. Bấy giờ, Ni-kiền tử Tát-giá có chút việc đi đến các làng xóm; từ cửa thành ra trông thấy Tỳ-kheo A-thấp-ba-thệ, liền đến chỗ Tỳ-kheo hỏi:</p>
+<p class="viet">“Sa-môn Cù-đàm vì các đệ tử nói pháp như thế nào? Dùng những pháp nào để dạy cho các đệ tử khiến cho họ tu tập?”</p>
+<span class="kinh-cite">SA 110 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa110/vi/tue_sy-thang" target="_blank" rel="noopener">sa110/vi/tue_sy-thang</a>)</span>
+</div></div>
+
 <img src="/images/posts/sa110-tranh-luan-v1.webp" alt="Minh hoạ: Tát-giá cùng đoàn Ly-xa đến tranh luận với Đức Phật đang ngồi dưới cây trong rừng Đại Lâm (SA110)" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
 ## Tôn giả A-thấp-ba-thệ dò hỏi giáo lý
@@ -43,6 +49,14 @@ Một buổi sáng, Tôn giả **A-thấp-ba-thệ** ([Assaji](/tra-cuu/kieu-tra
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hỏa chủng cư sĩ! Thế Tôn như thị thuyết pháp giáo chư đệ tử, lệnh tùy tu học. Ngôn: ‘Chư Tỳ-kheo! Ư sắc đương quán vô ngã, thọ, tưởng, hành, thức đương quán vô ngã. Thử ngũ thọ ấm cần phương tiện quán, như bệnh, như ung, như thích, như sát, vô thường, khổ, không, phi ngã.’”</p>
 <p class="viet">“Này cư sĩ Hỏa chủng, Đức Thế Tôn nói pháp như vầy để dạy cho các đệ tử, khiến cho họ theo đó mà tu học. Ngài dạy các Tỳ-kheo: ‘Đối với sắc hãy quán là không có ngã; với thọ, tưởng, hành, thức, hãy quán là không có ngã. Đối với năm thọ ấm này phải siêng năng phương tiện quán sát như là bệnh, như là ung nhọt, như là gai nhọn, như là giết hại, là vô thường, khổ, không, chẳng phải ngã.’”</p>
 <span class="kinh-cite">SA 110 - T99 0035b01–b05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa110/vi/tue_sy-thang" target="_blank" rel="noopener">sa110/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+<div class="kinh" data-bu="l14"><div class="kinh-head">SA 110 (đoạn tiếp theo trong kinh)</div><div class="kinh-body">
+<p class="viet">Ni-kiền tử Tát-giá nghe những lời nói này, tâm không vui, liền nói rằng:</p>
+<p class="viet">“A-thấp-ba-thệ, chắc ông đã nghe lầm rồi! Sa-môn Cù-đàm hoàn toàn không nói những lời này. Nếu Sa-môn Cù-đàm đã nói những lời này thì đó là thứ tà kiến. Tôi sẽ đến nạn vấn ông ấy để khiến phải từ bỏ.”</p>
+<p class="viet">Bấy giờ, Ni-kiền tử Tát-giá đi đến các làng xóm, tại chỗ những người Ly-xa đang tụ hội, nói với các Ly-xa rằng:</p>
+<p class="viet">“Hôm nay tôi có gặp vị đệ tử thứ nhất của Sa-môn Cù-đàm, tên là A-thấp-ba-thệ, cùng nhau bàn luận. Nếu đúng như lời ông ta nói, thì tôi sẽ đến chỗ Sa-môn Cù-đàm cùng bàn luận, làm cho xoay chuyển tiến thoái đều theo ý của tôi.</p>
+<span class="kinh-cite">SA 110 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa110/vi/tue_sy-thang" target="_blank" rel="noopener">sa110/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Nghe xong, Tát-giá tâm không vui, cho rằng Tôn giả đã nghe lầm, vì "nếu Sa-môn Cù-đàm nói vậy thì đó là tà kiến"; ông quyết đến nạn vấn để buộc Đức Phật phải từ bỏ.
@@ -58,6 +72,12 @@ Tát-giá quay sang chỗ các [Ly-xa](/tra-cuu/vesali/) đang tụ hội, khoe 
 <span class="kinh-cite">SA 110 - T99 0035b13–b27 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa110/vi/tue_sy-thang" target="_blank" rel="noopener">sa110/vi/tue_sy-thang</a>)</span>
 </div></div>
 
+<div class="kinh" data-bu="l14"><div class="kinh-head">SA 110 (đoạn tiếp theo trong kinh)</div><div class="kinh-body">
+<p class="viet">“Ni-kiền tử Tát-giá mà có thể cùng với Sa-môn Cù-đàm bàn luận, thì điều này không thể xảy ra.”</p>
+<p class="viet">“Ni-kiền tử Tát-giá, là người lợi căn thông tuệ có khả năng luận bàn với Sa-môn Cù-đàm.”</p>
+<span class="kinh-cite">SA 110 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa110/vi/tue_sy-thang" target="_blank" rel="noopener">sa110/vi/tue_sy-thang</a>)</span>
+</div></div>
+
 Trong nhóm Ly-xa chia hai luồng: có người bảo Tát-giá không thể nào cùng Sa-môn Cù-đàm bàn luận; có người lại tin ông lợi căn thông tuệ, đủ sức luận bàn.
 
 ## Năm trăm Ly-xa cùng đến Đại Lâm
@@ -69,6 +89,12 @@ Năm trăm Ly-xa cùng Tát-giá kéo đến. Khi ấy Đức Phật đang ngồ
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời hữu ngũ bách Ly-xa dữ tát già Ni-kiền-tử cộng nghệ Phật sở, vi luận nghị cố. Nhĩ thời, Thế Tôn ư Đại Lâm trung, tọa nhất thụ hạ, trụ ư thiên trụ. Thời, hữu chúng đa Tỳ-kheo xuất phòng ngoại lâm trung kinh hành, dao kiến tát già Ni-kiền-tử lai, tiệm tiệm nghệ chư Tỳ-kheo sở, vấn chư Tỳ-kheo ngôn: “Sa-môn Cù-đàm trụ tại hà sở?”</p>
 <p class="viet">Lúc này, có năm trăm Ly-xa cùng Ni-kiền tử Tát-giá đi đến chỗ Đức Phật để luận bàn. Bấy giờ, Đức Thế Tôn đang ngồi dưới bóng cây ở trong rừng Đại lâm, an trú nơi Thiên trụ. Giờ này có nhiều Tỳ-kheo ra khỏi phòng và đang đi kinh hành trong rừng, từ xa trông thấy Ni-kiền tử Tát-giá đang đi đến. Đến chỗ các Tỳ-kheo, Tát-giá hỏi các Tỳ-kheo:<br>“Sa-môn Cù-đàm đang ở chỗ nào?”</p>
 <span class="kinh-cite">SA 110 - T99 0035c01–c06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa110/vi/tue_sy-thang" target="_blank" rel="noopener">sa110/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+<div class="kinh" data-bu="l14"><div class="kinh-head">SA 110 (đoạn tiếp theo trong kinh)</div><div class="kinh-body">
+<p class="viet">“Đang ngồi dưới bóng cây trong Đại lâm, nơi ở của chư Thiên.”</p>
+<p class="viet">Ni-kiền tử Tát-giá liền đến chỗ Đức Phật, cung kính hỏi thăm, rồi ngồi sang một bên. Các gia chủ Ly-xa cũng đến chỗ Đức Phật, có người cung kính, có người người chắp tay chào hỏi, rồi đứng sang một bên. Bây giờ, Ni-kiền tử Tát-giá bạch Phật:</p>
+<span class="kinh-cite">SA 110 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa110/vi/tue_sy-thang" target="_blank" rel="noopener">sa110/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Được chỉ chỗ, Tát-giá đến cung kính hỏi thăm rồi ngồi sang một bên; đám gia chủ Ly-xa cũng đến, kẻ cung kính, người chắp tay chào hỏi rồi đứng sang một bên.
@@ -93,6 +119,11 @@ Tát-giá vào thẳng vấn đề: ông nghe nói Cù-đàm dạy quán năm th
 <span class="kinh-cite">SA 110 - T99 0035c18–c23 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa110/vi/tue_sy-thang" target="_blank" rel="noopener">sa110/vi/tue_sy-thang</a>)</span>
 </div></div>
 
+<div class="kinh" data-bu="l14"><div class="kinh-head">SA 110 (đoạn tiếp theo trong kinh)</div><div class="kinh-body">
+<p class="viet">“Thưa Cù-đàm, bây giờ, tôi sẽ đưa ra một thí dụ.”</p>
+<span class="kinh-cite">SA 110 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa110/vi/tue_sy-thang" target="_blank" rel="noopener">sa110/vi/tue_sy-thang</a>)</span>
+</div></div>
+
 ## Ví dụ "sắc là con người" nương đất
 
 Tát-giá xin đưa thí dụ; Đức Phật cho phép "nếu thấy thích hợp". Luận điểm trung tâm của ông: như mọi vật ở thế gian đều nương vào đất mà thành, con người lấy sắc (rồi thọ, tưởng, hành, thức) làm chỗ nương, làm **ngã** — thiện ác đều từ đó phát sanh. Ông viện thêm thí dụ cõi người, cõi thần, cỏ thuốc, cây cối đều nương đất mà sanh trưởng.
@@ -102,6 +133,11 @@ Tát-giá xin đưa thí dụ; Đức Phật cho phép "nếu thấy thích hợ
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thí như thế gian nhất thiết sở tác giai y ư địa. Như thị sắc thị ngã nhân, thiện ác tùng sinh; thọ, tưởng, hành, thức thị ngã nhân, thiện ác tùng sinh. Hựu phục thí như nhân giới, thần giới, dược thảo, thụ mộc, giai y ư địa nhi đắc sinh trường; như thị sắc thị ngã nhân, thọ, tưởng, hành, thức thị ngã nhân.</p>
 <p class="viet">“Ví như tất cả những gì được tạo tác ở thế gian đều nương trên đất; cũng vậy sắc là con người, mọi việc thiện ác đều phát sanh từ đó. Thọ, tưởng, hành, thức là con người, mọi việc thiện ác cũng đều phát sanh từ đó.<br>“Thêm một thí dụ nữa, như cõi người, cõi thần, cỏ thuốc, cây cối, đều nương vào đất mà được sanh trưởng; cũng vậy, sắc là con người. Thọ, tưởng, hành, thức là con người.”</p>
 <span class="kinh-cite">SA 110 - T99 0035c25–c29 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa110/vi/tue_sy-thang" target="_blank" rel="noopener">sa110/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+<div class="kinh" data-bu="l14"><div class="kinh-head">SA 110 (đoạn tiếp theo trong kinh)</div><div class="kinh-body">
+<p class="viet">“Thưa Cù-đàm, đúng như vậy. Sắc là con người; thọ, tưởng, hành, thức là người. Ở đây tất cả mọi người đều nói như vậy.”</p>
+<span class="kinh-cite">SA 110 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa110/vi/tue_sy-thang" target="_blank" rel="noopener">sa110/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Đức Phật gạn lại cho rõ: có phải ông nói sắc là con người, thọ–tưởng–hành–thức là con người? Tát-giá xác nhận, lại kéo cả đám đông ra làm chỗ dựa — "tất cả mọi người đều nói như vậy". Đức Phật gạt ngay: hãy đứng trên luận thuyết của chính ông, đừng đem mọi người ra.
@@ -124,6 +160,11 @@ Trước khi đánh thẳng vào "ngã", Đức Phật gài một tiền đề v
 <span class="kinh-cite">SA 110 - T99 0036a05–a09 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa110/vi/tue_sy-thang" target="_blank" rel="noopener">sa110/vi/tue_sy-thang</a>)</span>
 </div></div>
 
+<div class="kinh" data-bu="l14"><div class="kinh-head">SA 110 (đoạn tiếp theo trong kinh)</div><div class="kinh-body">
+<p class="viet">“Phàm là người chủ, ắt phải được tự tại chăng?”</p>
+<span class="kinh-cite">SA 110 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa110/vi/tue_sy-thang" target="_blank" rel="noopener">sa110/vi/tue_sy-thang</a>)</span>
+</div></div>
+
 Đã nhận "phàm là chủ thì được tự tại", cái bẫy sập lại: nếu sắc thật là ngã, vậy ông có **tự tại** bắt sắc "phải thế này, đừng thế kia" không? Tát-giá ngồi im.
 
 <div class="kinh"><div class="kinh-head">Câu hỏi tự tại — Tát-giá im lặng - SA 110 ¶29</div><div class="kinh-body">
@@ -133,6 +174,11 @@ Trước khi đánh thẳng vào "ngã", Đức Phật gài một tiền đề v
 <span class="kinh-cite">SA 110 - T99 0036a01–a12 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa110/vi/tue_sy-thang" target="_blank" rel="noopener">sa110/vi/tue_sy-thang</a>)</span>
 </div></div>
 
+<div class="kinh" data-bu="l14"><div class="kinh-head">SA 110 (đoạn tiếp theo trong kinh)</div><div class="kinh-body">
+<p class="viet">“Nói ngay đi! Nói ngay đi! Tại sao im lặng?”</p>
+<span class="kinh-cite">SA 110 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa110/vi/tue_sy-thang" target="_blank" rel="noopener">sa110/vi/tue_sy-thang</a>)</span>
+</div></div>
+
 Đức Phật giục "Nói ngay đi! Tại sao im lặng?". Hỏi ba lần, Tát-giá vẫn cố im. Ngay lúc đó thần lực sĩ Kim cương (*Vajrapāṇi*) cầm chày kim cương lửa bốc hừng hực đứng giữa hư không trên đầu ông, dọa nếu không đáp sẽ đập vỡ đầu làm bảy mảnh; nhờ thần lực Phật, chỉ một mình Tát-giá thấy.
 
 <div class="kinh"><div class="kinh-head">Thần Kim cương hiện chày lửa - SA 110 ¶31</div><div class="kinh-body">
@@ -140,6 +186,11 @@ Trước khi đánh thẳng vào "ngã", Đức Phật gài một tiền đề v
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị tái tam, tát già Ni-kiền-tử do cố mặc nhiên. Thời, hữu kim cương lực quỷ thần trì kim cương xử, mãnh hỏa sí nhiên, tại hư không trung lâm tát già Ni-kiền-tử đầu thượng, tác thị ngôn: “Thế Tôn tái tam vấn, nhữ hà cố bất đáp? Ngã đương dĩ kim cương xử toái phá nhữ đầu, lệnh tác thất phân.” Phật thần lực cố, duy lệnh tát già Ni-kiền-tử kiến kim cương thần, dư chúng bất kiến.</p>
 <p class="viet">Ba lần hỏi như vậy, Ni-kiền tử vẫn cố im lặng. Ngay lúc đó thần lực sĩ Kim cương đang ở giữa hư không, cầm chày kim cương lửa bốc mạnh hừng hực, đặt trên đầu Ni-kiền tử Tát-giá, bảo rằng: “Đức Thế Tôn đã ba lần hỏi, tại sao ông không trả lời? Ta sẽ dùng chiếc chày kim cương đập vỡ đầu ông ra làm bảy mảnh.” Vào lúc ấy, nhờ vào thần lực của Phật, nên chỉ khiến cho một mình Ni-kiền tử Tát-giá thấy thần Kim cương mà thôi, ngoài ra không một ai thấy hết.</p>
 <span class="kinh-cite">SA 110 - T99 0036a14–a20 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa110/vi/tue_sy-thang" target="_blank" rel="noopener">sa110/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+<div class="kinh" data-bu="l14"><div class="kinh-head">SA 110 (đoạn tiếp theo trong kinh)</div><div class="kinh-body">
+<p class="viet">Ni-kiền tử Tát-giá thấy vậy sợ hãi quá, bạch Phật rằng:</p>
+<span class="kinh-cite">SA 110 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa110/vi/tue_sy-thang" target="_blank" rel="noopener">sa110/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Vô thường – Khổ – Vô ngã
@@ -153,6 +204,13 @@ Tát-giá sợ hãi, buột miệng "không phải như vậy". Đức Phật ch
 <span class="kinh-cite">SA 110 - T99 0036a21–a26 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa110/vi/tue_sy-thang" target="_blank" rel="noopener">sa110/vi/tue_sy-thang</a>)</span>
 </div></div>
 
+<div class="kinh" data-bu="l14"><div class="kinh-head">SA 110 (đoạn tiếp theo trong kinh)</div><div class="kinh-body">
+<p class="viet">“Vô thường, khổ là pháp biến dịch, vậy là đa văn Thánh đệ tử ở trong đó có thấy ngã, khác ngã, hay ở trong nhau không?”</p>
+<p class="viet">“Và đối với thọ, tưởng, hành, thức lại cũng như vậy.”</p>
+<p class="viet">“Ông hãy suy nghĩ cho kỹ rồi sau mới nói.”</p>
+<span class="kinh-cite">SA 110 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa110/vi/tue_sy-thang" target="_blank" rel="noopener">sa110/vi/tue_sy-thang</a>)</span>
+</div></div>
+
 Bản Hán còn thêm một nhịp mà bản Pāḷi không khai triển: Đức Phật phân biệt **chưa lìa và đã lìa tham**. Khi còn chưa lìa tham, dục, niệm, ái, khát đối với sắc, thì lúc sắc biến đổi sẽ sanh ưu, bi, khổ, não.
 
 <div class="kinh"><div class="kinh-head">Chưa lìa tham thì sầu khổ - SA 110 ¶37</div><div class="kinh-body">
@@ -160,6 +218,11 @@ Bản Hán còn thêm một nhịp mà bản Pāḷi không khai triển: Đức
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược ư sắc vị ly tham, vị ly dục, vị ly niệm, vị ly ái, vị ly khát, bỉ sắc nhược biến, nhược dị, đương sinh ưu, bi, não, khổ bất?</p>
 <p class="viet">“Nếu đối với sắc mà chưa lìa tham, chưa lìa dục, chưa lìa niệm, chưa lìa ái, chưa lìa khát, khi sắc này biến đổi, hoặc khác đi thì nó sẽ sanh ra ưu, bi, khổ, não chăng?”</p>
 <span class="kinh-cite">SA 110 - T99 0036b01–b03 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa110/vi/tue_sy-thang" target="_blank" rel="noopener">sa110/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+<div class="kinh" data-bu="l14"><div class="kinh-head">SA 110 (đoạn tiếp theo trong kinh)</div><div class="kinh-body">
+<p class="viet">“Đối với thọ, tưởng, hành, thức lại cũng như vậy.”</p>
+<span class="kinh-cite">SA 110 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa110/vi/tue_sy-thang" target="_blank" rel="noopener">sa110/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Ngược lại, khi đã lìa tham thì sắc biến đổi cũng không còn sanh ưu bi khổ não — Tát-giá đáp "đúng vậy, như thật không khác". Đức Phật đóng mạch bằng ví dụ thân mắc bệnh khổ: thân bị cái khổ câu thúc không dứt, không vứt bỏ được, thì không thể có an vui.
@@ -171,6 +234,14 @@ Ngược lại, khi đã lìa tham thì sắc biến đổi cũng không còn sa
 <span class="kinh-cite">SA 110 - T99 0036b04–b06 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa110/vi/tue_sy-thang" target="_blank" rel="noopener">sa110/vi/tue_sy-thang</a>)</span>
 </div></div>
 
+<div class="kinh" data-bu="l14"><div class="kinh-head">SA 110 (đoạn tiếp theo trong kinh)</div><div class="kinh-body">
+<p class="viet">“Thưa Cù-đàm, đúng vậy, như thật không khác.”</p>
+<p class="viet">“Đối với thọ, tưởng, hành, thức lại cũng như vậy.”</p>
+<p class="viet">“Này Hỏa chủng cư sĩ, như thân mắc các bệnh khổ, thường bị khổ câu thúc, cái khổ này không dứt, không vứt đi được, thì người kia được an vui chăng?”</p>
+<p class="viet">Như vậy, này Hỏa chủng cư sĩ, khi thân mắc các bệnh khổ, thường bị khổ câu thúc, cái khổ này không dứt, không vứt đi được, thì không được an vui.</p>
+<span class="kinh-cite">SA 110 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa110/vi/tue_sy-thang" target="_blank" rel="noopener">sa110/vi/tue_sy-thang</a>)</span>
+</div></div>
+
 ## Cây chuối không lõi
 
 Đức Phật tóm lại bằng một ví dụ sắc bén: như người cần lõi cây, vác búa vào núi, gặp thân cây chuối to thẳng, chặt gốc chặt ngọn lột hết bẹ — đến giác cây còn chẳng có, nói gì đến lõi; luận thuyết của Tát-giá khi bị truy xét cũng rỗng không như vậy. Ngài nhắc lại nguyên văn lời khoác lác ban đầu của ông, rồi kết: nay ông đã dốc hết sức mà **không lay động nổi một sợi lông của Như Lai**. (Khác bản Pāḷi: bản Hán không có chi tiết "giọt mồ hôi trán Tát-giá"; thay vào đó Đức Phật vén thượng y bày ngực.)
@@ -180,6 +251,14 @@ Ngược lại, khi đã lìa tham thì sắc biến đổi cũng không còn sa
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thí như sĩ phu trì phủ nhập sơn, cầu kiên thật tài. Kiến ba tiêu thụ hồng đại dong trực, tức đoạn kỳ căn diệp, phiếu bác kỳ bì, nãi chí cùng tận, đô vô kiên thật. Hỏa chủng cư sĩ! Nhữ diệc như thị, tự lập luận đoan. Ngã kim thiện cầu chân thật chi nghĩa, đô vô kiên thật, như ba tiêu thụ dã, nhi ư thử chúng trung cảm hữu sở thuyết. Ngã bất kiến Sa-môn, Bà-la-môn trung, sở tri, sở kiến năng dữ Như Lai, ưng, đẳng chính giác sở tri, sở kiến cộng luận nghị, bất tồi phục giả. Nhi tiện tự thuyết: ‘Ngã luận nghị phong, yển thảo chiết thụ, năng phá kim thạch, điều phục long tượng, yếu năng lệnh bỉ ngạch tân dịch hãn, mao khổng thủy lưu.’ Nhữ kim tự luận kỷ nghĩa nhi bất tự lập, tiên sở khoa thuyết năng phục bỉ tương, kim tận tự thủ, nhi bất năng động Như Lai nhất mao.</p>
 <p class="viet">“Này Hỏa chủng cư sĩ, như người mang búa vào núi, tìm những cây gỗ thật chắc, thấy cây chuối to lớn, ngay thẳng, liền chặt rễ lá và lột bẹ của nó cho đến tận cùng, mà vẫn không thấy cái lõi chắc thật. Này Hỏa chủng cư sĩ, ông cũng như vậy, đã tự lập ra luận thuyết, nhưng nay Ta đã khéo léo tìm ra cái nghĩa chân thật của nó, mà vẫn không thấy được cái cốt lõi chân thật, nó giống như cây chuối vậy. Thế mà ở giữa mọi người, ông dám đứng ra tuyên bố là: ‘Trong đám Sa-môn, Bà-la-môn, ta không thấy một ai có tri kiến có thể cùng đem bàn luận với tri kiến của Như Lai, Ứng Cúng, Đẳng Chánh Giác, mà không bị Ta chiết phục.’ Và lại tự nói: ‘Ta luận nghĩa như gió có thể đè bẹp cỏ, bẻ gãy cây, phá vỡ vàng đá và hàng phục các loài rồng voi, đến nỗi có thể khiến cho họ toát mồ hôi trán, toát mồ hôi nách và các lỗ chân lông đều đẫm nước.’ Nay ông đã tự luận nghĩa cho chính mình, nhưng không tự lập lại những lời lẽ khoác lác trước đây, là có thể chiết phục mọi hiện tượng này. Hiện tại ông đã đem hết khả năng lý sự thủ đắc của mình, mà không thể làm lay động được một sợi lông của Như Lai.”</p>
 <span class="kinh-cite">SA 110 - T99 0036b11–b22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa110/vi/tue_sy-thang" target="_blank" rel="noopener">sa110/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+<div class="kinh" data-bu="l14"><div class="kinh-head">SA 110 (đoạn tiếp theo trong kinh)</div><div class="kinh-body">
+<p class="viet">Bấy giờ, Đức Thế Tôn ở giữa mọi người, vén Uất-đa-la-tăng bày ngực và chỉ:</p>
+<p class="viet">“Mọi người hãy nhìn xem, có thể nào làm lay động được một sợi lông của Như Lai không?”</p>
+<p class="viet">Lúc này, Ni-kiền tử Tát-giá im lặng, cúi đầu, hổ thẹn, thất sắc. Khi ấy ở trong chúng có một Ly-xa tên là Đột-mục-khư, từ chỗ ngồi đứng dậy, sửa lại y phục, chắp tay bạch Phật:</p>
+<p class="viet">“Bạch Thế Tôn, cho phép con nói thí dụ.”</p>
+<span class="kinh-cite">SA 110 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa110/vi/tue_sy-thang" target="_blank" rel="noopener">sa110/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Nói xong, Đức Phật vén Uất-đa-la-tăng (*uttarāsaṅga* — thượng y) bày ngực giữa hội chúng, bảo mọi người thử xem có lay động được một sợi lông của Như Lai không. Tát-giá im lặng, cúi đầu, hổ thẹn, thất sắc.
@@ -195,6 +274,16 @@ Thấy Tát-giá cứng họng, một người con Ly-xa tên **Đột-mục-kh�
 <span class="kinh-cite">SA 110 - T99 0036b28–0036c08 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa110/vi/tue_sy-thang" target="_blank" rel="noopener">sa110/vi/tue_sy-thang</a>)</span>
 </div></div>
 
+<div class="kinh" data-bu="l14"><div class="kinh-head">SA 110 (đoạn tiếp theo trong kinh)</div><div class="kinh-body">
+<p class="viet">Lúc này, Ni-kiền tử Tát-giá vô cùng tức giận, thóa mạ Ly-xa Đột-mục-khư:</p>
+<p class="viet">“Nhà ngươi là thứ thô lỗ; không biết gì hết sao lại rống lên? Tự ta cùng Sa-môn Cù-đàm bàn luận, chứ có can hệ gì đến việc của ngươi đâu?”</p>
+<p class="viet">Ni-kiền tử thóa mạ Đột-mục-khư rồi, lại bạch Phật:</p>
+<p class="viet">“Hãy gác qua những lời nói của tên hạ tiện kia đi. Bây giờ riêng tôi có điều muốn hỏi.”</p>
+<p class="viet">“Tùy ý ông cứ hỏi, Ta sẽ theo câu hỏi mà trả lời.”</p>
+<p class="viet">“Vì đệ tử, Cù-đàm nói pháp như thế nào để cho họ xa lìa nghi hoặc?”</p>
+<span class="kinh-cite">SA 110 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa110/vi/tue_sy-thang" target="_blank" rel="noopener">sa110/vi/tue_sy-thang</a>)</span>
+</div></div>
+
 Tát-giá nổi giận, thóa mạ Đột-mục-khư là "thứ thô lỗ, không biết gì mà rống lên", gạt rằng chuyện luận bàn là việc riêng của ông với Cù-đàm. Mắng xong, ông quay lại thưa Phật, xin gác lời "tên hạ tiện" kia để hỏi riêng.
 
 ## Đệ tử xa lìa nghi hoặc và lậu tận giải thoát
@@ -208,6 +297,11 @@ Tát-giá đổi sang hỏi giáo lý để gỡ thể diện: Đức Phật d�
 <span class="kinh-cite">SA 110 - T99 0036c15–c22 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa110/vi/tue_sy-thang" target="_blank" rel="noopener">sa110/vi/tue_sy-thang</a>)</span>
 </div></div>
 
+<div class="kinh" data-bu="l14"><div class="kinh-head">SA 110 (đoạn tiếp theo trong kinh)</div><div class="kinh-body">
+<p class="viet">“Thưa Cù-đàm, Ngài dạy thế nào để cho các đệ tử, ở trong Phật pháp chứng đắc lậu tận, tâm vô lậu giải thoát, tuệ giải thoát, ngay trong đời hiện tại mà tự tri, tự tác chứng, biết rằng: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’?”</p>
+<span class="kinh-cite">SA 110 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa110/vi/tue_sy-thang" target="_blank" rel="noopener">sa110/vi/tue_sy-thang</a>)</span>
+</div></div>
+
 Tát-giá hỏi tiếp một bậc cao hơn: dạy thế nào để chứng **lậu tận** ([lậu hoặc](/tra-cuu/lau-hoac/) đã sạch), tâm giải thoát, tuệ giải thoát, tự biết "sự sanh đã dứt, phạm hạnh đã lập…"? Đức Phật đáp: cũng chính bằng cái thấy vô ngã ấy, đệ tử thành tựu **ba pháp vô thượng** rồi tôn kính cúng dường Đại sư như Phật.
 
 <div class="kinh"><div class="kinh-head">Ba pháp vô thượng - SA 110 ¶57</div><div class="kinh-body">
@@ -215,6 +309,11 @@ Tát-giá hỏi tiếp một bậc cao hơn: dạy thế nào để chứng **l�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chính dĩ thử pháp, chư sở hữu sắc, nhược quá khứ, nhược vị lai, nhược hiện tại, nhược nội, nhược ngoại, nhược thô, nhược tế, nhược hảo, nhược xú, nhược viễn, nhược cận, bỉ nhất thiết như thật tri phi ngã, phi dị ngã, bất tương tại; thọ, tưởng, hành, thức diệc phục như thị. Bỉ ư nhĩ thời thành tựu tam chủng vô thượng—— trí vô thượng, giải thoát vô thượng, Giải-thoát-tri-kiến vô thượng. Thành tựu tam chủng vô thượng dĩ, ư đại sư sở cung kính, tôn trọng, cúng dường như Phật. Thế Tôn giác nhất thiết pháp, tức dĩ thử pháp điều phục đệ tử, lệnh đắc an ổn, lệnh đắc vô úy, điều phục tịch tĩnh, cứu cánh Niết-bàn. Thế Tôn vi Niết-bàn cố, vi đệ tử thuyết pháp.</p>
 <p class="viet">“Chính bằng pháp này: ‘Những gì thuộc về sắc, hoặc quá khứ, hoặc hiện tại, hoặc vị lai; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần; tất cả chúng đều được biết như thật, là chẳng phải ngã, chẳng phải khác ngã, chẳng phải ở trong nhau; và thọ, tưởng, hành, thức chúng cũng lại như vậy.’ Đệ tử kia lúc bấy giờ thành tựu được ba thứ vô thượng: Trí vô thượng, Đạo vô thượng, Giải thoát vô thượng. Khi đã thành tựu được ba vô thượng này rồi, vị ấy đối với Đại sư mà cung kính, tôn trọng, cúng dường như là Phật, rằng: ‘Thế Tôn đã giác ngộ tất cả các pháp, rồi bằng pháp này, Ngài điều phục đệ tử khiến cho họ được an lạc, khiến cho họ được vô úy, điều phục tịch tĩnh, cứu cánh Niết-bàn. Đức Thế Tôn vì mục đích Niết-bàn nên nói pháp cho các đệ tử.’</p>
 <span class="kinh-cite">SA 110 - T99 0036c25–0037a05 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa110/vi/tue_sy-thang" target="_blank" rel="noopener">sa110/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+<div class="kinh" data-bu="l14"><div class="kinh-head">SA 110 (đoạn tiếp theo trong kinh)</div><div class="kinh-body">
+<p class="viet">“Này cư sĩ Hỏa chủng, các đệ tử của Ta ở trong pháp này mà chứng đắc lậu tận, được tâm giải thoát, được tuệ giải thoát, ở ngay trong đời này mà tự tri, tự tác chứng, biết rằng: ‘Ta, sự sanh đã dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
+<span class="kinh-cite">SA 110 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa110/vi/tue_sy-thang" target="_blank" rel="noopener">sa110/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 > **Ghi chú bản dịch (§6.4):** bản Việt dịch ba pháp vô thượng là "Trí vô thượng, Đạo vô thượng, Giải thoát vô thượng", nhưng nguyên văn Hán là <span class="han">智無上、解脫無上、解脫知見無上</span> <span class="hanviet-inline">(trí vô thượng, giải thoát vô thượng, Giải-thoát-tri-kiến vô thượng)</span> (Trí vô thượng – Giải thoát vô thượng – Giải-thoát-tri-kiến vô thượng). Bản Pāḷi MN35 lại nêu: *dassana* (Kiến) – *paṭipadā* (Đạo) – *vimutti* (Giải thoát) vô thượng. Ba danh mục không trùng khít nhau giữa ba bản.
@@ -230,6 +329,19 @@ Tát-giá nhận mình đuối lý, ví: người ta còn có thể thoát khi b
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do như tráng phu, phong nhận loạn hạ, do khả đắc miễn; Cù-đàm luận thủ, nan khả đắc thoát. Như thịnh độc xà, do khả đắc tị; khoáng trạch mãnh hỏa, do khả đắc tị; hung ác túy tượng, diệc khả đắc miễn; cuồng ngạ sư tử, tất khả đắc miễn; Sa-môn Cù-đàm luận nghị thủ trung, nan khả đắc thoát. Phi ngã phàm phẩm, khinh táo bỉ phu, luận cụ bất bị, dĩ luận nghị cố, lai nghệ Cù-đàm.</p>
 <p class="viet">“Thưa Cù-đàm, giống như một người khỏe mạnh bị những mũi đao nhọn rơi loạn xạ vào người, còn có thể thoát ra được. Nhưng đối với thủ thuật luận bàn của Cù-đàm, thì thật khó có thể thoát được. Như rắn nhiều nọc độc còn có thể tránh được; như lửa mạnh ở giữa đầm hoang còn có thể tránh được; voi say hung dữ cũng có thể thoát được; như sư tử đói cuồng điên, tất cả đều có thể thoát được hết, nhưng đối với trong thủ thuật luận bàn của Sa-môn Cù-đàm thì thật là khó có thể thoát được. Không phải như bọn tầm thường chúng tôi, khinh suất, lỗ mãng, luận thuyết nửa vời, mà có thể đến chỗ Cù-đàm để luận nghị được.</p>
 <span class="kinh-cite">SA 110 - T99 0037a09–a15 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa110/vi/tue_sy-thang" target="_blank" rel="noopener">sa110/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+<div class="kinh" data-bu="l14"><div class="kinh-head">SA 110 (đoạn tiếp theo trong kinh)</div><div class="kinh-body">
+<p class="viet">“Thưa Sa-môn Cù-đàm, Tỳ-xá-ly này là nước an lạc, thịnh vượng, lại có các tháp miếu Giá-ba-lê, Tất-yêm-la-thọ, Đa-tử và Cù-đàm có thể ở tại tháp miếu Câu-lâu-đà, hay Ba-la-thọ-trì, hay Xả-trọng-đảm, hay Lực sĩ Bảo-quan. Thế Tôn sẽ an lạc ở nước Tỳ-xá-ly này, vì ở chỗ Thế Tôn thường được cung kính, phụng sự, cúng dường bởi chư Thiên, Ma, Phạm, Sa-môn, Bà-la-môn cùng những người trong thế gian; và nhờ những việc làm này, sẽ khiến cho chư Thiên, Ma, Phạm, Sa-môn, Bà-la-môn luôn luôn được an lạc. Xin Ngài hãy dừng lại nơi này và sáng mai xin Ngài cùng đại chúng nhận bữa ăn đạm bạc của con.”</p>
+<p class="viet">Bấy giờ, Đức Thế Tôn im lặng nhận lời mời. Ni-kiền tử Tát-giá biết Đức Thế Tôn đã nhận lời mời rồi, tùy hỷ vui mừng, từ chỗ ngồi đứng dậy ra về.</p>
+<p class="viet">Trên đường về, Ni-kiền tử Tát-giá bảo các Ly-xa:</p>
+<p class="viet">“Ta đã thỉnh được Sa-môn Cù-đàm và đại chúng để cúng dường trai phạn, các ông, mỗi người hãy sửa soạn một món ăn đem đến chỗ ta.”</p>
+<p class="viet">Các Ly-xa mỗi người trở về nhà, ngay đêm hôm đó sửa soạn đồ cúng dường và sáng sớm đem đến chỗ Ni-kiền tử Tát-giá. Sáng hôm ấy, Ni-kiền tử Tát-giá lo rưới nước, quét dọn nhà cửa, trải chỗ ngồi, chuẩn bị nước sạch, rồi sai người đến Phật thưa là đã đến giờ.</p>
+<p class="viet">Bấy giờ, Đức Thế Tôn cùng đại chúng đắp y mang bát đến nhà Ni-kiền tử Tát-giá, Ngài ngồi trước đại chúng. Ni-kiền tử Tát-giá tự tay dâng đầy đủ đồ ăn thức uống thanh tịnh cho đại chúng. Sau khi thọ thực và rửa bát xong, Ni-kiền tử Tát-giá biết Phật và đại chúng đã hoàn tất xong mọi việc, ông lấy một cái ghế thấp đặt ngồi trước Phật. Bấy giờ, Đức Thế Tôn vì Ni-kiền tử Tát-giá mà tùy hỷ nói kệ:</p>
+<p class="viet">Bấy giờ, Đức Thế Tôn vì Ni-kiền tử Tát-giá nói đủ các thứ pháp, soi sáng, chỉ dạy, làm cho an vui rồi, trở về chỗ cũ. Trên đường trở về các Tỳ-kheo cùng nhau bàn luận về việc năm trăm Ly-xa đã vì Ni-kiền tử Tát-giá mà đã sửa soạn đồ ăn thức uống cúng dường. Các Ly-xa này sẽ được phước gì? Còn Ni-kiền tử Tát-giá sẽ được phước gì?</p>
+<p class="viet">Khi các Tỳ-kheo đã trở về trú xứ, đem cất y bát và rửa chân xong đến chỗ Đức Thế Tôn, đảnh lễ dưới chân, rồi ngồi lui qua một bên, bạch Phật:</p>
+<p class="viet">“Trên đường về chúng con cùng nhau bàn tán về việc năm trăm Ly-xa đã vì Ni-kiền tử Tát-giá sửa soạn đồ ăn thức uống, cúng dường Thế Tôn và đại chúng. Vậy năm trăm Ly-xa này sẽ được phước gì? Và Ni-kiền tử Tát-giá sẽ được phước gì?”</p>
+<span class="kinh-cite">SA 110 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa110/vi/tue_sy-thang" target="_blank" rel="noopener">sa110/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Rồi ông ca ngợi Tỳ-xá-ly là nước an lạc thịnh vượng, có nhiều tháp miếu (Giá-ba-lê, Tất-yêm-la-thọ, Đa-tử, Câu-lâu-đà…), và thỉnh Thế Tôn cùng đại chúng sáng mai thọ nhận bữa ăn đạm bạc của ông. Đức Phật im lặng nhận lời; Tát-giá tùy hỷ ra về.
