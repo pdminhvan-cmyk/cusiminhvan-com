@@ -74,13 +74,67 @@ const thuatNgu: Node = { label: 'Thuật ngữ', id: 'thuat-ngu', children: Obje
   label: typeLabel[k], items: refs.filter((r) => r.data.type === k).map((r) => ({ t: r.data.term, u: `/tra-cuu/${r.slug}/` })).sort(byTitle),
 })) };
 
+// Tác giả – Tác phẩm: sinh động từ reference (tac-gia/giang-su, tac-pham) + frontmatter author/work của bài.
+const tg = (() => {
+  const bySl = new Map(posts.map((p) => [p.slug, p]));
+  const isT = (r: any, ks: string[]) => ks.includes(r.data.type) || (r.data.types || []).some((t: string) => ks.includes(t));
+  const refBy = new Map(refs.map((r) => [r.slug, r]));
+  const nz = (x: string) => x.toLowerCase().normalize('NFC');
+  const authors = new Map<string, any>();
+  refs.filter((r) => isT(r, ['tac-gia', 'giang-su'])).forEach((r) => authors.set(r.slug, r));
+  const works = refs.filter((r) => isT(r, ['tac-pham']));
+  const keys = (r: any) => [r.data.term, ...(r.data.aliases || [])].filter((k: string) => k && k.length > 3).map(nz);
+  const people = refs.filter((r) => isT(r, ['tac-gia', 'giang-su', 'nhan-vat']));
+  const workAuthors = (w: any): string[] => {
+    const out = new Set<string>(); const wk = keys(w); const ws = nz(w.data.summary || '');
+    const cand = new Set<any>();
+    for (const l of w.data.related || []) { const m = /^\/tra-cuu\/([^/]+)\/?$/.exec(l.url || ''); const r = m && refBy.get(m[1]); if (r) cand.add(r); }
+    for (const p of people) if (keys(p).some((k) => ws.includes(k))) cand.add(p);
+    for (const r of cand) {
+      if (!isT(r, ['tac-gia', 'giang-su', 'nhan-vat'])) continue;
+      const isAuthor = isT(r, ['tac-gia', 'giang-su']);
+      if (!isAuthor && !wk.some((k) => nz(r.data.summary || '').includes(k))) continue; // nhân vật: chỉ nhận khi tiểu sử nêu tác phẩm
+      out.add(r.slug); authors.set(r.slug, r);
+    }
+    return [...out];
+  };
+  const postsOf = (r: any) => {
+    const sl = [...(r.data.readingOrder || []), ...(r.data.posts || []).map((x: any) => x.slug),
+      ...(r.data.related || []).map((l: any) => (/^\/blog\/([^/]+)\/?$/.exec(l.url || '') || [])[1]).filter(Boolean)];
+    return [...new Set(sl)].map((x) => bySl.get(x)).filter(Boolean) as any[];
+  };
+  const groups = new Map<string, Map<string, { label: string; ref?: any; ps: any[] }>>();
+  const g = (a: string) => groups.get(a) || (groups.set(a, new Map()), groups.get(a)!);
+  for (const w of works) { const ps = postsOf(w); for (const a of workAuthors(w)) g(a).set('w:' + w.slug, { label: w.data.term, ref: w, ps }); }
+  for (const [sl, a] of authors) {
+    const m = g(sl); const inW = new Set([...m.values()].flatMap((x) => x.ps.map((p) => p.slug)));
+    const ak = keys(a);
+    const own = [...postsOf(a), ...posts.filter((p) => p.data.author && ak.some((k) => nz(p.data.author).includes(k)))];
+    for (const p of own) { if (inW.has(p.slug)) continue; inW.add(p.slug);
+      const lb = (p.data.work || 'Bài viết khác').replace(/\s*\([^)]*\)\s*$/, '').trim();
+      const k = 'p:' + lb; (m.get(k) || (m.set(k, { label: lb, ps: [] }), m.get(k)!)).ps.push(p); }
+  }
+  const ord = (r: any) => { const o = r?.data.readingOrder; return o ? (p: any) => { const i = o.indexOf(p.slug); return i < 0 ? 1e6 : i; } : () => 0; };
+  const nodes: Node[] = [...authors.values()].map((a) => {
+    const ws = [...(groups.get(a.slug) || new Map()).values()].filter((w) => w.ps.length || w.ref);
+    const children: Node[] = ws.map((w) => { const o = ord(w.ref);
+      const items = [...w.ps].sort((x, y) => o(x) - o(y) || bySlug(x, y)).map(toItem);
+      if (w.ref) items.unshift({ t: '↗ Trang tác phẩm: ' + w.ref.data.term, u: `/tra-cuu/${w.ref.slug}/` });
+      return { label: w.label, items };
+    }).sort((x, y) => coll.compare(x.label, y.label));
+    return { label: a.data.term, children, items: [{ t: '↗ Trang tác giả: ' + a.data.term, u: `/tra-cuu/${a.slug}/` }] };
+  }).filter((n) => n.children!.length).sort((x, y) => coll.compare(x.label, y.label));
+  const empty = [...authors.values()].filter((a) => !nodes.some((n) => n.label === a.data.term)).map((a) => a.data.term);
+  return { node: { label: 'Tác giả – Tác phẩm', id: 'tac-gia-tac-pham', children: nodes } as Node, empty };
+})();
+
 const prune = (n: Node): Node | null => {
   const children = (n.children || []).map(prune).filter(Boolean) as Node[];
   return children.length || n.items?.length ? { ...n, children } : null;
 };
 const tree = ([
   { label: 'Tam Tạng', id: 'tam-tang', children: [nikaya, aham, daiThua, phapCu, kinhKhac] },
-  thuatNgu, kienThuc,
+  tg.node, thuatNgu, kienThuc,
   ...(video.length ? [{ label: 'Video chia sẻ', id: 'video', children: video }] : []),
   ...(leftover.length ? [{ label: 'Khác', id: 'khac', items: leftover }] : []),
 ] as Node[]).map(prune).filter(Boolean) as Node[];
@@ -92,6 +146,7 @@ const render = (n: Node): string =>
   (n.items?.length ? `<ul>${n.items.map((i) => `<li><a href="${i.u}">${esc(i.t)}</a></li>`).join('')}</ul>` : '') + '</details>';
 const html = tree.map(render).join('');
 const jumps = [...tree.flatMap((n) => (n.id === 'tam-tang' ? n.children! : [n]))].filter((n) => n.id);
+console.log('[muc-luc] tac-gia:', tg.node.children?.length, 'tac-pham:', tg.node.children?.reduce((s,c)=>s+(c.children?.length||0),0), 'thieu:', tg.empty.join(' | '));
 const nPosts = posts.length, nRefs = refs.length;
 ---
 <BaseLayout title="Mục lục" description="Mục lục toàn bộ kinh, bài viết và thuật ngữ trên cusiminhvan.com — mở rộng/thu gọn theo nhóm." robots="noindex, follow">
