@@ -115,6 +115,12 @@ const tg = (() => {
   const groups = new Map<string, Map<string, { label: string; ref?: any; ps: any[] }>>();
   const g = (a: string) => groups.get(a) || (groups.set(a, new Map()), groups.get(a)!);
   for (const w of works) { const ps = postsOf(w); for (const a of workAuthors(w)) g(a).set('w:' + w.slug, { label: w.data.term, ref: w, ps }); }
+  // Ánh xạ người giảng ↔ tác phẩm (lời giảng) khi không suy ra được từ dữ liệu
+  const lecturedBy: Record<string, { work: string; label: string }[]> = {
+    'thich-tu-thong': [{ work: 'kinh-thu-lang-nghiem', label: 'Kinh Lăng Nghiêm (lời giảng)' }],
+  };
+  for (const [a, ls] of Object.entries(lecturedBy)) { if (!authors.has(a)) continue;
+    for (const l of ls) { const w = refBy.get(l.work); if (w) g(a).set('w:' + w.slug, { label: l.label, ref: w, ps: postsOf(w) }); } }
   for (const [sl, a] of authors) {
     const m = g(sl); const inW = new Set([...m.values()].flatMap((x) => x.ps.map((p) => p.slug)));
     const ak = keys(a);
