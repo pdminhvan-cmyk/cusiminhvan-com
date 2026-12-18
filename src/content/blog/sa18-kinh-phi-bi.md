@@ -54,7 +54,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật cáo Tỳ-kheo: “Đế thính! Đế thính! Thiện tư niệm chi, đương vị nhữ thuyết. Nhược phi nhữ sở ưng, diệc phi dư nhân sở ưng, thử pháp nghi tốc trừ đoạn. Đoạn bỉ pháp dĩ, dĩ nghĩa nhiêu ích, trường dạ an lạc.” Thời, bỉ Tỳ-kheo bạch Phật ngôn: “Tri dĩ. Thế Tôn! Tri dĩ. Thiện thệ!”</p>
 <p class="viet">Đức Phật bảo Tỳ-kheo:</p>
 <p class="viet">“Ông hãy lắng nghe, hãy lắng nghe, khéo léo suy nghĩ kỹ, Ta sẽ vì ông mà nói.</p>
-<p class="viet">“Nếu có pháp nào chẳng phải là thiùch ứng của các ông và cũng chẳng phải là thích ứng của người khác, thì hãy nhanh chóng đoạn trừ pháp ấy. Đoạn trừ pháp ấy để được lợi, được ích, được an lạc lâu dài.”</p>
+<p class="viet">“Nếu có pháp nào chẳng phải là thích ứng của các ông và cũng chẳng phải là thích ứng của người khác, thì hãy nhanh chóng đoạn trừ pháp ấy. Đoạn trừ pháp ấy để được lợi, được ích, được an lạc lâu dài.”</p>
 <p class="viet">Tỳ-kheo kia, bạch Phật rằng:</p>
 <p class="viet">“Bạch Thế Tôn, con đã hiểu. Bạch Thiện Thệ, con đã hiểu.”</p>
 <span class="kinh-cite">SA 18 - T99 0004a07–a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa18/vi/tue_sy-thang" target="_blank" rel="noopener">sa18/vi/tue_sy-thang</a>)</span>

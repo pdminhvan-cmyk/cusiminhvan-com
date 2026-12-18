@@ -128,7 +128,7 @@ Buổi chiều tại giảng đường Lộc mẫu, Thế Tôn nói kệ Ưu-đ�
 <p class="viet">Bà-la-môn bạch:</p>
 <p class="viet">“Bạch Cù-đàm, có phương tiện giới của chúng sanh đó, khiến cho các chúng sanh biết tạo ra phương tiện.”</p>
 <p class="viet">Phật bảo Bà-la-môn:</p>
-<p class="viet">“Nếu có phương tiêïn giới nhờ đó mà các chúng sanh biết có phương tiện, thì đó là chúng sanh tự mình làm hay là cái khác làm?”</p>
+<p class="viet">“Nếu có phương tiện giới nhờ đó mà các chúng sanh biết có phương tiện, thì đó là chúng sanh tự mình làm hay là cái khác làm?”</p>
 <p class="viet">“Này Bà-la-môn, ý ông nghĩ sao, có an trú giới, kiên cố giới, xuất giới, tạo tác giới của chúng sanh, nhờ đó mà chúng sanh biết là có tạo tác chăng?”</p>
 <p class="viet">Bà-la-môn bạch Phật:</p>
 <p class="viet">“Có an trú giới, kiên cố giới, xuất giới, tạo tác giới của chúng sanh, nhờ đó mà chúng sanh biết là có tạo tác.”</p>

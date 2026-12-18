@@ -97,7 +97,7 @@ Vua Nan Đương nghe pháp, phát nguyện cúng dường Tăng chúng mười 
 <p class="viet">“–Bốn vị vua bạo ác trước kia, đã hủy hoại Phật pháp bao nhiêu năm?</p>
 <p class="viet">Các Tỳ-kheo đáp:</p>
 <p class="viet">“–Trong vòng mười hai năm.</p>
-<p class="viet">Nhà vua tâm nghĩ miêïng nói như sư tử rống:</p>
+<p class="viet">Nhà vua tâm nghĩ miệng nói như sư tử rống:</p>
 <p class="viet">“–Trong vòng mười hai năm ta sẽ cúng dường năm chúng, cho đến chuẩn bị mọi thứ để bố thí.</p>
 <p class="viet">“Ngày vua bố thí trời sẽ mưa nước mưa thơm khắp cõi Diêm-phù-đề, tất cả các thứ cây trồng đều được tăng trưởng, dân chúng mọi nơi đều mang đồ cúng dường đến nước Câu-diệm-di để cúng dường Tăng chúng.</p>
 <p class="viet">“Bấy giờ, các Tỳ-kheo nhận được sự cúng dường hậu hĩ. Các Tỳ-kheo ăn đồ của tín thí mà không đọc tụng kinh sách, không tát-xà vì người học kinh, hí luận cho hết ngày, nằm ngủ suốt đêm, tham đắm lợi dưỡng, thích trang điểm cho mình, thân mặc quần áo đẹp đẽ, tránh xa pháp lạc xuất yếu, tịch tĩnh, xuất gia cái vui của Tam-bồ-đề. Thân hình thì Tỳ-kheo, mà xa lìa công đức Sa-môn. Đó là kẻ đại tặc trong pháp Phật, kẻ đồng lõa phá hoại ngọn cờ Chánh pháp trong thời Mạt thế, dựng cờ ma ác; dập tắt ngọn đuốc Chánh pháp, đốt lên ngọn lửa phiền não; đập vỡ trống Chánh pháp, hủy hoại bánh xe Chánh pháp, làm khô biển Chánh pháp, làm đổ núi Chánh pháp, phá thành trì Chánh pháp, nhổ cây Chánh pháp, hủy diệt trí tuệ thiền định, cắt đứt chuỗi ngọc giới, làm nhiễm ô Chánh đạo.</p>

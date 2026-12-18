@@ -348,7 +348,7 @@ Thế Tôn kể chuyện thời quá khứ, khi vua A-tu-la khởi bốn binh ch
 <p class="viet">Thế Tôn bảo:</p>
 <p class="viet">“Những điều các ông nói, cả hai bài đều nói hay, nhưng bây giờ các vị hãy lắng nghe Ta nói:</p>
 <p class="viet">Tất cả loài chúng sanh,<br>Thảy đều cầu tự lợi.<br>Mỗi mỗi chúng sanh kia,<br>Đều mong điều mình cần.</p>
-<p class="viet">Các hòa hợp thế gian,<br>Cùng với đêï nhất nghĩa,<br>Nên biết hòa hợp đời.|<br>Vốn là pháp vô thường.</p>
+<p class="viet">Các hòa hợp thế gian,<br>Cùng với đệ nhất nghĩa,<br>Nên biết hòa hợp đời.|<br>Vốn là pháp vô thường.</p>
 <p class="viet">Nếu người cần siêng năng,<br>Để thỏa mãn điều lợi,<br>Lợi này thỏa mãn rồi,<br>Tu nhẫn không gì hơn.</p>
 <p class="viet">Sau khi Thiên đế Thích cùng với vua A-tu-la Bề-lư-xá-na nghe những gì Phật dạy, hoan hỷ, tùy hỷ làm lễ ra về.</p>
 <p class="viet">Lúc bấy giờ, Thế Tôn bảo các Tỳ-kheo:</p>

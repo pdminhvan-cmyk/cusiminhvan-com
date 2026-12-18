@@ -321,7 +321,7 @@ Ma-nạp không cãi lại mà điềm tĩnh nhắc lại điều ông đã nói
 <div class="kinh"><div class="kinh-head">Kết kinh - MA 151 ¶111</div><div class="kinh-body">
 <p class="han">佛說如是。阿攝惒邏延多那摩納聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết như thị. A-nhiếp-hòa la diên đa na Ma-nạp văn Phật sở thuyết, hoan hỷ phụng hành.</p>
-<p class="viet">Phật thuyết như vậy. A-nhiếp-hòa-la-diên-da-na Ma-nạp nghe Phâït thuyết, hoan hỷ phụng hành.</p>
+<p class="viet">Phật thuyết như vậy. A-nhiếp-hòa-la-diên-da-na Ma-nạp nghe Phật thuyết, hoan hỷ phụng hành.</p>
 <span class="kinh-cite">MA 151 - T26 0666c11–c12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma151/vi/tue_sy" target="_blank" rel="noopener">ma151/vi/tue_sy</a>)</span>
 </div></div>
 

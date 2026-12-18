@@ -97,7 +97,7 @@ Lối thứ nhất không theo khuôn "X – tập – diệt – đạo" mà h�
 <p class="viet">Thế nào là biết như thật pháp bất thiện? Các nghiệp chẳng lành của thân, miệng, ý; đó gọi là pháp bất thiện. Biết như thật pháp bất thiện là như vậy.</p>
 <p class="viet">Thế nào là biết như thật bất thiện căn? Ba căn chẳng lành, tham là gốc (căn) chẳng lành, sân là gốc chẳng lành, si là gốc chẳng lành; đó gọi là bất thiện căn. Biết như thật bất thiện căn là như vậy.</p>
 <p class="viet">Thế nào là biết như thật về thiện pháp? Các nghiệp lành của thân, miệng, ý; đó gọi là thiện pháp. Biết như thật về thiện pháp là như vậy.</p>
-<p class="viet">Thế nào là biết như thật về thiện căn? Ba căn lành không tham, không sân, không si; đó gọi là ba thiêïn căn. Biết như thật về thiện căn là như vậy.</p>
+<p class="viet">Thế nào là biết như thật về thiện căn? Ba căn lành không tham, không sân, không si; đó gọi là ba thiện căn. Biết như thật về thiện căn là như vậy.</p>
 <span class="kinh-cite">SA 344 - T99 0094b12–b21 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa344/vi/tue_sy-thang" target="_blank" rel="noopener">sa344/vi/tue_sy-thang</a>)</span>
 </div></div>
 

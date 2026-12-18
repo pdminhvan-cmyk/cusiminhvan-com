@@ -41,7 +41,7 @@ Kinh thuộc **Tương ưng Chất-đa-la** (quyển 21 [Tạp A-hàm](/blog/cat
 <p class="viet">“Này Trưởng giả, hơi thở ra vào là thân hành; có giác, có quán gọi là khẩu hành; tưởng, tư gọi là ý hành.”</p>
 <p class="viet">“Vì sao hơi thở ra vào gọi là thân hành; có giác, có quán gọi là khẩu hành; có tưởng, tư gọi là ý hành? Này Trưởng giả, hơi thở ra vào là pháp của thân, y nơi thân, thuộc nơi thân, nương nơi thân mà chuyển, do đó hơi thở ra vào gọi là thân hành. Vì có giác, có quán nên miệng nói năng, thế nên có giác, có quán gọi là khẩu hành. Tưởng, tư là ý hành. Nương nơi tâm, thuộc về tâm, y tâm mà chuyển, do đó tưởng, tư là ý hành.”</p>
 <p class="viet">Trưởng giả lại hỏi Tôn giả:</p>
-<p class="viet">“Giác, quán rồi phát ra miêïng nói, thế nên giác, quán thuộc về khẩu hành. Tưởng, tư là tâm sở pháp, nương nơi tâm, thuộc nơi tâm mà tưởng chuyển, thế nên tưởng, tư gọi là ý hành.”</p>
+<p class="viet">“Giác, quán rồi phát ra miệng nói, thế nên giác, quán thuộc về khẩu hành. Tưởng, tư là tâm sở pháp, nương nơi tâm, thuộc nơi tâm mà tưởng chuyển, thế nên tưởng, tư gọi là ý hành.”</p>
 <span class="kinh-cite">SA 568 - T99 0150a22–b04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa568/vi/tue_sy-thang" target="_blank" rel="noopener">sa568/vi/tue_sy-thang</a>)</span>
 </div></div>
 
