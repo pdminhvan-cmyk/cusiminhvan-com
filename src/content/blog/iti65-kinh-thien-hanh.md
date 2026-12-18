@@ -66,7 +66,7 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 <p class="viet">Ðiều này đã được Thế Tôn nói đến, đã được bậc A-la-hán nói đến, và tôi đã được nghe:</p>
 <p class="viet">Này các Tỷ-kheo, có ba thiện hành này. Thế nào là ba? Thân thiện hành, ngữ thiện hành, ý thiện hành. Này các Tỷ-kheo, có ba thiện hành này.</p>
 <p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
-<p class="viet"><em>Từ bỏ thân làm ác,<br/>Từ bỏ lời nói ác,<br/>Từ bỏ ý nghĩ ác,<br/>Và bất cứ hạnh gì,<br/>Ðược gọi là hạnh ác,<br/>Không làm các điều ác,<br/>Làm nhiêù những hạnh lành,<br/>Khi thân hoại mạng chung,<br/>Với trí tuệ thù thắng,<br/>Vị ấy được sanh lên,<br/>Trong cảnh giới chư Thiên.</em></p>
+<p class="viet"><em>Từ bỏ thân làm ác,<br/>Từ bỏ lời nói ác,<br/>Từ bỏ ý nghĩ ác,<br/>Và bất cứ hạnh gì,<br/>Ðược gọi là hạnh ác,<br/>Không làm các điều ác,<br/>Làm nhiều những hạnh lành,<br/>Khi thân hoại mạng chung,<br/>Với trí tuệ thù thắng,<br/>Vị ấy được sanh lên,<br/>Trong cảnh giới chư Thiên.</em></p>
 <p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
 <span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">bản gốc</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti65/pli/ms" target="_blank" rel="noopener">bản gốc</a></span>
 </div></div>

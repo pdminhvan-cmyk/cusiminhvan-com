@@ -57,7 +57,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Khi cảm nhận lạc thọ,<br>Thì không biết lạc thọ<br>Bị tham sử sai khiến,<br>Không thấy đường xuất ly.</p>
 <p class="viet">Lúc cảm nhận khổ thọ,<br>Thì không biết khổ thọ<br>Bị sân nhuế sai sử,<br>Không thấy đường xuất ly.</p>
 <p class="viet">Thọ không vui không khổ,<br>Đấng Chánh Giác đã nói,<br>Nếu không khéo quán sát,<br>Quyết không qua bờ kia.</p>
-<p class="viet">Tỳ-kheo cần tinh tấn,<br>Chánh tri không động chuyển,<br>Như tất cả thọ nàyï,<br>Người trí thường hiểu biết.</p>
+<p class="viet">Tỳ-kheo cần tinh tấn,<br>Chánh tri không động chuyển,<br>Như tất cả thọ này,<br>Người trí thường hiểu biết.</p>
 <p class="viet">Người hiểu biết các thọ,<br>Hiện tại hết các lậu,<br>Người trí sáng mạng chung,<br>Không rơi vào các số,<br>Các số đã dứt tuyệt,<br>Thường nhập Niết-bàn lạc.</p>
 <span class="kinh-cite">SA 468 - T99 0119b22–c04 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa468/vi/tue_sy-thang" target="_blank" rel="noopener">sa468/vi/tue_sy-thang</a>)</span>
 </div></div>

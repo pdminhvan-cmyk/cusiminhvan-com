@@ -54,7 +54,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">“Nếu Ưu-bà-tắc nào có thể tự mình đứng vững trong giới nhưng không thể khiến cho người đứng vững trong chánh giới; tự mình giữ tịnh giới, nhưng không thể khiến cho người khác giữ giới có đủ; tự mình làm việc bố thí, nhưng không thể xác lập bố thí nơi người khác; tự mình đi chùa tháp, đến gặp các Sa-môn, nhưng không thể khuyên người khác đi chùa tháp, đến gặp Sa-môn; tự mình chuyên nghe pháp, nhưng không thể khuyên người thích nghe Chánh pháp; nghe Chánh pháp tự mình thọ trì, nhưng không thể khiến người khác thọ trì Chánh pháp; tự mình có thể quán sát nghĩa lý sâu xa, nhưng không thể khuyên người quán sát nghĩa lý sâu xa; tự mình biết pháp sâu xa có thể tùy thuận thực hành hướng đến pháp, thứ pháp, nhưng không thể khuyên người khiến họ tùy thuận thực hành hướng đến pháp, thứ pháp.</p>
 <p class="viet">Này Ma-ha-nam, người thành tựu tám pháp như vậy, thì đó gọi là Ưu-bà-tắc có thể tự an ủy, nhưng không thể an ủy người khác.”</p>
 <p class="viet">Ma-ha-nam bạch Phật:</p>
-<p class="viet">“Bạch Thế Tôn, Ưu-bà-tắc thành tựu bao nhiêu pháp để tự an ủyï và giúp người được an ủy?”</p>
+<p class="viet">“Bạch Thế Tôn, Ưu-bà-tắc thành tựu bao nhiêu pháp để tự an ủy và giúp người được an ủy?”</p>
 <p class="viet">Phật bảo Ma-ha-nam:</p>
 <p class="viet">“Nếu Ưu-bà-tắc nào thành tựu mười sáu pháp, đó gọi là Ưu-bà-tắc tự an ủy và giúp người được an ủy.”</p>
 <p class="viet">“Những gì là mười sáu pháp?</p>

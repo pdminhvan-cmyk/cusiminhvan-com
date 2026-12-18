@@ -175,7 +175,7 @@ Cùng câu hỏi của La-hầu-la, Đức Phật dạy quán lạc thọ mà kh
 <p class="viet">Quyết không qua bờ kia.</p>
 <p class="viet">Tỳ-kheo cần tinh tấn,</p>
 <p class="viet">Chánh tri không động chuyển,</p>
-<p class="viet">Như tất cả thọ nàyï,</p>
+<p class="viet">Như tất cả thọ này,</p>
 <p class="viet">Người trí thường hiểu biết.</p>
 <p class="viet">Người hiểu biết các thọ,</p>
 <p class="viet">Hiện tại hết các lậu,</p>
@@ -249,7 +249,7 @@ Thế Tôn dạy: biển lớn mà người đời gọi là sâu hiểm chỉ l
 <p class="viet">Không thuận cũng không trái.</p>
 <p class="viet">Tỳ-kheo siêng phương tiện,</p>
 <p class="viet">Chánh trí không khuynh động,</p>
-<p class="viet">Đối với các thọ nàyï,</p>
+<p class="viet">Đối với các thọ này,</p>
 <p class="viet">Trí tuệ thường biết rõ.</p>
 <p class="viet">Vì biết rõ các thọ,</p>
 <p class="viet">Hiện tại sạch các lậu,</p>

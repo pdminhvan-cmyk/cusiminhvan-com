@@ -93,7 +93,7 @@ Phật không tránh câu hỏi mà dùng một thí dụ nhà nông mà thôn t
 <p class="viet">“Này thôn trưởng, như đám ruộng trung bình kia, các đệ tử Ưu-bà-tắc và Ưu-bà-di của Ta cũng lại như vậy. Ta cũng vì họ giảng nói Chánh pháp ban đầu, khoảng giữa, sau cùng đều thiện, nghĩa thiện, vị thiện, thanh tịnh thuần nhất, phạm hạnh thanh bạch, khai thị rõ ràng. Sau khi họ nghe pháp xong, nương vào nhà của Ta, đạo của Ta, sự che chở của Ta, bóng mát của Ta, đường hướng của Ta, mà lúc nào cũng dùng tịnh nhãn nhìn theo Ta mà sống và nghĩ như vầy: ‘Những pháp Thế Tôn đã nói ra ta đều thọ trì luôn luôn đem lại cho ta ý nghĩa lợi ích, sống an ổn, an lạc.</p>
 <p class="viet">“Này thôn trưởng, như đám ruộng xấu nhất của nhà nông kia, cũng vậy, Ta vì các dị học ngoại đạo Ni-kiền Tử, cũng vì họ mà nói pháp, pháp ban đầu, khoảng giữa, sau cùng đều thiện, nghĩa thiện, vị thiện, thanh tịnh thuần nhất, phạm hạnh thanh bạch, khai thị rõ ràng. Song đối với những người ít nghe pháp, Ta cũng vì họ mà nói và những người nghe pháp nhiều Ta cũng vì họ mà nói. Nhưng trong số những người này, đối với việc khéo nói pháp của Ta, đạt được một câu pháp mà biết được ý nghĩa của nó, thì cũng lại nhờ nghĩa lợi này mà sống yên ổn an lạc mãi mãi.”</p>
 <p class="viet">Bấy giờ, thôn trưởng bạch Phật:</p>
-<p class="viet">“Thật là kỳ diệu, Thế Tôn! Ngài đã khéo nói thí dụ về ba loại ruộng như vậyï.”</p>
+<p class="viet">“Thật là kỳ diệu, Thế Tôn! Ngài đã khéo nói thí dụ về ba loại ruộng như vậy.”</p>
 <span class="kinh-cite">SA 915 - T99 0231a07–b07 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa915/vi/tue_sy-thang" target="_blank" rel="noopener">sa915/vi/tue_sy-thang</a>)</span>
 </div></div>
 

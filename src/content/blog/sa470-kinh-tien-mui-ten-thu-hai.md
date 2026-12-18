@@ -67,7 +67,7 @@ Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. T
 <p class="viet">Bấy giờ, Đức Thế Tôn nói bài kệ:</p>
 <p class="viet">Đa văn đối khổ vui,<br>Không phải không cảm giác.<br>So với kẻ không học,<br>Người này thật xa khác.</p>
 <p class="viet">Thọ lạc, không buông lung,<br>Gặp khổ không tăng sầu;<br>Khổ vui thảy đều bỏ,<br>Không thuận cũng không trái.</p>
-<p class="viet">Tỳ-kheo siêng phương tiện,<br>Chánh trí không khuynh động,<br>Đối với các thọ nàyï,<br>Trí tuệ thường biết rõ.</p>
+<p class="viet">Tỳ-kheo siêng phương tiện,<br>Chánh trí không khuynh động,<br>Đối với các thọ này,<br>Trí tuệ thường biết rõ.</p>
 <p class="viet">Vì biết rõ các thọ,<br>Hiện tại sạch các lậu,<br>Khi chết không đọa lạc,<br>An trú Đại Niết-bàn.</p>
 <span class="kinh-cite">SA 470 - T99 0120b05–b13 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/sa470/vi/tue_sy-thang" target="_blank" rel="noopener">sa470/vi/tue_sy-thang</a>)</span>
 </div></div>
