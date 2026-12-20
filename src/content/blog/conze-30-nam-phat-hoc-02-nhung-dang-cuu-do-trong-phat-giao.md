@@ -1,6 +1,6 @@
 ---
 title: "Thirty Years of Buddhist Studies (Edward Conze) - Bài 2: Những đấng cứu độ trong Phật giáo"
-description: "Tóm tắt tiểu luận Buddhist Saviours của Edward Conze: Phật giáo có "đấng cứu thế" không, chư Phật và Bồ-tát cứu độ khác quan niệm Kitô giáo ở đâu."
+description: "Tóm tắt tiểu luận Buddhist Saviours của Edward Conze: Phật giáo có \"đấng cứu thế\" không, chư Phật và Bồ-tát cứu độ khác quan niệm Kitô giáo ở đâu."
 pubDate: 2026-12-20T11:02:00+07:00
 category: "kien-thuc-bo-tro"
 subcategory: "truong-phai-nghien-cuu-phat-hoc"
