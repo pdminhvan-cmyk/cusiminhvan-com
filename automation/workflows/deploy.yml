@@ -26,7 +26,7 @@ jobs:
       - run: npm ci --no-audit --no-fund
       - run: npm run build
       - name: Kiem so file (<19500, gioi han Cloudflare Pages 20000)
-        run: n=$(find dist -type f | wc -l); echo "dist: $n file"; test "$n" -lt 19500
+        run: 'n=$(find dist -type f | wc -l); echo "dist $n file"; test "$n" -lt 19500'
       - uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
