@@ -1,0 +1,34 @@
+# Copy vao .github/workflows/deploy.yml. Moi lan push len main (sua bai, them bai bang tay/web) -> build + deploy.
+# Commit cua bot daily-publish (dung GITHUB_TOKEN) KHONG kich hoat workflow nay -> khong deploy 2 lan.
+name: deploy
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['automation/queue/**', 'automation/workflows/**', '**.md']
+  workflow_dispatch:
+concurrency:
+  group: cusi-deploy
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      NODE_OPTIONS: --max-old-space-size=6144
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - run: npm run build
+      - name: Kiem so file (<19500, gioi han Cloudflare Pages 20000)
+        run: n=$(find dist -type f | wc -l); echo "dist: $n file"; test "$n" -lt 19500
+      - uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy dist --project-name=${{ vars.CF_PAGES_PROJECT || 'cusiminhvan-com' }} --branch=main --commit-dirty=true

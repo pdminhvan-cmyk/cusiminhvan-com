@@ -3,7 +3,8 @@ import { getCollection } from 'astro:content';
 import { site } from '../config';
 
 export async function GET(context) {
-  const posts = (await getCollection('blog', ({ data }) => !data.draft))
+  // SEO: chi bai da mo index va da toi ngay (kho index:false / bai hen ngay khong vao RSS)
+  const posts = (await getCollection('blog', ({ data }) => !data.draft && data.index !== false && data.pubDate <= new Date()))
     .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
   return rss({
     title: site.name,

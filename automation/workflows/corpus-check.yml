@@ -1,0 +1,37 @@
+# Copy vao .github/workflows/corpus-check.yml (tuy chon).
+# Kiem trich dan bai kinh MN/MA so voi corpus (check-coverage.mjs) khi co bai mn*/ma* thay doi.
+# Corpus o repo rieng pdminhvan-cmyk/cusiminhvan-corpus (checkout repo thu 2, KHONG dung submodule vi corpus ~420 MB).
+# Neu corpus private: tao fine-grained token chi doc repo corpus, luu secret CORPUS_TOKEN.
+name: corpus-check
+on:
+  pull_request:
+    paths: ['src/content/blog/mn*', 'src/content/blog/ma*']
+  push:
+    branches: [main]
+    paths: ['src/content/blog/mn*', 'src/content/blog/ma*']
+  workflow_dispatch:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/checkout@v4
+        with:
+          repository: pdminhvan-cmyk/cusiminhvan-corpus
+          token: ${{ secrets.CORPUS_TOKEN || github.token }}
+          path: corpus
+          sparse-checkout: |
+            check-coverage.mjs
+            corpus/mn
+            corpus/ma
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: check-coverage cac bai mn/ma vua sua (canh bao, khong chan deploy)
+        run: |
+          for f in $(git diff --name-only HEAD~1 HEAD -- 'src/content/blog/mn*' 'src/content/blog/ma*'); do
+            uid=$(basename "$f" | grep -oE '^(mn|ma)[0-9]+'); [ -z "$uid" ] && continue
+            node corpus/check-coverage.mjs "$uid" "$f" || echo "::warning file=$f::check-coverage FAIL ($uid)"
+          done

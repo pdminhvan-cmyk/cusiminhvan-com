@@ -3,7 +3,7 @@ import { site, categories } from '../config';
 
 // llms.txt — Markdown guide for AI agents (https://llmstxt.org)
 export async function GET() {
-  const posts = (await getCollection('blog', ({ data }) => !data.draft)).sort(
+  const posts = (await getCollection('blog', ({ data }) => !data.draft && data.index !== false)).sort(
     (a, b) => new Date(b.data.pubDate ?? 0) - new Date(a.data.pubDate ?? 0)
   );
 
