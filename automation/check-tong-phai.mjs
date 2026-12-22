@@ -11,6 +11,7 @@ for (const f of fs.readdirSync(Q)) {
   const order = +(s.match(/^order: (\d+)/m) || [])[1]; const pd = (s.match(/^pubDate: (\d{4}-\d\d-\d\d)/m) || [])[1];
   const exp = new Date(start + (order - 1) * 864e5).toISOString().slice(0, 10); if (pd !== exp) err.push(`pubDate ${pd}!=${exp}`);
   for (const m of s.matchAll(/\]\(\/blog\/([^/)]+)\/?\)/g)) if (!blog.has(m[1]) && !qs.has(m[1])) err.push('link ' + m[1]);
+  const hero = (s.match(/^heroImage: "([^"]+)"/m) || [])[1]; if (!hero || !fs.existsSync(path.join(ROOT, 'public', hero))) err.push('hero ' + hero);
   for (const line of s.split('\n')) if (/^\s*- \{ q:/.test(line) && (line.match(/"/g) || []).length !== 4) err.push('faq quote');
   if (err.length) bad++; rows.push(`${String(order).padStart(2)} ${pd} ${f} ${err.join('; ') || 'OK'}`);
 }

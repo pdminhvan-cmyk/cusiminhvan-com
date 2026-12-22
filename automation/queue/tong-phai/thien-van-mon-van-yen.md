@@ -42,7 +42,7 @@ Ngữ lục của Ngài (T1988) chép một bài thượng đường:
 
 ## Đối chiếu các tạng
 
-Ngữ lục Vân Môn do đệ tử ghi chép; Tương truyền Ngài cấm ghi lời giảng, nên có người ghi lén trên áo giấy (giai thoại, chưa xác minh). Không có tương đương ngoài Hán văn.
+Ngữ lục Vân Môn do đệ tử ghi chép; tương truyền Ngài cấm ghi lời giảng, nên có người ghi lén trên áo giấy (giai thoại, chưa xác minh). Không có tương đương ngoài Hán văn.
 
 ## Bài học cho người học Phật hôm nay
 
