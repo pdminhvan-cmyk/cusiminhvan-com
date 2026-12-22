@@ -7,8 +7,8 @@ subcategory: "lich-su-phat-giao-trung-quoc"
 tags: ["thái hư","tự truyện","tiểu sử","lịch sử phật giáo trung quốc","tác phẩm"]
 author: "Thái Hư"
 work: "Thái Hư tự truyện (太虛自傳)"
-heroImage: "/images/posts/thai-hu-dai-su-hero-v1.webp"
-heroAlt: "Minh họa loạt bài về Đại sư Thái Hư và Thái Hư Đại sư Toàn thư"
+heroImage: "/images/posts/thai-hu-11-thai-hu-tu-truyen-hero-v2.webp"
+heroAlt: "Chân dung Đại sư Thái Hư (太虛大師, 1890–1947) - Thái Hư tự truyện"
 source: "Thái Hư, 太虛自傳, Thái Hư Đại sư Toàn thư, Đệ thập cửu biên Văn tùng (CBETA TX0019, quyển 18, TX29n0019_p0163)"
 draft: false
 index: false

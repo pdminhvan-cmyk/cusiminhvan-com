@@ -7,8 +7,8 @@ subcategory: "lich-su-phat-giao-trung-quoc"
 tags: ["thái hư","nhân viên phật tức thành","chân hiện thực","nhân sinh phật giáo","khế lý khế cơ","tác phẩm"]
 author: "Thái Hư"
 work: "Tức nhân thành Phật đích chân hiện thực luận (即人成佛的真現實論)"
-heroImage: "/images/posts/thai-hu-dai-su-hero-v1.webp"
-heroAlt: "Minh họa loạt bài về Đại sư Thái Hư và Thái Hư Đại sư Toàn thư"
+heroImage: "/images/posts/thai-hu-08-tuc-nhan-thanh-phat-chan-hien-thuc-luan-hero-v2.webp"
+heroAlt: "Chân dung Đại sư Thái Hư (太虛大師, 1890–1947) - Tức nhân thành Phật đích chân hiện thực luận"
 source: "Thái Hư, 即人成佛的真現實論, Thái Hư Đại sư Toàn thư, Đệ thập tứ biên Chi luận (CBETA TX0014, quyển 7, TX24n0014_pa457)"
 draft: false
 index: false

@@ -7,8 +7,8 @@ subcategory: "lich-su-phat-giao-trung-quoc"
 tags: ["thái hư","khế lý khế cơ","tự lợi lợi tha","đại thừa","tác phẩm"]
 author: "Thái Hư"
 work: "Phật thừa tông yếu luận (佛乘宗要論)"
-heroImage: "/images/posts/thai-hu-dai-su-hero-v1.webp"
-heroAlt: "Minh họa loạt bài về Đại sư Thái Hư và Thái Hư Đại sư Toàn thư"
+heroImage: "/images/posts/thai-hu-03-phat-thua-tong-yeu-luan-hero-v2.webp"
+heroAlt: "Chân dung Đại sư Thái Hư (太虛大師, 1890–1947) - Phật thừa tông yếu luận"
 source: "Thái Hư, 佛乘宗要論, Thái Hư Đại sư Toàn thư, Đệ nhất biên Phật pháp tổng học (CBETA TX0001, quyển 4, TX01n0001_p0109)"
 draft: false
 index: false

@@ -7,8 +7,8 @@ subcategory: "lich-su-phat-giao-trung-quoc"
 tags: ["thái hư","tiểu sử","chấn hưng phật giáo","nhân sinh phật giáo","lịch sử phật giáo trung quốc","tác giả"]
 author: "Thái Hư"
 work: "Thái Hư Đại sư Toàn thư (太虛大師全書)"
-heroImage: "/images/posts/thai-hu-dai-su-hero-v1.webp"
-heroAlt: "Minh họa loạt bài về Đại sư Thái Hư và Thái Hư Đại sư Toàn thư"
+heroImage: "/images/posts/thai-hu-00-tieu-su-dai-su-thai-hu-hero-v2.webp"
+heroAlt: "Chân dung Đại sư Thái Hư (太虛大師, 1890–1947) - Tiểu sử và tổng quan sự nghiệp"
 source: "Thái Hư, 太虛自傳 và 我的佛教改進運動略史, Thái Hư Đại sư Toàn thư, Đệ thập cửu biên Văn tùng (CBETA TX0019, quyển 18 và 10); tham khảo Phật Quang Đại Từ Điển, mục 太虛"
 draft: false
 index: false

@@ -7,8 +7,8 @@ subcategory: "lich-su-phat-giao-trung-quoc"
 tags: ["thái hư","chân hiện thực","nhân minh","duy thức","triết học phật giáo","tác phẩm"]
 author: "Thái Hư"
 work: "Chân hiện thực luận (真現實論)"
-heroImage: "/images/posts/thai-hu-dai-su-hero-v1.webp"
-heroAlt: "Minh họa loạt bài về Đại sư Thái Hư và Thái Hư Đại sư Toàn thư"
+heroImage: "/images/posts/thai-hu-04-chan-hien-thuc-luan-hero-v2.webp"
+heroAlt: "Chân dung Đại sư Thái Hư (太虛大師, 1890–1947) - Chân hiện thực luận"
 source: "Thái Hư, 真現實論宗依論, Thái Hư Đại sư Toàn thư, Đệ thập nhất biên Tông y luận (CBETA TX0011); Đệ thập nhị biên Tông thể luận (TX0012); Đệ thập tam biên Tông dụng luận (TX0013)"
 draft: false
 index: false

@@ -7,8 +7,8 @@ subcategory: "lich-su-phat-giao-trung-quoc"
 tags: ["thái hư","nhân gian tịnh độ","tịnh độ","di lặc","tác phẩm"]
 author: "Thái Hư"
 work: "Kiến thiết nhân gian Tịnh độ luận (建設人間淨土論)"
-heroImage: "/images/posts/thai-hu-dai-su-hero-v1.webp"
-heroAlt: "Minh họa loạt bài về Đại sư Thái Hư và Thái Hư Đại sư Toàn thư"
+heroImage: "/images/posts/thai-hu-07-kien-thiet-nhan-gian-tinh-do-luan-hero-v2.webp"
+heroAlt: "Chân dung Đại sư Thái Hư (太虛大師, 1890–1947) - Kiến thiết nhân gian Tịnh độ luận"
 source: "Thái Hư, 建設人間淨土論, Thái Hư Đại sư Toàn thư, Đệ thập tứ biên Chi luận (CBETA TX0014, quyển 5, TX24n0014_pa349)"
 draft: false
 index: false

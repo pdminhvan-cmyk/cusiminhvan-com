@@ -7,8 +7,8 @@ subcategory: "lich-su-phat-giao-trung-quoc"
 tags: ["thái hư","khái luận phật học","giáo trình","mân nam phật học viện","tác phẩm"]
 author: "Thái Hư"
 work: "Phật học khái luận (佛學概論)"
-heroImage: "/images/posts/thai-hu-dai-su-hero-v1.webp"
-heroAlt: "Minh họa loạt bài về Đại sư Thái Hư và Thái Hư Đại sư Toàn thư"
+heroImage: "/images/posts/thai-hu-05-phat-hoc-khai-luan-hero-v2.webp"
+heroAlt: "Chân dung Đại sư Thái Hư (太虛大師, 1890–1947) - Phật học khái luận"
 source: "Thái Hư, 佛學概論, Thái Hư Đại sư Toàn thư, Đệ nhất biên Phật pháp tổng học (CBETA TX0001, quyển 1, TX01n0001_p0001)"
 draft: false
 index: false

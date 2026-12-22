@@ -7,8 +7,8 @@ subcategory: "lich-su-phat-giao-trung-quoc"
 tags: ["thái hư","tăng chế","cải cách tăng đoàn","chấn hưng phật giáo","tác phẩm"]
 author: "Thái Hư"
 work: "Chỉnh lý Tăng-già chế độ luận (整理僧伽制度論)"
-heroImage: "/images/posts/thai-hu-dai-su-hero-v1.webp"
-heroAlt: "Minh họa loạt bài về Đại sư Thái Hư và Thái Hư Đại sư Toàn thư"
+heroImage: "/images/posts/thai-hu-02-chinh-ly-tang-gia-che-do-luan-hero-v2.webp"
+heroAlt: "Chân dung Đại sư Thái Hư (太虛大師, 1890–1947) - Chỉnh lý Tăng-già chế độ luận"
 source: "Thái Hư, 整理僧伽制度論, Thái Hư Đại sư Toàn thư, Đệ cửu biên Chế nghị (CBETA TX0009, quyển 1, TX17n0009_p0001); 我的佛教改進運動略史 (CBETA TX0019, quyển 10)"
 draft: false
 index: false

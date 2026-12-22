@@ -7,8 +7,8 @@ subcategory: "lich-su-phat-giao-trung-quoc"
 tags: ["thái hư","chấn hưng phật giáo","lịch sử phật giáo trung quốc","tăng giáo dục","tác phẩm"]
 author: "Thái Hư"
 work: "Ngã đích Phật giáo cải tiến vận động lược sử (我的佛教改進運動略史)"
-heroImage: "/images/posts/thai-hu-dai-su-hero-v1.webp"
-heroAlt: "Minh họa loạt bài về Đại sư Thái Hư và Thái Hư Đại sư Toàn thư"
+heroImage: "/images/posts/thai-hu-09-luoc-su-van-dong-cai-tien-phat-giao-hero-v2.webp"
+heroAlt: "Chân dung Đại sư Thái Hư (太虛大師, 1890–1947) - Ngã đích Phật giáo cải tiến vận động lược sử"
 source: "Thái Hư, 我的佛教改進運動略史, Thái Hư Đại sư Toàn thư, Đệ thập cửu biên Văn tùng (CBETA TX0019, quyển 10, TX29n0019_p0067)"
 draft: false
 index: false

@@ -7,8 +7,8 @@ subcategory: "lich-su-phat-giao-trung-quoc"
 tags: ["thái hư","toàn thư","cbeta","tác phẩm","lịch sử phật giáo trung quốc"]
 author: "Thái Hư"
 work: "Thái Hư Đại sư Toàn thư (太虛大師全書)"
-heroImage: "/images/posts/thai-hu-dai-su-hero-v1.webp"
-heroAlt: "Minh họa loạt bài về Đại sư Thái Hư và Thái Hư Đại sư Toàn thư"
+heroImage: "/images/posts/thai-hu-01-thai-hu-dai-su-toan-thu-hero-v2.webp"
+heroAlt: "Chân dung Đại sư Thái Hư (太虛大師, 1890–1947) - Tổng quan Thái Hư Đại sư Toàn thư"
 source: "Thái Hư Đại sư Toàn thư, bản CBETA bộ TX (TX0001-TX0020, 32 tập), dữ liệu do Ấn Thuận Văn giáo Cơ kim hội cung cấp"
 draft: false
 index: false

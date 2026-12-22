@@ -7,8 +7,8 @@ subcategory: "lich-su-phat-giao-trung-quoc"
 tags: ["thái hư","nhân sinh phật giáo","nhân gian phật giáo","ngũ thừa","tác phẩm"]
 author: "Thái Hư"
 work: "Nhân sinh Phật giáo (人生佛教)"
-heroImage: "/images/posts/thai-hu-dai-su-hero-v1.webp"
-heroAlt: "Minh họa loạt bài về Đại sư Thái Hư và Thái Hư Đại sư Toàn thư"
+heroImage: "/images/posts/thai-hu-10-nhan-sinh-phat-giao-hero-v2.webp"
+heroAlt: "Chân dung Đại sư Thái Hư (太虛大師, 1890–1947) - Nhân sinh Phật giáo"
 source: "Thái Hư, 人生佛教, Thái Hư Đại sư Toàn thư, Đệ thập tứ biên Chi luận (CBETA TX0014, quyển 8, TX24n0014_pa465); 人生佛教之目的, Đệ nhị biên Ngũ thừa cộng học (CBETA TX0002, quyển 20, TX03n0002_pa234)"
 draft: false
 index: false

@@ -7,8 +7,8 @@ subcategory: "lich-su-phat-giao-trung-quoc"
 tags: ["thái hư","chấn hưng phật giáo","hải triều âm","lịch sử phật giáo việt nam","hội phật học","khánh hòa"]
 author: "Thái Hư"
 work: "Thái Hư Đại sư Toàn thư (太虛大師全書)"
-heroImage: "/images/posts/thai-hu-dai-su-hero-v1.webp"
-heroAlt: "Minh họa loạt bài về Đại sư Thái Hư và Thái Hư Đại sư Toàn thư"
+heroImage: "/images/posts/thai-hu-12-anh-huong-chan-hung-phat-giao-viet-nam-hero-v2.webp"
+heroAlt: "Chân dung Đại sư Thái Hư (太虛大師, 1890–1947) - Ảnh hưởng tới phong trào chấn hưng Phật giáo Việt Nam"
 source: "Thái Hư, 佛學概論 (CBETA TX0001, quyển 1) và 我的佛教改進運動略史 (CBETA TX0019, quyển 10); tham khảo các công trình sử Phật giáo Việt Nam cận đại (Nguyễn Lang, Việt Nam Phật giáo sử luận, tập 3)"
 draft: false
 index: false

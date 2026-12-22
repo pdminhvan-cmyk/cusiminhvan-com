@@ -7,8 +7,8 @@ subcategory: "lich-su-phat-giao-trung-quoc"
 tags: ["thái hư","duy thức","pháp tướng","triết học phật giáo","tác phẩm"]
 author: "Thái Hư"
 work: "Pháp tướng Duy thức học khái luận (法相唯識學概論)"
-heroImage: "/images/posts/thai-hu-dai-su-hero-v1.webp"
-heroAlt: "Minh họa loạt bài về Đại sư Thái Hư và Thái Hư Đại sư Toàn thư"
+heroImage: "/images/posts/thai-hu-06-phap-tuong-duy-thuc-hoc-khai-luan-hero-v2.webp"
+heroAlt: "Chân dung Đại sư Thái Hư (太虛大師, 1890–1947) - Pháp tướng Duy thức học khái luận"
 source: "Thái Hư, 法相唯識學概論, Thái Hư Đại sư Toàn thư, Đệ lục biên Pháp tướng duy thức học (CBETA TX0006, quyển 19, TX09n0006_p1149)"
 draft: false
 index: false
