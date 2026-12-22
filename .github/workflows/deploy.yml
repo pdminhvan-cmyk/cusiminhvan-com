@@ -2,7 +2,8 @@ name: deploy
 on:
   push:
     branches: [main]
-    paths-ignore: ['automation/queue/**', 'automation/workflows/**', '**.md']
+    # Chi bo qua hang doi chua dang + ghi chu o goc repo. Moi thay doi src/** (ke ca bai .md), public/** deu deploy.
+    paths-ignore: ['automation/queue/**', 'automation/workflows/**', '*.md', 'docs/**']
   workflow_dispatch:
 concurrency:
   group: cusi-deploy
