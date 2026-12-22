@@ -72,6 +72,10 @@ const inSite = new Set(fs.readdirSync(BLOG).filter(f => /\.mdx?$/.test(f)).map(f
 const plan = parseCsv(fs.readFileSync(path.join(Q, 'PLAN.csv'), 'utf8'));
 const seas = new Map(parseCsv(fs.readFileSync(path.join(Q, 'seasonal.csv'), 'utf8')).map(r => [r.slug, r]));
 let pending = plan.filter(r => !inSite.has(r.slug) && fs.existsSync(path.join(Q, 'seo', r.slug + '.md')));
+// Hang doi 2 (doc lap): luong "Tong phai va cac vi sang lap" - automation/queue/tong-phai/<slug>.md, 1 bai/ngay theo 'order', tu ngay 'start' trong frontmatter queue.
+const TP_DIR = path.join(Q, 'tong-phai');
+const TP_N = Number(process.env.CUSI_TP_PER_DAY || '1');
+let tpPend = fs.existsSync(TP_DIR) ? fs.readdirSync(TP_DIR).filter(f => f.endsWith('.md')).map(f => { const { g } = readFm(path.join(TP_DIR, f)); return { slug: f.replace(/\.md$/, ''), order: Number(g('order') || 999), start: g('tpStart') || '0000' }; }).filter(r => !inSite.has(r.slug)).sort((a, b) => a.order - b.order) : [];
 const kho = [];
 for (const f of fs.readdirSync(BLOG)) {
   if (!/\.mdx?$/.test(f)) continue;
@@ -101,7 +105,9 @@ for (let d = 0; d < DAYS; d++) {
   pending = pending.filter(r => !seo.includes(r.slug));
   const flip = seoExhausted(pending) ? kho.slice(khoPos, khoPos + KHO_N) : [];
   khoPos += flip.length;
-  plans.push({ day, seo, flip });
+  const tp = tpPend.filter(r => day >= r.start).slice(0, TP_N).map(r => r.slug);
+  tpPend = tpPend.filter(r => !tp.includes(r.slug));
+  plans.push({ day, seo, flip, tp });
 }
 // thong ke dai han
 {
@@ -117,7 +123,7 @@ for (let d = 0; d < DAYS; d++) {
   log(`Hom nay (gio VN) ${TODAY}. Bai SEO cho: ${plan.filter(r => !inSite.has(r.slug)).length} (theo mua: ${[...seas.keys()].filter(s => !inSite.has(s)).length}); da dang: ${plan.filter(r => inSite.has(r.slug)).length}. Kho index:false: ${kho.length}.`);
   log(`Du kien: het bai SEO thuong ${exhaustDay || '?'}; bai theo mua cuoi ${lastSeo || '-'}; mo index kho tu ${startKho || '?'} den ${khoDone || '?'} (${KHO_N}/ngay).`);
 }
-for (const p of plans) log(`${p.day}: SEO [${p.seo.join(', ') || '-'}]` + (p.flip.length ? ` | mo index ${p.flip.length}: ${p.flip.map(k => k.slug).join(', ')}` : ''));
+for (const p of plans) log(`${p.day}: SEO [${p.seo.join(', ') || '-'}] | TONG-PHAI [${p.tp.join(', ') || '-'}]` + (p.flip.length ? ` | mo index ${p.flip.length}: ${p.flip.map(k => k.slug).join(', ')}` : ''));
 
 if (DRY) { if (SUMMARY) fs.appendFileSync(SUMMARY, '```\n' + out.join('\n') + '\n```\n'); process.exit(0); }
 
@@ -144,6 +150,11 @@ for (const s of t0.seo) {
   t = t.replace(/^pubDate:.*$/m, `pubDate: ${pubDate}`).replace(/^index:\s*false\s*\n/m, '').replace(/^draft:\s*true\s*$/m, 'draft: false');
   fs.writeFileSync(path.join(BLOG, s + '.md'), t);
 }
+for (const s of t0.tp) {
+  let t = fs.readFileSync(path.join(TP_DIR, s + '.md'), 'utf8').replace(/^\uFEFF/, '').replace(/\r\n/g, '\n');
+  t = t.replace(/^pubDate:.*$/m, `pubDate: ${pubDate}`).replace(/^index:\s*false\s*\n/m, '').replace(/^tpStart:.*\n/m, '').replace(/^draft:\s*true\s*$/m, 'draft: false');
+  fs.writeFileSync(path.join(BLOG, s + '.md'), t);
+}
 for (const k of t0.flip) {
   const f = path.join(BLOG, k.file);
   const raw = fs.readFileSync(f, 'utf8'); const bom = raw.startsWith('\uFEFF') ? '\uFEFF' : '';
@@ -152,6 +163,7 @@ for (const k of t0.flip) {
   if (k.pub && new Date(k.pub) > new Date()) t = t.replace(/^pubDate:.*$/m, `pubDate: ${pubDate}`);
   fs.writeFileSync(f, bom + t);
 }
+t0.seo = [...t0.seo, ...t0.tp];
 const changed = [...t0.seo.map(s => `src/content/blog/${s}.md`), ...t0.flip.map(k => `src/content/blog/${k.file}`)];
 fs.writeFileSync(path.join(ROOT, 'automation', 'last-run.json'), JSON.stringify({ day: t0.day, seo: t0.seo, flip: t0.flip.map(k => k.slug), urls: [...t0.seo, ...t0.flip.map(k => k.slug)].map(s => `${SITE}/blog/${s}/`) }, null, 1));
 log(`AP DUNG: ${changed.length} file thay doi.`);
