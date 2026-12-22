@@ -25,11 +25,14 @@ tpStart: 2026-12-23
 
 Thời Đức Phật, nhiều nền văn hóa chỉ đòi hỏi người vợ. Kinh Thi-ca-la-việt đáng chú ý vì đặt bổn phận cho người chồng trước:
 
-> Này Gia chủ tử, có năm cách, người chồng phải đối xử với vợ như phương Tây: Kính trọng vợ, không bất kính đối với vợ; trung thành với vợ; giao quyền hành cho vợ; sắm đồ nữ trang với vợ; Này Gia chủ tử, được chồng đối xử như phương Tây theo năm cách như vậy, người vợ có lòng thương tưởng chồng theo năm cách: Thi hành tốt đẹp bổn phận của mình; khéo tiếp đón bà con; trung thành với chồng; khéo gìn giữ tài sản của chồng; khéo léo và nhanh nhẹn làm mọi công việc.
->
-> - Kinh Giáo thọ Thi-ca-la-việt (DN 31), bản Việt HT. Thích Minh Châu, trích bài [Kinh Giáo Thọ Thi-ca-la-việt (DN 31) - Phần 2/2: Bạn thật, bạn giả và sáu phương](/blog/dn31-kinh-giao-tho-thi-ca-la-viet-singala-phan-2/).
+<div class="kinh"><div class="kinh-head">Kinh Giáo thọ Thi-ca-la-việt - DN31 (trích)</div><div class="kinh-body">
+<p class="viet">Này Gia chủ tử, có năm cách, người chồng phải đối xử với vợ như phương Tây: Kính trọng vợ, không bất kính đối với vợ; trung thành với vợ; giao quyền hành cho vợ; sắm đồ nữ trang với vợ; Này Gia chủ tử, được chồng đối xử như phương Tây theo năm cách như vậy, người vợ có lòng thương tưởng chồng theo năm cách: Thi hành tốt đẹp bổn phận của mình; khéo tiếp đón bà con; trung thành với chồng; khéo gìn giữ tài sản của chồng; khéo léo và nhanh nhẹn làm mọi công việc.</p>
+<span class="kinh-cite">Kinh Giáo thọ Thi-ca-la-việt (DN 31), bản Việt HT. Thích Minh Châu, trích bài <a href="/blog/dn31-kinh-giao-tho-thi-ca-la-viet-singala-phan-2/">Kinh Giáo Thọ Thi-ca-la-việt (DN 31) - Phần 2/2: Bạn thật, bạn giả và sáu phương</a> · <a href="https://suttacentral.net/dn31/vi/minh_chau" target="_blank" rel="noopener">SuttaCentral DN31</a></span>
+</div></div>
 
 Năm điều phía chồng: kính trọng, trung thành, giao quyền, chăm lo. Năm điều phía vợ: làm tốt bổn phận, khéo tiếp bà con, trung thành, giữ gìn tài sản, siêng năng. Đặt cạnh nhau, ta thấy một hôn nhân dựa trên tôn trọng và tin tưởng.
+
+<img src="/images/posts/mn87-mallika-vua-v1.webp" alt="Minh hoạ: Hoàng hậu Mallikā ngồi chắp lời vấn đáp vua Pasenadi đang ngồi trên ngai thấp, bên ngọn đèn dầu trong hoàng cung — Kinh Ái Sanh, MN87 (ảnh dùng chung)" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
 ## Mong gặp nhau cả đời sau
 
@@ -48,6 +51,8 @@ Năm điều phía chồng: kính trọng, trung thành, giao quyền, chăm lo.
 Kinh nói với bà Sujātā, nhưng ai cũng tự soi được: tôi đang là người bạn đời như một người mẹ chăm sóc, như người chị thân tình, như người bạn hiểu ý, hay như người chủ hà khắc? Người chồng cũng có thể tự hỏi điều tương tự.
 
 ## Bốn thói quen cho vợ chồng
+
+<img src="/images/posts/vo-chong-hoa-hop-theo-loi-phat-day-so-do-cac-buoc-v1.webp" alt="Sơ đồ các bước: Bốn thói quen cho vợ chồng – Kính trọng trong lời nói → Trung thành cả trong ý nghĩ → Bàn bạc tài chính minh bạch → Cùng nuôi một điều lành" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
 1. **Kính trọng trong lời nói**: không chê bai nhau trước mặt con cái, họ hàng.
 2. **Trung thành cả trong ý nghĩ**: như cha Nakula nói, không xâm phạm "cho đến ý nghĩ cũng không". Ngày nay gồm cả tin nhắn, mạng xã hội.

@@ -29,11 +29,14 @@ tpStart: 2026-12-23
 
 Kệ này không bảo đừng thương. Nó giải thích vì sao thương nhiều thì đau nhiều: ta đã gắn người ấy vào "của ta". Hiểu điều này không xóa nỗi đau ngay, nhưng giúp ta không thêm câu hỏi "tại sao trời bất công với tôi".
 
+<img src="/images/posts/ma216-ba-la-mon-khoc-v1.webp" alt="Minh hoạ: người Bà-la-môn mất con một quỳ khóc bên bãi tha ma rồi tìm đến Đức Phật trong rừng Thắng, vườn Cấp Cô Độc — Kinh Ái Sanh, MA216 (ảnh dùng chung)" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
+
 ## Mọi thân yêu đều phải xa lìa
 
-> … “Ta phải bị chết, không thoát khỏi chết” là sự kiện cần phải thường xuyên quán sát bởi nữ nhân hay nam nhân, bởi tại gia hay xuất gia. “Tất cả pháp khả ái, khả ý đối với ta sẽ phải đổi khác, sẽ phải biến diệt”, là sự kiện cần phải thường xuyên quán sát bởi nữ nhân hay nam nhân, bởi tại gia hay xuất gia. …
->
-> - Kinh Năm điều cần quán sát (AN 5.57), bản Việt HT. Thích Minh Châu, trích bài [Kinh Năm Điều Cần Quán Sát (AN 5.57): Già, bệnh, chết, chia lìa, nghiệp](/blog/an5-57-kinh-nam-dieu-can-quan-sat-abhinhapaccavekkhitabbathana/).
+<div class="kinh"><div class="kinh-head">Kinh Năm điều cần quán sát - AN5.57 (trích)</div><div class="kinh-body">
+<p class="viet">… “Ta phải bị chết, không thoát khỏi chết” là sự kiện cần phải thường xuyên quán sát bởi nữ nhân hay nam nhân, bởi tại gia hay xuất gia. “Tất cả pháp khả ái, khả ý đối với ta sẽ phải đổi khác, sẽ phải biến diệt”, là sự kiện cần phải thường xuyên quán sát bởi nữ nhân hay nam nhân, bởi tại gia hay xuất gia. …</p>
+<span class="kinh-cite">Kinh Năm điều cần quán sát (AN 5.57), bản Việt HT. Thích Minh Châu, trích bài <a href="/blog/an5-57-kinh-nam-dieu-can-quan-sat-abhinhapaccavekkhitabbathana/">Kinh Năm Điều Cần Quán Sát (AN 5.57): Già, bệnh, chết, chia lìa, nghiệp</a> · <a href="https://suttacentral.net/an5.57/vi/minh_chau" target="_blank" rel="noopener">SuttaCentral AN5.57</a></span>
+</div></div>
 
 Cũng kinh này nói điều thứ tư: mọi vật khả ái, thân yêu đều phải biến đổi, xa lìa. Người thường quán điều ấy khi còn bên nhau sẽ biết trân trọng từng ngày, và khi chia tay ít ân hận hơn.
 
@@ -46,6 +49,8 @@ Cũng kinh này nói điều thứ tư: mọi vật khả ái, thân yêu đều
 Bài kệ này nhắc người còn sống: điều tốt muốn làm cho người thân, hãy làm hôm nay.
 
 ## Những việc giúp đi qua tang thương
+
+<img src="/images/posts/mat-nguoi-than-doi-dien-noi-dau-mat-mat-so-do-cac-buoc-v1.webp" alt="Sơ đồ các bước: Những việc giúp đi qua tang thương – Cho phép mình buồn → Lo hậu sự trong tĩnh lặng → Hồi hướng phước → Giữ nếp sống cơ bản → Chuyển tình thương → Hàng ngày ngồi yên vài phút" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
 1. **Cho phép mình buồn.** Không ép mình "phải mạnh mẽ" trước mọi người.
 2. **Lo hậu sự trong tĩnh lặng.** Tránh ồn ào, sát sanh, ăn uống linh đình; nên tụng kinh, niệm Phật, làm việc thiện.

@@ -35,15 +35,20 @@ Nhiều người chờ "khi nào giàu sẽ làm từ thiện". Kệ này nói n
 
 Bố thí trước hết là luyện tâm: mỗi lần cho đi là một lần nới lỏng bàn tay nắm chặt.
 
+<img src="/images/posts/mn58-dua-be-v1.webp" alt="Minh hoạ: trong nhà Vương tử Abhaya sau bữa cơm cúng dường, Đức Phật ngồi trên chỗ đã soạn sẵn, ba vị Tỷ-kheo ngồi phía sau; Vương tử ngồi ghế thấp, ôm đứa bé trong lòng, Đức Phật đưa tay về phía đứa bé (ảnh dùng chung)" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
+
 ## Bố thí không cần tiền
 
-> … Này các Tỷ-kheo, vị Thánh đệ tử từ bỏ sát sanh, đem cho không sợ hãi cho vô lượng chúng sanh, đem cho không hận thù cho vô lượng chúng sanh, đem cho không hại cho vô lượng chúng sanh; sau khi cho vô lượng chúng sanh, không sợ hãi, không hận thù, không hại, vị ấy sẽ được san sẻ vô lượng không sợ hãi, không hận thù, không hại. Này các Tỷ-kheo, đây là bố thí thứ nhất, là đại bố thí, được biết là tối sơ, được biết là lâu ngày … không bị những Sa-môn, những Bà-la-môn có trí khinh thường. …
->
-> - Kinh Nguồn sanh phước (AN 8.39), bản Việt HT. Thích Minh Châu, trích bài [Kinh Nguồn Sanh Phước (AN 8.39): Ba quy y và năm đại thí](/blog/an8-39-kinh-nguon-sanh-phuoc-abhisanda/).
+<div class="kinh"><div class="kinh-head">Kinh Nguồn sanh phước - AN8.39 (trích)</div><div class="kinh-body">
+<p class="viet">… Này các Tỷ-kheo, vị Thánh đệ tử từ bỏ sát sanh, đem cho không sợ hãi cho vô lượng chúng sanh, đem cho không hận thù cho vô lượng chúng sanh, đem cho không hại cho vô lượng chúng sanh; sau khi cho vô lượng chúng sanh, không sợ hãi, không hận thù, không hại, vị ấy sẽ được san sẻ vô lượng không sợ hãi, không hận thù, không hại. Này các Tỷ-kheo, đây là bố thí thứ nhất, là đại bố thí, được biết là tối sơ, được biết là lâu ngày … không bị những Sa-môn, những Bà-la-môn có trí khinh thường. …</p>
+<span class="kinh-cite">Kinh Nguồn sanh phước (AN 8.39), bản Việt HT. Thích Minh Châu, trích bài <a href="/blog/an8-39-kinh-nguon-sanh-phuoc-abhisanda/">Kinh Nguồn Sanh Phước (AN 8.39): Ba quy y và năm đại thí</a> · <a href="https://suttacentral.net/an8.39/vi/minh_chau" target="_blank" rel="noopener">SuttaCentral AN8.39</a></span>
+</div></div>
 
 Kinh gọi việc giữ giới là "đại bố thí": người không sát hại, không trộm cắp, không dối trá đem đến sự an toàn cho mọi người quanh mình.
 
 ## Thiện nguyện đúng cách: sáu gợi ý
+
+<img src="/images/posts/bo-thi-lam-thien-nguyen-dung-cach-so-do-cac-buoc-v1.webp" alt="Sơ đồ các bước: Thiện nguyện đúng cách: sáu gợi ý – Đều đặn hơn lớn lao → Tìm hiểu nơi nhận → Cho đúng nhu cầu → Giữ phẩm giá người nhận → Cho với tâm vui → Không bố thí vượt sức" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
 1. **Đều đặn hơn lớn lao.** Một khoản nhỏ mỗi tháng tốt hơn một lần lớn rồi thôi. Xem phần quỹ trong [bài tiền bạc và chánh mạng](/blog/tien-bac-chanh-mang-quan-ly-tai-chinh-theo-phat-giao/).
 2. **Tìm hiểu nơi nhận.** Ưu tiên tổ chức minh bạch, có báo cáo; hoặc giúp trực tiếp người mình biết rõ hoàn cảnh.

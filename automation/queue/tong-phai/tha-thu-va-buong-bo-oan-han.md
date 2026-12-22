@@ -27,15 +27,18 @@ tpStart: 2026-12-23
 >
 > - Kệ trong Kinh Tùy phiền não (MN 128), bản Việt HT. Thích Minh Châu, trích bài [MN128 — Kinh Tùy Phiền Não (Upakkilesa Sutta)](/blog/mn128-kinh-tuy-phien-nao/).
 
-> “Nó mắng tôi, đánh tôi!<br>Nó hại tôi, cướp tôi!”<br>Không ôm oán niệm ấy,<br>Hận thù sẽ tự nguôi.
->
-> - Kinh Tùy phiền não (MN 128), trích bài [MN128 — Kinh Tùy Phiền Não (Upakkilesa Sutta)](/blog/mn128-kinh-tuy-phien-nao/).
+<div class="kinh"><div class="kinh-head">Kinh Tùy phiền não - MN128 (trích)</div><div class="kinh-body">
+<p class="viet">“Nó mắng tôi, đánh tôi!<br>Nó hại tôi, cướp tôi!”<br>Không ôm oán niệm ấy,<br>Hận thù sẽ tự nguôi.</p>
+<span class="kinh-cite">Kinh Tùy phiền não (MN 128), trích bài <a href="/blog/mn128-kinh-tuy-phien-nao/">MN128 — Kinh Tùy Phiền Não (Upakkilesa Sutta)</a> · <a href="https://suttacentral.net/mn128/vi/minh_chau" target="_blank" rel="noopener">SuttaCentral MN128</a></span>
+</div></div>
 
 Chuyện tổn thương có thể chỉ xảy ra một lần, nhưng ta kể lại nó trong đầu hàng trăm lần. Mỗi lần kể là một lần bị tổn thương lại. Đức Phật không nói chuyện ấy không có; Ngài nói đừng "ôm" nó.
 
 > Với hận diệt hận thù,<br>Đời này không có được.<br>Không hận diệt hận thù,<br>Là định luật ngàn thu.
 >
 > - Kinh Pháp Cú, kệ 5, trích bài [Hận thù không dứt được hận thù (Pháp Cú 5)](/blog/phap-cu-5-han-thu-khong-dut-han-thu/).
+
+<img src="/images/posts/mn103-hoa-giai-v1.webp" alt="Minh hoạ: một Tỷ-kheo được cử đến khuyên nhủ hai nhóm Tỷ-kheo đang bất đồng, mong hai bên thôi tranh cãi (ảnh dùng chung)" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
 ## Năm cách gỡ oán theo Kinh Trừ hận
 
@@ -52,6 +55,8 @@ Năm cách: tu từ, tu bi, tu xả, không nghĩ tới, và nhớ người kia 
 Hiểu như vậy, ta không cần làm người trừng phạt. Việc người ấy làm, họ sẽ nhận; việc của ta là đừng để nó làm hỏng tâm mình.
 
 ## Bài tập tha thứ năm bước
+
+<img src="/images/posts/tha-thu-va-buong-bo-oan-han-so-do-cac-buoc-v1.webp" alt="Sơ đồ các bước: Bài tập tha thứ năm bước – Gọi tên vết thương → Thấy cái giá của việc ôm giữ → Đổi tướng khi ý nghĩ quay lại → Rải tâm bi → Quyết định cho mình" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
 1. **Gọi tên vết thương**: viết ra điều đã xảy ra, một lần, rõ ràng. Không phủ nhận nỗi đau.
 2. **Thấy cái giá của việc ôm giữ**: mất ngủ, cáu gắt, xa cách người khác. Ai đang trả giá?

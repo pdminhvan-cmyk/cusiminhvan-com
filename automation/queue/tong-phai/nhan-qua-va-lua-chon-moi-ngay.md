@@ -29,11 +29,14 @@ tpStart: 2026-12-23
 
 Bài kệ đầu tiên của Pháp Cú đặt tâm lên trước. Nghiệp không phải là sự kiện xảy đến với ta; nghiệp là tác ý của ta khi nói và làm.
 
+<img src="/images/posts/mn135-subha-hoi-v1.webp" alt="Minh hoạ: thanh niên Subha ngồi một bên, thưa hỏi Đức Phật dưới gốc cây trong rừng Kỳ-đà (ảnh dùng chung)" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
+
 ## Là chủ nhân, không phải nô lệ
 
-> —Này Thanh niên, các loài hữu tình là chủ nhân của nghiệp, là thừa tự của nghiệp. Nghiệp là thai tạng, nghiệp là quyến thuộc, nghiệp là điểm tựa, nghiệp phân chia các loài hữu tình; nghĩa là có liệt, có ưu.
->
-> - Tiểu kinh Nghiệp phân biệt (MN 135), bản Việt HT. Thích Minh Châu, trích bài [MN135 - Tiểu Kinh Nghiệp Phân Biệt (Cūḷakammavibhaṅga Sutta)](/blog/mn135-tieu-kinh-nghiep-phan-biet/).
+<div class="kinh"><div class="kinh-head">Tiểu kinh Nghiệp phân biệt - MN135 (trích)</div><div class="kinh-body">
+<p class="viet">—Này Thanh niên, các loài hữu tình là chủ nhân của nghiệp, là thừa tự của nghiệp. Nghiệp là thai tạng, nghiệp là quyến thuộc, nghiệp là điểm tựa, nghiệp phân chia các loài hữu tình; nghĩa là có liệt, có ưu.</p>
+<span class="kinh-cite">Tiểu kinh Nghiệp phân biệt (MN 135), bản Việt HT. Thích Minh Châu, trích bài <a href="/blog/mn135-tieu-kinh-nghiep-phan-biet/">MN135 - Tiểu Kinh Nghiệp Phân Biệt (Cūḷakammavibhaṅga Sutta)</a> · <a href="https://suttacentral.net/mn135/vi/minh_chau" target="_blank" rel="noopener">SuttaCentral MN135</a></span>
+</div></div>
 
 Chữ "chủ nhân" rất quan trọng. Thanh niên Subha hỏi vì sao người sống lâu, kẻ chết yểu, người giàu, kẻ nghèo. Đức Phật trả lời bằng hành vi: sát sanh hay không, giận dữ hay không, bố thí hay không. Không có ông trời nào phân phát số phận; có những lựa chọn được lặp lại.
 
@@ -50,6 +53,8 @@ Chữ "chủ nhân" rất quan trọng. Thanh niên Subha hỏi vì sao người
 Hai kệ đi đôi. Thói quen nói dối nhỏ, cáu gắt nhỏ, gian lận nhỏ tích lại thành tính cách. Lời cảm ơn nhỏ, sự kiên nhẫn nhỏ cũng vậy.
 
 ## Áp dụng: ba lựa chọn mỗi ngày
+
+<img src="/images/posts/nhan-qua-va-lua-chon-moi-ngay-so-do-cac-buoc-v1.webp" alt="Sơ đồ các bước: Áp dụng: ba lựa chọn mỗi ngày – Buổi sáng, chọn một tác ý → Trong ngày, bắt lấy một khoảnh khắc lựa chọn → Buổi tối, ghi lại" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
 1. **Buổi sáng, chọn một tác ý**: "Hôm nay tôi sẽ nói nhẹ nhàng với con" hay "Hôm nay tôi không phàn nàn".
 2. **Trong ngày, bắt lấy một khoảnh khắc lựa chọn**: khi sắp nói lời khó nghe, khi sắp mua món không cần, khi có cơ hội gian lận nhỏ. Dừng một hơi thở và chọn lại.

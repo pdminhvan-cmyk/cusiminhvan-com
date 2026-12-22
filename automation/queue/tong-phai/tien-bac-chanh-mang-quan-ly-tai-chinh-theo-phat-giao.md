@@ -25,13 +25,16 @@ tpStart: 2026-12-23
 
 Người tại gia cần tiền để nuôi gia đình, chăm cha mẹ, học hành, làm phước. Kinh điển nói rõ cách kiếm, cách giữ và cách dùng. Vấn đề không phải là có tiền, mà là tiền đến từ đâu và tâm ta có bị tiền sai khiến hay không.
 
+<img src="/images/posts/mn54-canh-gapphat-v1.webp" alt="Minh hoạ: gia chủ Potaliya ăn mặc sang trọng, cầm dù đi dép, đến bên Đức Phật đang ngồi thiền dưới gốc cây trong khu rừng gần thị trấn Āpaṇa (ảnh dùng chung)" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
+
 ## Chia tài sản làm bốn phần
 
 Trong Kinh Giáo thọ Thi-ca-la-việt, Đức Phật dạy chàng thanh niên Singāla bằng kệ:
 
-> Tài sản cần chia bốn<br>Ðể kết hợp bạn bè:<br>Một phần mình an hưởng,<br>Hai phần dành công việc,<br>Phần tư, phần để dành,<br>Phòng khó khăn hoạn nạn.
->
-> - Kinh Giáo thọ Thi-ca-la-việt (DN 31), bản Việt HT. Thích Minh Châu, trích bài [Kinh Giáo Thọ Thi-ca-la-việt (DN 31) - Phần 2/2: Bạn thật, bạn giả và sáu phương](/blog/dn31-kinh-giao-tho-thi-ca-la-viet-singala-phan-2/).
+<div class="kinh"><div class="kinh-head">Kinh Giáo thọ Thi-ca-la-việt - DN31 (trích)</div><div class="kinh-body">
+<p class="viet">Tài sản cần chia bốn<br>Ðể kết hợp bạn bè:<br>Một phần mình an hưởng,<br>Hai phần dành công việc,<br>Phần tư, phần để dành,<br>Phòng khó khăn hoạn nạn.</p>
+<span class="kinh-cite">Kinh Giáo thọ Thi-ca-la-việt (DN 31), bản Việt HT. Thích Minh Châu, trích bài <a href="/blog/dn31-kinh-giao-tho-thi-ca-la-viet-singala-phan-2/">Kinh Giáo Thọ Thi-ca-la-việt (DN 31) - Phần 2/2: Bạn thật, bạn giả và sáu phương</a> · <a href="https://suttacentral.net/dn31/vi/minh_chau" target="_blank" rel="noopener">SuttaCentral DN31</a></span>
+</div></div>
 
 Nguyên tắc này rất gần với ngân sách gia đình hôm nay: một phần cho sinh hoạt, hai phần đầu tư vào công việc, nghề nghiệp, một phần làm quỹ dự phòng.
 
@@ -62,6 +65,8 @@ Kinh còn kể cờ bạc, du hành phi thời, bạn xấu, lười biếng. Ng
 Niềm vui thứ tư, không phạm tội, nhắc rằng của cải chỉ đem lại an vui khi kiếm được bằng chánh mạng.
 
 ## Kế hoạch tài chính 5 bước
+
+<img src="/images/posts/tien-bac-chanh-mang-quan-ly-tai-chinh-theo-phat-giao-so-do-cac-buoc-v1.webp" alt="Sơ đồ các bước: Kế hoạch tài chính 5 bước – Ghi thu chi một tháng → Chia quỹ → Bịt lỗ hổng → Trả nợ tiêu dùng trước → Dành một khoản nhỏ cố định để bố thí" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
 1. **Ghi thu chi một tháng** để biết "tài sản nhập, tài sản xuất".
 2. **Chia quỹ** theo tinh thần bốn phần: sinh hoạt, công việc và học tập, dự phòng.

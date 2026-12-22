@@ -23,11 +23,14 @@ tpStart: 2026-12-23
 
 ## Bốn tâm mở rộng không giới hạn
 
-> Lại nữa, này Gia chủ, Tỷ-kheo với tâm câu hữu với từ, an trú biến mãn một phương; như vậy phương thứ hai; như vậy phương thứ ba; như vậy phương thứ tư; như vậy cùng khắp thế giới trên, dưới, bề ngang, hết thảy phương xứ, cùng khắp vô biên giới, vị ấy an trú biến mãn với tâm cầu hữu với từ, quảng đại, vô biên, không hận, không sân. Vị ấy quán sát như sau: “Từ tâm giải thoát này thuộc tăng thượng tác thành, thuộc tăng thượng tâm”. …
->
-> - Kinh Người thành Atthaka (AN 11.16), bản Việt HT. Thích Minh Châu, trích bài [Kinh Người Thành Aṭṭhaka (AN 11.16): Mười một cửa vào bất tử](/blog/an11-16-kinh-nguoi-thanh-atthaka-atthakanagara/).
+<div class="kinh"><div class="kinh-head">Kinh Người thành Atthaka - AN11.16 (trích)</div><div class="kinh-body">
+<p class="viet">Lại nữa, này Gia chủ, Tỷ-kheo với tâm câu hữu với từ, an trú biến mãn một phương; như vậy phương thứ hai; như vậy phương thứ ba; như vậy phương thứ tư; như vậy cùng khắp thế giới trên, dưới, bề ngang, hết thảy phương xứ, cùng khắp vô biên giới, vị ấy an trú biến mãn với tâm cầu hữu với từ, quảng đại, vô biên, không hận, không sân. Vị ấy quán sát như sau: “Từ tâm giải thoát này thuộc tăng thượng tác thành, thuộc tăng thượng tâm”. …</p>
+<span class="kinh-cite">Kinh Người thành Atthaka (AN 11.16), bản Việt HT. Thích Minh Châu, trích bài <a href="/blog/an11-16-kinh-nguoi-thanh-atthaka-atthakanagara/">Kinh Người Thành Aṭṭhaka (AN 11.16): Mười một cửa vào bất tử</a> · <a href="https://suttacentral.net/an11.16/vi/minh_chau" target="_blank" rel="noopener">SuttaCentral AN11.16</a></span>
+</div></div>
 
 Kinh mô tả tâm từ lan khắp bốn phương, trên dưới, "không hận, không sân". Bi, hỷ, xả được tu tập theo cùng cách.
+
+<img src="/images/posts/mn0-thuyet-phap-v2.webp" alt="Minh hoạ: Đức Phật ngồi dưới tán cây lớn thuyết pháp cho chư Tăng, phía sau có các cư sĩ áo trắng ngồi nghe — thính chúng đa dạng của Kinh Trung Bộ (ảnh dùng chung)" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
 ## Giữ tâm từ ngay cả khi bị đối xử tệ
 
@@ -51,6 +54,8 @@ Câu chuyện hai thầy trò làm xiếc trên cây tre rất hợp với gia �
 - **Xả** khi việc ngoài tầm tay: con đã lớn chọn đường riêng, người thân không nghe lời khuyên. Thương mà không ép.
 
 ## Rải tâm từ 10 phút
+
+<img src="/images/posts/tu-vo-luong-tam-trong-cac-moi-quan-he-so-do-cac-buoc-v1.webp" alt="Sơ đồ các bước: Rải tâm từ 10 phút – Ngồi yên, biết vài hơi thở → Rải tâm từ cho chính mình → Người thân, bạn, người trung tính, người khó chịu → Mở rộng đến tất cả chúng sinh → Kết thúc với tâm xả" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
 1. Ngồi yên, biết vài hơi thở.
 2. Cho mình: "Mong cho tôi được an ổn, không sầu khổ."

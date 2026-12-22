@@ -23,11 +23,14 @@ tpStart: 2026-12-23
 
 ## Hai cách đón một thất bại
 
-> Với vị Thánh đệ tử có nghe pháp, này các Tỷ-kheo, khởi lên lợi dưỡng. Vị ấy có suy tư: “Lợi dưỡng này khởi lên nơi ta, lợi dưỡng ấy vô thường, đau khổ, biến hoại”. …
->
-> - Kinh Pháp thế gian (AN 8.6), bản Việt HT. Thích Minh Châu, trích bài [Kinh Pháp Thế Gian (AN 8.6): Tám ngọn gió được, mất, khen, chê](/blog/an8-6-kinh-phap-the-gian-dutiyalokadhamma/).
+<div class="kinh"><div class="kinh-head">Kinh Pháp thế gian - AN8.6 (trích)</div><div class="kinh-body">
+<p class="viet">Với vị Thánh đệ tử có nghe pháp, này các Tỷ-kheo, khởi lên lợi dưỡng. Vị ấy có suy tư: “Lợi dưỡng này khởi lên nơi ta, lợi dưỡng ấy vô thường, đau khổ, biến hoại”. …</p>
+<span class="kinh-cite">Kinh Pháp thế gian (AN 8.6), bản Việt HT. Thích Minh Châu, trích bài <a href="/blog/an8-6-kinh-phap-the-gian-dutiyalokadhamma/">Kinh Pháp Thế Gian (AN 8.6): Tám ngọn gió được, mất, khen, chê</a> · <a href="https://suttacentral.net/an8.6/vi/minh_chau" target="_blank" rel="noopener">SuttaCentral AN8.6</a></span>
+</div></div>
 
 Kinh đặt hai người cạnh nhau. Cả hai đều gặp được và mất, khen và chê. Khác nhau không ở hoàn cảnh, mà ở chỗ một người thấy "điều này vô thường", người kia để nó "xâm nhập tâm và an trú".
+
+<img src="/images/posts/mn83-toc-bac-v1.webp" alt="Minh hoạ: vua Maghadeva ngồi trên ngai nhìn sợi tóc bạc trên tay người thợ cạo, trong rừng xoài Mithila (ảnh dùng chung)" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
 ## Tất cả hành vô thường
 
@@ -38,6 +41,8 @@ Kinh đặt hai người cạnh nhau. Cả hai đều gặp được và mất, 
 Vô thường thường bị hiểu buồn bã. Nhưng với người đang thất bại, vô thường là tin tốt: tình trạng này cũng sẽ đổi khác.
 
 ## Năm bước sau thất bại
+
+<img src="/images/posts/vo-thuong-va-that-bai-tam-phap-the-gian-so-do-cac-buoc-v1.webp" alt="Sơ đồ các bước: Năm bước sau thất bại – Dừng lại, thở → Gọi tên pháp thế gian đang đến → Tách sự việc khỏi giá trị bản thân → Rút bài học cụ thể → Làm lại một bước nhỏ" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
 1. **Dừng lại, thở.** Đừng ra quyết định lớn trong 24 giờ đầu khi tâm còn chao đảo.
 2. **Gọi tên pháp thế gian đang đến**: "đây là mất lợi", "đây là bị chê". Gọi tên giúp tách mình khỏi nó.

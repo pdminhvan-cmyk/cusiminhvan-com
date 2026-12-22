@@ -29,11 +29,14 @@ tpStart: 2026-12-23
 
 Tôn giả Xá-lợi-phất giảng thêm cho ông: người phàm chấp thân này là "ta", nên khi thân đổi khác thì sầu khổ chồng lên đau đớn. Bệnh của thân là một mũi tên; nỗi sợ, oán trách, "tại sao lại là tôi" là mũi tên thứ hai do chính ta bắn thêm.
 
+<img src="/images/posts/mn143-sariputta-tham-benh-v2.webp" alt="Minh hoạ: ông Cấp Cô Độc tóc bạc nằm trên giường bệnh; Tôn giả Sāriputta ngồi bên cạnh giơ tay giảng, Tôn giả Ānanda ngồi phía sau lắng nghe, bình bát đặt dưới đất (ảnh dùng chung)" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
+
 ## Thường nhớ: ta phải già, phải bệnh
 
-> “Ta phải bị già, không thoát khỏi già” là sự kiện cần phải thường xuyên quán sát bởi nữ nhân hay nam nhân, bởi tại gia hay xuất gia. “Ta phải bị bệnh, không thoát khỏi bệnh” là sự kiện cần phải thường xuyên quán sát bởi nữ nhân hay nam nhân, bởi tại gia hay xuất gia. …
->
-> - Kinh Năm điều cần quán sát (AN 5.57), bản Việt HT. Thích Minh Châu, trích bài [Kinh Năm Điều Cần Quán Sát (AN 5.57): Già, bệnh, chết, chia lìa, nghiệp](/blog/an5-57-kinh-nam-dieu-can-quan-sat-abhinhapaccavekkhitabbathana/).
+<div class="kinh"><div class="kinh-head">Kinh Năm điều cần quán sát - AN5.57 (trích)</div><div class="kinh-body">
+<p class="viet">“Ta phải bị già, không thoát khỏi già” là sự kiện cần phải thường xuyên quán sát bởi nữ nhân hay nam nhân, bởi tại gia hay xuất gia. “Ta phải bị bệnh, không thoát khỏi bệnh” là sự kiện cần phải thường xuyên quán sát bởi nữ nhân hay nam nhân, bởi tại gia hay xuất gia. …</p>
+<span class="kinh-cite">Kinh Năm điều cần quán sát (AN 5.57), bản Việt HT. Thích Minh Châu, trích bài <a href="/blog/an5-57-kinh-nam-dieu-can-quan-sat-abhinhapaccavekkhitabbathana/">Kinh Năm Điều Cần Quán Sát (AN 5.57): Già, bệnh, chết, chia lìa, nghiệp</a> · <a href="https://suttacentral.net/an5.57/vi/minh_chau" target="_blank" rel="noopener">SuttaCentral AN5.57</a></span>
+</div></div>
 
 Nghe như bi quan, nhưng kinh nói rõ lợi ích: người thường nhớ điều này sẽ bớt kiêu mạn vì tuổi trẻ, sức khỏe. Khi bệnh đến, họ không bất ngờ đến mức sụp đổ.
 
@@ -44,6 +47,8 @@ Nghe như bi quan, nhưng kinh nói rõ lợi ích: người thường nhớ đi
 Khi còn khỏe, hãy quý sức khỏe: ăn uống tiết độ, vận động, khám định kỳ.
 
 ## Cho người đang bệnh
+
+<img src="/images/posts/doi-dien-benh-tat-tuoi-gia-than-benh-tam-khong-benh-so-do-cac-buoc-v1.webp" alt="Sơ đồ các bước: Cho người đang bệnh – Tách hai mũi tên → Biết hơi thở khi đau → Làm phần việc của mình trong điều trị → Nhớ việc lành đã làm" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
 1. **Tách hai mũi tên**: "Đây là cơn đau" (thân) khác với "đời tôi hỏng rồi" (tâm). Ghi nhận cái thứ nhất, buông cái thứ hai.
 2. **Biết hơi thở khi đau**: thở chậm, biết rõ, như ở [bài chánh niệm hơi thở](/blog/chanh-niem-hoi-tho-giam-cang-thang-lo-au/).

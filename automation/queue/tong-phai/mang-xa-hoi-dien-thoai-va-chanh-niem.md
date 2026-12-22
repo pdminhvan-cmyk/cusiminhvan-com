@@ -23,11 +23,14 @@ tpStart: 2026-12-23
 
 ## Sáu con vật và chiếc điện thoại
 
-> Ví như, này các Tỷ-kheo, có người bắt được sáu con sinh vật, giới loại khác nhau, chỗ tìm món ăn khác nhau, và cột chúng với một sợi dây vững chắc. Sau khi bắt được con rắn, người ấy cột với một sợi dây vững chắc. …
->
-> - Kinh Sáu con vật (SN 35.247), bản Việt HT. Thích Minh Châu, trích bài [Kinh Sáu Con Vật (SN 35.247): Buộc sáu căn vào cột chánh niệm](/blog/sn35-247-kinh-sau-con-vat-chappanakopama/).
+<div class="kinh"><div class="kinh-head">Kinh Sáu con vật - SN35.247 (trích)</div><div class="kinh-body">
+<p class="viet">Ví như, này các Tỷ-kheo, có người bắt được sáu con sinh vật, giới loại khác nhau, chỗ tìm món ăn khác nhau, và cột chúng với một sợi dây vững chắc. Sau khi bắt được con rắn, người ấy cột với một sợi dây vững chắc. …</p>
+<span class="kinh-cite">Kinh Sáu con vật (SN 35.247), bản Việt HT. Thích Minh Châu, trích bài <a href="/blog/sn35-247-kinh-sau-con-vat-chappanakopama/">Kinh Sáu Con Vật (SN 35.247): Buộc sáu căn vào cột chánh niệm</a> · <a href="https://suttacentral.net/sn35.247/vi/minh_chau" target="_blank" rel="noopener">SuttaCentral SN35.247</a></span>
+</div></div>
 
 Mắt muốn xem, tai muốn nghe, ý muốn biết thêm tin. Mỗi thông báo là một sợi dây kéo. Kinh không bảo giết sáu con vật, mà cột chúng vào một cái cột vững: chánh niệm về thân.
+
+<img src="/images/posts/mn20-canh-nem-v1.webp" alt="Minh hoạ: người thợ mộc dùng một cái nêm nhỏ đánh bật cái nêm lớn khỏi tấm ván — ảnh dụ thay thế bất thiện tầm (ảnh dùng chung)" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
 ## Hộ trì các căn
 
@@ -46,6 +49,8 @@ Hộ trì các căn không có nghĩa là nhắm mắt bịt tai. Đó là thấ
 Khi mạng xã hội đem lại so sánh, ganh tị, giận dữ, đó là "tướng" bất thiện. Đổi tướng: đóng ứng dụng, nhìn ra cửa sổ, đọc vài dòng kinh, gọi cho một người thân.
 
 ## Bảy cách dùng điện thoại có chánh niệm
+
+<img src="/images/posts/mang-xa-hoi-dien-thoai-va-chanh-niem-so-do-cac-buoc-v1.webp" alt="Sơ đồ các bước: Bảy cách dùng điện thoại có chánh niệm – Một hơi thở trước khi mở máy → Tắt bớt thông báo → Giờ không màn hình → Dọn nguồn tin → Trước khi đăng, bình luận → Màn hình chính tối giản → Một ngày nghỉ màn hình mỗi tháng" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
 1. **Một hơi thở trước khi mở máy.** Tự hỏi: "Mình mở để làm gì?"
 2. **Tắt bớt thông báo**, chỉ giữ cuộc gọi và tin nhắn người thân, công việc.

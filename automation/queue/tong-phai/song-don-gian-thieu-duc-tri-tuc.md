@@ -29,11 +29,14 @@ tpStart: 2026-12-23
 
 Người có nhiều mà luôn thấy thiếu thì vẫn nghèo. Người có vừa phải mà thấy đủ thì đã giàu. Đây không phải lời an ủi người nghèo; đây là quan sát về tâm.
 
+<img src="/images/posts/sa236-khat-thuc-v1.webp" alt="Minh hoạ: Tôn giả Xá-lợi-phất ngồi tọa thiền dưới tán rừng cây lúc sáng sớm, bình bát đặt bên cạnh, dáng an tịnh lặng soi tâm — Kinh Thanh Tịnh Khất Thực Trụ, SA236 (ảnh dùng chung)" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
+
 ## Pháp này cho người ít dục
 
-> … Lúc bấy giờ, Tôn giả Anuruddha (A-nậu-lâu-đà) sống giữa dân chúng Celì, tại Pàcìnavamsadàya, Rồi Tôn giả Anuruddha, trong khi sống độc cư … Thiền tịnh, tâm tư khởi lên như sau: “Pháp này để cho người ít dục, pháp này không phải để cho người nhiều dục; Pháp này để cho người biết đủ, pháp này không phải để cho người không biết đủ; Pháp này để cho người sống thanh vắng, pháp này không phải để cho người ưa hội chúng; Pháp này để cho người tinh cần tinh tấn, pháp này không phải để cho người biếng nhác; Pháp này để cho người trú niệm, pháp này không phải để cho người thất niệm; Pháp này để cho người Thiền định, pháp này không phải để cho người không Thiền định; Pháp này để cho người có trí tuệ, pháp này không phải để cho người ác tuệ”.
->
-> - Kinh Anuruddha (AN 8.30), bản Việt HT. Thích Minh Châu, trích bài [Kinh Anuruddha (AN 8.30): Tám suy niệm của bậc Đại nhân](/blog/an8-30-kinh-anuruddha-tam-dai-nhan-tu-duy-anuruddhamahavitakka/).
+<div class="kinh"><div class="kinh-head">Kinh Anuruddha - AN8.30 (trích)</div><div class="kinh-body">
+<p class="viet">… Lúc bấy giờ, Tôn giả Anuruddha (A-nậu-lâu-đà) sống giữa dân chúng Celì, tại Pàcìnavamsadàya, Rồi Tôn giả Anuruddha, trong khi sống độc cư … Thiền tịnh, tâm tư khởi lên như sau: “Pháp này để cho người ít dục, pháp này không phải để cho người nhiều dục; Pháp này để cho người biết đủ, pháp này không phải để cho người không biết đủ; Pháp này để cho người sống thanh vắng, pháp này không phải để cho người ưa hội chúng; Pháp này để cho người tinh cần tinh tấn, pháp này không phải để cho người biếng nhác; Pháp này để cho người trú niệm, pháp này không phải để cho người thất niệm; Pháp này để cho người Thiền định, pháp này không phải để cho người không Thiền định; Pháp này để cho người có trí tuệ, pháp này không phải để cho người ác tuệ”.</p>
+<span class="kinh-cite">Kinh Anuruddha (AN 8.30), bản Việt HT. Thích Minh Châu, trích bài <a href="/blog/an8-30-kinh-anuruddha-tam-dai-nhan-tu-duy-anuruddhamahavitakka/">Kinh Anuruddha (AN 8.30): Tám suy niệm của bậc Đại nhân</a> · <a href="https://suttacentral.net/an8.30/vi/minh_chau" target="_blank" rel="noopener">SuttaCentral AN8.30</a></span>
+</div></div>
 
 Chú ý: ngay sau "ít dục, biết đủ" là "tinh cần tinh tấn". Sống đơn giản không phải sống lười, mà để dồn sức cho điều đáng làm.
 
@@ -46,6 +49,8 @@ Chú ý: ngay sau "ít dục, biết đủ" là "tinh cần tinh tấn". Sống 
 Câu chuyện cho thấy lòng muốn không có điểm dừng tự nhiên; điểm dừng phải do ta tập.
 
 ## Sống đơn giản: sáu thực hành
+
+<img src="/images/posts/song-don-gian-thieu-duc-tri-tuc-so-do-cac-buoc-v1.webp" alt="Sơ đồ các bước: Sống đơn giản: sáu thực hành – Quy tắc 7 ngày → Một vào, một ra → Dọn một ngăn kéo mỗi tuần → Bớt nguồn kích thích → Tận hưởng thứ miễn phí → Dùng phần dư để bố thí" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
 1. **Quy tắc 7 ngày**: muốn mua món không thiết yếu, ghi vào danh sách và đợi 7 ngày. Nhiều món sẽ tự rơi khỏi danh sách.
 2. **Một vào, một ra**: mua một món quần áo mới thì cho đi một món cũ.

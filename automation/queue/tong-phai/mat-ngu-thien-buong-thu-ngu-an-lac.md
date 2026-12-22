@@ -25,11 +25,14 @@ tpStart: 2026-12-23
 
 Ban ngày tâm bận việc nên ít nghe thấy chính nó. Khi tắt đèn, không còn gì để làm, những chuyện dang dở nổi lên: lời ai nói, việc ngày mai, khoản phải trả. Càng cố "ngủ đi" thì càng tỉnh. Phật pháp gợi ý: đừng chiến đấu với ý nghĩ, hãy cho tâm một chỗ nương lành.
 
+<img src="/images/posts/mn131-dem-thien-v1.webp" alt="Minh hoạ: một vị Tỷ-kheo ngồi thiền an tịnh dưới ánh trăng giữa rừng Kỳ-đà, đêm tĩnh lặng (ảnh dùng chung)" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
+
 ## Lời kinh: từ tâm và giấc ngủ
 
-> Ngủ an lạc, thức an lạc, không ác mộng, được loài người ái mộ, được phi nhân ái mộ, chư Thiên bảo hộ, không bị lửa, thuốc độc, kiếm xúc chạm, tâm được định mau chóng, sắc mặt trong sáng, mệnh chung không hôn ám; nếu chưa thể nhập thượng pháp (A-la-hán quả); được sanh lên Phạm thiên giới.
->
-> - Kinh Lòng từ (AN 11.15), bản Việt HT. Thích Minh Châu, trích bài [Kinh Lòng Từ (AN 11.15): Mười một lợi ích của tâm từ](/blog/an11-15-kinh-long-tu-metta/).
+<div class="kinh"><div class="kinh-head">Kinh Lòng từ - AN11.15 (trích)</div><div class="kinh-body">
+<p class="viet">Ngủ an lạc, thức an lạc, không ác mộng, được loài người ái mộ, được phi nhân ái mộ, chư Thiên bảo hộ, không bị lửa, thuốc độc, kiếm xúc chạm, tâm được định mau chóng, sắc mặt trong sáng, mệnh chung không hôn ám; nếu chưa thể nhập thượng pháp (A-la-hán quả); được sanh lên Phạm thiên giới.</p>
+<span class="kinh-cite">Kinh Lòng từ (AN 11.15), bản Việt HT. Thích Minh Châu, trích bài <a href="/blog/an11-15-kinh-long-tu-metta/">Kinh Lòng Từ (AN 11.15): Mười một lợi ích của tâm từ</a> · <a href="https://suttacentral.net/an11.15/vi/minh_chau" target="_blank" rel="noopener">SuttaCentral AN11.15</a></span>
+</div></div>
 
 Kinh nói về người tu tập từ tâm đến mức sung mãn; ta không nên đọc như lời hứa "niệm từ là ngủ ngay". Nhưng có một điều rất thực tế: tâm đang giận, đang ganh, đang oán thì khó ngủ; tâm mềm thì dễ nghỉ.
 
@@ -42,6 +45,8 @@ Kinh nói về người tu tập từ tâm đến mức sung mãn; ta không nê
 Lúc nằm trên giường, chuyện sáng nay đã qua, việc ngày mai chưa đến. Nhắc mình điều này không làm mất trách nhiệm; chỉ đặt việc ấy đúng chỗ của nó: sáng mai.
 
 ## Nghi thức 15 phút trước khi ngủ
+
+<img src="/images/posts/mat-ngu-thien-buong-thu-ngu-an-lac-so-do-cac-buoc-v1.webp" alt="Sơ đồ các bước: Nghi thức 15 phút trước khi ngủ – Khép ngày lại (2 phút) → Buông thư (6 phút) → Biết hơi thở (3 phút) → Rải tâm từ (4 phút) → Khi ý nghĩ chen vào" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
 1. **Khép ngày lại (2 phút).** Ghi ra giấy ba việc cần làm ngày mai. Chuyện đã ghi thì tâm bớt phải giữ.
 2. **Buông thư (6 phút).** Nằm ngửa, thở tự nhiên. Đưa sự chú ý lần lượt qua trán, mắt, hàm, vai, cánh tay, ngực, bụng, lưng, hông, chân, bàn chân. Ở mỗi chỗ, thở ra và để phần đó mềm xuống.

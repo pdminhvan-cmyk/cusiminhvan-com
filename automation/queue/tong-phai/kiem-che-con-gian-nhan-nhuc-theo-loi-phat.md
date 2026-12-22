@@ -25,11 +25,14 @@ tpStart: 2026-12-23
 
 Một câu nói khó nghe của đồng nghiệp, một lần con cãi lại, một chiếc xe tạt đầu. Cơn giận lên trong vài giây; lời nói ra trong lúc giận có thể làm hỏng một mối quan hệ nhiều năm. Đức Phật không xem giận là chuyện nhỏ, và Ngài đặt ra một chuẩn mực rất cao.
 
+<img src="/images/posts/mn21-vedehika-kali-v2.webp" alt="Minh hoạ: trong sân nhà buổi sáng, bà Vedehikā giận dữ giơ cây then cửa về phía nữ tỳ Kāḷī vừa dậy trễ, đang đưa tay che đầu (ảnh dùng chung)" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
+
 ## Chuẩn mực: ví dụ cái cưa
 
-> Chư Tỷ-kheo, như những kẻ đạo tặc hạ liệt, dùng cưa hai lưỡi mà cưa tay, cưa chân; dầu vậy, nếu một ai ở đây khởi ý nhiễm loạn, người ấy do vậy không phải là người thực hành giáo pháp của Ta. Ở đây, chư Tỷ-kheo các Ông phải học tập như sau: “Chúng ta sẽ giữ tâm của chúng ta không biến nhiễm; chúng ta sẽ không thốt ra những lời ác ngữ; chúng ta sẽ sống với lòng lân mẫn, với tâm từ bi, với nội tâm không sân hận. …
->
-> - Kinh Ví dụ cái cưa (MN 21), bản Việt HT. Thích Minh Châu, trích bài [MN21 - Kinh Ví Dụ Cái Cưa (Kakacūpama Sutta)](/blog/mn21-kinh-vi-du-cai-cua-kakacupama/).
+<div class="kinh"><div class="kinh-head">Kinh Ví dụ cái cưa - MN21 (trích)</div><div class="kinh-body">
+<p class="viet">Chư Tỷ-kheo, như những kẻ đạo tặc hạ liệt, dùng cưa hai lưỡi mà cưa tay, cưa chân; dầu vậy, nếu một ai ở đây khởi ý nhiễm loạn, người ấy do vậy không phải là người thực hành giáo pháp của Ta. Ở đây, chư Tỷ-kheo các Ông phải học tập như sau: “Chúng ta sẽ giữ tâm của chúng ta không biến nhiễm; chúng ta sẽ không thốt ra những lời ác ngữ; chúng ta sẽ sống với lòng lân mẫn, với tâm từ bi, với nội tâm không sân hận. …</p>
+<span class="kinh-cite">Kinh Ví dụ cái cưa (MN 21), bản Việt HT. Thích Minh Châu, trích bài <a href="/blog/mn21-kinh-vi-du-cai-cua-kakacupama/">MN21 - Kinh Ví Dụ Cái Cưa (Kakacūpama Sutta)</a> · <a href="https://suttacentral.net/mn21/vi/minh_chau" target="_blank" rel="noopener">SuttaCentral MN21</a></span>
+</div></div>
 
 Đọc lần đầu, ta thấy không thể làm được. Nhưng cuối kinh, Đức Phật hỏi ngược lại: nếu đã thường nhớ chuẩn ấy, thì còn lời nói nào ta không nhịn được? Ý nghĩa thực tế: đặt chuẩn cao để những va chạm hằng ngày trở nên nhỏ lại. Một câu chê ở công ty thì xa lắm mới bằng cái cưa.
 
@@ -54,6 +57,8 @@ Một câu nói khó nghe của đồng nghiệp, một lần con cãi lại, m�
 Kinh nêu năm cách; ngoài tu từ, còn có tu bi, tu xả, không để ý tới người ấy nữa, và nhớ rằng người ấy là chủ nhân của nghiệp mình. Năm cách này rất thực dụng: khi chưa khởi được lòng từ thì ít nhất đừng nuôi ý nghĩ về người ấy.
 
 ## Bốn bước dừng cơn giận
+
+<img src="/images/posts/kiem-che-con-gian-nhan-nhuc-theo-loi-phat-so-do-cac-buoc-v1.webp" alt="Sơ đồ các bước: Bốn bước dừng cơn giận – Nhận ra trong thân → Trì hoãn lời nói → Đổi tướng → Nói lại khi đã lắng" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
 1. **Nhận ra trong thân.** Mặt nóng, tay nắm, giọng lên cao: gọi thầm "đang giận".
 2. **Trì hoãn lời nói.** Tự hứa: không trả lời trong lúc này. Ba hơi thở, hoặc xin phép đi uống nước.

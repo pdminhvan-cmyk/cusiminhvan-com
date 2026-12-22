@@ -25,9 +25,12 @@ tpStart: 2026-12-23
 
 Chàng Singāla mỗi sáng lễ sáu phương theo lời cha dặn. Đức Phật giảng lại ý nghĩa sáu phương bằng sáu mối quan hệ:
 
-> Này Gia chủ tử, vị Thánh đệ tử hộ trì sáu phương như thế nào? Này Gia chủ tử, sáu phương này cần được hiểu như sau: Phương Ðông cần được hiểu là cha mẹ. Phương Nam cần được hiểu là sư trưởng. Phương Tây cần được hiểu là vợ con. Phương Bắc cần được hiểu là bạn bè. Phương Dưới cần được hiểu là tôi tớ, lao công. Phương Trên cần được hiểu là Sa-môn, Bà-la-môn.
->
-> - Kinh Giáo thọ Thi-ca-la-việt (DN 31), bản Việt HT. Thích Minh Châu, trích bài [Kinh Giáo Thọ Thi-ca-la-việt (DN 31) - Phần 2/2: Bạn thật, bạn giả và sáu phương](/blog/dn31-kinh-giao-tho-thi-ca-la-viet-singala-phan-2/).
+<div class="kinh"><div class="kinh-head">Kinh Giáo thọ Thi-ca-la-việt - DN31 (trích)</div><div class="kinh-body">
+<p class="viet">Này Gia chủ tử, vị Thánh đệ tử hộ trì sáu phương như thế nào? Này Gia chủ tử, sáu phương này cần được hiểu như sau: Phương Ðông cần được hiểu là cha mẹ. Phương Nam cần được hiểu là sư trưởng. Phương Tây cần được hiểu là vợ con. Phương Bắc cần được hiểu là bạn bè. Phương Dưới cần được hiểu là tôi tớ, lao công. Phương Trên cần được hiểu là Sa-môn, Bà-la-môn.</p>
+<span class="kinh-cite">Kinh Giáo thọ Thi-ca-la-việt (DN 31), bản Việt HT. Thích Minh Châu, trích bài <a href="/blog/dn31-kinh-giao-tho-thi-ca-la-viet-singala-phan-2/">Kinh Giáo Thọ Thi-ca-la-việt (DN 31) - Phần 2/2: Bạn thật, bạn giả và sáu phương</a> · <a href="https://suttacentral.net/dn31/vi/minh_chau" target="_blank" rel="noopener">SuttaCentral DN31</a></span>
+</div></div>
+
+<img src="/images/posts/mn81-tho-gom-v1.webp" alt="Minh hoạ: thợ gốm Ghaṭīkāra bên bàn xoay, nuôi cha mẹ già mù loà — Kinh Ghaṭikāra MN81 (ảnh dùng chung)" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
 ## Năm bổn phận của người con
 
@@ -46,6 +49,8 @@ Chàng Singāla mỗi sáng lễ sáu phương theo lời cha dặn. Đức Ph�
 Phần tiếp theo của kinh nói: người con khuyến khích cha mẹ có lòng tin, có giới, biết bố thí, có trí tuệ thì mới đền đáp được. Nghĩa là báo hiếu không dừng ở cơm áo, mà còn ở việc giúp cha mẹ có đời sống tinh thần an ổn.
 
 ## Báo hiếu trong đời sống hôm nay
+
+<img src="/images/posts/hieu-thao-cha-me-theo-kinh-thi-ca-la-viet-so-do-cac-buoc-v1.webp" alt="Sơ đồ các bước: Báo hiếu trong đời sống hôm nay – Nuôi dưỡng lại → Làm bổn phận → Giữ gìn gia đình và truyền thống → Bảo vệ tài sản thừa tự → Lo hậu sự chu đáo" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
 1. **Nuôi dưỡng lại**: góp tiền sinh hoạt, lo bảo hiểm, đưa đi khám định kỳ.
 2. **Làm bổn phận**: có mặt trong việc lớn của gia đình, chia việc với anh chị em.

@@ -33,13 +33,18 @@ Phóng dật không chỉ là làm điều xấu; nó là sống trôi theo thó
 >
 > - Kinh Pháp Cú, kệ 122, trích bài [Chớ khinh điều lành nhỏ, từng giọt làm đầy chum (Pháp Cú 122)](/blog/phap-cu-122-cho-khinh-lanh-nho-tung-giot-lam-day-chum/).
 
+<img src="/images/posts/mn10-thien-gia-v1.webp" alt="Minh hoạ: vị Tỷ-kheo ngồi kiết già, lưng thẳng, an trú chánh niệm trước mặt, theo dõi hơi thở dưới gốc cây trong rừng (ảnh dùng chung)" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
+
 ## Chương trình 15 phút
+
+<img src="/images/posts/tu-tap-15-phut-moi-ngay-cho-nguoi-ban-ron-so-do-cac-buoc-v1.webp" alt="Sơ đồ các bước: Chương trình 15 phút – Sáng, 7 phút: thở chánh niệm → Trưa, 3 phút: đọc một bài kệ → Tối, 5 phút: xét mình" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
 **Sáng, 7 phút: thở chánh niệm.** Ngay sau khi rửa mặt, trước khi mở điện thoại.
 
-> Thở vô dài, vị ấy biết: “Tôi thở vô dài”. Hay thở ra dài, vị ấy biết: “Tôi thở ra dài”. Hay thở vô ngắn, vị ấy biết: “Tôi thở vô ngắn”. Hay thở ra ngắn, vị ấy biết: “Tôi thở ra ngắn”. “Cảm giác cả toàn thân, tôi sẽ thở vô”, vị ấy tập. “Cảm giác cả toàn thân, tôi sẽ thở ra”, vị ấy tập. “An tịnh thân hành, tôi sẽ thở vô”, vị ấy tập. “An tịnh thân hành, tôi sẽ thở ra”, vị ấy tập.
->
-> - Kinh Nhập tức xuất tức niệm (MN 118), bản Việt HT. Thích Minh Châu, trích bài [MN118 - Kinh Nhập Tức Xuất Tức Niệm (Ānāpānassati Sutta)](/blog/mn118-kinh-nhap-tuc-xuat-tuc-niem-anapanassati/).
+<div class="kinh"><div class="kinh-head">Kinh Nhập tức xuất tức niệm - MN118 (trích)</div><div class="kinh-body">
+<p class="viet">Thở vô dài, vị ấy biết: “Tôi thở vô dài”. Hay thở ra dài, vị ấy biết: “Tôi thở ra dài”. Hay thở vô ngắn, vị ấy biết: “Tôi thở vô ngắn”. Hay thở ra ngắn, vị ấy biết: “Tôi thở ra ngắn”. “Cảm giác cả toàn thân, tôi sẽ thở vô”, vị ấy tập. “Cảm giác cả toàn thân, tôi sẽ thở ra”, vị ấy tập. “An tịnh thân hành, tôi sẽ thở vô”, vị ấy tập. “An tịnh thân hành, tôi sẽ thở ra”, vị ấy tập.</p>
+<span class="kinh-cite">Kinh Nhập tức xuất tức niệm (MN 118), bản Việt HT. Thích Minh Châu, trích bài <a href="/blog/mn118-kinh-nhap-tuc-xuat-tuc-niem-anapanassati/">MN118 - Kinh Nhập Tức Xuất Tức Niệm (Ānāpānassati Sutta)</a> · <a href="https://suttacentral.net/mn118/vi/minh_chau" target="_blank" rel="noopener">SuttaCentral MN118</a></span>
+</div></div>
 
 Chỉ biết hơi thở dài, ngắn; khi tâm chạy đi, nhẹ nhàng quay lại. Kết thúc bằng một câu nguyện: "Hôm nay con nguyện không làm hại ai."
 

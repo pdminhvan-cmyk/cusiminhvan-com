@@ -25,11 +25,14 @@ tpStart: 2026-12-23
 
 Người lo âu hiếm khi lo về giây phút đang có. Ta lo cuộc họp chiều nay, khoản nợ tháng sau, kết quả xét nghiệm tuần tới. Thân thì ngồi đây, tâm thì ở đâu đó phía trước, và thân phản ứng như thể chuyện đã xảy ra: vai gồng, hơi thở nông, tim đập nhanh. Phật pháp không bảo ta "đừng lo nữa", vì lời ấy vô ích. Phật pháp chỉ cho tâm một việc cụ thể để làm ngay bây giờ: biết hơi thở.
 
+<img src="/images/posts/mn118-thien-gia-v1.webp" alt="Minh hoạ: Tỷ-kheo ngồi kiết già, lưng thẳng, niệm hơi thở dưới gốc cây lúc rạng đông — MN118 (ảnh dùng chung)" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
+
 ## Lời kinh: biết hơi thở dài, ngắn, rồi làm lắng dịu
 
-> Thở vô dài, vị ấy biết: “Tôi thở vô dài”. Hay thở ra dài, vị ấy biết: “Tôi thở ra dài”. Hay thở vô ngắn, vị ấy biết: “Tôi thở vô ngắn”. Hay thở ra ngắn, vị ấy biết: “Tôi thở ra ngắn”. “Cảm giác cả toàn thân, tôi sẽ thở vô”, vị ấy tập. “Cảm giác cả toàn thân, tôi sẽ thở ra”, vị ấy tập. “An tịnh thân hành, tôi sẽ thở vô”, vị ấy tập. “An tịnh thân hành, tôi sẽ thở ra”, vị ấy tập.
->
-> - Kinh Nhập tức xuất tức niệm (MN 118), bản Việt HT. Thích Minh Châu, trích bài [MN118 - Kinh Nhập Tức Xuất Tức Niệm (Ānāpānassati Sutta)](/blog/mn118-kinh-nhap-tuc-xuat-tuc-niem-anapanassati/).
+<div class="kinh"><div class="kinh-head">Kinh Nhập tức xuất tức niệm - MN118 (trích)</div><div class="kinh-body">
+<p class="viet">Thở vô dài, vị ấy biết: “Tôi thở vô dài”. Hay thở ra dài, vị ấy biết: “Tôi thở ra dài”. Hay thở vô ngắn, vị ấy biết: “Tôi thở vô ngắn”. Hay thở ra ngắn, vị ấy biết: “Tôi thở ra ngắn”. “Cảm giác cả toàn thân, tôi sẽ thở vô”, vị ấy tập. “Cảm giác cả toàn thân, tôi sẽ thở ra”, vị ấy tập. “An tịnh thân hành, tôi sẽ thở vô”, vị ấy tập. “An tịnh thân hành, tôi sẽ thở ra”, vị ấy tập.</p>
+<span class="kinh-cite">Kinh Nhập tức xuất tức niệm (MN 118), bản Việt HT. Thích Minh Châu, trích bài <a href="/blog/mn118-kinh-nhap-tuc-xuat-tuc-niem-anapanassati/">MN118 - Kinh Nhập Tức Xuất Tức Niệm (Ānāpānassati Sutta)</a> · <a href="https://suttacentral.net/mn118/vi/minh_chau" target="_blank" rel="noopener">SuttaCentral MN118</a></span>
+</div></div>
 
 Có hai điều đáng để ý. Một, kinh không bảo ép hơi thở dài ra; thở dài thì **biết** là dài, thở ngắn thì **biết** là ngắn. Chỉ biết, không sửa. Hai, bước "an tịnh thân hành" đến sau, tự nhiên, khi sự chú ý đã ổn định. Người căng thẳng thường làm ngược: cố thở sâu cho nhanh hết lo, rồi càng gồng.
 
@@ -46,6 +49,8 @@ Kinh Sáu con vật dùng một ảnh dụ rất hợp với tâm lo âu: sáu g
 Hơi thở là phần thân dễ thấy nhất và luôn ở hiện tại. Mỗi lần trở về với nó là một lần tâm được cột lại, thay vì bị kéo đi theo chuỗi "nếu như...".
 
 ## Bài tập 5 bước (5 đến 10 phút)
+
+<img src="/images/posts/chanh-niem-hoi-tho-giam-cang-thang-lo-au-so-do-cac-buoc-v1.webp" alt="Sơ đồ các bước: Bài tập 5 bước (5 đến 10 phút) – Ngồi yên, lưng thẳng vừa phải → Chọn một điểm để biết hơi thở → Chỉ biết, không sửa → Khi tâm chạy đi → Cảm nhận toàn thân và để thân lắng dịu" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
 1. **Ngồi yên, lưng thẳng vừa phải.** Ghế văn phòng cũng được. Đặt hai bàn chân chạm sàn, tay để trên đùi.
 2. **Chọn một điểm để biết hơi thở**: chóp mũi hoặc bụng phồng xẹp. Giữ một điểm suốt buổi.

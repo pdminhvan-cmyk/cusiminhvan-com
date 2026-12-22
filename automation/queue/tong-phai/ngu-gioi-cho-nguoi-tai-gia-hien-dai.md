@@ -23,15 +23,18 @@ tpStart: 2026-12-23
 
 ## Năm giới là năm món quà an toàn
 
-> —Này Gia chủ, ai không đoạn tận năm sợ hãi hận thù, được gọi là ác giới và sanh vào địa ngục. Thế nào là năm? Sát sanh, lấy của không cho, tà hạnh trong các dục, nói láo, đắm say rượu men, rượu nấu.
->
-> - Kinh Sợ hãi hận thù (AN 5.174), bản Việt HT. Thích Minh Châu, trích bài [Kinh Sợ Hãi Hận Thù (AN 5.174): Năm giới và năm nỗi sợ](/blog/an5-174-so-hai-han-thu-vera/).
+<div class="kinh"><div class="kinh-head">Kinh Sợ hãi hận thù - AN5.174 (trích)</div><div class="kinh-body">
+<p class="viet">—Này Gia chủ, ai không đoạn tận năm sợ hãi hận thù, được gọi là ác giới và sanh vào địa ngục. Thế nào là năm? Sát sanh, lấy của không cho, tà hạnh trong các dục, nói láo, đắm say rượu men, rượu nấu.</p>
+<span class="kinh-cite">Kinh Sợ hãi hận thù (AN 5.174), bản Việt HT. Thích Minh Châu, trích bài <a href="/blog/an5-174-so-hai-han-thu-vera/">Kinh Sợ Hãi Hận Thù (AN 5.174): Năm giới và năm nỗi sợ</a> · <a href="https://suttacentral.net/an5.174/vi/minh_chau" target="_blank" rel="noopener">SuttaCentral AN5.174</a></span>
+</div></div>
 
 > Ở đây, này các Tỷ-kheo, Thánh đệ tử đoạn tận sát sanh, từ bỏ sát sanh. Này các Tỷ-kheo, vị Thánh đệ tử từ bỏ sát sanh, đem cho không sợ hãi cho vô lượng chúng sanh, đem cho không hận thù cho vô lượng chúng sanh, đem cho không hại cho vô lượng chúng sanh; sau khi cho vô lượng chúng sanh, không sợ hãi, không hận thù, không hại, vị ấy sẽ được san sẻ vô lượng không sợ hãi, không hận thù, không hại. …
 >
 > - Kinh Nguồn sanh phước (AN 8.39), bản Việt HT. Thích Minh Châu, trích bài [Kinh Nguồn Sanh Phước (AN 8.39): Ba quy y và năm đại thí](/blog/an8-39-kinh-nguon-sanh-phuoc-abhisanda/).
 
 Hai kinh nhìn năm giới từ hai mặt: phá giới đem lại sợ hãi, hận thù; giữ giới là cho người khác và chính mình sự an toàn.
+
+<img src="/images/posts/ma203-canh-bodali-v1.webp" alt="Minh hoạ: cư sĩ Bô-đa-lị mặc áo trắng, quấn khăn trắng, chống gậy cầm dù và mang guốc, đến đứng trước Đức Phật ngồi trong khu rừng xoài (ảnh dùng chung)" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
 ## Từng giới trong đời sống hôm nay
 
@@ -52,6 +55,8 @@ Hai kinh nhìn năm giới từ hai mặt: phá giới đem lại sợ hãi, h�
 Ngày nay có thể kể thêm các chất gây nghiện khác. Trong tiệc tùng công việc, có thể lịch sự xin uống nước ngọt, trà.
 
 ## Giữ giới từng bước
+
+<img src="/images/posts/ngu-gioi-cho-nguoi-tai-gia-hien-dai-so-do-cac-buoc-v1.webp" alt="Sơ đồ các bước: Giữ giới từng bước – Chọn một giới đang khó nhất → Viết cam kết cụ thể cho 30 ngày → Mỗi tối xét lại một phút → Sau 30 ngày chọn giới tiếp theo" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
 1. Chọn một giới đang khó nhất với mình.
 2. Viết một cam kết cụ thể cho 30 ngày, ví dụ: "Không chia sẻ tin chưa kiểm chứng."

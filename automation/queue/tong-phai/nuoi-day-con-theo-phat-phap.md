@@ -23,11 +23,14 @@ tpStart: 2026-12-23
 
 ## Năm việc cha mẹ làm cho con
 
-> … Này Gia chủ tử, được con phụng dưỡng như phương Ðông, theo năm cách như vậy, cha mẹ có lòng thương tưởng đến con theo năm cách: Ngăn chận con làm điều ác; khuyến khích con làm điều thiện; dạy con nghề nghiệp, cưới vợ xứng đáng cho con; đúng thời trao của thừa tự cho con.
->
-> - Kinh Giáo thọ Thi-ca-la-việt (DN 31), bản Việt HT. Thích Minh Châu, trích bài [Kinh Giáo Thọ Thi-ca-la-việt (DN 31) - Phần 2/2: Bạn thật, bạn giả và sáu phương](/blog/dn31-kinh-giao-tho-thi-ca-la-viet-singala-phan-2/).
+<div class="kinh"><div class="kinh-head">Kinh Giáo thọ Thi-ca-la-việt - DN31 (trích)</div><div class="kinh-body">
+<p class="viet">… Này Gia chủ tử, được con phụng dưỡng như phương Ðông, theo năm cách như vậy, cha mẹ có lòng thương tưởng đến con theo năm cách: Ngăn chận con làm điều ác; khuyến khích con làm điều thiện; dạy con nghề nghiệp, cưới vợ xứng đáng cho con; đúng thời trao của thừa tự cho con.</p>
+<span class="kinh-cite">Kinh Giáo thọ Thi-ca-la-việt (DN 31), bản Việt HT. Thích Minh Châu, trích bài <a href="/blog/dn31-kinh-giao-tho-thi-ca-la-viet-singala-phan-2/">Kinh Giáo Thọ Thi-ca-la-việt (DN 31) - Phần 2/2: Bạn thật, bạn giả và sáu phương</a> · <a href="https://suttacentral.net/dn31/vi/minh_chau" target="_blank" rel="noopener">SuttaCentral DN31</a></span>
+</div></div>
 
 Hai việc đầu là giáo dục đạo đức; việc thứ ba là giáo dục nghề nghiệp; hai việc sau là lo cho con tự lập. Hôm nay "cưới vợ xứng đáng" có thể hiểu là giúp con hiểu thế nào là một người bạn đời tốt, chứ không phải quyết định thay con.
+
+<img src="/images/posts/mn61-chau-nuoc-v1.webp" alt="Minh hoạ: Đức Phật ngồi trên chỗ ngồi thấp, đưa tay chỉ chậu nước chỉ còn chút nước dưới đáy; sa-di Rāhula ngồi một bên chắp tay nhìn chăm chú (ảnh dùng chung)" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
 ## Bài học tấm gương
 
@@ -40,6 +43,8 @@ Khi La-hầu-la còn nhỏ, Đức Phật dạy con không nói dối, rồi h�
 Câu trả lời là để phản tỉnh, soi lại mình. Rồi Ngài dạy: trước khi làm, trong khi làm, sau khi làm một việc, hãy xét việc ấy có hại mình, hại người không. Đây là phương pháp dạy con không cần la mắng: dạy con tự hỏi.
 
 ## Áp dụng: ba câu hỏi soi gương
+
+<img src="/images/posts/nuoi-day-con-theo-phat-phap-so-do-cac-buoc-v1.webp" alt="Sơ đồ các bước: Áp dụng: ba câu hỏi soi gương – Trước khi làm → Trong khi làm → Sau khi làm" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
 Mỗi tối, trò chuyện 5 phút với con:
 1. **Trước khi làm**: hôm nay có lúc nào con định làm gì mà dừng lại không? Vì sao?

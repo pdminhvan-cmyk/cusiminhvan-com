@@ -25,11 +25,14 @@ tpStart: 2026-12-23
 
 Phần lớn thời gian thức của người trưởng thành là ở chỗ làm. Nếu tu tập chỉ có ở chùa mà không có ở công việc, thì Phật pháp chỉ chạm được một góc nhỏ đời sống. Đức Phật nói nhiều về nghề nghiệp của người tại gia.
 
+<img src="/images/posts/pgvn-truoc-cn-thuong-thuyen-v1.webp" alt="Minh hoạ: thuyền buôn buồm lớn theo gió mùa cập bến sông châu thổ, thương nhân Nam Á khuân hương liệu và ngà voi trao đổi với người Việt cổ (ảnh dùng chung)" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
+
 ## Năm nghề không nên làm
 
-> —Có năm nghề buôn bán này, này các Tỷ-kheo, một nam cư sĩ không nên làm. Thế nào là năm? Buôn bán đao kiếm, buôn bán người, buôn bán thịt, buôn bán rượu, buôn bán thuốc độc.
->
-> - Kinh Buôn bán (AN 5.177), bản Việt HT. Thích Minh Châu, trích bài [Kinh Buôn Bán (AN 5.177): Năm nghề cư sĩ không nên làm](/blog/an5-177-kinh-buon-ban-vanijja/).
+<div class="kinh"><div class="kinh-head">Kinh Buôn bán - AN5.177 (trích)</div><div class="kinh-body">
+<p class="viet">—Có năm nghề buôn bán này, này các Tỷ-kheo, một nam cư sĩ không nên làm. Thế nào là năm? Buôn bán đao kiếm, buôn bán người, buôn bán thịt, buôn bán rượu, buôn bán thuốc độc.</p>
+<span class="kinh-cite">Kinh Buôn bán (AN 5.177), bản Việt HT. Thích Minh Châu, trích bài <a href="/blog/an5-177-kinh-buon-ban-vanijja/">Kinh Buôn Bán (AN 5.177): Năm nghề cư sĩ không nên làm</a> · <a href="https://suttacentral.net/an5.177/vi/minh_chau" target="_blank" rel="noopener">SuttaCentral AN5.177</a></span>
+</div></div>
 
 Năm nghề này có chung một điều: trực tiếp gây hại hoặc đem khổ đau cho sinh mạng. Áp dụng hôm nay, câu hỏi gốc là: sản phẩm, dịch vụ của tôi làm người dùng tốt hơn hay tệ đi?
 
@@ -54,6 +57,8 @@ Niềm vui "không phạm tội" không mua được. Người làm ăn gian d�
 Kinh Thi-ca-la-việt ([DN 31](/blog/dn31-kinh-giao-tho-thi-ca-la-viet-singala-phan-2/)) xếp người giúp việc, lao công vào "phương dưới" mà người chủ phải hộ trì, và người làm có bổn phận đáp lại. Tinh thần này dịch sang ngày nay: trả lương đúng, giao việc vừa sức, chăm lo khi ốm đau; người làm thì làm hết lòng, giữ gìn tài sản chung.
 
 ## Bảng tự xét mỗi quý
+
+<img src="/images/posts/lam-viec-kinh-doanh-chan-chanh-theo-phat-phap-so-do-cac-buoc-v1.webp" alt="Sơ đồ các bước: Bảng tự xét mỗi quý – Tránh năm nghề không nên làm → Tháo vát và phòng hộ → Kiếm tiền không phạm lỗi → Giữ bổn phận chủ và người làm → Tự xét lại mỗi quý" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
 **Người làm chủ:**
 1. Sản phẩm có gây hại sức khỏe, môi trường, sinh mạng không?
