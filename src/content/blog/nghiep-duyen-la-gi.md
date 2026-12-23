@@ -10,6 +10,8 @@ faq:
   - { q: "Gặp nhau là do nghiệp duyên từ kiếp trước?", a: "Câu nói dân gian này dễ thành lối giải thích mọi việc bằng tiền kiếp. Theo duyên khởi, một cuộc gặp gỡ có rất nhiều điều kiện, phần lớn nằm ngay trong hiện tại: nơi sống, công việc, lựa chọn của mỗi người." }
   - { q: "Có cách nào 'trả nghiệp' nhanh?", a: "Không có nghi lễ nào trả hay xóa nghiệp. Điều làm được là ngừng tạo nhân xấu, làm nhiều điều thiện và đón nhận hệ quả với tâm bình tĩnh, nhờ đó hệ quả cũ bớt sức chi phối." }
 draft: false
+heroImage: "/images/posts/nghiep-duyen-la-gi-hero-v1.webp"
+heroAlt: "Nghiệp duyên là gì? Hiểu đúng nghiệp và duyên theo lời Phật dạy - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Nghiệp duyên** là cách nói ghép hai yếu tố: **nghiệp** — hành động có chủ ý của thân, lời, ý — và **duyên** — các điều kiện giúp hành động ấy cho quả. Một hạt giống (nghiệp) chỉ nảy mầm khi có đất, nước, ánh sáng (duyên). Hiểu đúng nghiệp duyên giúp ta **chịu trách nhiệm** với hành động của mình mà không rơi vào thuyết định mệnh hay đổ mọi chuyện cho "kiếp trước".

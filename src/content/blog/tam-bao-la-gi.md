@@ -11,6 +11,8 @@ faq:
   - { q: "Tăng bảo có phải chỉ là quý thầy ở chùa?", a: "Theo kinh, Tăng bảo theo nghĩa cao nhất là 'bốn đôi tám vị' Thánh đệ tử. Theo nghĩa rộng, Tăng là cộng đồng xuất gia giữ giới luật; người cư sĩ là một phần của bốn chúng đệ tử." }
   - { q: "Tự tánh Tam Bảo là gì?", a: "Một cách hiểu của Thiền tông: Phật là tánh giác, Pháp là chánh kiến, Tăng là sự thanh tịnh hòa hợp trong tâm mỗi người. Cách hiểu này nhắc rằng nương tựa Tam Bảo bên ngoài phải đi cùng việc phát triển những phẩm chất ấy bên trong." }
 draft: false
+heroImage: "/images/posts/tam-bao-la-gi-hero-v1.webp"
+heroAlt: "Tam Bảo là gì? Phật, Pháp, Tăng và ý nghĩa ba ngôi báu - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tam Bảo** là ba ngôi báu của đạo Phật: **Phật** — bậc đã giác ngộ và chỉ đường; **Pháp** — lời dạy cùng sự thật được dạy; **Tăng** — cộng đồng những người thực hành theo lời dạy ấy. Gọi là "báu" vì đó là những điều quý giá nhất giúp con người ra khỏi khổ đau. Nương tựa Tam Bảo là **chọn thầy, chọn đường, chọn bạn**, không phải cầu xin thần linh che chở.

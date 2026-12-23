@@ -11,6 +11,8 @@ faq:
   - { q: "Có phải tu xong chi phần này rồi mới tới chi phần kia?", a: "Không. Tám chi phần nâng đỡ nhau như những sợi của một sợi dây. Thứ tự liệt kê chỉ giúp dễ nhớ, còn khi thực hành chúng phát triển song song." }
   - { q: "Người tại gia có thực hành Bát Chánh Đạo được không?", a: "Được. Nói thật, làm việc lương thiện, kiếm sống không gây hại và tập chú tâm đều là Bát Chánh Đạo ở mức đời thường, không cần phải xuất gia." }
 draft: false
+heroImage: "/images/posts/bat-chanh-dao-la-gi-hero-v1.webp"
+heroAlt: "Bát Chánh Đạo là gì? Tám chi phần của con đường diệt khổ - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Bát Chánh Đạo** là con đường tám chi phần mà Đức Phật dạy để chấm dứt khổ đau: chánh kiến, chánh tư duy, chánh ngữ, chánh nghiệp, chánh mạng, chánh tinh tấn, chánh niệm và chánh định. Tám chi phần thường được gom thành ba nhóm **giới, định, tuệ**. Đây không phải tám điều răn để tuân theo cho có, mà là một chương trình rèn luyện cách nhìn, cách nói, cách sống và cách giữ tâm.

@@ -11,6 +11,8 @@ faq:
   - { q: "Khi nào nên tụng Kinh Dược Sư?", a: "Truyền thống Việt Nam hay tụng dịp đầu năm, khi gia đình có người đau ốm, hoặc trong khóa lễ cầu an. Thật ra ngày nào tụng cũng được." }
   - { q: "Bàn thờ Phật Dược Sư cần những gì?", a: "Một tượng hoặc ảnh Phật Dược Sư, bình hoa, chén nước sạch, đèn hoặc nến. Không cần lễ mặn hay đồ cúng đắt tiền." }
 draft: false
+heroImage: "/images/posts/cach-tung-kinh-duoc-su-hero-v1.webp"
+heroAlt: "Tụng Kinh Dược Sư tại nhà: cách tụng và ý nghĩa 12 đại nguyện - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Kinh Dược Sư** kể về Đức Phật Dược Sư Lưu Ly Quang và 12 đại nguyện chữa lành khổ đau thân tâm. Tụng tại nhà chỉ cần một góc yên tĩnh, cuốn kinh bản Việt và 20-50 phút. Trình tự: đảnh lễ, quy y, tụng kinh, niệm danh hiệu, hồi hướng. Giá trị thật của việc tụng là nuôi dưỡng tâm bình an và lòng thương người bệnh, không thay thế việc chữa trị y khoa.

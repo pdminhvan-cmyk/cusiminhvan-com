@@ -11,6 +11,8 @@ faq:
   - { q: "Ngày vía Địa Tạng là ngày nào?", a: "Theo truyền thống Bắc tông là 30 tháng 7 âm lịch; năm 2027 rơi vào thứ Ba 31/08/2027." }
   - { q: "Câu 'địa ngục chưa trống, thề không thành Phật' có trong kinh không?", a: "Câu này phổ biến trong văn hóa Phật giáo Đông Á, tóm tắt tinh thần đại nguyện của Bồ-tát. Trong Kinh Địa Tạng bản Hán T412, lời nguyện được diễn đạt bằng nhiều câu khác nhau; nên đọc nguyên văn bản dịch để hiểu đúng." }
 draft: false
+heroImage: "/images/posts/dia-tang-vuong-bo-tat-la-ai-hero-v1.webp"
+heroAlt: "Địa Tạng Vương Bồ Tát là ai? Hạnh nguyện và ý nghĩa danh hiệu - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Địa Tạng Vương Bồ Tát** (Kṣitigarbha, "kho tàng của đất") là vị Bồ-tát trong kinh Đại thừa, nổi tiếng với đại nguyện **ở lại giúp chúng sinh khổ đau cho đến khi tất cả được giải thoát**. Kinh Địa Tạng kể tiền thân của Ngài là người con gái hiếu thảo đi tìm mẹ. Hình tượng ấy dạy hai điều thiết thực: **lòng hiếu thảo** và **dám ở bên những người khổ nhất**, chứ không phải một quyền năng để cầu xin.

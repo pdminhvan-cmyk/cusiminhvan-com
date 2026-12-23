@@ -11,6 +11,8 @@ faq:
   - { q: "Có cần làm lễ cầu siêu thai nhi tốn kém không?", a: "Không cần. Không có nghi lễ nào được kinh điển quy định phải trả tiền mới hiệu quả. Hãy cẩn trọng với nơi dọa thai nhi báo oán để bán khóa lễ." }
   - { q: "Thai nhi có báo oán không?", a: "Quan niệm vong thai báo oán phổ biến ở Nhật Bản, Đài Loan hiện đại, không có trong kinh điển Phật giáo. Nỗi đau sau phá thai là có thật, nhưng là nỗi đau tâm lý cần được chữa lành, không phải ma quỷ trả thù." }
 draft: false
+heroImage: "/images/posts/sam-hoi-pha-thai-theo-phat-giao-hero-v1.webp"
+heroAlt: "Sám hối thai nhi: Phật giáo nhìn việc phá thai thế nào? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Phật giáo xem sự sống bắt đầu từ lúc thụ thai, nên phá thai liên quan đến giới [không sát sinh](/tra-cuu/bat-sat-sanh/). Nhưng tinh thần Phật giáo không kết án hay hù dọa. **Sám hối thai nhi** nghĩa là thành thật nhìn nhận, hối tiếc, nguyện sống khác và làm việc lành. Quan niệm "vong thai báo oán" không có trong kinh điển; không cần lễ cầu siêu tốn kém. Điều cần nhất là chữa lành tâm và hiểu biết.

@@ -10,6 +10,8 @@ faq:
   - { q: "Xuất gia rồi có hoàn tục được không?", a: "Được. Phật giáo không coi hoàn tục là tội; người thấy mình không hợp đời sống xuất gia có thể xả giới và trở về đời sống cư sĩ một cách đàng hoàng." }
   - { q: "Xuất gia có phải trốn tránh trách nhiệm?", a: "Không nên như vậy. Đức Phật yêu cầu người xuất gia được cha mẹ cho phép và giải quyết các nghĩa vụ trước. Đời sống xuất gia đúng nghĩa đòi hỏi kỷ luật cao và phục vụ cộng đồng." }
 draft: false
+heroImage: "/images/posts/xuat-gia-la-gi-hero-v1.webp"
+heroAlt: "Xuất gia là gì? Ý nghĩa, điều kiện và con đường của người xuất gia - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Xuất gia** nghĩa đen là "rời khỏi nhà": từ bỏ đời sống gia đình, tài sản riêng để sống theo giới luật trong Tăng đoàn, chuyên tâm tu học và hướng dẫn người khác. Người xuất gia đi qua các bậc sa-di, tỳ-kheo (hoặc sa-di-ni, thức-xoa-ma-na, tỳ-kheo-ni). Mục đích không phải trốn đời, mà là **giải thoát khỏi khổ đau** — mục tiêu mà người tại gia cũng có thể theo đuổi ở mức độ của mình.

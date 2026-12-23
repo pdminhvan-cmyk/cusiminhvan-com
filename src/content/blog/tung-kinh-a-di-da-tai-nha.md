@@ -11,6 +11,8 @@ faq:
   - { q: "Nên tụng tiếng Việt hay âm Hán Việt?", a: "Người mới nên tụng bản tiếng Việt để hiểu nghĩa. Âm Hán Việt có giá trị truyền thống, nhưng tụng mà không hiểu thì khó áp dụng vào đời sống." }
   - { q: "Tụng sai, vấp chữ có sao không?", a: "Không sao. Tụng kinh không phải đọc thần chú cần chính xác từng âm. Vấp thì đọc lại chậm hơn, giữ tâm bình thản là đủ." }
 draft: false
+heroImage: "/images/posts/tung-kinh-a-di-da-tai-nha-hero-v1.webp"
+heroAlt: "Tụng Kinh A Di Đà tại nhà: nghi thức đơn giản cho người mới - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Tụng **Kinh A Di Đà** tại nhà chỉ cần một góc yên tĩnh, cuốn kinh bản Việt và khoảng 30 phút. Trình tự gọn: thắp hương hoặc chắp tay, quy y Tam Bảo, tụng kinh, niệm danh hiệu A Di Đà, hồi hướng. Giá trị của buổi tụng không nằm ở đồ cúng hay số lần, mà ở chỗ mỗi ngày ta dành thời gian lắng tâm, hiểu lời kinh và nuôi lòng hướng thiện.

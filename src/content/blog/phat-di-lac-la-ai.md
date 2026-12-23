@@ -11,6 +11,8 @@ faq:
   - { q: "Thờ Phật Di Lặc có được chiêu tài, chúc phúc không?", a: "Phật giáo không dạy tượng Phật chiêu tài. Tượng Di Lặc nhắc ta sống bao dung, vui vẻ, biết đủ; đó mới là nguồn phúc thật." }
   - { q: "Đặt tượng Di Lặc ở đâu?", a: "Nơi sạch sẽ, trang trọng, ngang tầm mắt trở lên, không đặt dưới đất hay trong phòng tắm. Không cần theo hướng phong thủy." }
 draft: false
+heroImage: "/images/posts/phat-di-lac-la-ai-hero-v1.webp"
+heroAlt: "Phật Di Lặc là ai? Vì sao tượng Di Lặc bụng lớn, cười tươi - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Di Lặc** (Maitreya, nghĩa là "Từ Thị", người có lòng từ) là vị Bồ-tát được Đức Phật Thích Ca thọ ký sẽ thành Phật trong tương lai. Hình tượng ông Phật bụng lớn cười tươi quen thuộc ngày Tết thực ra bắt nguồn từ **Hòa thượng Bố Đại** ở Trung Hoa thế kỷ 10. Nụ cười và cái bụng lớn là biểu tượng của hoan hỷ và bao dung, không phải bùa chiêu tài.

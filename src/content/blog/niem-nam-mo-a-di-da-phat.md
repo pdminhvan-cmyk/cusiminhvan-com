@@ -11,6 +11,8 @@ faq:
   - { q: "Niệm thầm có kết quả như niệm ra tiếng không?", a: "Mỗi cách có ích riêng: ra tiếng giúp tỉnh táo khi buồn ngủ, niệm thầm hợp nơi đông người hoặc lúc tâm đã lắng. Kết quả thật là tâm bớt tán loạn, không phụ thuộc âm lượng." }
   - { q: "Người không theo Phật giáo có niệm được không?", a: "Được. Có thể xem câu niệm như một đề mục tập trung và một lời nhắc về trí tuệ, từ bi. Không cần nghi lễ hay điều kiện đặc biệt." }
 draft: false
+heroImage: "/images/posts/niem-nam-mo-a-di-da-phat-hero-v1.webp"
+heroAlt: "Niệm Nam mô A Di Đà Phật mỗi ngày: 6 chữ hay 4 chữ, niệm thế nào? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** "Nam mô A Di Đà Phật" nghĩa là **"kính quy hướng về Đức Phật Vô Lượng Quang, Vô Lượng Thọ"**. Có thể niệm đủ 6 chữ hoặc rút gọn 4 chữ "A Di Đà Phật"; cả hai đều đúng. Điều quan trọng không phải số lần hay loại chuỗi, mà là niệm **rõ ràng, chậm rãi, nghe được từng chữ** để tâm lắng xuống. Bài này hướng dẫn từng bước cho người mới và giải thích ý nghĩa để tránh hiểu thành cầu xin.

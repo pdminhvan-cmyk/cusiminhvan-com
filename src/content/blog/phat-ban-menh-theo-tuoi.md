@@ -11,6 +11,8 @@ faq:
   - { q: "Đeo mặt Phật bản mệnh có được phù hộ không?", a: "Phật giáo không dạy đồ vật mang lại may mắn. Nếu đeo, hãy xem đó là lời nhắc sống theo phẩm chất của vị Bồ-tát ấy, như trí tuệ của Văn Thù hay hạnh nguyện của Phổ Hiền." }
   - { q: "Có cần đổi tượng Phật theo tuổi người trong nhà không?", a: "Không cần. Mọi người đều có thể kính ngưỡng bất kỳ vị Phật, Bồ-tát nào; quy y là quy y Tam Bảo, không theo năm sinh." }
 draft: false
+heroImage: "/images/posts/phat-ban-menh-theo-tuoi-hero-v1.webp"
+heroAlt: "Phật bản mệnh theo tuổi (Văn Thù tuổi Mão, Phổ Hiền tuổi Thìn) có trong kinh không? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Quan niệm **Phật bản mệnh** (Văn Thù cho tuổi Mão, Phổ Hiền cho tuổi Thìn và Tỵ, Thiên Thủ Quan Âm cho tuổi Tý...) **không có trong kinh điển Phật giáo**. Đây là tập tục dân gian kết hợp 12 con giáp với các vị Bồ-tát, phổ biến qua ngành bán trang sức. Bạn có thể kính ngưỡng bất kỳ vị nào, nhưng giá trị nằm ở việc học phẩm chất của vị ấy, không phải ở năm sinh.
