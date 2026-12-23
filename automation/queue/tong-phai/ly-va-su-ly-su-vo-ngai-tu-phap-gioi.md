@@ -13,7 +13,7 @@ heroAlt: "Lý và sự: lý sự vô ngại, tứ pháp giới - loạt bài Kh�
 source: "T279 Kinh Hoa Nghiêm (bản Việt HT. Thích Trí Tịnh); Đỗ Thuận, Pháp Giới Quán Môn (qua chú giải đời sau); Trừng Quán, Tông Mật (hệ tứ pháp giới)"
 faq:
   - { q: "Lý sự trong đời thường nghĩa là gì?", a: "Thường dùng: hiểu lý mà không làm sự là suông; làm sự mà không hiểu lý là mù. Tu cần cả hai." }
-  - { q: "Ai lập tứ pháp giới?", a: "Gốc từ Pháp Giới Quán Môn của Ngài Đỗ Thuận; tên gọi tứ pháp giới được Ngài Trừng Quán, Ngài Tông Mật hệ thống hóa. Số hiệu CBETA của các văn bản này bài chưa xác minh nên không ghi." }
+  - { q: "Ai lập tứ pháp giới?", a: "Gốc từ Pháp Giới Quán Môn của Ngài Đỗ Thuận; tên gọi tứ pháp giới được Ngài Trừng Quán, Ngài Tông Mật hệ thống hóa. Văn bản Pháp Giới Quán Môn không còn bản riêng, chỉ còn trong Hoa Nghiêm Pháp Giới Huyền Cảnh của Ngài Trừng Quán (T1883) và Chú Hoa Nghiêm Pháp Giới Quán Môn của Ngài Tông Mật (T1884), đều ở Đại Chánh tạng tập 45." }
 draft: false
 index: false
 tpStart: 2026-12-23
@@ -71,7 +71,7 @@ Hệ tứ pháp giới là của tông Hoa Nghiêm, bài tóm ý, không trích 
 
 - [Kinh Hoa Nghiêm (T279) - Phẩm Dạ Ma Cung Kệ Tán: tâm như người họa sĩ](/blog/hoa-nghiem-20-pham-da-ma-cung-ke-tan-t279/)
 - [Lưới Đế Thích và vũ trụ quan Hoa Nghiêm: một trong tất cả, tất cả trong một](/blog/hoa-nghiem-an-du-luoi-de-thich-va-vu-tru-quan/)
-- Đỗ Thuận, Pháp Giới Quán Môn (văn bản còn trong các chú giải đời Đường; số CBETA chưa xác minh)
+- Đỗ Thuận, Pháp Giới Quán Môn (không có bản riêng; văn bản còn trong Trừng Quán, Hoa Nghiêm Pháp Giới Huyền Cảnh, T1883, và Tông Mật, Chú Hoa Nghiêm Pháp Giới Quán Môn, T1884, Đại Chánh tạng tập 45)
 
 ## Đọc thêm
 

@@ -12,7 +12,7 @@ heroImage: "/images/posts/lieu-nghia-bat-lieu-nghia-tu-y-hero-v1.webp"
 heroAlt: "Liễu nghĩa, bất liễu nghĩa và tứ y - loạt bài Khái niệm giáo lý căn bản"
 source: "DN 16 Kinh Đại Bát Niết Bàn (bản Việt HT. Thích Minh Châu); T670 Kinh Lăng-già (bản Việt HT. Thích Duy Lực); T374 Kinh Niết Bàn"
 faq:
-  - { q: "Tứ y có trong kinh nào?", a: "Truyền thống Hán tạng dẫn từ Kinh Đại Bát Niết Bàn (T374); vị trí quyển, phẩm cụ thể bài chưa xác minh. Ý tương tự có ở lời dặn “lấy Chánh pháp làm ngọn đèn” (DN 16)." }
+  - { q: "Tứ y có trong kinh nào?", a: "Truyền thống Hán tạng dẫn từ Kinh Đại Bát Niết Bàn (T374); cụ thể ở quyển 6, phẩm Như Lai Tánh thứ 4 (phần 3), CBETA T12 tr. 401b28–c01. Ý tương tự có ở lời dặn “lấy Chánh pháp làm ngọn đèn” (DN 16)." }
   - { q: "Kinh nào là liễu nghĩa?", a: "Mỗi tông có tiêu chuẩn riêng; đây chính là chỗ các hệ phán giáo khác nhau." }
 draft: false
 index: false
@@ -49,7 +49,7 @@ Gặp hai vị thầy giảng ngược nhau, hai bản kinh nói khác nhau, ta 
 3. **Y trí bất y thức**: theo trí tuệ thấy biết như thật, không theo phân biệt cảm tính.
 4. **Y liễu nghĩa kinh**: lấy lời dạy rốt ráo làm chuẩn để hiểu lời dạy phương tiện.
 
-Bốn câu này truyền thống dẫn từ Kinh Niết Bàn (T374); vị trí cụ thể chưa xác minh.
+Bốn câu này ở Kinh Đại Bát Niết Bàn (T374), quyển 6, phẩm Như Lai Tánh thứ 4 (phần 3), CBETA T12 tr. 401b28–c01: 「諸比丘當依四法。何等為四？依法不依人，依義不依語，依智不依識，依了義經不依不了義經。」
 
 <img src="/images/posts/dn16-dai-bat-niet-ban-02-hero-v1.webp" alt="Minh hoạ Kinh Đại Bát Niết Bàn DN 16 (ảnh dùng chung)" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
@@ -73,7 +73,7 @@ Lời dặn lấy Chánh pháp làm ngọn đèn trích DN 16 bản Việt Hòa 
 
 - [Kinh Đại Bát-niết-bàn (DN 16) - Phần 2/6: Gương Pháp, nàng Ambapālī và lời dạy hãy tự làm ngọn đèn](/blog/dn16-kinh-dai-bat-niet-ban-mahaparinibbana-phan-2/)
 - [Kinh Lăng-già (T670) - Bài 3: Ngón tay chỉ trăng, nương nghĩa không nương chữ](/blog/lang-gia-03-ngon-ngu-va-nghia-t670/)
-- Kinh Đại Bát Niết Bàn (T374), đoạn tứ y: vị trí quyển, phẩm chưa xác minh; bài không trích nguyên văn chữ Hán
+- Kinh Đại Bát Niết Bàn (T374), đoạn tứ y: quyển 6, phẩm Như Lai Tánh thứ 4 (phần 3), CBETA T12 tr. 401b28–c01
 
 ## Đọc thêm
 

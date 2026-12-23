@@ -46,7 +46,7 @@ Người cha giàu thấy con lưu lạc, không nói ngay "con là con ta" mà 
 4. **Thời Bát Nhã**: dạy tánh không, gột rửa chấp trước.
 5. **Thời Pháp Hoa Niết Bàn**: khai ba thừa về một Phật thừa.
 
-Bài kệ truyền thống gán số năm cho từng thời (Hoa Nghiêm 21 ngày, A-hàm 12 năm, Phương Đẳng 8 năm, Bát Nhã 22 năm, Pháp Hoa Niết Bàn 8 năm); con số này chưa xác minh trong nguyên văn T1931.
+Bài kệ truyền thống gán số năm cho từng thời (Hoa Nghiêm 21 ngày, A-hàm 12 năm, Phương Đẳng 8 năm, Bát Nhã 22 năm, Pháp Hoa Niết Bàn 8 năm); đối chiếu nguyên văn T1931 trên CBETA thì Ngài Đế Quán không ghi số năm nào; các con số này là của bài kệ truyền thống đời sau, không phải lời trong Thiên Thai Tứ Giáo Nghi.
 
 <img src="/images/posts/dai-thua-phap-hoa-04-hero-v1.webp" alt="Minh hoạ Kinh Pháp Hoa phẩm Tín Giải (ảnh dùng chung)" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
@@ -58,7 +58,7 @@ Bài kệ truyền thống gán số năm cho từng thời (Hoa Nghiêm 21 ngà
 
 ## Đối chiếu các tạng
 
-Hệ ngũ thời là của tông Thiên Thai; thí dụ năm vị sữa được chư tổ lấy từ Kinh Niết Bàn (bài không trích vì chưa đối chiếu đoạn ấy trên site). Thí dụ cùng tử trích Kinh Pháp Hoa (T262) bản Việt Hòa thượng Thích Trí Tịnh. Số năm của từng thời theo bài kệ truyền thống, chưa xác minh trong nguyên văn T1931.
+Hệ ngũ thời là của tông Thiên Thai; thí dụ năm vị sữa được chư tổ lấy từ Kinh Niết Bàn (bài không trích vì chưa đối chiếu đoạn ấy trên site). Thí dụ cùng tử trích Kinh Pháp Hoa (T262) bản Việt Hòa thượng Thích Trí Tịnh. Số năm của từng thời theo bài kệ truyền thống đời sau; nguyên văn T1931 (CBETA T46n1931) không có các con số này.
 
 ## Tra cứu trong bài
 
