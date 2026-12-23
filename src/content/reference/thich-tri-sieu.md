@@ -58,8 +58,8 @@ Danh mục đầy đủ có ở trang [tác phẩm và bản dịch](/blog/le-ma
 Nguyễn Ngọc Vũ, cư sĩ Minh Vân, được Hoà thượng Trí Siêu truyền thụ Bồ-đề tâm giới, nhận làm đệ tử và đặt pháp danh **Nguyên Văn** (源文). Theo giới điệp "Trúc Lâm tương thừa – Truyền thụ Bồ-đề tâm giới điệp", lễ truyền giới cử hành ngày mồng 1 tháng 11 năm Bính Ngọ (âm lịch; 2026) tại Trúc Lâm Giác Hải, Quảng Trị; giới sư là HT. Thích Trí Siêu thượng nhân Lê Mạnh Thát, hiệu Tâm Tín.
 
 <figure>
-  <img src="/images/posts/gioi-diep-bo-de-tam-nguyen-van.webp" alt="Giới điệp Trúc Lâm tương thừa truyền thụ Bồ-đề tâm giới cho cư sĩ Nguyên Văn, giới sư Trí Siêu thượng nhân Lê Mạnh Thát" loading="lazy" width="1280" height="904" />
-  <figcaption>Giới điệp truyền thụ Bồ-đề tâm giới, Trúc Lâm Giác Hải, Bính Ngọ</figcaption>
+  <img src="/images/posts/truc-lam-tuong-thua-bo-de-tam-gioi-diep.webp" alt="Trúc Lâm tương thừa – Truyền thụ Bồ-đề tâm giới điệp (Hán – Việt), giới sư Trí Siêu Lê Mạnh Thát truyền cho cư sĩ Nguyên Văn" loading="lazy" width="1280" height="905" />
+  <figcaption>Trúc Lâm tương thừa – Truyền thụ Bồ-đề tâm giới điệp (Hán – Việt)</figcaption>
 </figure>
 
 Giới điệp mở đầu bằng gương Thiện Tài đồng tử cầu học hạnh Bồ-tát, rồi nêu ba lời nguyện của người thọ Bồ-đề tâm giới:

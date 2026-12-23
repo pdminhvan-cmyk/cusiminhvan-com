@@ -34,19 +34,16 @@ Trên bước đường học Phật, con được hai bậc ân sư từ bi nhi
 
 Ngày 20 tháng 11 năm 2011, con được [Hoà thượng Thích Từ Thông](/tra-cuu/thich-tu-thong/) từ bi đặt cho pháp danh **Minh Vân**. Bút tích của Ngài — *“Nguyễn Ngọc Vũ – PD: Minh Vân – 20-11-2011”*, ký tên Từ Thông — con vẫn trân trọng giữ gìn như lời dặn dò trên đường tu học.
 
-<div class="tri-an-grid">
-<figure><img src="/images/posts/but-tich-ht-tu-thong-phap-danh-minh-van.jpg" alt="Bút tích Hoà thượng Thích Từ Thông đặt pháp danh Minh Vân, 20-11-2011" loading="lazy"><figcaption>Bút tích Hoà thượng Thích Từ Thông đặt pháp danh Minh Vân, 20-11-2011</figcaption></figure>
-<figure><img src="/images/posts/cu-si-minh-van-cung-ht-tu-thong.jpg" alt="Cư sĩ Minh Vân bên Hoà thượng Thích Từ Thông" loading="lazy"><figcaption>Cư sĩ Minh Vân bên Hoà thượng Thích Từ Thông</figcaption></figure>
+<div class="tri-an-grid" style="grid-template-columns:1fr;max-width:560px;margin-left:auto;margin-right:auto">
+<figure><img src="/images/posts/minh-van-but-tich-tang-2017.webp" width="848" height="1200" alt="Cư sĩ Nguyễn Ngọc Vũ, pháp danh Minh Vân, chắp tay bên vị thầy cao niên; bên dưới là bút tích ghi tặng năm 2017" loading="lazy"></figure>
 </div>
 
 ### Hoà thượng Thích Trí Siêu – GS Lê Mạnh Thát
 
 Ngày mồng 1 tháng 11 năm Bính Ngọ (âm lịch), tại Trúc Lâm Giác Hải, Quảng Trị, con được [Hoà thượng Thích Trí Siêu – GS Lê Mạnh Thát](/tra-cuu/thich-tri-sieu/) truyền thụ **Bồ-đề tâm giới**, nhận làm đệ tử và đặt pháp danh **Nguyên Văn** (源文). Ơn pháp nhũ ấy, con nguyện lấy sự học hành chân thật và giữ gìn giới tâm để đền đáp.
 
-<div class="tri-an-grid">
-<figure><img src="/images/posts/cu-si-minh-van-cung-ht-tri-sieu.jpg" alt="Cư sĩ Minh Vân bên Hoà thượng Thích Trí Siêu" loading="lazy"><figcaption>Cư sĩ Minh Vân bên Hoà thượng Thích Trí Siêu</figcaption></figure>
-<figure><img src="/images/posts/ht-tri-sieu-ky-gioi-diep-bo-de-tam.jpg" alt="Hoà thượng Thích Trí Siêu ký giới điệp truyền thụ Bồ-đề tâm giới" loading="lazy"><figcaption>Hoà thượng Thích Trí Siêu ký giới điệp truyền thụ Bồ-đề tâm giới</figcaption></figure>
-<figure><img src="/images/posts/gioi-diep-bo-de-tam-nguyen-van.webp" alt="Giới điệp truyền thụ Bồ-đề tâm giới, Trúc Lâm Giác Hải, Bính Ngọ" loading="lazy"><figcaption>Giới điệp truyền thụ Bồ-đề tâm giới, Trúc Lâm Giác Hải, Bính Ngọ</figcaption></figure>
+<div class="tri-an-grid" style="grid-template-columns:1fr;max-width:560px;margin-left:auto;margin-right:auto">
+<figure><img src="/images/posts/minh-van-truyen-thu-tri-sieu-le-manh-that.webp" width="848" height="1200" alt="Điệp truyền thụ của giới sư Trí Siêu Lê Mạnh Thát, hiệu Tâm Tín, Trúc Lâm Giác Hải, Quảng Trị, cho Nguyễn Ngọc Vũ, pháp danh Minh Vân" loading="lazy"></figure>
 </div>
 
 ## Liên hệ kết nối
