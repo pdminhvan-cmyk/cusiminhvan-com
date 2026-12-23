@@ -11,6 +11,8 @@ faq:
   - { q: "Có nghiên cứu khoa học nào về tiền kiếp không?", a: "Có. Nổi bật là các nghiên cứu của bác sĩ tâm thần Ian Stevenson (Đại học Virginia) về trẻ em kể ký ức 'kiếp trước'. Tuy nhiên giới khoa học phê bình nhiều về phương pháp, ảnh hưởng văn hóa và khả năng ký ức bị gợi ý, nên đây chưa được xem là bằng chứng." }
   - { q: "Không tin luân hồi có thể học Phật được không?", a: "Được. Trong Kinh Kalama, Đức Phật nói người sống thiện lành sẽ an ổn dù có đời sau hay không. Nhiều người bắt đầu học Phật từ những gì kiểm chứng được ngay: chánh niệm, giảm sân hận, sống đạo đức." }
 draft: false
+heroImage: "/images/posts/luan-hoi-co-that-khong-hero-v1.webp"
+heroAlt: "Luân hồi có thật không? Góc nhìn kinh điển và khoa học - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Luân hồi có thật không** là câu hỏi mà khoa học hiện nay **chưa chứng minh cũng chưa bác bỏ dứt khoát**. Kinh điển Phật giáo khẳng định có tái sinh, nhưng khác thuyết linh hồn: theo [vô ngã](/tra-cuu/vo-nga/), không có cái tôi bất biến đi đầu thai. Điều đặc biệt là Đức Phật không yêu cầu tin mù quáng: trong Kinh Kalama, ngài chỉ ra rằng sống thiện lành đem lại an ổn **dù có đời sau hay không**.

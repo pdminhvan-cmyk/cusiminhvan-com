@@ -11,6 +11,8 @@ faq:
   - { q: "Đại thừa và Tiểu thừa khác nhau thế nào?", a: "Đại thừa nhấn mạnh lý tưởng Bồ Tát cứu độ tất cả chúng sinh, có thêm nhiều kinh điển như Pháp Hoa, Bát Nhã. 'Tiểu thừa' là từ Đại thừa dùng để phê bình các bộ phái xưa; ngày nay nên gọi là Theravāda hoặc Nam tông để tôn trọng." }
   - { q: "Theravāda có phải là Phật giáo nguyên bản nhất?", a: "Theravāda bảo tồn một bộ kinh điển rất cổ, nhưng cũng đã phát triển qua hơn hai nghìn năm. Các nhà nghiên cứu thường dùng chữ 'Phật giáo sơ kỳ' cho giai đoạn đầu, và thấy nhiều điểm chung giữa kinh Pāḷi và A-hàm Hán tạng." }
 draft: false
+heroImage: "/images/posts/phat-giao-nguyen-thuy-la-gi-hero-v1.webp"
+heroAlt: "Phật giáo Nguyên thủy là gì? Khác gì Đại thừa? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Phật giáo Nguyên thủy** thường dùng để chỉ truyền thống **Theravāda** (Thượng tọa bộ, Nam tông), dựa trên Tam tạng Pāḷi, phổ biến ở Đông Nam Á. **Đại thừa** (Bắc tông) phát triển từ khoảng thế kỷ 1 TCN, nhấn mạnh lý tưởng Bồ Tát và có thêm nhiều kinh như Pháp Hoa, Bát Nhã. Hai truyền thống chung nền tảng Tứ Diệu Đế, Bát Chánh Đạo, vô thường, vô ngã; khác nhau ở kinh điển, lý tưởng tu tập và nghi lễ.

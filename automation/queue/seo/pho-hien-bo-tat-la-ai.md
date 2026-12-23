@@ -11,6 +11,8 @@ faq:
   - { q: "Phổ Hiền Bồ Tát là nam hay nữ?", a: "Trong kinh, ngài mang hình tướng nam. Ở Trung Hoa và Nhật Bản cũng có tranh tượng Phổ Hiền hình nữ. Bồ-tát vượt ngoài giới tính; hình tướng là phương tiện." }
   - { q: "Mười đại nguyện Phổ Hiền là gì?", a: "Kính lễ chư Phật, khen ngợi Như Lai, rộng tu cúng dường, sám hối nghiệp chướng, tùy hỷ công đức, thỉnh chuyển pháp luân, thỉnh Phật trụ thế, thường theo học Phật, hằng thuận chúng sinh, hồi hướng khắp cả." }
 draft: false
+heroImage: "/images/posts/pho-hien-bo-tat-la-ai-hero-v1.webp"
+heroAlt: "Phổ Hiền Bồ Tát là ai? Hạnh nguyện và hình tượng voi trắng sáu ngà - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Phổ Hiền** (Samantabhadra, "điều lành khắp nơi") là vị Bồ-tát tượng trưng cho **hạnh nguyện**: đem hiểu biết thành hành động lợi ích. Ngài cưỡi voi trắng sáu ngà, cùng Văn Thù đứng hai bên Đức Phật Thích Ca. Phổ Hiền nổi tiếng với **mười đại nguyện** trong Kinh Hoa Nghiêm, được nhiều chùa tụng hằng ngày. Thông điệp: hiểu mà không làm thì chưa đủ.

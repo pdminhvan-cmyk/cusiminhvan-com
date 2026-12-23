@@ -11,6 +11,8 @@ faq:
   - { q: "Địa Tạng Vương và Diêm Vương ai lớn hơn?", a: "Trong văn học Phật giáo Đông Á, Diêm Vương là vị cai quản địa ngục, còn Địa Tạng là Bồ-tát phát nguyện cứu chúng sinh ra khỏi đó, nên Diêm Vương được mô tả là kính trọng Địa Tạng. Đây là ngôn ngữ biểu tượng về tâm từ bi mạnh hơn sự trừng phạt." }
   - { q: "Địa Tạng Vương có phải là Đường Tăng không?", a: "Không. Đường Tăng là hình tượng văn học dựa trên ngài Huyền Trang, nhà sư đời Đường. Sự nhầm lẫn đến từ trang phục mũ ngũ Phật giống nhau trên phim ảnh." }
 draft: false
+heroImage: "/images/posts/dia-tang-va-muc-kien-lien-hero-v1.webp"
+heroAlt: "Địa Tạng và Mục Kiền Liên có phải là một? Phân biệt hai hình tượng - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Địa Tạng** và **Mục Kiền Liên** **không phải một người**. Mục Kiền Liên là **đệ tử lịch sử** của Đức Phật, nổi tiếng câu chuyện cứu mẹ gắn với lễ Vu Lan. Địa Tạng là **Bồ-tát trong kinh Đại thừa**, nguyện "địa ngục chưa trống, thề không thành Phật". Cả hai đều mặc áo tăng, cầm tích trượng và gắn với tháng Bảy nên hay bị nhầm. Đây là hai biểu tượng khác nhau của lòng hiếu và từ bi.

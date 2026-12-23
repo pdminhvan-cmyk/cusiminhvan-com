@@ -10,6 +10,8 @@ faq:
   - { q: "Đại nguyện thứ 18 nói gì?", a: "Theo truyền thống, nguyện 18 là lời nguyện tiếp dẫn chúng sinh chí tâm tin ưa, muốn sinh về cõi ấy, cho đến mười niệm; kèm điều kiện trừ người phạm tội ngũ nghịch và phỉ báng Chánh pháp. Điều kiện này cho thấy đạo đức vẫn là nền tảng." }
   - { q: "Nên đọc bản dịch nào?", a: "Bản Việt phổ biến là của HT. Thích Trí Tịnh, dịch từ bản Hán T360. Khi đọc, nên chọn bản ghi rõ dịch giả và bản gốc, tránh các bản 'hội tập' không rõ nguồn." }
 draft: false
+heroImage: "/images/posts/kinh-vo-luong-tho-hero-v1.webp"
+heroAlt: "Kinh Vô Lượng Thọ là gì? 48 đại nguyện của Phật A Di Đà - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Kinh Vô Lượng Thọ** (Đại Tạng Taishō số 360) là một trong ba kinh căn bản của Tịnh độ tông. Kinh kể chuyện một vị vua xuất gia làm Tỳ-kheo **Pháp Tạng**, phát **48 đại nguyện** xây dựng một cõi Phật lý tưởng, tu hành lâu dài rồi thành **Phật A Di Đà**. Cốt lõi của kinh là sức mạnh của **lời nguyện và sự bền bỉ thực hiện nó**, không phải lời hứa ban phước dễ dàng.

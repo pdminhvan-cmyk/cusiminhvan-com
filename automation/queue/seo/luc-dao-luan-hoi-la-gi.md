@@ -11,6 +11,8 @@ faq:
   - { q: "Kinh Pāḷi có nói sáu cõi không?", a: "Kinh Pāḷi thường nói năm cõi (pañca gati): địa ngục, súc sinh, ngạ quỷ, người, trời. A-tu-la được tách thành cõi riêng chủ yếu trong truyền thống Bắc tông về sau." }
   - { q: "Làm sao thoát khỏi luân hồi?", a: "Theo Phật giáo, luân hồi được duy trì bởi tham ái và vô minh. Thực hành Bát Chánh Đạo để đoạn tận tham ái, vô minh là con đường đến Niết-bàn, ra khỏi vòng tái sinh." }
 draft: false
+heroImage: "/images/posts/luc-dao-luan-hoi-la-gi-hero-v1.webp"
+heroAlt: "Lục đạo luân hồi là gì? Sáu cõi và cách hiểu đúng - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Lục đạo luân hồi** là sáu cõi mà chúng sinh tái sinh theo nghiệp: **trời, người, a-tu-la** (ba đường lành) và **súc sinh, ngạ quỷ, địa ngục** (ba đường ác). Theo Phật giáo, không ai "xử phạt" ta vào các cõi; chính hành động và khuynh hướng tâm dẫn đến nơi tương ứng. Ngoài nghĩa vũ trụ quan, sáu cõi còn là bản đồ của **sáu trạng thái tâm** mà ai cũng có thể trải qua trong một ngày.

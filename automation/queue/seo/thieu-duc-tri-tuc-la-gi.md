@@ -10,6 +10,8 @@ faq:
   - { q: "Biết đủ có phải là thiếu cầu tiến không?", a: "Không. Biết đủ là không để lòng tham vật chất kéo mình chạy mãi. Người biết đủ vẫn nỗ lực học hỏi, làm việc, giúp người, nhưng không lấy việc có nhiều hơn người khác làm thước đo hạnh phúc." }
   - { q: "Kinh nào dạy về thiểu dục tri túc?", a: "Nhiều kinh đề cập: Kinh Lòng Từ nói người tu nên sống biết đủ, dễ nuôi; Kinh Pháp Cú 204 nói biết đủ là tài sản tối thượng; Kinh Bát Đại Nhân Giác của Bắc truyền xếp thiểu dục và tri túc vào tám điều giác ngộ." }
 draft: false
+heroImage: "/images/posts/thieu-duc-tri-tuc-la-gi-hero-v1.webp"
+heroAlt: "Thiểu dục tri túc là gì? Ít muốn, biết đủ trong đời sống hiện đại - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Thiểu dục** là ít ham muốn; **tri túc** là biết đủ. Đây là hai đức tính căn bản mà kinh điển khuyến khích cho cả người xuất gia lẫn tại gia: không để lòng tham kéo mình chạy mãi, bằng lòng với những gì đủ dùng. Biết đủ **không phải lười biếng hay thiếu cầu tiến**, mà là tự do khỏi vòng xoáy "muốn nữa, muốn thêm". Giữa thời đại tiêu dùng và mạng xã hội, đây là một kỹ năng sống quý giá.

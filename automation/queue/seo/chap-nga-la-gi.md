@@ -10,6 +10,8 @@ faq:
   - { q: "Ngã chấp và pháp chấp là gì?", a: "Theo Duy thức, ngã chấp là chấp có cái tôi thật; pháp chấp là chấp các sự vật, khái niệm, kể cả giáo pháp, là có tự tánh cố định. Hàng Thanh văn phá ngã chấp; Bồ-tát phá thêm pháp chấp." }
   - { q: "Không chấp ngã có phải là sống không có cá tính?", a: "Không. Người bớt chấp ngã vẫn có tên tuổi, sở thích, trách nhiệm, nhưng không đồng nhất mình với chúng. Nhờ vậy họ dễ nhận lỗi, ít bị tổn thương bởi khen chê và thoải mái hơn trong các mối quan hệ." }
 draft: false
+heroImage: "/images/posts/chap-nga-la-gi-hero-v1.webp"
+heroAlt: "Chấp ngã là gì? Ngã chấp, pháp chấp và cách buông - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Chấp ngã** là bám chặt vào ý niệm có một **cái tôi cố định, độc lập, thường còn**, rồi lấy nó làm trung tâm để tham muốn, giận hờn, sợ hãi. Đạo Phật xem đây là **gốc sâu nhất của khổ**. Đối trị chấp ngã là thấy **vô ngã**: thân tâm là năm uẩn luôn đổi thay, do duyên hợp. Duy thức chia thêm **ngã chấp** (chấp có tôi) và **pháp chấp** (chấp sự vật có tự tánh).

@@ -10,6 +10,8 @@ faq:
   - { q: "Ăn chay mà ăn hành tỏi có mất công đức không?", a: "Không nên nghĩ theo kiểu được mất công đức. Kiêng ngũ vị tân là quy định cho người thọ Bồ-tát giới và truyền thống tu tập Đại thừa. Người tại gia ăn chay vì lòng từ bi với chúng sinh thì việc không sát sinh mới là cốt lõi; kiêng thêm hành tỏi là tùy phát nguyện." }
   - { q: "Phật giáo Nam tông có kiêng hành tỏi không?", a: "Luật tạng Pali có điều cấm tỳ-kheo và tỳ-kheo-ni ăn tỏi, trừ khi dùng làm thuốc, nhưng không có danh sách ngũ vị tân như Đại thừa. Trong đời sống, nhiều nơi theo Nam tông không kiêng hành tỏi chặt chẽ như Phật giáo Bắc tông." }
 draft: false
+heroImage: "/images/posts/ngu-vi-tan-hero-v1.webp"
+heroAlt: "Ăn chay có được ăn hành tỏi không? Ngũ vị tân là gì - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Ngũ vị tân** là năm loại rau có mùi hăng: hành, tỏi, hẹ, kiệu/nén và hưng cừ. Phật giáo Đại thừa khuyên người tu kiêng chúng, dựa trên kinh Lăng Nghiêm và giới Bồ-tát, vì cho rằng chúng kích thích dục và sân, mùi nồng làm phiền người khác. Với Phật tử tại gia, kiêng hay không tùy phát nguyện; cốt lõi của ăn chay vẫn là không sát sinh và nuôi lòng từ.

@@ -11,6 +11,8 @@ faq:
   - { q: "Có nên phóng sinh rùa tai đỏ, ốc bươu vàng không?", a: "Không. Đây là loài ngoại lai xâm hại theo quy định của Việt Nam, thả ra tự nhiên sẽ phá hại hệ sinh thái và mùa màng, đi ngược tinh thần không làm hại của Phật giáo." }
   - { q: "Phóng sinh vào buổi tối có được không?", a: "Kinh điển không quy định giờ phóng sinh. Chỉ nên chọn lúc và nơi an toàn cho con vật và cho chính mình, tránh thả ở chỗ nước tù, nước bẩn hoặc nơi người ta chờ sẵn để bắt lại." }
 draft: false
+heroImage: "/images/posts/phong-sinh-hoi-dap-hero-v1.webp"
+heroAlt: "Có nên phóng sinh không? Hỏi đáp phóng sinh cá, ốc, rùa, lươn - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Phóng sinh** là cứu sinh mạng và trả con vật về môi trường sống phù hợp, xuất phát từ giới **không sát sinh** và lòng từ bi. Nên phóng sinh khi gặp con vật thật sự sắp bị giết; **không nên đặt mua để thả**, không thả **loài ngoại lai** như rùa tai đỏ, ốc bươu vàng. Phóng sinh không phải nghi lễ đổi lấy may mắn mà là hành động bảo vệ sự sống.

@@ -11,6 +11,8 @@ faq:
   - { q: "Người Thái Lan có phải ai cũng đi tu không?", a: "Không bắt buộc, nhưng có truyền thống nam giới xuất gia ngắn hạn, vài tuần đến vài tháng, thường trước khi lập gia đình hoặc để báo hiếu cha mẹ. Đây được xem là dịp học đạo đức và trưởng thành." }
   - { q: "Phật giáo Thái Lan thờ ai?", a: "Tôn kính Đức Phật Thích-ca là chính. Tượng Phật Ngọc ở chùa Wat Phra Kaew là biểu tượng quốc gia. Người Thái cũng thờ các thần bảo hộ đất đai (miếu thần nhỏ trước nhà), đó là tín ngưỡng dân gian song hành, không phải giáo lý Phật giáo." }
 draft: false
+heroImage: "/images/posts/phat-giao-thai-lan-hero-v1.webp"
+heroAlt: "Phật giáo Thái Lan: Nam tông, sư ăn mặn và tục xuất gia - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Phật giáo Thái Lan** theo **Nam tông Theravāda**, chiếm khoảng **90% dân số** và gắn chặt với văn hóa, hoàng gia. Chư tăng **khất thực mỗi sáng**, **nhận gì ăn nấy** nên có thể ăn mặn theo luật Nam tông. Nam giới thường **xuất gia ngắn hạn** để báo hiếu và rèn luyện. Hai hệ phái chính là **Mahānikāya** và **Dhammayut**. Tín ngưỡng dân gian như thờ thần đất, đeo bùa không phải giáo lý Phật giáo, cần phân biệt.

@@ -11,6 +11,8 @@ faq:
   - { q: "Sống đơn giản có phải là bỏ hết trách nhiệm?", a: "Không. Sống đơn giản là bớt những việc không cần thiết, bớt dính líu vào chuyện thị phi, để dồn sức cho điều quan trọng, kể cả trách nhiệm với gia đình và công việc." }
   - { q: "Làm sao để bớt 'đa sự' trong thời đại mạng xã hội?", a: "Giảm thông báo, giới hạn thời gian lướt mạng, không bình luận mọi chuyện, nói 'không' với lời mời không cần thiết. Mỗi việc bớt đi là một khoảng tâm được trả lại." }
 draft: false
+heroImage: "/images/posts/phien-nao-khoi-do-da-su-hero-v1.webp"
+heroAlt: "'Phiền não khởi giai do đa sự' nghĩa là gì? Sống đơn giản - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** "**Phiền não khởi giai do đa sự**" nghĩa là: phiền não đều khởi lên vì nhiều chuyện. Câu này đến từ sách cách ngôn dân gian Trung Hoa (thường gắn với *Tăng Quảng Hiền Văn*), **không phải kinh Phật**, nhưng rất gần lời Phật dạy về [thiểu dục tri túc](/tra-cuu/thieu-duc-tri-tuc/) và viễn ly. Bài học: bớt ôm đồm, bớt xen vào thị phi, để tâm có chỗ thở.

@@ -11,6 +11,8 @@ faq:
   - { q: "Tư tưởng thiền phái Vô Ngôn Thông là gì?", a: "Thiền phái mang tinh thần Thiền Nam tông của Lục Tổ Huệ Năng: đốn ngộ, chỉ thẳng tâm người, thấy tánh thành Phật, không lệ thuộc văn tự. Đây là điểm khác với sắc thái thiền - mật của dòng Tỳ Ni Đa Lưu Chi." }
   - { q: "Các thiền sư nổi tiếng thuộc dòng Vô Ngôn Thông là ai?", a: "Tiêu biểu có Cảm Thành (người kế thừa), Khuông Việt (Ngô Chân Lưu), Đa Bảo, Thông Biện, Mãn Giác, Không Lộ, và vua Lý Thái Tông theo một số ghi chép." }
 draft: false
+heroImage: "/images/posts/thien-phai-vo-ngon-thong-hero-v1.webp"
+heroAlt: "Thiền phái Vô Ngôn Thông là gì? Dòng thiền thứ hai ở Việt Nam - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Thiền phái Vô Ngôn Thông** là dòng thiền thứ hai ở Việt Nam, do **Thiền sư Vô Ngôn Thông** (?-826), đệ tử của Bách Trượng Hoài Hải, khai sáng tại **chùa Kiến Sơ** (Phù Đổng) năm **820**. Dòng thiền mang tinh thần **đốn ngộ** của Lục Tổ Huệ Năng, kéo dài khoảng 15-17 thế hệ, có những vị nổi tiếng như **Khuông Việt, Thiền sư Mãn Giác, Không Lộ**.

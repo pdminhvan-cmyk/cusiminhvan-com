@@ -11,6 +11,8 @@ faq:
   - { q: "Tự ti là tốt hay xấu?", a: "Tự ti không làm ai thành người xấu, nhưng nó gây khổ và cản trở phát triển. Phật giáo không khuyên thay tự ti bằng tự cao, mà khuyên thấy rõ vô ngã và nuôi tâm từ với chính mình." }
   - { q: "Tự ti có phải là bệnh không?", a: "Tự ti thông thường không phải bệnh. Tuy nhiên nếu cảm giác vô giá trị kéo dài, kèm buồn bã, mất ngủ, né tránh mọi người hoặc ý nghĩ tự hại, đó có thể là dấu hiệu trầm cảm hay lo âu, cần gặp chuyên gia tâm lý hoặc bác sĩ." }
 draft: false
+heroImage: "/images/posts/tu-ti-theo-phat-giao-hero-v1.webp"
+heroAlt: "Tự ti là gì? Góc nhìn Phật giáo về tự ti và tự tin lành mạnh - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tự ti** là cảm giác mình kém cỏi, không xứng đáng. Phật giáo xếp nó vào một trong **ba loại mạn**: nghĩ mình hơn, bằng, hoặc **kém** người khác (ty liệt mạn). Nghe lạ, nhưng tự ti và tự cao có cùng gốc: **so sánh dựa trên cái tôi**. Cách chuyển hóa không phải "tự tin lên" mà là thấy rõ **vô ngã**, nuôi **tâm từ với chính mình** và tập trung vào hành động thiện hiện tại.

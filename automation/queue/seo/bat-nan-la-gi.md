@@ -11,6 +11,8 @@ faq:
   - { q: "Tam tai bát nạn trong dân gian có giống bát nạn trong kinh không?", a: "Không hẳn. Dân gian dùng tam tai bát nạn để chỉ chung tai họa, như lửa, nước, gió, đói kém, dịch bệnh. Bát nạn trong kinh là tám hoàn cảnh khó tu học, không phải điềm xui cần cúng giải." }
   - { q: "Tứ lưu bát nạn nghĩa là gì?", a: "Tứ lưu là bốn dòng nước cuốn trôi: dục, hữu, kiến và vô minh. Cụm tứ lưu bát nạn trong văn sám hối chỉ chung những trói buộc và hoàn cảnh ngăn ta đến giải thoát." }
 draft: false
+heroImage: "/images/posts/bat-nan-la-gi-hero-v1.webp"
+heroAlt: "Tam đồ bát nạn là gì? Tám hoàn cảnh khó gặp Phật pháp - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Bát nạn** là tám hoàn cảnh khiến người ta khó gặp và thực hành Phật pháp; **tam đồ** là ba đường khổ địa ngục, ngạ quỷ, súc sinh, đồng thời là ba nạn đầu. Ý chính của giáo lý này không nhằm dọa, mà để nhắc: được làm người, đủ giác quan, có trí phán đoán và gặp được lời dạy là **cơ hội hiếm**, nên đừng phí. Khác với "tam tai bát nạn" chỉ tai họa trong dân gian.

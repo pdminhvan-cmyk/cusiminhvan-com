@@ -11,6 +11,8 @@ faq:
   - { q: "Nên đọc tập nào trong Tiểu Bộ trước?", a: "Người mới nên bắt đầu với Kinh Pháp Cú (423 câu kệ ngắn), rồi Kinh Tập, Phật Tự Thuyết, Phật Thuyết Như Vậy. Đây là những tập gần gũi và dễ đọc." }
   - { q: "Ai dịch Kinh Tiểu Bộ sang tiếng Việt?", a: "Bản dịch phổ biến nhất là của Hòa thượng Thích Minh Châu. Một số tập như Pháp Cú còn có nhiều bản dịch khác của các dịch giả như Hòa thượng Thích Thiện Siêu, Tịnh Sự." }
 draft: false
+heroImage: "/images/posts/kinh-tieu-bo-la-gi-hero-v1.webp"
+heroAlt: "Kinh Tiểu Bộ là gì? 15 tập kinh nhỏ mà sâu - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Kinh Tiểu Bộ** (Khuddaka Nikāya) là bộ thứ năm trong năm bộ Nikāya của Kinh tạng Pali. Bộ này gồm khoảng **15 tập** rất đa dạng: Pháp Cú, Kinh Tập, Phật Tự Thuyết, Phật Thuyết Như Vậy, Trưởng Lão Tăng Kệ, Trưởng Lão Ni Kệ, Chuyện Tiền Thân (Jātaka)… "Tiểu" nghĩa là các bài ngắn. Nhiều tập trong Tiểu Bộ thuộc lớp kinh văn cổ nhất.

@@ -11,6 +11,8 @@ faq:
   - { q: "Phiền não tức Bồ-đề nghĩa là gì?", a: "Câu của Đại thừa và Thiền tông: phiền não và giác ngộ không phải hai thứ tách rời. Khi thấy rõ bản chất phiền não, chính cái thấy ấy là giác ngộ. Câu này không có nghĩa cứ để phiền não tự do." }
   - { q: "Làm sao bớt phiền não trong đời sống?", a: "Nhận diện và gọi tên phiền não khi nó khởi lên, không hành động theo nó ngay, nuôi dưỡng các tâm đối nghịch như bố thí, từ bi, khiêm tốn, và học hỏi để bớt nghi ngờ." }
 draft: false
+heroImage: "/images/posts/phien-nao-la-gi-hero-v1.webp"
+heroAlt: "Phiền não là gì? Tham, sân, si, mạn, nghi - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Phiền não** là những trạng thái tâm làm tâm rối loạn và nóng bức, khiến ta hành động gây khổ cho mình và người. Năm phiền não căn bản là **tham, sân, si, mạn, nghi**. Phật giáo không xem phiền não là tội lỗi bẩm sinh mà là thói quen của tâm có thể nhận ra và chuyển hóa. Câu "phiền não tức Bồ-đề" nhắc rằng chính nơi phiền não là chỗ để giác ngộ bắt đầu.

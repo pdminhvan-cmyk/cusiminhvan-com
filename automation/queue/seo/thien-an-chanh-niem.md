@@ -11,6 +11,8 @@ faq:
   - { q: "Thiền ăn Làng Mai khác gì?", a: "Làng Mai của Thiền sư Nhất Hạnh tổ chức các bữa ăn im lặng, đọc năm lời quán nguyện trước bữa, nhai kỹ và nhìn sâu vào nguồn gốc thức ăn. Đây là một cách thực hành cụ thể dựa trên lời dạy về chánh niệm." }
   - { q: "Có nên thiền ngay sau khi ăn?", a: "Ngồi thiền ngay sau bữa no dễ buồn ngủ. Có thể đi thiền chậm 10–15 phút, rồi mới ngồi. Người có bệnh tiêu hóa nên hỏi ý kiến bác sĩ về thói quen sau ăn." }
 draft: false
+heroImage: "/images/posts/thien-an-chanh-niem-hero-v1.webp"
+heroAlt: "Ăn trong chánh niệm: Phật dạy gì về ăn uống điều độ - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Thiền ăn** hay **ăn trong chánh niệm** là ăn với sự chú tâm: biết mình đang ăn gì, nhai chậm, cảm nhận vị và biết khi nào đủ. Đức Phật dạy **"biết tiết độ trong ăn uống"**, ăn để nuôi thân khỏe mạnh mà tu tập, không vì ham thích hay khoe khoang. Nghiên cứu hiện đại cho thấy ăn chánh niệm có thể giúp giảm ăn theo cảm xúc, dù không phải thần dược giảm cân.

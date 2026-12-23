@@ -11,6 +11,8 @@ faq:
   - { q: "Vì sao ngồi thiền hay buồn ngủ?", a: "Thường do thiếu ngủ, ăn no, phòng tối và ấm, hoặc tâm thả lỏng quá mức. Kinh điển gọi đây là triền cái hôn trầm thụy miên. Mở mắt hé, ngồi thẳng lưng, rửa mặt hoặc chuyển sang thiền hành là các cách đơn giản." }
   - { q: "Ngồi thiền bao lâu thì nhập định?", a: "Không có con số cố định. Định là kết quả của nhiều nhân duyên: giới trong sạch, đời sống đơn giản, thực tập đều và đúng cách. Đặt mục tiêu nhập định theo giờ dễ sinh căng thẳng; hãy chú tâm vào việc biết rõ từng hơi thở." }
 draft: false
+heroImage: "/images/posts/ngoi-thien-te-chan-buon-ngu-hero-v1.webp"
+heroAlt: "Ngồi thiền bao lâu? Bị tê chân, buồn ngủ phải làm sao - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Người mới nên **ngồi thiền 10-15 phút mỗi ngày**, tăng dần lên 20-30 phút; đều đặn quan trọng hơn ngồi lâu. **Tư thế chuẩn** là lưng thẳng mà không gồng, có thể kiết già, bán già, ngồi xếp bằng hoặc ngồi ghế. **Tê chân** thì đổi tư thế trong chánh niệm; **buồn ngủ** thì mở mắt hé, ngồi thẳng, hoặc đứng dậy thiền hành. Thiền không phải cuộc thi chịu đựng.

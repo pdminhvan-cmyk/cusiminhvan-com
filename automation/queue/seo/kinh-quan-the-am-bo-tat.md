@@ -11,6 +11,8 @@ faq:
   - { q: "Cao Vương Quán Thế Âm kinh có phải kinh Phật không?", a: "Đây là văn bản xuất hiện ở Trung Hoa, được giới nghiên cứu xếp vào nhóm kinh soạn tại Trung Hoa, không có bản gốc Phạn. Nhiều người vẫn tụng, nhưng nên biết rõ nguồn gốc và không xem như kinh căn bản." }
   - { q: "Tụng kinh Quan Âm có được cứu nạn không?", a: "Truyền thống tin vào sự gia hộ của Bồ Tát. Hiểu theo tinh thần Phật giáo, tụng kinh giúp tâm bình tĩnh, nuôi lòng từ bi và vô úy; khi tâm không hoảng loạn, ta xử lý nạn khổ sáng suốt hơn. Tụng không thay thế cho hành động cụ thể." }
 draft: false
+heroImage: "/images/posts/kinh-quan-the-am-bo-tat-hero-v1.webp"
+heroAlt: "Kinh Quan Thế Âm Bồ Tát: những kinh nói về Bồ Tát Quán Thế Âm - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Không có một "Kinh Quan Thế Âm" duy nhất. Bồ Tát [Quán Thế Âm](/tra-cuu/quan-the-am/) xuất hiện trong nhiều kinh Đại thừa: **Phẩm Phổ Môn** (Kinh Pháp Hoa), **Bát-nhã Tâm kinh**, chương Nhĩ căn viên thông của **Kinh Lăng Nghiêm**, phẩm Nhập Pháp giới của **Kinh Hoa Nghiêm**, và **Kinh Đại Bi** (gốc của Chú Đại Bi). Mỗi kinh làm nổi bật một mặt: lắng nghe tiếng khổ, trí tuệ thấy tánh Không, thiền quán âm thanh, và lòng bi vô hạn.

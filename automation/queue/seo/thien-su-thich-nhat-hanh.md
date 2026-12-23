@@ -11,6 +11,8 @@ faq:
   - { q: "Làng Mai là gì?", a: "Làng Mai (Plum Village) là tu viện và cộng đồng tu tập do Thiền sư Nhất Hạnh cùng Sư cô Chân Không thành lập năm 1982 ở miền Tây Nam nước Pháp. Hiện có nhiều trung tâm Làng Mai ở châu Âu, châu Mỹ, châu Á." }
   - { q: "Thiền sư Nhất Hạnh thuộc dòng thiền nào?", a: "Ngài thuộc dòng Thiền Lâm Tế, nhánh Liễu Quán ở Huế. Sau này ngài lập Dòng tu Tiếp Hiện và phát triển pháp môn chánh niệm mang phong cách riêng của Làng Mai." }
 draft: false
+heroImage: "/images/posts/thien-su-thich-nhat-hanh-hero-v1.webp"
+heroAlt: "Thiền sư Thích Nhất Hạnh là ai? Cuộc đời và di sản - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Thiền sư Thích Nhất Hạnh** (1926–2022) là thiền sư người Việt, xuất gia tại chùa Từ Hiếu (Huế), thuộc dòng Thiền Lâm Tế. Ngài được biết đến rộng rãi trên thế giới qua **pháp môn chánh niệm** trong đời sống hằng ngày, khái niệm **Đạo Phật dấn thân** và cộng đồng **Làng Mai** ở Pháp. Ngài để lại hàng trăm đầu sách và một phong cách dạy thiền giản dị, gần gũi với người trẻ.

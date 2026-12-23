@@ -11,6 +11,8 @@ faq:
   - { q: "Niệm chết có làm mình buồn chán, trầm cảm không?", a: "Nếu tập đúng, niệm chết thường giúp sống tích cực hơn. Tuy vậy, người đang trầm cảm, có ý nghĩ tự hại hoặc vừa mất người thân nên tạm hoãn phép quán này và tìm hỗ trợ từ chuyên gia, người thân." }
   - { q: "Lục niệm là gì?", a: "Lục niệm là sáu đề mục tùy niệm: niệm Phật, Pháp, Tăng, giới, thí, thiên. Niệm chết là một đề mục khác, cùng nhóm mười tùy niệm trong Thanh Tịnh Đạo." }
 draft: false
+heroImage: "/images/posts/niem-chet-maranasati-hero-v1.webp"
+heroAlt: "Thiền niệm chết là gì? Nhớ về cái chết để sống tỉnh thức - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Thiền niệm chết** (maraṇasati) là phép quán nhớ rằng **cái chết chắc chắn đến, chỉ không biết lúc nào**. Đức Phật dạy niệm chết **không để sợ hãi**, mà để tỉnh thức, không phóng dật, sống trọn vẹn từng hơi thở và không trì hoãn việc tốt. Tâm lý học hiện đại cũng có những nghiên cứu cho thấy ý thức về giới hạn thời gian giúp con người ưu tiên điều thật sự quan trọng.

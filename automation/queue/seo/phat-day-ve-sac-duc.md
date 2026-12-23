@@ -11,6 +11,8 @@ faq:
   - { q: "Ham muốn tình dục có phải là tội lỗi không?", a: "Phật giáo không xem ham muốn tự nhiên là tội. Điều cần quan tâm là cách ta phản ứng: hành động gây tổn hại cho mình và người khác, hay biết nhận diện, điều độ và có trách nhiệm." }
   - { q: "Làm sao bớt nghiện phim ảnh khiêu dâm theo tinh thần Phật giáo?", a: "Nhận diện tác nhân kích hoạt, giảm tiếp xúc (hộ trì các căn), thay bằng hoạt động lành, tập chánh niệm khi cơn thèm muốn đến và để nó trôi qua. Nếu khó tự kiểm soát, nên tìm chuyên gia tâm lý; đó không phải điều đáng xấu hổ." }
 draft: false
+heroImage: "/images/posts/phat-day-ve-sac-duc-hero-v1.webp"
+heroAlt: "Lời Phật dạy về sắc dục: hiểu và chuyển hóa - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Đức Phật không xem ham muốn tình dục là "tội lỗi", nhưng chỉ rõ **sắc dục không được hiểu và điều phục** dễ dẫn đến chấp thủ, ghen tuông, bất an. Người tại gia giữ giới **không tà dâm**: sống chung thủy, không gây tổn hại, không ép buộc. Người xuất gia giữ hạnh độc thân. Con đường Phật dạy là **chánh niệm và hộ trì các căn**, không phải dằn nén hay tự xấu hổ.

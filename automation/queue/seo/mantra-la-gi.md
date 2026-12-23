@@ -11,6 +11,8 @@ faq:
   - { q: "Mantra, chân ngôn và đà-la-ni khác nhau thế nào?", a: "Chân ngôn (mantra) thường là câu ngắn. Đà-la-ni (dhāraṇī, nghĩa là nắm giữ) thường dài hơn, như Chú Đại Bi, ban đầu có chức năng giúp ghi nhớ giáo lý. Trong thực tế người Việt gọi chung là thần chú." }
   - { q: "Thiền mantra là gì?", a: "Thiền mantra là cách lấy một câu chú hay một từ làm đối tượng chú ý, lặp lại thầm hoặc thành tiếng. Đây là phương pháp tập trung có trong nhiều truyền thống, kể cả các chương trình thiền thế tục." }
 draft: false
+heroImage: "/images/posts/mantra-la-gi-hero-v1.webp"
+heroAlt: "Mantra (thần chú) là gì? Hiểu đúng, không mê tín - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Mantra** (chân ngôn, thần chú) là một âm, từ hoặc câu được **lặp lại** để tập trung và định hướng tâm. Phật giáo, đặc biệt Mật tông và Bắc tông, dùng nhiều thần chú như Om Mani Padme Hum, Chú Đại Bi, chú Vãng Sanh. Truyền thống tin thần chú có năng lực; cách hiểu thực hành là chú **không phải bùa phép**, mà là phương tiện giúp tâm **an định, tỉnh thức** và nhớ đến từ bi, trí tuệ.

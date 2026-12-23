@@ -11,6 +11,8 @@ faq:
   - { q: "Thờ tượng Sivali có giàu không?", a: "Không có lời dạy nào trong kinh nói thờ tượng Sivali sẽ phát tài. Tục thờ Sivali cầu tài lộc phổ biến ở Thái Lan, Myanmar là tín ngưỡng dân gian. Theo Phật giáo, của cải chân chính đến từ siêng năng, sống tử tế và biết chia sẻ." }
   - { q: "Chuyện Sivali ở trong bụng mẹ bảy năm có thật không?", a: "Đây là chi tiết trong chú giải và Kinh Phật Tự Thuyết, mang màu sắc truyền thuyết. Không có cơ sở y khoa nào cho một thai kỳ kéo dài bảy năm; nên đọc như câu chuyện giáo huấn về nghiệp và lòng kiên nhẫn." }
 draft: false
+heroImage: "/images/posts/ton-gia-sivali-hero-v1.webp"
+heroAlt: "Tôn giả Sivali là ai? Vị A-la-hán phước báu đệ nhất - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tôn giả Sivali** (Sīvali) là vị [A-la-hán](/tra-cuu/a-la-han/) được Đức Phật tuyên bố **đệ nhất về lợi đắc**: nơi nào có ngài, chư Tăng không thiếu vật dụng. Truyền thống giải thích đó là kết quả của lòng bố thí nhiều đời. Ở Thái Lan, Myanmar, tượng Sivali được thờ để **cầu tài lộc**; đây là tín ngưỡng dân gian. Bài học đúng từ ngài là: **hào phóng và đức hạnh** khiến người khác tin cậy và muốn giúp đỡ.

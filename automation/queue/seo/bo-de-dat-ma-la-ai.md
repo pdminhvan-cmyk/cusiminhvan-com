@@ -11,6 +11,8 @@ faq:
   - { q: "Ngộ Tánh Luận có phải do Bồ Đề Đạt Ma viết không?", a: "Ngộ Tánh Luận, Huyết Mạch Luận, Phá Tướng Luận thường được gán cho ngài, nhưng học giả cho rằng phần lớn được soạn về sau. Văn bản được xem gần với ngài nhất là Nhị Nhập Tứ Hạnh Luận." }
   - { q: "Bồ Đề Đạt Ma có đến Việt Nam không?", a: "Không có tư liệu đáng tin nào cho thấy ngài đến Việt Nam. Ngài có thể đi đường biển và ghé các vùng ven biển phương Nam, nhưng đó chỉ là phỏng đoán. Thiền Việt Nam có những dòng riêng như Tỳ-ni-đa-lưu-chi, Vô Ngôn Thông." }
 draft: false
+heroImage: "/images/posts/bo-de-dat-ma-la-ai-hero-v1.webp"
+heroAlt: "Bồ Đề Đạt Ma là ai? Sơ Tổ Thiền tông Trung Hoa - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Bồ Đề Đạt Ma** (Bodhidharma) là thiền sư đến Trung Hoa khoảng cuối thế kỷ 5, được [Thiền tông](/tra-cuu/thien-tong/) tôn là **Tổ thứ 28 ở Ấn Độ và Sơ Tổ ở Trung Hoa**. Tư liệu lịch sử về ngài rất ít; nhiều câu chuyện nổi tiếng như chín năm diện bích, đối đáp với Lương Võ Đế, sáng lập võ Thiếu Lâm là **truyền thuyết** hình thành về sau. Tinh thần ngài để lại là: trực chỉ nhân tâm, kiến tánh thành Phật.

@@ -11,6 +11,8 @@ faq:
   - { q: "Bài kinh nổi tiếng nào gắn với Tôn giả Ca Chiên Diên?", a: "Tiêu biểu là Kinh Mật Hoàn (MN 18), Kinh Đại Ca-chiên-diên Nhất Dạ Hiền Giả (MN 133) và Kinh Ca-chiên-diên (SN 12.15) về chánh kiến vượt hai cực đoan có và không." }
   - { q: "Ca Chiên Diên có liên quan đến tượng Phật Di Lặc bụng lớn không?", a: "Ở một số nước như Thái Lan, có tượng Tôn giả Kaccāyana bụng lớn kèm truyền thuyết dân gian. Đây là truyền thuyết văn hóa, khác với hình tượng Bố Đại hòa thượng (Di Lặc) ở Trung Hoa. Không nên đồng nhất hai nhân vật." }
 draft: false
+heroImage: "/images/posts/ca-chien-dien-la-ai-hero-v1.webp"
+heroAlt: "Tôn giả Ca Chiên Diên là ai? Bậc luận giải đệ nhất - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tôn giả Ma Ha Ca Chiên Diên** (Mahākaccāna) là một trong mười đại đệ tử của Đức Phật, được tôn là **luận nghị đệ nhất**: người giỏi nhất trong việc **giải thích rộng** những lời dạy vắn tắt. Ngài truyền bá Phật pháp ở xứ Avanti miền tây Ấn Độ. Các bài kinh gắn với Ngài như Kinh Mật Hoàn, Kinh Nhất Dạ Hiền Giả cho thấy một phương pháp học Phật sâu sắc: hiểu rõ trước khi tin.

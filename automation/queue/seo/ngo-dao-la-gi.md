@@ -10,6 +10,8 @@ faq:
   - { q: "Ngộ đạo khác giác ngộ thế nào?", a: "Trong tiếng Việt hai từ thường dùng gần nghĩa nhau. Ngộ đạo nhấn mạnh khoảnh khắc thấy được đạo; giác ngộ có thể chỉ cả quá trình và kết quả viên mãn. Phật giáo Nam truyền mô tả bốn tầng thánh quả, từ Nhập lưu đến A-la-hán." }
   - { q: "Làm sao biết người nào đã ngộ đạo?", a: "Rất khó và không nên vội kết luận. Kinh điển dạy nhìn vào giới hạnh, sự kiên định, cách ứng xử lâu dài, không nhìn vào lời tự xưng hay khả năng kỳ lạ. Người thật sự có chứng ngộ thường khiêm tốn, ít tham sân." }
 draft: false
+heroImage: "/images/posts/ngo-dao-la-gi-hero-v1.webp"
+heroAlt: "Ngộ đạo là gì? Giác ngộ trong Phật giáo khác 'thông suốt' ra sao - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Ngộ đạo** là **thấy rõ chân lý bằng trải nghiệm trực tiếp**, không chỉ hiểu bằng lý thuyết. Trong Phật giáo, đó là thấy **vô thường, khổ, vô ngã** sâu đến mức **tham, sân, si giảm dần hoặc dứt hẳn**. Khác với cảm giác "thông suốt" nhất thời, ngộ đạo **thay đổi cách sống bền vững**. Kinh Pali mô tả **bốn tầng thánh quả**; Thiền tông nói về **kiến tánh**. Cần tránh ảo tưởng và người **tự xưng đã ngộ**.

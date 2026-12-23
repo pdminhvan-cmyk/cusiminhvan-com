@@ -11,6 +11,8 @@ faq:
   - { q: "Đếm số câu niệm Phật có cần thiết không?", a: "Đếm giúp người mới giữ đều đặn và biết mình đã thực hành bao nhiêu. Nhưng nếu đếm làm tâm căng thẳng, chạy theo con số, có thể chuyển sang niệm theo thời gian (15 phút, 30 phút)." }
   - { q: "Mở máy niệm Phật có thay được tự niệm không?", a: "Máy niệm Phật giúp nhắc nhở, tạo không khí, hỗ trợ người bệnh hoặc người già. Nhưng nghe máy không thay được việc tự mình niệm và chú tâm. Niệm Phật là hoạt động của tâm, không phải âm thanh phát ra trong phòng." }
 draft: false
+heroImage: "/images/posts/niem-phat-bao-nhieu-lan-moi-ngay-hero-v1.webp"
+heroAlt: "Mỗi ngày niệm Phật bao nhiêu lần là đủ? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Kinh **không quy định** con số niệm Phật mỗi ngày. Người mới có thể bắt đầu **108 câu** (một vòng tràng hạt) hoặc **10–15 phút**, rồi tăng dần. Một số vị thầy Tịnh độ khuyên người chuyên tu niệm **một vạn câu** mỗi ngày, đó là mục tiêu cao. **Chất lượng chú tâm** quan trọng hơn con số: một câu niệm rõ ràng hơn trăm câu lơ đãng. Đếm là phương tiện, không phải mục đích.

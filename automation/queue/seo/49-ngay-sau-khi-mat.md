@@ -11,6 +11,8 @@ faq:
   - { q: "Vì sao lại là 49 ngày?", a: "Theo Câu Xá Luận và truyền thống Bắc tông, thân trung ấm tồn tại tối đa 7 lần 7 ngày. Đây là quan điểm của một số trường phái, không phải giáo lý chung của mọi truyền thống." }
   - { q: "Cận tử nghiệp là gì?", a: "Là nghiệp, tức trạng thái tâm, xuất hiện vào lúc sắp chết. Truyền thống tin nó ảnh hưởng mạnh tới tái sinh, nên người thân được khuyên giữ không khí bình an, nhắc điều lành bên người sắp mất." }
 draft: false
+heroImage: "/images/posts/49-ngay-sau-khi-mat-hero-v2.webp"
+heroAlt: "49 ngày sau khi mất tính thế nào? Phật giáo nói gì về thân trung ấm - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Lễ **49 ngày** (chung thất) tính từ ngày mất, là ngày thứ 49. Con số này đến từ quan niệm **thân trung ấm**: trạng thái chuyển tiếp giữa chết và tái sinh, kéo dài tối đa bảy tuần theo một số trường phái Bắc tông và Tây Tạng. Phật giáo Nguyên thủy không chấp nhận giai đoạn này. Dù theo cách hiểu nào, tuần thất có ý nghĩa thiết thực: giúp gia đình tưởng nhớ, làm việc lành và chữa lành nỗi mất mát.

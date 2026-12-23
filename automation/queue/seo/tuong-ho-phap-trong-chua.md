@@ -11,6 +11,8 @@ faq:
   - { q: "Hộ pháp Vi Đà là ai?", a: "Vi Đà (Skanda) là vị thần hộ pháp phổ biến trong Phật giáo Trung Hoa, thường mặc giáp, cầm chày kim cang. Truyền thống xem ngài là người bảo vệ chùa và người tu; ý nghĩa thực hành là giữ gìn tâm đạo." }
   - { q: "Tượng Tiêu Diện là ai?", a: "Tiêu Diện (mặt cháy) là hình tượng gắn với nghi lễ thí thực cho ngạ quỷ. Truyền thống xem đó là hóa thân của Bồ-tát Quán Thế Âm, biểu tượng cho lòng từ đi vào cả nơi khổ đau nhất." }
 draft: false
+heroImage: "/images/posts/tuong-ho-phap-trong-chua-hero-v1.webp"
+heroAlt: "Tượng Hộ pháp trong chùa là ai? Khuyến Thiện, Trừng Ác và Vi Đà - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tượng Hộ pháp** là tượng các vị bảo vệ Chánh pháp, thường đứng ở cửa hoặc hai bên chánh điện. Chùa Việt hay có cặp **Khuyến Thiện** (mặt hiền) và **Trừng Ác** (mặt dữ); chùa ảnh hưởng Trung Hoa có **Vi Đà** cầm chày kim cang. Dáng dữ dằn không để dọa người, mà là **biểu tượng** của sức mạnh nội tâm chống lại tham, sân, si và lời nhắc giữ tâm nghiêm trang khi vào chùa.

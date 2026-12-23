@@ -12,6 +12,8 @@ faq:
   - { q: "Duyên vợ chồng có phải do kiếp trước định sẵn?", a: "Truyền thống tin có những mối duyên từ quá khứ, nhưng Phật giáo không dạy hôn nhân là định mệnh không thể thay đổi. Hạnh phúc vợ chồng được nuôi dưỡng bằng hành động hằng ngày: niềm tin, đức hạnh, lòng rộng rãi và hiểu biết chung." }
   - { q: "Phật giáo có cho phép ly hôn không?", a: "Kinh điển không có điều cấm ly hôn với người tại gia. Phật giáo khuyến khích nỗ lực hàn gắn, nhưng nếu hôn nhân có bạo lực hay gây khổ nặng nề, việc chia tay trong tinh thần tôn trọng không bị xem là trái đạo." }
 draft: false
+heroImage: "/images/posts/phat-day-ve-hon-nhan-hero-v1.webp"
+heroAlt: "Phật dạy về hôn nhân, vợ chồng và chuyện ngoại tình - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Đức Phật không quy định nghi lễ cưới, nhưng dạy rất cụ thể cách **sống chung hạnh phúc**. Kinh Thiện Sinh nêu bổn phận **hai chiều** giữa vợ và chồng: tôn trọng, chung thủy, chăm sóc, chia sẻ. Kinh Tăng Chi dạy bốn điều giúp vợ chồng hòa hợp lâu dài: **cùng niềm tin, cùng giới hạnh, cùng rộng lượng, cùng trí tuệ**. Ngoại tình vi phạm giới không tà dâm và phá vỡ lòng tin, nền móng của mọi gia đình.

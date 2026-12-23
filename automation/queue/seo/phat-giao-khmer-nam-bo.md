@@ -10,6 +10,8 @@ faq:
   - { q: "Người Khmer có bắt buộc đi tu không?", a: "Không bắt buộc, nhưng theo truyền thống, nam thanh niên thường xuất gia một thời gian để học chữ, học đạo đức và báo hiếu cha mẹ trước khi lập gia đình. Thời gian tu có thể vài tháng đến vài năm." }
   - { q: "Lễ cầu an của người Khmer là gì?", a: "Là các buổi lễ mời chư tăng tụng kinh Pali (như kinh Paritta) tại chùa hoặc tại nhà vào dịp năm mới, tân gia, đám cưới. Ý nghĩa là cầu chúc bình an, nhắc nhở sống thiện và gắn kết cộng đồng; lời kinh nói về từ bi, hạnh phúc và đức hạnh." }
 draft: false
+heroImage: "/images/posts/phat-giao-khmer-nam-bo-hero-v1.webp"
+heroAlt: "Phật giáo Nam tông Khmer: chùa, lễ hội và đời sống - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Phật giáo Nam tông Khmer** là truyền thống **Theravāda** của người Khmer ở **Campuchia và Nam Bộ Việt Nam**. Ngôi chùa là **trung tâm văn hóa, giáo dục** của phum sóc; nam thanh niên thường **xuất gia ngắn hạn** để học chữ và báo hiếu. Các lễ lớn gồm **Chôl Chnăm Thmây** (Tết), **Sen Đôlta** (lễ báo hiếu ông bà), **Kathina** (dâng y). Việt Nam hiện có khoảng **450 ngôi chùa Khmer**, chủ yếu ở Sóc Trăng, Trà Vinh, Kiên Giang.

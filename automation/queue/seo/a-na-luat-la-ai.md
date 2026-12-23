@@ -11,6 +11,8 @@ faq:
   - { q: "Vì sao Tôn giả A Na Luật bị mù?", a: "Theo chú giải, sau khi bị Đức Phật nhắc nhở vì ngủ gật trong lúc nghe pháp, Tôn giả phát nguyện không ngủ, tinh tấn quá mức đến hỏng mắt. Câu chuyện vừa cho thấy lòng tinh tấn, vừa nhắc bài học về trung đạo." }
   - { q: "Kinh nào nói về Tôn giả A Na Luật?", a: "Tiêu biểu là Kinh A Na Luật (MN 127), Tiểu Kinh Khu Rừng Sừng Bò (MN 31) về sự hòa hợp của ba vị Tỳ-kheo, và Tương Ưng A Na Luật trong Tương Ưng Bộ." }
 draft: false
+heroImage: "/images/posts/a-na-luat-la-ai-hero-v1.webp"
+heroAlt: "Tôn giả A Na Luật là ai? Thiên nhãn đệ nhất nghĩa là gì - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tôn giả A Na Luật** (Pāli *Anuruddha*) là em họ Đức Phật, xuất gia cùng các hoàng tử dòng Thích Ca, được tôn là **thiên nhãn đệ nhất**. Chú giải kể Ngài từng **tinh tấn không ngủ đến mù mắt**, rồi chứng A-la-hán. Ngài còn nổi tiếng với bài học **sống hòa hợp** trong Tăng đoàn và có mặt bên Đức Phật lúc Ngài nhập Niết-bàn. "Thiên nhãn" nên được hiểu kèm cả nghĩa biểu tượng về tầm nhìn sáng suốt.

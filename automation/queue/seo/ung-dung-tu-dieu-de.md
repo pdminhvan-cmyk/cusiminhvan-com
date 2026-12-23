@@ -11,6 +11,8 @@ faq:
   - { q: "Tứ Diệu Đế có bi quan không?", a: "Không. Tứ Diệu Đế bắt đầu bằng việc nhìn thẳng vào khổ nhưng kết thúc bằng lối ra cụ thể. Giống như chẩn đoán bệnh trung thực là bước đầu để chữa lành." }
   - { q: "Áp dụng Tứ Diệu Đế khi căng thẳng thế nào?", a: "Gọi tên nỗi khổ, tìm điều mình đang bám víu, hình dung trạng thái khi buông được, rồi chọn một việc nhỏ đúng đắn có thể làm ngay. Nếu căng thẳng kéo dài, hãy tìm đến người thân, bác sĩ hoặc cơ sở y tế gần nhất." }
 draft: false
+heroImage: "/images/posts/ung-dung-tu-dieu-de-hero-v1.webp"
+heroAlt: "Ứng dụng Tứ Diệu Đế vào đời sống: bốn sự thật liên hệ ra sao - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** [Tứ Diệu Đế](/tra-cuu/tu-dieu-de/) gồm Khổ, Tập, Diệt, Đạo, và chúng liên hệ thành **hai cặp nhân quả**: Tập sinh ra Khổ, Đạo dẫn đến Diệt. Kinh Chuyển pháp luân giao cho mỗi đế một nhiệm vụ: **hiểu** khổ, **buông** nguyên nhân, **chứng** sự an ổn, **tu** con đường. Ứng dụng vào đời sống là dùng bốn bước này như một khung để nhìn mọi vấn đề, từ áp lực thi cử đến đổ vỡ tình cảm.

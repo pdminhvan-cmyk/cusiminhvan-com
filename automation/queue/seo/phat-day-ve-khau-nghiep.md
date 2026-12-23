@@ -12,6 +12,8 @@ faq:
   - { q: "Bình luận ác ý trên mạng có phải khẩu nghiệp không?", a: "Có. Viết hay gõ chữ cũng là lời nói theo nghĩa giáo lý, vì nó mang ý định và tác động đến người khác. Một bình luận ác ý có thể lan rộng và gây tổn thương nhiều hơn lời nói trực tiếp." }
   - { q: "Đã lỡ tạo khẩu nghiệp thì làm sao?", a: "Thừa nhận, xin lỗi người bị tổn thương nếu có thể, gỡ bài viết sai, và tập dừng lại một nhịp trước khi nói. Sám hối theo Phật giáo là chuyển hóa thói quen, không phải đọc câu thần chú để xóa lỗi." }
 draft: false
+heroImage: "/images/posts/phat-day-ve-khau-nghiep-hero-v1.webp"
+heroAlt: "Lời Phật dạy về khẩu nghiệp và nói xấu người khác - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Khẩu nghiệp** là hành động tạo ra bằng lời nói có chủ ý. Đức Phật chỉ ra bốn lỗi của lời: nói dối, nói hai lưỡi (nói xấu, chia rẽ), nói thô ác và nói vô ích. Ngài dạy lời nói nên **chân thật, có lợi ích, đúng thời, nhu hòa và xuất phát từ tâm từ**. Thời mạng xã hội, mỗi bình luận, mỗi lượt chia sẻ cũng là lời nói, nên lời dạy này càng thiết thực.

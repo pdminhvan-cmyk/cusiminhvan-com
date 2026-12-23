@@ -11,6 +11,8 @@ faq:
   - { q: "Đức Phật nhập Niết-bàn ngày nào?", a: "Phật giáo Bắc tông Việt Nam kỷ niệm vào rằm tháng Hai âm lịch. Phật giáo Nam tông kỷ niệm chung với Đản sinh và Thành đạo vào ngày trăng tròn tháng Vesak. Năm chính xác vẫn còn tranh luận, thường được ước khoảng thế kỷ 5 hoặc 4 trước Công nguyên." }
   - { q: "Niết-bàn có phải là hư vô không?", a: "Không. Đức Phật bác bỏ cả quan điểm hư vô lẫn quan điểm có một cái tôi tồn tại vĩnh cửu. Kinh mô tả Niết-bàn bằng những từ tích cực như an ổn, mát mẻ, lạc tối thượng." }
 draft: false
+heroImage: "/images/posts/niet-ban-la-gi-hero-v1.webp"
+heroAlt: "Niết-bàn là gì? Niết-bàn ở đâu? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Niết-bàn** (Pali *nibbāna*, Phạn *nirvāṇa*) nghĩa đen là "thổi tắt" — tắt ngọn lửa tham, sân, si. Đó là mục tiêu tối hậu của đạo Phật: chấm dứt khổ đau do chính tâm tạo ra. Niết-bàn **không phải một nơi chốn** hay một cõi trời, cũng không phải hư vô. "Nhập Niết-bàn" thường chỉ sự qua đời của Đức Phật hay bậc A-la-hán, khi không còn gì thúc đẩy tái sinh.

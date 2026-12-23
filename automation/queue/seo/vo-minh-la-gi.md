@@ -11,6 +11,8 @@ faq:
   - { q: "Vô minh lậu là gì?", a: "Là một trong ba hoặc bốn lậu hoặc (āsava) — những dòng ô nhiễm rỉ chảy trong tâm: dục lậu, hữu lậu, vô minh lậu (và kiến lậu). Vô minh lậu là khuynh hướng mê mờ ăn sâu, chỉ được đoạn tận ở quả A-la-hán." }
   - { q: "Làm sao phá vô minh?", a: "Bằng trí tuệ phát sinh từ nghe pháp, suy ngẫm và thiền quán, đặc biệt là quán vô thường, khổ, vô ngã trong chính thân tâm mình." }
 draft: false
+heroImage: "/images/posts/vo-minh-la-gi-hero-v1.webp"
+heroAlt: "Vô minh là gì trong Phật giáo? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Vô minh** (Pāḷi *avijjā*) là trạng thái **không thấy rõ sự thật** — không hiểu khổ, nguyên nhân của khổ, sự diệt khổ và con đường. Trong Phật giáo, vô minh là gốc rễ sâu nhất của khổ đau, đứng đầu chuỗi mười hai nhân duyên. Vô minh không phải là thiếu học thức, mà là sự mê lầm về chính kinh nghiệm sống. Phương thuốc của vô minh là **minh** — trí tuệ thấy rõ.

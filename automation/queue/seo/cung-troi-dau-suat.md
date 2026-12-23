@@ -11,6 +11,8 @@ faq:
   - { q: "Di Lặc là Bồ Tát hay Phật?", a: "Hiện tại Di Lặc là Bồ Tát, tức vị sẽ thành Phật trong tương lai. Người Việt quen gọi 'Phật Di Lặc' vì Ngài được thọ ký sẽ thành Phật, nhưng chính xác theo kinh là Bồ Tát Nhất sinh bổ xứ." }
   - { q: "Có cần cầu sinh lên Đâu Suất không?", a: "Không bắt buộc. Một số truyền thống phát nguyện sinh Đâu Suất để gặp Di Lặc, nhưng cốt lõi vẫn là sống thiện, giữ giới, tu tâm từ. Hiểu theo nghĩa tâm, Đâu Suất là trạng thái mãn nguyện, biết đủ." }
 draft: false
+heroImage: "/images/posts/cung-troi-dau-suat-hero-v1.webp"
+heroAlt: "Cung trời Đâu Suất là gì? Nơi Bồ Tát Di Lặc đang ở - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Cung trời Đâu Suất** (Tusita, "hoan hỷ, biết đủ") là tầng trời thứ tư của cõi Dục trong vũ trụ quan Phật giáo. Kinh điển nói Bồ Tát sắp thành Phật ở đây trước lần sinh cuối; hiện nay là **Bồ Tát [Di Lặc](/tra-cuu/di-lac/)**. Đây là niềm tin tôn giáo, nên hiểu thêm theo nghĩa biểu tượng: tâm biết đủ, an vui, chuẩn bị cho việc làm lợi ích lớn.

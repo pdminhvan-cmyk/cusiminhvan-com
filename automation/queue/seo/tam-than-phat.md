@@ -11,6 +11,8 @@ faq:
   - { q: "Tượng Tam thân Phật trong chùa là những vị nào?", a: "Theo một cách sắp xếp phổ biến: Tỳ-lô-giá-na tượng trưng pháp thân, Lô-xá-na tượng trưng báo thân và Thích Ca Mâu Ni tượng trưng hóa thân. Chùa Việt có khi bày ba tượng giống nhau, cần phân biệt với bộ Tam Thế Phật." }
   - { q: "Phật giáo Nam tông có học thuyết tam thân không?", a: "Không có học thuyết tam thân hoàn chỉnh. Kinh Pāli nói đến Pháp và thân Như Lai, còn việc hệ thống hóa thành ba thân phát triển trong Đại thừa, nhất là trường phái Du-già hành." }
 draft: false
+heroImage: "/images/posts/tam-than-phat-hero-v1.webp"
+heroAlt: "Tam thân Phật là gì? Pháp thân, báo thân, hóa thân - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tam thân Phật** là ba cách nhìn về một vị Phật trong giáo lý Đại thừa: **pháp thân** là chân lý giác ngộ, có mặt khắp nơi; **báo thân** là thân an lạc do công hạnh tu tập viên mãn; **ứng hóa thân** là thân xuất hiện giữa đời để dạy dỗ, như Đức Phật Thích Ca lịch sử. Hiểu đúng, tam thân không phải ba vị thần, mà là ba tầng ý nghĩa của sự giác ngộ.

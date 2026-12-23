@@ -10,6 +10,8 @@ faq:
   - { q: "Chánh tư duy khác chánh kiến thế nào?", a: "Chánh kiến là cái thấy đúng, hiểu biết đúng. Chánh tư duy là hướng suy nghĩ và ý định đúng, phát sinh từ cái thấy ấy. Cả hai thuộc nhóm tuệ trong Bát chánh đạo." }
   - { q: "Làm sao rèn chánh tư duy?", a: "Theo Kinh Song Tầm, hãy nhận diện ý nghĩ đang khởi, xét xem nó dẫn đến hại mình, hại người hay không, rồi thay bằng ý nghĩ thiện. Suy nghĩ điều gì nhiều thì tâm nghiêng về điều ấy." }
 draft: false
+heroImage: "/images/posts/chanh-tu-duy-la-gi-hero-v1.webp"
+heroAlt: "Chánh tư duy là gì? Suy nghĩ đúng trong Bát chánh đạo - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Chánh tư duy** (Pali *sammā-saṅkappa*) là chi thứ hai của Bát chánh đạo: **hướng suy nghĩ và ý định đúng đắn**. Kinh điển nêu ba loại: tư duy **buông xả** thay vì tham đắm, tư duy **không sân hận** thay vì ác ý, tư duy **không làm hại** thay vì tàn nhẫn. Trong Kinh Song Tầm, Đức Phật kể Ngài đã chia ý nghĩ thành hai loại và nhận ra: suy nghĩ điều gì nhiều thì tâm nghiêng về điều ấy.

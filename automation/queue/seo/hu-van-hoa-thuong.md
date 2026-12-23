@@ -11,6 +11,8 @@ faq:
   - { q: "Hòa thượng Hư Vân có thật sống 120 tuổi không?", a: "Đây là con số theo truyền thống và Niên Phổ. Một số nhà nghiên cứu cho rằng năm sinh có thể muộn hơn, vì thiếu giấy tờ xác thực thời đó. Nên xem 120 tuổi là con số truyền thống, mức chắc chắn chưa cao." }
   - { q: "Hòa thượng Hư Vân là hóa thân của ai?", a: "Có những truyền thuyết dân gian gán Ngài với các vị Bồ-tát hay cao tăng tiền kiếp. Đây là niềm tin tôn kính, không có cơ sở kiểm chứng; chính Ngài chưa bao giờ tự nhận như vậy." }
 draft: false
+heroImage: "/images/posts/hu-van-hoa-thuong-hero-v1.webp"
+heroAlt: "Hòa thượng Hư Vân là ai? Cuộc đời 120 năm của một thiền sư - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Hòa thượng Hư Vân** là một trong những thiền sư lớn nhất của Trung Hoa cận đại, theo truyền thống sống từ **1840 đến 1959**. Ngài nổi tiếng vì đời sống khổ hạnh, chuyến hành hương **ba bước một lạy** đến Ngũ Đài Sơn, việc trùng tu nhiều tổ đình, và là người kế thừa pháp mạch của **cả năm tông Thiền**. Con số 120 tuổi là theo truyền thống, còn được bàn luận.

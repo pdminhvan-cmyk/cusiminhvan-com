@@ -11,6 +11,8 @@ faq:
   - { q: "Nhẫn nhục có phải là trả nghiệp không?", a: "Hiểu 'cứ chịu để trả nghiệp' là sai lệch. Nghiệp là hành động có chủ ý; điều ta làm được là chọn phản ứng không sân hận và hành động khôn ngoan ngay bây giờ, không phải thụ động chịu khổ." }
   - { q: "Nhẫn nhục có tác dụng gì?", a: "Nhẫn nhục giúp ta không phản ứng bốc đồng, giữ sáng suốt để chọn cách giải quyết tốt hơn, giảm thù hận kéo dài. Kinh Pháp Cú gọi nhẫn nhục là hạnh tu tối thượng (tóm ý)." }
 draft: false
+heroImage: "/images/posts/nhan-nhuc-tien-nhan-hero-v1.webp"
+heroAlt: "Nhẫn Nhục Tiên Nhân và vua Ca Lợi: chuyện trong Kinh Kim Cang - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Nhẫn Nhục Tiên Nhân** là tiền thân Đức Phật được nhắc trong Kinh Kim Cang: bị vua Ca Lợi cắt xẻo thân thể, Ngài không khởi sân hận vì không chấp vào ngã tướng (tóm ý). Câu chuyện mang tính biểu tượng cực độ để nói về [nhẫn nhục](/tra-cuu/nhan-nhuc/) ba-la-mật: giữ tâm không thù hận. Nhẫn nhục **không** có nghĩa là im lặng chịu bạo hành; tự bảo vệ và tìm hỗ trợ vẫn là đúng.

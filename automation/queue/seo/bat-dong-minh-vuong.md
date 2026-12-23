@@ -11,6 +11,8 @@ faq:
   - { q: "Bất Động Minh Vương và Phật Bất Động (A Súc Bệ) khác nhau thế nào?", a: "Phật A Súc Bệ (Akṣobhya) là một vị Phật ở cõi Diệu Hỷ phương Đông, hình tướng hiền hòa. Bất Động Minh Vương (Acala) là vị Minh Vương phẫn nộ, được xem là sứ giả hoặc hóa thân của Đại Nhật Như Lai. Hai vị cùng có nghĩa bất động nên hay bị nhầm." }
   - { q: "Vì sao Bất Động Minh Vương có vẻ mặt giận dữ?", a: "Vẻ phẫn nộ là biểu tượng, không phải giận dữ thật. Nó tượng trưng cho sức mạnh quyết liệt cắt đứt phiền não, giống người mẹ nghiêm giọng kéo con khỏi lửa: bề ngoài dữ, bên trong là lòng thương." }
 draft: false
+heroImage: "/images/posts/bat-dong-minh-vuong-hero-v1.webp"
+heroAlt: "Bất Động Minh Vương là ai? Có phải Phật hộ mệnh tuổi Dậu? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Bất Động Minh Vương (Acala, Nhật: Fudō Myōō) là vị **Minh Vương** trong Mật tông, hình tướng **phẫn nộ**, tay phải cầm kiếm, tay trái cầm dây, ngồi trên tảng đá giữa lửa. Vẻ dữ tợn là **biểu tượng** cho tâm kiên định cắt đứt phiền não. Ngài khác **Phật A Súc Bệ** (cũng có nghĩa Bất Động). Việc gọi Ngài là "Phật hộ mệnh tuổi Dậu" **không có trong kinh**.

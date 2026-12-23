@@ -11,6 +11,8 @@ faq:
   - { q: "Chùa Tây Phương thờ ai?", a: "Chùa thờ Phật, Bồ Tát, chư Tổ và các vị La Hán. Bộ tượng Tuyết Sơn (Thích Ca khổ hạnh) và 18 vị La Hán là nổi bật nhất." }
   - { q: "Chùa Tây Phương có phải leo núi không?", a: "Chùa nằm trên đỉnh núi Câu Lậu (núi Tây Phương), cần đi bộ lên khoảng gần 240 bậc đá ong. Con số có thể khác nhau tùy nguồn." }
 draft: false
+heroImage: "/images/posts/chua-tay-phuong-hero-v1.webp"
+heroAlt: "Chùa Tây Phương: 18 vị La Hán và nghệ thuật điêu khắc gỗ - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Chùa Tây Phương** (Sùng Phúc tự) nằm trên núi Câu Lậu, Thạch Thất, Hà Nội. Kiến trúc hiện nay chủ yếu từ thế kỷ 17-18, gồm ba tòa nhà mái chồng diêm, xây bằng đá ong và gỗ. Chùa nổi tiếng nhất Việt Nam về **điêu khắc gỗ**, đặc biệt là bộ **18 tượng La Hán** mỗi vị một vẻ mặt, được Huy Cận ca ngợi trong bài thơ "Các vị La Hán chùa Tây Phương".

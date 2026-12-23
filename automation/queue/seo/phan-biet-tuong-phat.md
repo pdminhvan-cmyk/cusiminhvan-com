@@ -11,6 +11,8 @@ faq:
   - { q: "Tượng Quan Âm và tượng Phật khác nhau thế nào?", a: "Tượng Phật thường mặc y đơn giản, không trang sức, đầu có nhục kế. Tượng Bồ-tát như Quan Âm thường đội mũ báu, đeo chuỗi ngọc, cầm bình nước cam lộ và cành dương liễu. Trang sức tượng trưng người còn ở giữa đời để giúp đỡ chúng sinh." }
   - { q: "Thờ tượng Phật có linh ứng, được phù hộ không?", a: "Không nên hiểu như vậy. Tượng là biểu tượng nhắc nhở về phẩm chất giác ngộ, từ bi, trí tuệ. Giá trị của việc thờ là giúp người thờ nhớ đến và thực hành các phẩm chất ấy, không phải để cầu xin hay đổi lấy may mắn." }
 draft: false
+heroImage: "/images/posts/phan-biet-tuong-phat-hero-v1.webp"
+heroAlt: "Cách phân biệt tượng Phật: Thích Ca, A Di Đà, Dược Sư, Quan Âm - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Muốn **phân biệt tượng Phật**, hãy nhìn bốn dấu hiệu: **ấn tay**, **tư thế**, **pháp khí** cầm trên tay (bình thuốc, đài sen, tích trượng, bình cam lộ) và **vị trí** trong chính điện chùa Việt. Thích Ca hay ngồi thiền chạm đất, A Di Đà đứng tiếp dẫn, Dược Sư cầm bình thuốc, Di Lặc bụng lớn cười, Quan Âm đội mũ báu cầm bình, Địa Tạng cầm tích trượng. Tượng là **biểu tượng** nhắc nhở, không phải vật để cầu xin.

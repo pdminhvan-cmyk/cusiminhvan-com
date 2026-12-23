@@ -11,6 +11,8 @@ faq:
   - { q: "Câu chuyện Phú Lâu Na đến xứ Sunāparanta là gì?", a: "Tôn giả xin đến hoằng pháp ở vùng có tiếng dân tình hung dữ. Đức Phật hỏi nếu bị mắng, bị đánh, bị giết thì sao, và lần nào Tôn giả cũng trả lời bằng tâm biết ơn rằng mọi chuyện còn có thể tệ hơn. Đây là bài học kinh điển về nhẫn nhục." }
   - { q: "Phú Lâu Na vẽ Đức Phật là chuyện gì?", a: "Đây là truyền thuyết dân gian lưu hành ở một số nơi, không có trong kinh điển Pāli. Nên xem như câu chuyện văn hóa." }
 draft: false
+heroImage: "/images/posts/phu-lau-na-la-ai-hero-v1.webp"
+heroAlt: "Phú Lâu Na là ai? Thuyết pháp đệ nhất và bài học nhẫn nhục - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Phú Lâu Na** (Pāli *Puṇṇa*) là tên của vài vị đệ tử Phật. Nổi tiếng nhất là **Phú Lâu Na Di Đa La Ni Tử**, được tôn là **thuyết pháp đệ nhất** trong mười đại đệ tử, và **Puṇṇa xứ Sunāparanta**, nhân vật của cuộc đối đáp về **nhẫn nhục** trong Kinh Giáo Giới Phú Lâu Na (MN 145). Truyền thống Bắc truyền thường gộp hai câu chuyện thành một hình tượng.

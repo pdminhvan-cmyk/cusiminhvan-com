@@ -11,6 +11,8 @@ faq:
   - { q: "Luy Lâu là gì?", a: "Luy Lâu là thủ phủ quận Giao Chỉ thời Bắc thuộc, nay thuộc Thuận Thành, Bắc Ninh, được xem là một trong những trung tâm Phật giáo sớm nhất trong khu vực, gắn với chùa Dâu và tục thờ Tứ Pháp." }
   - { q: "Chuyện Chử Đồng Tử học đạo có phải lịch sử không?", a: "Đó là truyền thuyết dân gian, cho thấy ký ức về Phật giáo đến rất sớm, nhưng không thể dùng làm bằng chứng niên đại chính xác." }
 draft: false
+heroImage: "/images/posts/phat-giao-du-nhap-vao-viet-nam-hero-v1.webp"
+heroAlt: "Phật giáo du nhập vào Việt Nam khi nào, bằng con đường nào? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Phật giáo đến Việt Nam khoảng **thế kỷ 1–2 Công nguyên** (có thể sớm hơn), theo **hai con đường**: đường biển từ Ấn Độ và đường bộ từ Trung Hoa. Trung tâm đầu tiên là **Luy Lâu** (Thuận Thành, Bắc Ninh). Các nhân vật gắn với giai đoạn này gồm Mâu Tử, Thiền sư Khương Tăng Hội, Ma-ha-kỳ-vực, Khâu-đà-la. Niên đại cụ thể còn tranh luận; bài ghi rõ mức chắc chắn.

@@ -11,6 +11,8 @@ faq:
   - { q: "Ví dụ con rùa mù là gì?", a: "Đức Phật ví: có một khúc gỗ có một lỗ trôi trên biển lớn, một con rùa mù trăm năm mới ngoi lên một lần. Khả năng rùa chui đầu vào đúng lỗ khúc gỗ còn cao hơn khả năng chúng sinh trong cõi khổ được tái sinh làm người. Đây là một ẩn dụ để nhấn mạnh sự quý giá." }
   - { q: "Hiểu câu này thế nào nếu không chắc về luân hồi?", a: "Ngay cả khi không bàn về đời sau, câu này vẫn có ý nghĩa: cuộc đời ngắn, sức khỏe và cơ hội học hỏi không tồn tại mãi. Biết trân trọng giúp ta sống có mục đích, bớt lãng phí thời gian vào những điều gây khổ." }
 draft: false
+heroImage: "/images/posts/than-nguoi-kho-duoc-hero-v1.webp"
+heroAlt: "'Thân người khó được, Phật pháp khó nghe' nghĩa là gì? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** "**Thân người khó được, Phật pháp khó nghe**" nhắc rằng được làm người là **cơ hội hiếm có**, và gặp được giáo pháp giúp thoát khổ còn **hiếm hơn**. Kinh minh họa bằng ẩn dụ **con rùa mù và khúc gỗ**. Ý nghĩa thực hành: **trân trọng đời sống hiện tại**, dùng nó để học hỏi, sống tử tế, chuyển hóa tâm. Dù bạn tin hay chưa chắc về luân hồi, lời nhắc ấy vẫn có giá trị vì đời người **ngắn và vô thường**.

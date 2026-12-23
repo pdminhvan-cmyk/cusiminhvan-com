@@ -11,6 +11,8 @@ faq:
   - { q: "Có cần theo đạo Phật mới dạy chánh niệm cho con?", a: "Không. Chánh niệm bắt nguồn từ Phật giáo nhưng các bài tập cơ bản như chú ý hơi thở, ăn chậm, lắng nghe có thể dùng trong mọi gia đình." }
   - { q: "Trẻ lo âu, tăng động có nên chỉ tập chánh niệm?", a: "Không nên thay thế. Nếu trẻ có dấu hiệu lo âu, trầm cảm, tăng động hay khó khăn học tập, cần đưa trẻ đến bác sĩ hoặc chuyên gia tâm lý nhi. Chánh niệm chỉ có thể là phần hỗ trợ." }
 draft: false
+heroImage: "/images/posts/chanh-niem-cho-tre-em-hero-v1.webp"
+heroAlt: "Dạy chánh niệm cho trẻ em: bài tập đơn giản tại nhà - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** [Chánh niệm](/tra-cuu/chanh-niem/) là **biết rõ điều đang xảy ra** ngay lúc này, nhẹ nhàng, không phán xét. Với trẻ, dạy chánh niệm nên là **trò chơi ngắn, vui, tự nguyện**: thở bong bóng, nghe chuông, thiền sỏi, ăn chậm. Cha mẹ **làm gương** quan trọng hơn giảng giải. Nghiên cứu cho kết quả **chưa thống nhất**, nên đừng kỳ vọng quá mức. Trẻ có khó khăn tâm lý cần **chuyên gia**.

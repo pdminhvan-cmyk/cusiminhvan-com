@@ -11,6 +11,8 @@ faq:
   - { q: "Chùa Keo Thái Bình và chùa Keo Hành Thiện khác nhau thế nào?", a: "Hai chùa cùng gốc từ một ngôi chùa Keo cổ. Sau trận lụt lớn đầu thế kỷ 17, dân làng chia làm hai nơi lập lại chùa: một ở Thái Bình (Keo Dưới), một ở Hành Thiện, Nam Định (Keo Trên)." }
   - { q: "Chùa Keo có thiêng không?", a: "Theo Phật giáo, giá trị của ngôi chùa là nơi giữ gìn lời Phật dạy và nhắc người ta sống tốt. Gọi chùa 'thiêng' là cách nói dân gian; điều nên cầu là sự tỉnh thức của chính mình." }
 draft: false
+heroImage: "/images/posts/chua-keo-hero-v1.webp"
+heroAlt: "Chùa Keo Thái Bình: kiến trúc gỗ và thiền sư Dương Không Lộ - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Chùa Keo** (Thần Quang tự) ở Thái Bình là một trong những ngôi chùa gỗ cổ đẹp nhất Việt Nam, nổi tiếng với gác chuông ba tầng mái. Chùa gắn với thiền sư **Dương Không Lộ** thời Lý. Chùa cổ ban đầu bị lụt phá, được dựng lại ở vị trí hiện nay khoảng đầu thế kỷ 17. Kiến trúc "tiền Phật hậu Thánh": phía trước thờ Phật, phía sau thờ thiền sư.

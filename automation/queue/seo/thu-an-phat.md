@@ -11,6 +11,8 @@ faq:
   - { q: "Bắt ấn có tạo ra phép màu không?", a: "Không nên hiểu như vậy. Trong Mật tông, kết ấn đi cùng trì chú và quán tưởng như một phương pháp giữ tâm chuyên chú. Tác dụng chính là trên tâm người hành trì, không phải sức mạnh siêu nhiên tự động." }
   - { q: "Ấn xúc địa có nghĩa gì?", a: "Tay phải chạm đất, ghi lại khoảnh khắc trước khi thành đạo Đức Phật gọi đất làm chứng cho các kiếp tu hành để vượt qua Ma vương. Ý nghĩa là sự vững vàng trước cám dỗ và sợ hãi." }
 draft: false
+heroImage: "/images/posts/thu-an-phat-hero-v1.webp"
+heroAlt: "Thủ ấn Phật là gì? Ý nghĩa các ấn tay trên tượng Phật - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Thủ ấn** (Phạn: *mudrā*) là tư thế bàn tay trên tượng Phật, mỗi tư thế là một "câu nói" bằng hình: **thiền định** (hai tay đặt trong lòng), **xúc địa** (tay chạm đất khi thành đạo), **chuyển pháp luân** (thuyết pháp), **thí vô úy** (ban sự không sợ), **dữ nguyện** (ban điều lành). Hiểu thủ ấn giúp nhận ra tượng nào là ai và ý nghĩa của nó, không cần gắn với phép thuật hay vận may.

@@ -11,6 +11,8 @@ faq:
   - { q: "Vì sao Phật từ bỏ khổ hạnh?", a: "Ngài nhận ra hành xác không đưa đến tuệ giác; thân kiệt sức thì tâm cũng không thể định. Ngài nhớ lại trải nghiệm thiền thời thơ ấu và chọn con đường giữa, không buông thả, không ép xác." }
   - { q: "Đạo Phật có khổ hạnh không?", a: "Không theo nghĩa hành xác. Có các hạnh đầu-đà như ăn một bữa, ở rừng, nhưng đó là đời sống giản dị tự nguyện, không phải hành hạ thân để mong giải thoát." }
 draft: false
+heroImage: "/images/posts/tu-kho-hanh-hero-v1.webp"
+heroAlt: "Tu khổ hạnh là gì? Vì sao Đức Phật bỏ khổ hạnh - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Khổ hạnh** là tu bằng **hành hạ thân** – nhịn ăn, nín thở, ép xác – với niềm tin đốt sạch nghiệp. Đức Phật từng khổ hạnh **khoảng sáu năm** ở [Uruvelā](/tra-cuu/uruvela/) đến mức da bọc xương, rồi **từ bỏ** vì nó không đưa đến tuệ giác. Ngài tìm ra **[Trung đạo](/tra-cuu/trung-dao/)**: không buông thả dục lạc, không ép xác. Hạnh đầu-đà là sống giản dị, **không phải** hành xác.

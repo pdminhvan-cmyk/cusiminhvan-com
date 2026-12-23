@@ -11,6 +11,8 @@ faq:
   - { q: "Từ bi có phải là nhẫn nhịn mọi thứ không?", a: "Không. Từ bi có trí tuệ biết nói không, biết đặt ranh giới, biết ngăn điều sai, kể cả bằng sự cứng rắn, nhưng không xuất phát từ thù ghét. Chịu đựng bạo lực hay lạm dụng không phải là từ bi." }
   - { q: "Từ bi và bác ái khác nhau thế nào?", a: "Cả hai đều là lòng thương người rộng lớn. Bác ái là khái niệm gắn với truyền thống Kitô giáo và nhân văn phương Tây; từ bi trong Phật giáo gắn với hiểu biết về khổ, vô ngã và duyên khởi. Ở mức thực hành hằng ngày, hai khái niệm gặp nhau nhiều." }
 draft: false
+heroImage: "/images/posts/tu-bi-va-tri-tue-hero-v1.webp"
+heroAlt: "Từ bi và trí tuệ: vì sao phải đi cùng nhau? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Từ bi** là lòng thương: mong người khác an vui (từ) và thoát khổ (bi). **Trí tuệ** là thấy rõ sự thật: vô thường, khổ, vô ngã, nhân duyên. Phật giáo xem đây là **hai cánh của một con chim**: từ bi thiếu trí tuệ thành nuông chiều, giúp sai cách; trí tuệ thiếu từ bi thành lạnh lùng, kiêu ngạo. Người tu tập nuôi cả hai cùng lúc, chúng nâng đỡ lẫn nhau.

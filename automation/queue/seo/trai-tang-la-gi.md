@@ -11,6 +11,8 @@ faq:
   - { q: "Khi nào tổ chức trai tăng?", a: "Phổ biến nhất là mùa Vu Lan (rằm tháng 7 âm lịch), dịp tự tứ cuối mùa an cư. Ngoài ra có trai tăng trong lễ giỗ, tuần thất, khánh thành nhà." }
   - { q: "Trai tăng cần chuẩn bị gì?", a: "Bữa ăn chay, phẩm vật thiết yếu cho chư Tăng (y, thuốc, đồ dùng). Không cần cầu kỳ; tâm thành và vật có được chân chính quan trọng hơn sự sang trọng." }
 draft: false
+heroImage: "/images/posts/trai-tang-la-gi-hero-v1.webp"
+heroAlt: "Trai tăng là gì? Trai tăng hay chay tăng, ý nghĩa lễ cúng dường chư Tăng - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Trai tăng** là lễ cúng dường bữa trai (bữa ăn chay trước giờ ngọ) và phẩm vật lên chư Tăng. Cách viết đúng là "trai tăng", không phải "chay tăng". Lễ này gắn với mùa Vu Lan và ngày Tự tứ cuối mùa an cư, bắt nguồn từ chuyện Tôn giả Mục Kiền Liên báo hiếu mẹ. Ý nghĩa thật là nuôi dưỡng [Tăng già](/tra-cuu/tang-gia/), bày tỏ hiếu đạo và tập tâm rộng rãi.

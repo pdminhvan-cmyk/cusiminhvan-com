@@ -11,6 +11,8 @@ faq:
   - { q: "Làm từ thiện thì hồi hướng thế nào?", a: "Sau khi làm, dừng lại một phút, hoan hỷ với việc làm, rồi nguyện: mong việc lành này đem an vui cho người nhận, cho gia đình con và cho tất cả mọi người." }
   - { q: "Hồi hướng công đức cho con cái có được không?", a: "Được. Cha mẹ có thể hồi hướng, mong con khỏe mạnh, sáng suốt. Nhưng điều giúp con nhiều nhất vẫn là sự chăm sóc, làm gương và dạy con sống tử tế." }
 draft: false
+heroImage: "/images/posts/hoi-huong-cong-duc-cho-nguoi-song-hero-v1.webp"
+heroAlt: "Có hồi hướng công đức cho người sống được không? Hồi hướng khi làm từ thiện - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Hồi hướng công đức cho người sống** là hoàn toàn được. [Hồi hướng](/tra-cuu/hoi-huong/) là sau khi làm việc thiện, ta mong điều lành ấy đến với người khác, thay vì giữ làm của riêng. Hồi hướng không phải chuyển nghiệp như chuyển khoản; lợi ích chính là tâm người hồi hướng rộng mở hơn. Khi làm từ thiện, chỉ cần một lời nguyện ngắn, chân thành là đủ.

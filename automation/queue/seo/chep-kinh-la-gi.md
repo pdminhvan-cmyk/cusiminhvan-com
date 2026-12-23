@@ -12,6 +12,8 @@ faq:
   - { q: "Chép kinh xong thì làm gì với bản chép?", a: "Có thể giữ để đọc lại, tặng người cần, hoặc gửi chùa. Nếu bản chép hư cũ, có thể đốt trang trọng hoặc giữ nơi sạch sẽ; không cần lo lắng quá về nghi thức." }
   - { q: "Chép kinh bằng máy tính có được không?", a: "Được, nếu mục đích là học và lan tỏa. Tuy vậy, chép tay chậm rãi có giá trị tu tập riêng vì buộc tâm đi theo từng chữ." }
 draft: false
+heroImage: "/images/posts/chep-kinh-la-gi-hero-v1.webp"
+heroAlt: "Chép kinh là gì? Cách chép kinh tại nhà và ý nghĩa thật - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Chép kinh** là viết tay lời kinh Phật một cách chậm rãi, chú tâm. Xưa là cách lưu truyền kinh điển, nay là **pháp tu chánh niệm**: tay viết, mắt nhìn, tâm hiểu. Người mới nên chép bản ngắn như **Bát Nhã Tâm Kinh** hay vài bài kệ Pháp Cú, mỗi ngày 15–30 phút. "Công đức chép kinh" thật sự nằm ở chỗ tâm lắng lại và hiểu lời dạy, **không phải đổi chữ lấy phước**.

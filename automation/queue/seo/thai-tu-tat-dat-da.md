@@ -11,6 +11,8 @@ faq:
   - { q: "Người Phật tử đầu tiên là ai?", a: "Kinh tạng kể hai thương nhân Tapussa và Bhallika dâng bánh và mật cho Đức Phật sau khi thành đạo, quy y Phật và Pháp, trở thành hai cư sĩ đầu tiên. Năm anh em Kiều Trần Như là những vị tăng đầu tiên." }
   - { q: "Đức Phật thành đạo năm bao nhiêu tuổi?", a: "Theo truyền thống, ngài xuất gia năm 29 tuổi, tu khổ hạnh 6 năm và thành đạo năm 35 tuổi dưới cội Bồ-đề." }
 draft: false
+heroImage: "/images/posts/thai-tu-tat-dat-da-hero-v1.webp"
+heroAlt: "Thái tử Tất Đạt Đa: sinh năm nào, cuộc đời trước khi thành Phật - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Thái tử Tất Đạt Đa** (Siddhattha Gotama) là con vua Tịnh Phạn nước Thích Ca, về sau trở thành **Đức Phật Thích Ca Mâu Ni**. Truyền thống Nam tông cho rằng ngài sinh năm 624 TCN, còn học giả hiện đại ước khoảng thế kỷ 6-5 TCN. Ngài xuất gia năm 29 tuổi, thành đạo năm 35 tuổi, giảng pháp 45 năm. Ngài không phải Phật A Di Đà.

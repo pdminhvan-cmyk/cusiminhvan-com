@@ -11,6 +11,8 @@ faq:
   - { q: "Nằm niệm Phật có được không?", a: "Khi bệnh hoặc trước khi ngủ, nằm niệm vẫn tốt. Thời khóa chính nên ngồi thẳng vì tư thế ngồi giúp tỉnh táo, ít buồn ngủ." }
   - { q: "Bao lâu thì thấy hiệu quả?", a: "Nhiều người nhận ra tâm dịu hơn sau vài tuần niệm đều đặn mỗi ngày. Thay đổi đến từ sự liên tục, giống như tập thể dục, chứ không phải từ một lần niệm thật nhiều." }
 draft: false
+heroImage: "/images/posts/cach-niem-phat-tai-nha-hero-v1.webp"
+heroAlt: "Cách niệm Phật tại nhà mỗi ngày cho người mới bắt đầu - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Niệm Phật tại nhà chỉ cần **một góc yên tĩnh, một khung giờ cố định và 15–30 phút**. Thời khóa gồm: thở lắng tâm, niệm rõ từng chữ (ra tiếng hoặc thầm), kết hợp hơi thở khi tâm tán loạn, rồi kết thúc bằng phát nguyện và hồi hướng. Không cần nghi lễ phức tạp; điều quyết định là **đều đặn và chú tâm**. Bài dưới đây đưa ra lịch mẫu cho người bận rộn.

@@ -11,6 +11,8 @@ faq:
   - { q: "Tu sĩ có nuôi chó mèo được không?", a: "Luật tạng có quy định tỳ-kheo không giữ thú vật để buôn bán hay làm của riêng theo một số cách. Tuy vậy nhiều chùa vẫn có mèo, chó do người ta bỏ lại hoặc tự đến, được nuôi với lòng từ. Mỗi chùa có quy định riêng." }
   - { q: "Thú cưng chết nên làm gì theo Phật giáo?", a: "Chôn cất hoặc hỏa táng tử tế, có thể tụng một bài kinh ngắn, niệm Phật, gửi lời cảm ơn và chúc lành cho con vật. Đây là cách bày tỏ tình thương và giúp người ở lại nguôi ngoai. Không cần nghi lễ tốn kém." }
 draft: false
+heroImage: "/images/posts/phat-tu-nuoi-cho-meo-hero-v1.webp"
+heroAlt: "Phật tử có nên nuôi chó mèo không? Góc nhìn từ bi và trách nhiệm - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Phật tử tại gia được nuôi chó mèo**; kinh điển không có giới cấm. Câu "**nuôi chó mèo tổn phước**" là **tin đồn dân gian**, không có trong kinh Phật. Điều Phật giáo quan tâm là **thái độ**: nuôi với **từ bi và trách nhiệm**, không hành hạ, không bỏ rơi, không mua bán gây khổ. Chăm sóc một con vật tử tế chính là thực hành lòng từ hằng ngày.

@@ -11,6 +11,8 @@ faq:
   - { q: "Bản dịch Trường Bộ tiếng Việt của ai?", a: "Bản phổ biến nhất là của Hòa thượng Thích Minh Châu, dịch từ Pāli. Trường A Hàm chữ Hán có bản dịch Việt của Hòa thượng Tuệ Sỹ và các cộng sự." }
   - { q: "Người mới nên đọc bài nào trong Trường Bộ?", a: "Có thể bắt đầu bằng Kinh Giáo Thọ Thi-ca-la-việt (DN 31) về đạo đức tại gia, Kinh Sa-môn Quả (DN 2) và Kinh Đại Bát Niết-bàn (DN 16) kể những tháng cuối đời Đức Phật." }
 draft: false
+heroImage: "/images/posts/kinh-truong-bo-hero-v1.webp"
+heroAlt: "Kinh Trường Bộ là gì? 34 bài kinh dài và những bài nên đọc - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Kinh Trường Bộ** (Pāli *Dīgha Nikāya*) là bộ đầu tiên trong năm bộ Nikāya, gồm **34 bài kinh dài** chia ba phẩm. Đây là nơi có những bài kinh nổi tiếng như **Phạm Võng** (62 tà kiến), **Sa-môn Quả**, **Đại Bát Niết-bàn** (những ngày cuối của Đức Phật), **Đại Niệm Xứ** và **Giáo Thọ Thi-ca-la-việt** (đạo đức người tại gia). Bản Việt phổ biến là của HT. Thích Minh Châu.

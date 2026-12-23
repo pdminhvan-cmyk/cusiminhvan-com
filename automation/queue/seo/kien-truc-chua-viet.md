@@ -10,6 +10,8 @@ faq:
   - { q: "Tiền Phật hậu Thánh trong kiến trúc chùa là gì?", a: "Là kiểu bố trí phía trước thờ Phật, phía sau thờ Thánh (Đức Thánh Trần, Thánh Mẫu hoặc thần linh địa phương). Đây là đặc trưng của nhiều chùa miền Bắc, phản ánh sự hòa trộn Phật giáo với tín ngưỡng dân gian." }
   - { q: "Vì sao mái chùa Việt cong ở đầu đao?", a: "Đầu đao cong vừa có lý do kỹ thuật (giảm cảm giác nặng nề của mái lớn, thoát nước) vừa có lý do thẩm mỹ, gợi hình ảnh nhẹ nhàng bay lên. Các họa tiết rồng, lá đề trên đầu đao là trang trí mang ý nghĩa biểu tượng." }
 draft: false
+heroImage: "/images/posts/kien-truc-chua-viet-hero-v1.webp"
+heroAlt: "Kiến trúc chùa Việt: bố cục, mái cong và ý nghĩa - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Kiến trúc chùa Việt** mang dấu ấn riêng: mặt bằng theo các kiểu **chữ Đinh, chữ Công, chữ Tam, nội công ngoại quốc**; **mái ngói lớn, đầu đao cong**; vật liệu gỗ, gạch, đá hòa với cảnh quan làng quê. Mỗi phần từ tam quan, sân, tiền đường, chính điện đến nhà Tổ đều có chức năng và ý nghĩa. Chùa không chỉ là nơi thờ Phật mà còn là trung tâm sinh hoạt của cộng đồng.

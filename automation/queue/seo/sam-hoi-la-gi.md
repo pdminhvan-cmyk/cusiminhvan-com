@@ -11,6 +11,8 @@ faq:
   - { q: "Sám hối với ai?", a: "Có thể sám hối trước Tam Bảo, trước một vị thầy hay bạn đạo, và quan trọng nhất là trực tiếp xin lỗi, sửa chữa với người mình đã làm tổn thương nếu còn có thể." }
   - { q: "Sám hối có làm mình mặc cảm không?", a: "Sám hối đúng không phải là tự dằn vặt. Phật giáo xem hối hận kéo dài (trạo hối) là một chướng ngại của tâm. Nhận lỗi, sửa lỗi rồi buông xuống để sống tốt hơn." }
 draft: false
+heroImage: "/images/posts/sam-hoi-la-gi-hero-v1.webp"
+heroAlt: "Sám hối là gì? Sám hối thế nào cho đúng - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Sám hối** là thành thật nhận lỗi, hối tiếc và quyết tâm không tái phạm. Từ thời Đức Phật, chư Tăng đã sám hối với nhau trong buổi tụng giới mỗi nửa tháng. Các nghi thức lễ sám về sau là phương tiện giúp tâm khiêm cung và nhìn rõ lỗi. Sám hối đúng không phải "xin xoá tội" hay tự dằn vặt, mà là **nhận lỗi, sửa lỗi, rồi sống tốt hơn**.

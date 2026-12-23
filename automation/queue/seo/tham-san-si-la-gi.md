@@ -11,6 +11,8 @@ faq:
   - { q: "Muốn bỏ tham có phải là không được muốn gì?", a: "Không. Mong muốn làm điều tốt, học hỏi, chăm lo gia đình là ý muốn lành mạnh (dục thiện pháp). Tham là sự bám víu khiến ta khổ khi không có và bất an khi đã có." }
   - { q: "Làm sao giảm sân hận khi bị xúc phạm?", a: "Dừng lại vài hơi thở trước khi phản ứng, nhận diện cơn giận trong thân, nhìn người kia như một người cũng đang khổ, và nhớ rằng giữ cơn giận là tự mình chịu nóng trước." }
 draft: false
+heroImage: "/images/posts/tham-san-si-la-gi-hero-v1.webp"
+heroAlt: "Tham sân si là gì? Ba độc trong tâm và cách chuyển hóa - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tham, sân, si** — gọi chung là **tam độc** — là ba gốc rễ của mọi hành vi gây khổ theo Phật giáo. Tham là bám víu điều mình thích, sân là chống đối điều mình ghét, si là không thấy rõ sự thật. Gọi là "độc" vì chúng âm thầm làm hại chính người mang chúng trước tiên. Đối trị của chúng là ba gốc thiện: **vô tham** (rộng lượng), **vô sân** (từ ái) và **vô si** (trí tuệ).

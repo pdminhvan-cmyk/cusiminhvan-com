@@ -11,6 +11,8 @@ faq:
   - { q: "Tượng Phật Bà ở chùa Linh Ứng cao bao nhiêu?", a: "Tượng Bồ Tát Quán Thế Âm ở Sơn Trà thường được giới thiệu cao khoảng 67 mét tính cả bệ, làm bằng đá trắng. Đây là số liệu theo tài liệu giới thiệu của chùa." }
   - { q: "Chùa Linh Ứng có thiêng không?", a: "Tên 'Linh Ứng' nghĩa là sự cảm ứng nhiệm mầu. Theo Phật giáo, cảm ứng không phải sự ban phát theo yêu cầu mà là sự tương ứng giữa tâm thiện của mình và lời dạy từ bi của Bồ Tát." }
 draft: false
+heroImage: "/images/posts/chua-linh-ung-hero-v1.webp"
+heroAlt: "Chùa Linh Ứng: ba ngôi chùa Đà Nẵng và tượng Quán Âm Sơn Trà - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Đà Nẵng có **ba chùa Linh Ứng**: chùa cổ ở Ngũ Hành Sơn (có từ thời Nguyễn), chùa Linh Ứng Bãi Bụt trên bán đảo Sơn Trà (xây từ 2004, nổi tiếng với tượng Quán Thế Âm nhìn ra biển) và chùa Linh Ứng Bà Nà. Tên "Linh Ứng" nghĩa là cảm ứng nhiệm mầu. Hiểu đúng: cảm ứng là khi tâm mình hướng thiện, tương ứng với lòng từ bi mà Bồ Tát biểu trưng.

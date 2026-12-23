@@ -11,6 +11,8 @@ faq:
   - { q: "Phật giáo nhập thế có làm chính trị không?", a: "Tinh thần nhập thế là phụng sự con người, không đứng về phe phái. Các truyền thống nhấn mạnh hành động bất bạo động, vô ngã và tôn trọng pháp luật." }
   - { q: "Người trẻ có thể thực hành nhập thế thế nào?", a: "Bằng việc thiện cụ thể: tình nguyện, hỗ trợ học tập, bảo vệ môi trường, lắng nghe bạn bè gặp khó khăn, làm nghề tử tế. Quan trọng là giữ chánh niệm để không kiệt sức hay tự cao." }
 draft: false
+heroImage: "/images/posts/phat-giao-nhap-the-hero-v1.webp"
+heroAlt: "Đạo Phật và xã hội: Phật giáo nhập thế là gì? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Phật giáo nhập thế** là đem từ bi và trí tuệ vào đời sống xã hội: giáo dục, cứu trợ, môi trường, hòa giải. Thuật ngữ được Thiền sư Thích Nhất Hạnh phổ biến, nhưng tinh thần có từ kinh điển: Đức Phật dạy gia chủ, khuyên vua chúa, và nêu [Tứ nhiếp pháp](/tra-cuu/tu-nhiep-phap/) để gần gũi, giúp đỡ người. Cốt lõi là hành động vì người khác mà không mất chánh niệm, không đứng về phe phái.

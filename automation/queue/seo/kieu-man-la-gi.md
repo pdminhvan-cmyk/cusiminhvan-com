@@ -11,6 +11,8 @@ faq:
   - { q: "Tăng thượng mạn là gì?", a: "Tăng thượng mạn là chưa chứng mà tưởng mình đã chứng, chưa đạt mà nghĩ mình đã đạt. Đây là loại mạn nguy hiểm với người tu, vì làm ngưng tiến bộ và dễ dẫn người khác đi sai." }
   - { q: "Làm sao bớt kiêu mạn?", a: "Quán vô ngã và vô thường, tập lắng nghe, học hỏi từ mọi người, ghi nhận công lao người khác, và tự quan sát khi tâm so sánh khởi lên. Kinh cũng dạy cung kính và khiêm cung là một điều hạnh phúc." }
 draft: false
+heroImage: "/images/posts/kieu-man-la-gi-hero-v1.webp"
+heroAlt: "Kiêu mạn là gì? Ba loại mạn và cách nuôi tâm khiêm hạ - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Kiêu mạn** (māna) là tâm đo giá trị bản thân qua so sánh với người khác. Kinh nói đến **ba loại mạn**: nghĩ mình hơn, bằng, hoặc kém người. Luận chia chi tiết thành **bảy loại**, trong đó có **tăng thượng mạn** (chưa đạt tưởng đã đạt). **Ngã mạn** vi tế đến mức là một trong những kiết sử cuối cùng, chỉ bậc A-la-hán mới đoạn trừ. Đối trị bằng **quán vô ngã** và **tâm khiêm hạ**.

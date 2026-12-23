@@ -11,6 +11,8 @@ faq:
   - { q: "Nikaya và A-hàm có giống nhau không?", a: "Phần lớn nội dung tương đồng: cùng giáo lý Tứ đế, Duyên khởi, Bát Chánh Đạo; nhiều bài kinh có bản đối chiếu gần như song song. Khác biệt nằm ở bộ phái truyền thừa, ngôn ngữ, cách sắp xếp và một số chi tiết." }
   - { q: "Người mới nên đọc A-hàm hay Nikaya?", a: "Đọc bản nào cũng được. Có thể bắt đầu từ Trung Bộ (Nikaya) hoặc Trung A-hàm, và đối chiếu hai bản khi gặp đoạn khó để hiểu rõ hơn." }
 draft: false
+heroImage: "/images/posts/kinh-a-ham-la-gi-hero-v1.webp"
+heroAlt: "Kinh A-hàm là gì? Nikaya và A-hàm khác nhau thế nào - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Kinh A-hàm** (Āgama, "truyền thừa") là tập hợp các bài kinh nguyên thủy được dịch sang chữ Hán từ thế kỷ IV–V, gồm bốn bộ: Trường, Trung, Tạp và Tăng Nhất A-hàm. Chúng tương đương với bốn bộ **Nikaya** của tạng Pāli được truyền ở Nam tông. Hai hệ kinh chung một nguồn gốc, giáo lý cốt lõi giống nhau, khác nhau chủ yếu ở bộ phái truyền thừa, ngôn ngữ và cách sắp xếp.

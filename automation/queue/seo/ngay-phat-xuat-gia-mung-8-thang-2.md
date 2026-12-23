@@ -11,6 +11,8 @@ faq:
   - { q: "Nam tông có kỷ niệm ngày này không?", a: "Ngày mùng 8 tháng 2 là truyền thống Bắc tông Đông Á. Nam tông thường tưởng niệm sự kiện xuất gia gắn với rằm tháng Āsāḷha (thường rơi vào tháng 7 dương lịch); cách tính khác nhau tùy truyền thống." }
   - { q: "Kỷ niệm ngày Phật xuất gia nên làm gì?", a: "Có thể đi chùa nghe pháp, đọc kinh về cuộc đời Đức Phật, giữ Tám giới một ngày, hoặc đơn giản là dành thời gian xem lại điều gì đang ràng buộc mình và tập buông bớt." }
 draft: false
+heroImage: "/images/posts/ngay-phat-xuat-gia-mung-8-thang-2-hero-v1.webp"
+heroAlt: "Ngày Phật xuất gia mùng 8 tháng 2: ý nghĩa và cách kỷ niệm - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Ngày Phật xuất gia** (mùng 8 tháng 2 âm lịch theo truyền thống Bắc tông) kỷ niệm đêm thái tử Tất-đạt-đa rời hoàng cung, từ bỏ ngai vàng để tìm con đường thoát khổ. Năm 2027, ngày này là thứ Hai, 15/3/2027 dương lịch. Ý nghĩa của ngày lễ không nằm ở nghi thức cầu xin, mà ở bài học về **dũng khí buông bỏ** những gì ràng buộc để đi tìm điều chân thật.

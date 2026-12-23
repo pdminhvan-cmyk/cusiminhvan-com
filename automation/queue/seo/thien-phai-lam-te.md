@@ -11,6 +11,8 @@ faq:
   - { q: "Lâm Tế Chánh Tông và Lâm Tế Chúc Thánh là gì?", a: "Đều là các nhánh của dòng Lâm Tế ở Việt Nam. Lâm Tế Chúc Thánh do Thiền sư Minh Hải Pháp Bảo lập ở Quảng Nam; Lâm Tế Liễu Quán do Thiền sư Liễu Quán lập ở Huế. Lâm Tế Chánh Tông thường chỉ dòng truyền thừa theo kệ gốc từ Trung Hoa." }
   - { q: "Tiếng hét của Lâm Tế có ý nghĩa gì?", a: "Tiếng hét là phương tiện cắt đứt dòng suy nghĩ khái niệm của người học, đưa họ trở về sự tỉnh thức trực tiếp. Nó không phải phép thuật hay sự giận dữ, mà là một cách dạy đặc thù." }
 draft: false
+heroImage: "/images/posts/thien-phai-lam-te-hero-v1.webp"
+heroAlt: "Thiền phái Lâm Tế là gì? Từ Lâm Tế Nghĩa Huyền đến Việt Nam - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Thiền phái Lâm Tế** do **Thiền sư Lâm Tế Nghĩa Huyền** (đời Đường, mất khoảng năm 866) khai sáng, là một trong năm nhà Thiền Trung Hoa và về sau trở thành dòng Thiền phổ biến nhất ở Việt Nam. Đặc trưng: **tiếng hét, cây gậy, công án**, và lời nhắc người học tin vào "vị chân nhân không ngôi vị" ngay nơi mình. Phần lớn chùa Bắc tông Việt Nam hiện nay thuộc các nhánh Lâm Tế.

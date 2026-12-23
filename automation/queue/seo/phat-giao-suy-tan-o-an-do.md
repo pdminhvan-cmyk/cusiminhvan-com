@@ -11,6 +11,8 @@ faq:
   - { q: "Nalanda bị phá hủy như thế nào?", a: "Theo các nguồn lịch sử, khoảng năm 1193–1200, quân của tướng Bakhtiyar Khalji tấn công các tu viện ở Bihar, trong đó có Nalanda và Vikramashila. Chi tiết về quy mô tàn phá vẫn được nghiên cứu, nhưng đây là đòn giáng nặng nề." }
   - { q: "Ngày nay Phật giáo ở Ấn Độ ra sao?", a: "Phật giáo đã hồi sinh phần nào từ thế kỷ 19–20, đặc biệt nhờ phong trào của Tiến sĩ B. R. Ambedkar năm 1956, khi hàng trăm nghìn người thuộc tầng lớp bị áp bức quy y. Phật tử hiện chiếm khoảng dưới 1% dân số Ấn Độ." }
 draft: false
+heroImage: "/images/posts/phat-giao-suy-tan-o-an-do-hero-v1.webp"
+heroAlt: "Vì sao Phật giáo suy tàn ở Ấn Độ? Các nguyên nhân lịch sử - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Phật giáo suy tàn ở Ấn Độ là một **quá trình kéo dài nhiều thế kỷ** (khoảng thế kỷ 7–13), không do một nguyên nhân duy nhất. Các yếu tố chính: **mất bảo trợ của triều đình**, **Ấn Độ giáo phục hưng** và hấp thụ nhiều yếu tố Phật giáo, Phật giáo **phụ thuộc vào các đại tu viện**, và các cuộc **tấn công phá hủy** những trung tâm như Nalanda. Từ thế kỷ 20, Phật giáo đang hồi sinh tại quê hương của mình.

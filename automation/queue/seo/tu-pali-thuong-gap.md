@@ -11,6 +11,8 @@ faq:
   - { q: "Sangha là gì?", a: "Sangha (Tăng-già) là cộng đồng người tu theo Phật. Nghĩa hẹp là tăng đoàn xuất gia; nghĩa rộng ở một số truyền thống hiện đại gồm cả cư sĩ cùng tu tập. Sangha là một trong Tam Bảo." }
   - { q: "Có cần học tiếng Pali để tu không?", a: "Không bắt buộc. Hiểu nghĩa vài chục thuật ngữ gốc giúp đọc kinh chính xác hơn và tránh hiểu lầm do dịch, nhưng thực hành giới, định, tuệ trong đời sống mới là cốt lõi." }
 draft: false
+heroImage: "/images/posts/tu-pali-thuong-gap-hero-v1.webp"
+heroAlt: "Từ Pali, Sanskrit thường gặp: Dhamma, Sutta, Sangha, Dukkha… - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Sách Phật học hiện đại hay chen các từ **Pali** (ngôn ngữ kinh Nam tông) và **Sanskrit** (ngôn ngữ nhiều kinh Đại thừa) như Dhamma, Sutta, Sangha, Dukkha, Anicca, Anatta, Samsara, Nibbāna, Bodhisattva. Bài này giải nghĩa khoảng hai mươi từ thường gặp nhất, kèm từ Hán Việt tương ứng, để bạn đọc kinh, nghe pháp hay xem tài liệu tiếng Anh mà không bị rối. Hiểu đúng thuật ngữ cũng giúp tránh những cách hiểu sai phổ biến.

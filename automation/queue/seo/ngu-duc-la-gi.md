@@ -10,6 +10,8 @@ faq:
   - { q: "Ngũ dục lục trần là gì?", a: "Lục trần là sáu đối tượng của sáu giác quan: sắc, thanh, hương, vị, xúc, pháp. Ngũ dục lục trần là cách nói chung về thế giới cảm giác cuốn hút con người, nhắc ta tỉnh thức để không bị lôi kéo." }
   - { q: "Học Phật có phải từ bỏ hết ngũ dục không?", a: "Với người tại gia thì không. Phật dạy hưởng thụ chính đáng, có chừng mực, không bám víu. Người xuất gia thì giữ đời sống giản dị hơn. Điều cần buông là sự tham đắm, chứ không phải bản thân việc ăn, ngủ hay làm ra tiền." }
 draft: false
+heroImage: "/images/posts/ngu-duc-la-gi-hero-v1.webp"
+heroAlt: "Ngũ dục là gì? Tài sắc danh thực thùy và lục trần - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Ngũ dục** là **năm loại ham muốn** cuốn hút con người. Kinh Pali hiểu là năm đối tượng dễ chịu của **mắt, tai, mũi, lưỡi, thân**; truyền thống Việt quen gọi là **tài, sắc, danh, thực, thùy** (tiền, sắc dục, danh tiếng, ăn uống, ngủ nghỉ). Ngũ dục **không xấu tự thân**; điều gây khổ là **tham đắm, không biết đủ**. Người Phật tử tại gia **hưởng thụ có chừng mực**, biết dừng, như uống nước đúng khi khát chứ không uống nước muối.

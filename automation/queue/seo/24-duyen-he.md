@@ -11,6 +11,8 @@ faq:
   - { q: "Vì sao chùa Nam tông tụng 24 duyên hệ?", a: "Bài tụng tóm tắt 24 duyên (Paṭṭhāna mātikā) được tụng trong nhiều nghi lễ, đặc biệt ở Miến Điện, như cách tôn kính giáo pháp sâu xa nhất của Vi Diệu Pháp. Tụng để ghi nhớ và suy ngẫm, không phải thần chú cầu an." }
   - { q: "Người mới có nên học 24 duyên hệ không?", a: "Nên học sau khi đã nắm căn bản về tâm, tâm sở, sắc pháp và lộ trình tâm. Ban đầu chỉ cần hiểu tinh thần: mọi hiện tượng đều do nhiều điều kiện, theo nhiều cách khác nhau." }
 draft: false
+heroImage: "/images/posts/24-duyen-he-hero-v1.webp"
+heroAlt: "24 duyên hệ là gì? Bộ Patthāna nói về quan hệ nhân duyên - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **24 duyên hệ** là 24 cách một pháp làm điều kiện (duyên) cho pháp khác, được trình bày trong bộ **Patthāna** (Vị Trí), bộ thứ bảy và đồ sộ nhất của Tạng Vi Diệu Pháp. Nếu 12 nhân duyên cho biết **cái gì dẫn đến cái gì**, thì 24 duyên cho biết **chúng liên hệ với nhau theo cách nào**: đồng thời hay trước sau, nâng đỡ hay chi phối, có mặt hay vắng mặt.

@@ -11,6 +11,8 @@ faq:
   - { q: "Long Thọ lấy kinh dưới Long cung là thật không?", a: "Đây là truyền thuyết. Các học giả hiểu đó là cách nói biểu tượng về việc các kinh Bát-nhã xuất hiện và được truyền bá vào thời của ông. Không có cơ sở lịch sử để xem là sự kiện có thật." }
   - { q: "Trung đạo của Long Thọ là gì?", a: "Là con đường tránh hai cực đoan: cho rằng sự vật tồn tại cố định (thường kiến) và cho rằng sự vật hoàn toàn không có (đoạn kiến). Vì mọi thứ do duyên sinh nên chúng không có tự tính, nhưng cũng không phải là hư vô." }
 draft: false
+heroImage: "/images/posts/long-tho-bo-tat-hero-v1.webp"
+heroAlt: "Long Thọ Bồ Tát là ai? Người khai sáng Trung quán - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Long Thọ** (Nāgārjuna, khoảng thế kỷ 2) là triết gia Phật giáo Ấn Độ, người khai sáng **Trung quán tông** và được tôn là "Đệ nhị Thích Ca". Tác phẩm chính, **Trung Luận**, chứng minh mọi pháp đều do duyên sinh nên không có tự tính, tức **tánh không**, và đó chính là **trung đạo**. Chuyện ngài lấy kinh từ Long cung là truyền thuyết mang ý nghĩa biểu tượng.

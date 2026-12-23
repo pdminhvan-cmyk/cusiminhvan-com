@@ -11,6 +11,8 @@ faq:
   - { q: "Có thể giữ một vài giới trước được không?", a: "Được. Truyền thống cho phép người mới thọ những giới mình giữ được trước, rồi tăng dần. Thành thật với khả năng của mình tốt hơn hứa nhiều mà không giữ." }
   - { q: "Uống một chút bia rượu có phạm giới thứ năm không?", a: "Theo cách hiểu phổ biến, giới thứ năm là tránh mọi đồ uống có cồn và chất gây nghiện. Mục đích là giữ tâm tỉnh táo, vì người say dễ phạm cả bốn giới còn lại." }
 draft: false
+heroImage: "/images/posts/ngu-gioi-la-gi-hero-v1.webp"
+heroAlt: "Ngũ giới là gì? Năm giới của người Phật tử gồm những gì - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Ngũ giới** là năm điều người Phật tử tại gia tự nguyện giữ: **không sát sinh, không trộm cắp, không tà dâm, không nói dối, không dùng chất say nghiện**. Giới không phải lệnh cấm của một đấng nào, mà là cam kết sống không gây hại — cho người khác và cho chính mình. Ngũ giới là nền đạo đức căn bản, giúp đời sống an ổn và là chỗ dựa để tâm có thể tu tập sâu hơn.

@@ -11,6 +11,8 @@ faq:
   - { q: "Tụng Kinh Phổ Môn có tránh được tai nạn không?", a: "Không nên hiểu như lá bùa. Kinh dùng hình ảnh lửa, nước, gió, dao gậy để nói về các nỗi khổ và nỗi sợ; nhớ tới Quán Thế Âm là đánh thức lòng từ bi và sự bình tĩnh trong chính mình." }
   - { q: "Tụng Kinh Phổ Môn mất bao lâu?", a: "Khoảng 20-25 phút cho chánh văn, cả nghi thức khoảng 40 phút." }
 draft: false
+heroImage: "/images/posts/kinh-pho-mon-cau-an-hero-v1.webp"
+heroAlt: "Kinh Phổ Môn cầu an: tụng thế nào để an tâm thật sự - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Kinh Phổ Môn** là phẩm 25 của Kinh Pháp Hoa, ca ngợi Bồ-tát [Quán Thế Âm](/tra-cuu/quan-the-am/), được tụng rất nhiều trong các lễ **cầu an**. Có bản Hán Việt và bản diễn kệ tiếng Việt. Những đoạn "gặp lửa không cháy, gặp nước không chìm" là ngôn ngữ biểu tượng về sức mạnh của lòng từ bi và tâm không sợ hãi. Cầu an đúng nghĩa là làm cho tâm mình an, rồi đem sự an ấy đến người khác.

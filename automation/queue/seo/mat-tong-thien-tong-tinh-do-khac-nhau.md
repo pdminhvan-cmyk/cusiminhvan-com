@@ -11,6 +11,8 @@ faq:
   - { q: "Mật tông và Nam tông khác nhau thế nào?", a: "Nam tông (Theravāda) dựa trên kinh tạng Pāli, nhấn mạnh giới, thiền định và tuệ quán theo lời dạy gốc. Mật tông là nhánh phát triển muộn của Đại thừa, dùng thần chú, mạn-đà-la và quán tưởng. Hai bên khác nhau nhiều về kinh điển và nghi thức." }
   - { q: "Người mới nên tu theo tông nào?", a: "Không cần chọn ngay. Nên bắt đầu từ nền tảng chung của mọi tông: quy y, giữ năm giới, học Tứ diệu đế, tập chánh niệm. Sau đó chọn pháp môn hợp với tính cách và có thầy hướng dẫn đáng tin." }
 draft: false
+heroImage: "/images/posts/mat-tong-thien-tong-tinh-do-khac-nhau-hero-v1.webp"
+heroAlt: "Mật tông, Thiền tông, Tịnh độ tông khác nhau thế nào? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Thiền tông**, **Tịnh độ tông** và **Mật tông** đều thuộc Phật giáo Đại thừa, cùng hướng đến giác ngộ, chỉ khác **phương tiện**. Thiền tông "trực chỉ nhân tâm": quay về nhận ra tâm mình. Tịnh độ tông niệm Phật A Di Đà với tín, nguyện, hạnh. Mật tông dùng **thần chú, ấn, quán tưởng** dưới sự hướng dẫn của thầy. Không tông nào "cao" hơn; hợp căn cơ và hiểu đúng mới quan trọng.

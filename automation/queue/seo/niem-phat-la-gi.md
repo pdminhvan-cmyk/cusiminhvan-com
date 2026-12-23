@@ -11,6 +11,8 @@ faq:
   - { q: "Người bận rộn có niệm Phật được không?", a: "Được. Chỉ cần vài phút mỗi ngày niệm chậm, rõ, theo hơi thở; quan trọng là đều đặn và có chú tâm, không phải số lượng." }
   - { q: "Công đức niệm Phật nên hiểu thế nào?", a: "Công đức ở đây là sự chuyển biến thật trong tâm: bớt tán loạn, bớt sân hận, thêm tỉnh thức và lòng tốt. Đó là kết quả kiểm chứng được qua đời sống, không phải điểm thưởng siêu nhiên." }
 draft: false
+heroImage: "/images/posts/niem-phat-la-gi-hero-v2.webp"
+heroAlt: "Niệm Phật là gì? Ý nghĩa, công đức và các cách niệm Phật - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Niệm Phật (*buddhānussati*) nghĩa đen là **nhớ nghĩ về Phật**: đem tâm đặt vào phẩm chất của bậc giác ngộ — trí tuệ, từ bi, thanh tịnh — để tâm bớt tán loạn và hướng thiện. Kinh Nguyên thủy dạy niệm mười danh hiệu Phật; Đại thừa phổ biến niệm danh hiệu A Di Đà. Dù cách nào, cốt lõi vẫn là **tu tâm**, không phải cầu xin hay đổi chác phước báu.

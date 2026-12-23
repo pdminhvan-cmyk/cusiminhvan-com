@@ -10,6 +10,8 @@ faq:
   - { q: "Phật tử và cư sĩ khác nhau thế nào?", a: "Phật tử là người theo đạo Phật nói chung, gồm cả người xuất gia và tại gia. Cư sĩ chỉ người tại gia. Trong cách dùng thông thường ở Việt Nam, 'Phật tử' hay được dùng cho người tại gia." }
   - { q: "Làm cư sĩ có phải ăn chay trường không?", a: "Không bắt buộc. Năm giới của cư sĩ không có điều cấm ăn thịt. Nhiều cư sĩ ăn chay định kỳ hoặc trường chay để nuôi lòng từ, nhưng đó là lựa chọn tự nguyện." }
 draft: false
+heroImage: "/images/posts/cu-si-tai-gia-hero-v1.webp"
+heroAlt: "Cư sĩ là gì? Phật tử tại gia sống thế nào - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Cư sĩ** là người theo đạo Phật mà sống tại gia — có gia đình, nghề nghiệp — đã **quy y Tam Bảo** và giữ **năm giới**. Kinh gọi là **ưu-bà-tắc** (nam) và **ưu-bà-di** (nữ), hai trong bốn chúng đệ tử của Đức Phật. Cư sĩ không phải "Phật tử hạng hai": nhiều vị cư sĩ trong kinh đã chứng quả Thánh. Sống như một cư sĩ là sống tử tế, làm ăn chân chính, chăm lo gia đình và tu tập ngay giữa đời thường.

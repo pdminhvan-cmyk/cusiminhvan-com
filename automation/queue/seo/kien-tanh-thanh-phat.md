@@ -11,6 +11,8 @@ faq:
   - { q: "Làm sao biết mình đã kiến tánh?", a: "Không nên tự kết luận. Truyền thống Thiền đòi hỏi được thầy có kinh nghiệm ấn chứng. Dấu hiệu thật thường là phiền não nhẹ đi trong đời sống, không phải những trải nghiệm ánh sáng hay cảm giác đặc biệt." }
   - { q: "Ông Năm kiến tánh là ai?", a: "Đây là một nhân vật được nhắc trong một số bài giảng và câu chuyện truyền miệng trên mạng, không có trong kinh điển hay sử liệu Thiền tông chính thống. Nên thận trọng với các tuyên bố về người đã kiến tánh." }
 draft: false
+heroImage: "/images/posts/kien-tanh-thanh-phat-hero-v1.webp"
+heroAlt: "Kiến tánh thành Phật nghĩa là gì? Hiểu đúng, tránh ảo tưởng - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Kiến tánh** nghĩa là **thấy rõ bản tánh của tâm**, cái biết trong sáng vốn có bên dưới mọi suy nghĩ và phiền não, mà Thiền tông gọi là **Phật tánh**. Câu **"kiến tánh thành Phật"** nói rằng giác ngộ không đến từ bên ngoài mà từ việc nhận ra chính tâm mình. Tuy nhiên kiến tánh **chỉ là bắt đầu**: sau đó vẫn phải **tu tập lâu dài** để thói quen cũ chuyển hóa. Cần tránh ảo tưởng và tự xưng đã kiến tánh.

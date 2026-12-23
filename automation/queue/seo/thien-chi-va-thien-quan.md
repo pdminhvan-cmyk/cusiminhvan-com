@@ -11,6 +11,8 @@ faq:
   - { q: "Người mới nên tập thiền chỉ hay thiền quán?", a: "Phần lớn các thầy khuyên bắt đầu bằng theo dõi hơi thở, vì phương pháp này vừa giúp tâm lắng (chỉ) vừa là nền cho quán. Quan trọng hơn chọn tên gọi là tập đều đặn và có người hướng dẫn." }
   - { q: "Thiền có làm phát sinh năng lực siêu nhiên không?", a: "Kinh điển có nhắc đến các năng lực đặc biệt, nhưng Đức Phật không xem đó là mục tiêu và còn cảnh báo việc phô diễn. Mục tiêu của thiền là tâm an và trí tuệ giải thoát." }
 draft: false
+heroImage: "/images/posts/thien-chi-va-thien-quan-hero-v1.webp"
+heroAlt: "Thiền chỉ và thiền quán khác nhau thế nào? Vipassana là gì - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Thiền Phật giáo có hai mặt bổ sung nhau. **Thiền chỉ** (samatha) gom tâm vào một đối tượng để tâm lắng yên, vững vàng. **Thiền quán** (vipassana) dùng chánh niệm quan sát thân tâm để thấy rõ vô thường, khổ, vô ngã. Chỉ là **làm nước lặng**, quán là **nhìn rõ đáy**. Hai mặt này không đối lập; kinh điển dạy tu cả hai, và theo dõi hơi thở là cửa vào chung cho người mới.

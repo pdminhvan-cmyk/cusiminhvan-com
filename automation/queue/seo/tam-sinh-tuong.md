@@ -10,6 +10,8 @@ faq:
   - { q: "Tâm sinh tướng nghĩa là gì?", a: "Hiểu đơn giản: tâm trạng và thói quen suy nghĩ lâu ngày để lại dấu vết trên nét mặt, giọng nói, dáng đi và cách hành xử. Người hay giận thường có nét mặt căng, người bình an thường có vẻ thư thái." }
   - { q: "Có nên dựa vào tướng mạo để đánh giá người khác không?", a: "Không nên. Tướng mạo chịu ảnh hưởng của di truyền, bệnh tật, hoàn cảnh sống, không phản ánh chắc chắn phẩm chất. Đức Phật dạy đánh giá người qua thời gian chung sống, qua lời nói và việc làm, chứ không qua vẻ ngoài." }
 draft: false
+heroImage: "/images/posts/tam-sinh-tuong-hero-v1.webp"
+heroAlt: "Tâm sinh tướng có phải lời Phật dạy? Hiểu đúng và đủ - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **"Tâm sinh tướng"** (tướng tùy tâm sinh) là câu nói dân gian, không có nguyên văn trong kinh Phật. Ý đúng của nó là tâm trạng và thói quen lâu ngày ảnh hưởng đến nét mặt, cử chỉ, hành vi, điều phù hợp với lời Phật "ý dẫn đầu các pháp". Nhưng không nên dùng câu này để xem tướng, đoán số hay phán xét người khác qua vẻ ngoài.

@@ -11,6 +11,8 @@ faq:
   - { q: "Thọ Bát quan trai uống sữa được không?", a: "Các truyền thống khác nhau. Nhiều chùa Nam tông xem sữa là thực phẩm nên không dùng sau ngọ; một số chùa Bắc tông cho phép khi sức khỏe yếu. Nên hỏi vị thầy truyền giới." }
   - { q: "Người bận đi làm có thọ Bát quan trai được không?", a: "Được, nếu chọn ngày nghỉ. Không nhất thiết phải ở chùa; có thể tự thọ tại nhà trước bàn thờ Phật, nhưng lần đầu nên thọ với một vị thầy để được hướng dẫn." }
 draft: false
+heroImage: "/images/posts/tho-bat-quan-trai-hero-v1.webp"
+heroAlt: "Thọ Bát quan trai là gì? Tám giới một ngày đêm và những thắc mắc - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Bát quan trai** là tám giới mà người cư sĩ tự nguyện giữ trong **một ngày một đêm**: không sát sinh, không trộm cắp, không dâm dục, không nói dối, không uống rượu, không trang điểm và vui chơi, không nằm giường cao rộng, không ăn sau giờ ngọ. Đây là cách "sống thử" đời sống xuất gia trong 24 giờ, giúp rèn sự tiết chế và tâm thanh tịnh, không phải nghi lễ để đổi lấy phước báu.

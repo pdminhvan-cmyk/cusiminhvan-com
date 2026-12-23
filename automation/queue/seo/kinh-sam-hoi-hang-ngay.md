@@ -11,6 +11,8 @@ faq:
   - { q: "Sám hối với Phật có thay cho xin lỗi người bị hại không?", a: "Không. Nếu lỗi gây hại cho ai, việc đầu tiên là xin lỗi và bù đắp cho người đó khi có thể. Sám hối trước Tam Bảo là củng cố quyết tâm, không thay thế trách nhiệm với người thật." }
   - { q: "Tụng sám hối buổi nào tốt nhất?", a: "Buổi tối thường phù hợp vì có thể nhìn lại cả ngày. Không có giờ nào linh hơn giờ nào." }
 draft: false
+heroImage: "/images/posts/kinh-sam-hoi-hang-ngay-hero-v2.webp"
+heroAlt: "Kinh sám hối hằng ngày: nên tụng bài nào và tụng thế nào? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Sám hối là **nhận ra lỗi, thành thật hối tiếc và quyết tâm không lặp lại**. Kinh sám hối hằng ngày có thể là bài kệ sám hối ngắn, Hồng danh sám hối (Bắc tông) hay lời sám hối với Tam Bảo (Nam tông). Tụng kinh không tự động xóa tội; giá trị thật nằm ở **sự tự soi xét và thay đổi hành vi**. Bài viết hướng dẫn một thời khóa 15 phút và cách sám hối có hiệu quả.

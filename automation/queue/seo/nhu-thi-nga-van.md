@@ -11,6 +11,8 @@ faq:
   - { q: "Như thị là gì?", a: "Như thị (Phạn: evam, tathā) nghĩa là 'như vậy'. Ngoài nghĩa thông thường, trong kinh Đại thừa 'như thị' còn chỉ sự thật đúng như nó là, gần với khái niệm chân như." }
   - { q: "Thập như thị là gì?", a: "Thập như thị là mười phương diện của mọi hiện tượng theo kinh Pháp Hoa phẩm Phương Tiện: như thị tướng, tánh, thể, lực, tác, nhân, duyên, quả, báo và bản mạt cứu cánh. Tông Thiên Thai dùng làm nền cho học thuyết 'nhất niệm tam thiên'." }
 draft: false
+heroImage: "/images/posts/nhu-thi-nga-van-hero-v1.webp"
+heroAlt: "'Như thị ngã văn' là gì? Vì sao kinh nào cũng mở đầu như vậy - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **"Như thị ngã văn"** (如是我聞) là câu Hán Việt dịch từ Pali *Evaṃ me sutaṃ*, nghĩa là **"Tôi nghe như vầy"**. Đó là câu mở đầu hầu hết kinh Phật: "tôi" là **ngài A Nan**, người đọc lại lời Phật trong lần kết tập đầu tiên. Câu này vừa xác nhận nguồn gốc, vừa thể hiện sự khiêm tốn. Chữ **như thị** còn mở ra các khái niệm sâu hơn như **thập như thị** và **như thị tri kiến**.

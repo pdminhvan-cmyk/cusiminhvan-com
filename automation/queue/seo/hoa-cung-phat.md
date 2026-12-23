@@ -11,6 +11,8 @@ faq:
   - { q: "Cúng hoa giả được không?", a: "Được, nếu điều kiện không cho phép thay hoa tươi thường xuyên. Tuy vậy hoa tươi có ý nghĩa nhắc về vô thường, nên nếu được thì ưu tiên hoa tươi và thay khi héo." }
   - { q: "Hoa có gai có cúng Phật được không?", a: "Kinh điển không cấm. Việc kiêng hoa có gai là quan niệm dân gian; nhiều chùa vẫn dâng hoa hồng. Có thể tỉa bớt gai để cắm gọn gàng." }
 draft: false
+heroImage: "/images/posts/hoa-cung-phat-hero-v1.webp"
+heroAlt: "Hoa cúng Phật: nên dùng hoa gì, 'mượn hoa cúng Phật' nghĩa là gì - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Cúng Phật **không bắt buộc** hoa nào; thường dùng sen, huệ, cúc, lan, hồng vì tươi đẹp, thơm, sạch. Dâng hoa là một cách [cúng dường](/tra-cuu/bo-thi/), đồng thời nhắc ta **quán vô thường**: hoa nay tươi mai héo, thân người cũng vậy. Thành ngữ **"mượn hoa cúng Phật"** chỉ việc dùng của người khác để làm ơn, gắn với tích tiền thân Đức Phật mua hoa sen dâng Phật Nhiên Đăng.

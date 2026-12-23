@@ -11,6 +11,8 @@ faq:
   - { q: "Lục độ vạn hạnh là gì?", a: "Là cách nói sáu độ bao gồm muôn hạnh lành của Bồ-tát. Mọi việc tốt đều có thể quy về một trong sáu độ." }
   - { q: "Lục Độ Tập Kinh là gì?", a: "Là bộ kinh do ngài Khương Tăng Hội dịch sang chữ Hán ở thế kỷ 3, gồm các truyện tiền thân Phật xếp theo sáu độ. Ngài Khương Tăng Hội có liên hệ với Giao Chỉ (Việt Nam)." }
 draft: false
+heroImage: "/images/posts/luc-do-ba-la-mat-hero-v1.webp"
+heroAlt: "Lục độ Ba-la-mật là gì? Sáu hạnh của người tu Bồ-tát - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Lục độ Ba-la-mật** là sáu hạnh tu của Bồ-tát: **bố thí, trì giới, nhẫn nhục, tinh tấn, thiền định, trí tuệ**. "Ba-la-mật" (pāramitā) nghĩa là đưa sang bờ bên kia, hoặc sự viên mãn. Năm độ đầu như những bước chân, độ thứ sáu (trí tuệ) như đôi mắt dẫn đường. Đây không phải lý thuyết xa vời mà là chương trình rèn luyện nhân cách rất thực tế cho mọi người.

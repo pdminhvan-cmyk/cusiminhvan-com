@@ -11,6 +11,8 @@ faq:
   - { q: "Thập độ Bắc tông khác thập ba-la-mật Nam tông thế nào?", a: "Thập độ Bắc tông gồm sáu ba-la-mật (bố thí, trì giới, nhẫn nhục, tinh tấn, thiền định, trí tuệ) cộng thêm phương tiện, nguyện, lực, trí. Nam tông có danh sách riêng với xuất ly, chân thật, quyết định, tâm từ, tâm xả." }
   - { q: "Người tại gia có tu ba-la-mật được không?", a: "Được. Mỗi việc bố thí nhỏ, mỗi lần giữ lời hứa, mỗi lần nhẫn nhịn thay vì nổi giận đều là thực hành ba-la-mật. Không cần chờ phát đại nguyện mới bắt đầu." }
 draft: false
+heroImage: "/images/posts/thap-ba-la-mat-hero-v1.webp"
+heroAlt: "Thập ba-la-mật là gì? Mười hạnh viên mãn theo Nam tông - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Thập ba-la-mật** (*dasa pāramī*) là mười phẩm chất được tu tập đến mức viên mãn theo truyền thống Nam tông: **bố thí, trì giới, xuất ly, trí tuệ, tinh tấn, nhẫn nại, chân thật, quyết định, tâm từ, tâm xả**. Truyền thống kể Bồ-tát, tiền thân Đức Phật Thích Ca, đã thực hành mười hạnh này qua nhiều đời. Với người hôm nay, đây là bản đồ mười đức tính giúp sống tốt và tiến bộ trên đường tu.

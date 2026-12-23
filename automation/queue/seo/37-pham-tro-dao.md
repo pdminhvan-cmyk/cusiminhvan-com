@@ -11,6 +11,8 @@ faq:
   - { q: "Tứ như ý túc gồm những pháp nào?", a: "Gồm dục (ý muốn), tinh tấn, tâm và tư duy (quán sát). Đây là bốn nền tảng giúp thiền định thành tựu như ý." }
   - { q: "Ngũ căn và ngũ lực khác nhau thế nào?", a: "Cùng năm pháp: tín, tấn, niệm, định, tuệ. Khi còn non gọi là căn (gốc rễ), khi đã vững không bị lay chuyển gọi là lực (sức mạnh)." }
 draft: false
+heroImage: "/images/posts/37-pham-tro-dao-hero-v1.webp"
+heroAlt: "37 phẩm trợ đạo: Tứ niệm xứ, Tứ chánh cần, Tứ như ý túc, Ngũ căn ngũ lực - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **37 phẩm trợ đạo** (bồ-đề phần) là 37 yếu tố đưa tới giác ngộ, gom thành bảy nhóm: **Tứ niệm xứ, Tứ chánh cần, Tứ như ý túc, Ngũ căn, Ngũ lực, Thất giác chi, Bát chánh đạo**. Đức Phật nhắc lại danh sách này trước khi nhập Niết-bàn như tóm lược toàn bộ giáo pháp. Nhiều yếu tố trùng nhau, cho thấy đây là các góc nhìn khác nhau về cùng một con đường.

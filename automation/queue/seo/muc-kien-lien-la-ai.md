@@ -11,6 +11,8 @@ faq:
   - { q: "Vì sao Mục Kiền Liên thần thông đệ nhất mà vẫn bị giết?", a: "Truyền thống kể Ngài bị bọn cướp do ngoại đạo thuê đánh chết, và giải thích đó là quả của nghiệp nặng đời trước. Ý nghĩa: thần thông không chống lại được nhân quả." }
   - { q: "Mục Liên sám pháp là gì?", a: "Là nghi thức sám hối, cầu siêu gắn với hình tượng Mục Kiền Liên, phổ biến trong mùa Vu Lan ở Trung Hoa và Việt Nam, kết hợp tụng kinh, lễ Phật và hồi hướng cho cha mẹ nhiều đời." }
 draft: false
+heroImage: "/images/posts/muc-kien-lien-la-ai-hero-v1.webp"
+heroAlt: "Mục Kiền Liên là ai? Cuộc đời vị đại đệ tử và chuyện cứu mẹ - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Mục Kiền Liên** (Pāḷi *Mahāmoggallāna*) là một trong hai đại đệ tử của Đức Phật, được tôn xưng **thần thông đệ nhất**, bạn thân suốt đời của Tôn giả Xá-lợi-phất. Ở Việt Nam, Ngài nổi tiếng qua câu chuyện **cứu mẹ** trong kinh Vu Lan Bồn, trở thành biểu tượng của lòng hiếu thảo mùa Vu Lan. Cuộc đời Ngài cũng cho thấy một bài học sâu sắc: thần thông không thay thế được nhân quả và sự tu tập.

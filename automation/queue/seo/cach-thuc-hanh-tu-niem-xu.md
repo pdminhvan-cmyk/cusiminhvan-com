@@ -12,6 +12,8 @@ faq:
   - { q: "Tứ niệm xứ liên hệ với Bát chánh đạo thế nào?", a: "Tứ niệm xứ chính là nội dung của chánh niệm, chi thứ bảy trong Bát chánh đạo. Nó cũng là nhóm đầu tiên trong ba mươi bảy phẩm trợ đạo, đi trước Tứ chánh cần." }
   - { q: "Thực hành Tứ niệm xứ có an toàn với người đang trầm cảm không?", a: "Nhiều người thấy hữu ích, nhưng thiền quán sâu đôi khi làm trồi lên cảm xúc khó. Người đang có vấn đề tâm lý nặng nên tập dưới sự hướng dẫn và song song với điều trị của chuyên gia, không tự tập cường độ cao." }
 draft: false
+heroImage: "/images/posts/cach-thuc-hanh-tu-niem-xu-hero-v1.webp"
+heroAlt: "Cách thực hành Tứ niệm xứ tại nhà: thân, thọ, tâm, pháp - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tứ niệm xứ** là bốn nền tảng chánh niệm: **thân** (hơi thở, tư thế), **thọ** (cảm giác dễ chịu, khó chịu, trung tính), **tâm** (trạng thái tâm) và **pháp** (các hiện tượng theo giáo lý). Kinh Niệm Xứ gọi đây là "con đường độc nhất" để thanh lọc tâm. Người mới nên bắt đầu bằng **theo dõi hơi thở** 10–15 phút mỗi ngày, rồi mở rộng dần. Bài có lịch tập 4 tuần và cách xử lý khó khăn thường gặp.

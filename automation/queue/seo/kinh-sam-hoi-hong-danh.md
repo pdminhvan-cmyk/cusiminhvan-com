@@ -12,6 +12,8 @@ faq:
   - { q: "Lạy sám hối có tiêu được nghiệp không?", a: "Lạy sám hối không xóa hệ quả hành động theo kiểu phép màu. Nó giúp nhận lỗi, hạ cái tôi, phát nguyện không tái phạm, từ đó thay đổi hành vi và chuyển hướng dòng nghiệp về sau." }
   - { q: "Nam mô Cầu Sám Hối Bồ Tát là ai?", a: "Là danh hiệu được niệm mở đầu nghi thức trong nhiều bản Hồng danh ở Việt Nam, mang ý nghĩa quy hướng về tâm cầu sám hối. Có thể hiểu là phẩm chất thành tâm sửa lỗi được nhân cách hóa thành một vị Bồ Tát." }
 draft: false
+heroImage: "/images/posts/kinh-sam-hoi-hong-danh-hero-v1.webp"
+heroAlt: "Kinh Sám hối Hồng danh: 35 vị Phật và cách tụng - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Kinh Sám hối Hồng danh** (Hồng Danh Bửu Sám) là nghi thức tụng danh hiệu **35 vị Phật** (nhiều bản mở rộng thành 88 hoặc hơn) kèm lạy, và bài văn sám hối nhận lỗi, phát nguyện. Đây là thời khóa quen thuộc tối rằm, mùng một ở chùa Việt Nam. Lạy sám hối đúng tinh thần là **tự soi xét và hạ cái tôi**, không phải đếm lạy để đổi lấy sự tha tội.

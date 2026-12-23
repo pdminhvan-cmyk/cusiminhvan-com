@@ -11,6 +11,8 @@ faq:
   - { q: "'Thần chết' trong kinh Pháp Cú có phải một vị thần thật?", a: "Đó là cách nói hình tượng hóa cái chết theo văn hóa Ấn Độ cổ (Maccu, Māra). Ý nghĩa là quy luật sinh tử, không phải một thực thể để sợ hãi hay cầu xin." }
   - { q: "Thực hành quán vô thường thế nào?", a: "Đơn giản nhất là quan sát hơi thở, cảm giác, suy nghĩ đến rồi đi trong vài phút mỗi ngày, và nhắc mình rằng tình huống khó khăn hiện tại cũng sẽ thay đổi." }
 draft: false
+heroImage: "/images/posts/loi-phat-day-ve-vo-thuong-hero-v1.webp"
+heroAlt: "Lời Phật dạy về vô thường: những câu kinh đáng suy ngẫm - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Đức Phật dạy **vô thường** — mọi hiện tượng do duyên tạo thành đều thay đổi, sinh rồi diệt. Đây không phải lời than bi quan mà là một quan sát có thể tự kiểm chứng. Thấy rõ vô thường giúp ta bớt bám víu, bớt sợ mất mát, quý trọng hiện tại và tin rằng mình có thể thay đổi. Bài này tuyển các câu kinh tiêu biểu về vô thường kèm giải thích dễ hiểu.

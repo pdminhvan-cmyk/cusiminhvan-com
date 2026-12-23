@@ -11,6 +11,8 @@ faq:
   - { q: "Vua Tần Bà Sa La chết như thế nào?", a: "Theo kinh và chú giải, ông bị con trai là A Xà Thế (Ajātasattu) giam vào ngục và bỏ đói, vì A Xà Thế bị Đề-bà-đạt-đa xúi giục cướp ngôi. Ông mất trong ngục. Một số chi tiết khác nhau giữa các nguồn." }
   - { q: "Câu chuyện này liên quan gì đến Kinh Quán Vô Lượng Thọ?", a: "Kinh Quán Vô Lượng Thọ của Đại thừa lấy bối cảnh hoàng hậu Vi Đề Hy, vợ vua Tần Bà Sa La, đau khổ khi chồng bị giam, cầu Đức Phật chỉ cho nơi không còn khổ não. Đó là bối cảnh để giảng 16 phép quán." }
 draft: false
+heroImage: "/images/posts/vua-tan-ba-sa-la-hero-v1.webp"
+heroAlt: "Vua Tần Bà Sa La là ai? Vị vua hộ pháp đầu tiên - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Vua Tần Bà Sa La** (Bimbisāra) là vua nước **Ma Kiệt Đà**, kinh đô Vương Xá, người đã gặp Thái tử Tất Đạt Đa khi Ngài mới xuất gia và sau đó trở thành **vị vua hộ pháp đầu tiên**, dâng **Trúc Lâm tinh xá** cho Tăng đoàn. Cuối đời, ông bị chính con trai là **A Xà Thế** giam và bỏ đói đến chết. Cuộc đời ông là bài học về niềm tin, lòng bao dung và sự vô thường của quyền lực.

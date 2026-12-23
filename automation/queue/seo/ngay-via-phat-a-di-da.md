@@ -11,6 +11,8 @@ faq:
   - { q: "Ngày vía có phải cúng lễ lớn mới đúng?", a: "Không cần. Ý nghĩa ngày vía là dịp nhắc mình tu tập: niệm Phật, đọc kinh, ăn chay nếu có thể và làm một việc lành. Lễ vật đơn giản như hoa, nước sạch là đủ." }
   - { q: "Phật giáo Nam tông có ngày vía A Di Đà không?", a: "Không. Đức Phật A Di Đà thuộc kinh điển Đại thừa; truyền thống Nam tông không thờ và không có ngày vía này." }
 draft: false
+heroImage: "/images/posts/ngay-via-phat-a-di-da-hero-v2.webp"
+heroAlt: "Ngày vía Phật A Di Đà 2026 là ngày nào? Ý nghĩa và cách hành trì - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Ngày vía Phật A Di Đà là **17 tháng 11 âm lịch**; năm 2026 rơi vào **thứ Sáu, 25/12/2026**. Đây là quy ước của truyền thống Bắc tông, không phải ngày được ghi trong kinh. Ý nghĩa của ngày vía không nằm ở cúng lễ cầu phước, mà là một dịp để cả cộng đồng cùng niệm Phật, nhắc nhau sống với trí tuệ và từ bi mà danh hiệu A Di Đà tượng trưng.

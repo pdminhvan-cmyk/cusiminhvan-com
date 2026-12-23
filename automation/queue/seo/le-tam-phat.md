@@ -10,6 +10,8 @@ faq:
   - { q: "Lễ tắm Phật có ý nghĩa gì?", a: "Tắm cho tượng Phật là biểu tượng cho việc gột rửa tham, sân, si trong tâm chính mình. Nước thơm tượng trưng cho giới, định, tuệ. Nghi thức không nhằm cầu phước hay cầu may, mà nhắc người tham dự sống trong sạch, an lành." }
   - { q: "Có thể làm lễ tắm Phật tại nhà không?", a: "Có thể, nếu có tượng Phật sơ sinh nhỏ: đặt tượng trong chậu sạch, chuẩn bị nước sạch pha hương thơm tự nhiên, dội nhẹ ba gáo kèm lời nguyện gột rửa phiền não. Nước sau đó có thể tưới cây, không cần uống hay cất giữ." }
 draft: false
+heroImage: "/images/posts/le-tam-phat-hero-v1.webp"
+heroAlt: "Lễ tắm Phật là gì? Ý nghĩa nghi thức trong mùa Phật đản - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Lễ tắm Phật** (Mộc dục, Quán Phật) là nghi thức dùng gáo nhỏ **dội nước thơm lên tượng Thái tử sơ sinh** trong mùa **Phật đản**. Nghi lễ dựa trên truyền thuyết khi Thái tử Tất Đạt Đa ra đời, chư thiên phun nước tắm cho ngài. Ý nghĩa thật là **gột rửa tham, sân, si trong tâm mình**; nước thơm tượng trưng cho giới, định, tuệ. Lễ không phải để cầu may.

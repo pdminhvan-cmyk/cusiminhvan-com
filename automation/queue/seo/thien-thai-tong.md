@@ -10,6 +10,8 @@ faq:
   - { q: "Ngũ thời bát giáo là gì?", a: "Là cách Thiên Thai phân loại toàn bộ giáo pháp của Phật theo năm thời kỳ thuyết giảng (Hoa Nghiêm, A-hàm, Phương Đẳng, Bát Nhã, Pháp Hoa Niết Bàn) và tám loại giáo (bốn theo phương pháp, bốn theo nội dung). Giới nghiên cứu hiện đại xem đây là hệ thống giải thích của tông phái, không phải trình tự lịch sử." }
   - { q: "Việt Nam có Thiên Thai tông không?", a: "Không có dòng Thiên Thai độc lập lớn như ở Trung Hoa, Nhật Bản, nhưng giáo lý Thiên Thai và kinh Pháp Hoa ảnh hưởng sâu rộng. Đầu thế kỷ 20 có Thiên Thai Thiền Giáo Tông do Hòa thượng Huệ Đăng lập ở miền Nam." }
 draft: false
+heroImage: "/images/posts/thien-thai-tong-hero-v1.webp"
+heroAlt: "Thiên Thai tông là gì? Trí Khải và giáo lý Pháp Hoa - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Thiên Thai tông** là tông phái Đại thừa do **Trí Khải đại sư** (538–597) hoàn thiện ở **núi Thiên Thai**, Trung Hoa, lấy **kinh Pháp Hoa** làm kinh căn bản. Tông nổi tiếng với hệ thống **ngũ thời bát giáo** (phân loại giáo pháp), pháp tu **chỉ quán** (dừng và nhìn sâu), và tư tưởng **"nhất niệm tam thiên"** (một niệm chứa ba nghìn thế giới). Thiên Thai ảnh hưởng mạnh tới Phật giáo **Nhật Bản, Hàn Quốc, Việt Nam**.

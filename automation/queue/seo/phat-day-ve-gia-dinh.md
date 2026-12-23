@@ -11,6 +11,8 @@ faq:
   - { q: "Hiếu thảo có phải là nghe lời cha mẹ tuyệt đối?", a: "Không. Hiếu thảo trong Phật giáo là biết ơn, chăm sóc và giúp cha mẹ hướng thiện. Con có thể từ chối nhẹ nhàng điều sai, đồng thời vẫn giữ lòng kính trọng." }
   - { q: "Gia đình có bạo lực thì làm sao?", a: "Phật giáo không dạy cam chịu bạo lực. An toàn là trên hết: hãy tìm đến người thân, bác sĩ hoặc cơ sở y tế gần nhất." }
 draft: false
+heroImage: "/images/posts/phat-day-ve-gia-dinh-hero-v1.webp"
+heroAlt: "Phật dạy về gia đình: vợ chồng, cha mẹ, con cái thời hiện đại - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Phật giáo xem gia đình là "đạo tràng" đầu tiên: nơi ta tập tôn trọng, lắng nghe, chung thủy và biết ơn mỗi ngày. Phần kinh điển về sáu mối quan hệ đã có ở bài [Kinh Thiện Sinh](https://cusiminhvan.com/blog/kinh-thien-sinh/); bài này tập trung vào **ứng dụng hôm nay**: vợ chồng giữ hòa khí, cha mẹ nuôi dạy con, mâu thuẫn giữa các thế hệ, tiền bạc trong nhà, và khi nào cần tìm hỗ trợ chuyên môn.

@@ -11,6 +11,8 @@ faq:
   - { q: "Phật giáo nhìn nỗi đau mất mát thế nào?", a: "Phật giáo thừa nhận mất người thương là khổ, một phần tự nhiên của đời sống. Đức Phật không bảo người ta đừng buồn, mà giúp họ nhìn thấy vô thường và dần đón nhận, như câu chuyện bà Kisā Gotamī và hạt cải." }
   - { q: "Khi nào nỗi buồn mất mát cần hỗ trợ chuyên môn?", a: "Khi nỗi đau kéo dài nhiều tháng mà không nhẹ đi, ảnh hưởng nghiêm trọng đến ăn ngủ, làm việc, hoặc người ấy có ý nghĩ muốn chết theo, tự làm hại. Khi đó cần gặp bác sĩ, chuyên gia tâm lý ngay." }
 draft: false
+heroImage: "/images/posts/cach-an-ui-nguoi-mat-nguoi-than-hero-v1.webp"
+heroAlt: "Cách an ủi người vừa mất người thân theo tinh thần Phật giáo - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** An ủi người mất người thân, điều quan trọng nhất là **có mặt và lắng nghe**, không phải nói hay. Nói **đơn giản, chân thành**; tránh câu làm nhẹ nỗi đau như "đó là nghiệp", "đừng khóc nữa". Giúp **việc cụ thể**: nấu ăn, trông con, lo giấy tờ. Phật giáo dạy nhìn **vô thường** bằng lòng từ bi, không ép người khác hết buồn. Nếu nỗi đau kéo dài hoặc có **ý nghĩ tự hại**, cần **hỗ trợ chuyên môn** ngay.

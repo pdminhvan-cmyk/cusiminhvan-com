@@ -11,6 +11,8 @@ faq:
   - { q: "Hữu phần có phải là linh hồn không?", a: "Không. Hữu phần cũng sinh diệt từng sát-na, không phải một thực thể thường còn. Nó chỉ là chức năng của dòng tâm khi không có hoạt động nhận thức." }
   - { q: "Sát-na tốc hành quan trọng thế nào?", a: "Tốc hành (javana) là giai đoạn tâm 'phản ứng' với đối tượng, là nơi tạo nghiệp thiện hay bất thiện. Vì vậy chánh niệm ở giai đoạn này quyết định ta tạo nghiệp gì." }
 draft: false
+heroImage: "/images/posts/lo-trinh-tam-la-gi-hero-v1.webp"
+heroAlt: "Lộ trình tâm và tâm hữu phần: tâm vận hành ra sao - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Lộ trình tâm** (Pāli *citta vīthi*) là cách Vi Diệu Pháp mô tả tâm nhận biết đối tượng: không phải một khối liền, mà là **chuỗi sát-na tâm** nối tiếp theo trật tự cố định, như các khâu trong dây chuyền. **Tâm hữu phần** (bhavaṅga) là dòng tâm nền chảy liên tục khi không có lộ trình. Điểm quan trọng nhất: giai đoạn **tốc hành** là nơi ta tạo nghiệp, và cũng là nơi chánh niệm can thiệp được.

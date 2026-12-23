@@ -11,6 +11,8 @@ faq:
   - { q: "Kinh Từ Ái nằm trong Kinh Tập không?", a: "Có. Kinh Từ Ái (Mettā Sutta) là bài 1.8 của Kinh Tập, thường được tụng ở các chùa Nam tông và được nhiều người học thuộc." }
   - { q: "Người mới nên đọc bài nào trước?", a: "Có thể đọc Kinh Rắn (1.1), Kinh Từ Ái (1.8), Kinh Châu Báu (2.1), rồi đến Phẩm Tám để thấy tinh thần buông bỏ tranh cãi quan điểm." }
 draft: false
+heroImage: "/images/posts/kinh-tap-sutta-nipata-hero-v1.webp"
+heroAlt: "Kinh Tập (Sutta Nipāta) là gì? Bộ kinh cổ nhất trong Tiểu Bộ - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Kinh Tập** (Sutta Nipāta) là tập kinh thuộc Tiểu Bộ, gồm khoảng 70 bài phần lớn bằng thể kệ, chia làm năm phẩm. Nhiều học giả xem đây là một trong những lớp kinh cổ nhất của [Tam Tạng](/tra-cuu/tam-tang/) Pāli. Nổi bật có Kinh Rắn, Kinh Từ Ái, Kinh Châu Báu và Phẩm Tám về buông bỏ tranh cãi. Văn ngắn, giàu hình ảnh, rất hợp để đọc chậm.

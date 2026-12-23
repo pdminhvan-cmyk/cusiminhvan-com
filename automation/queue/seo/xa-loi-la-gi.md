@@ -11,6 +11,8 @@ faq:
   - { q: "Thờ xá lợi có được phù hộ không?", a: "Xá lợi là đối tượng tưởng niệm, không phải bùa hộ mệnh. Giá trị của nó là nhắc người chiêm bái nhớ đến cuộc đời và lời dạy của Đức Phật, từ đó sống tốt hơn." }
   - { q: "Xá lợi Phật hiện ở đâu?", a: "Nhiều bảo tháp trên thế giới lưu giữ xá lợi theo truyền thống, như ở Ấn Độ, Sri Lanka, Myanmar, Thái Lan. Di cốt khai quật tại Piprahwa (Ấn Độ) năm 1898 được giới khảo cổ xem là có liên hệ với dòng họ Thích Ca." }
 draft: false
+heroImage: "/images/posts/xa-loi-la-gi-hero-v1.webp"
+heroAlt: "Xá lợi là gì? Xá lợi Phật và cách hiểu đúng - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Xá lợi** là di cốt còn lại sau lễ hỏa táng (trà tỳ) Đức Phật hoặc các bậc cao tăng. Theo kinh Đại Bát Niết Bàn, xá lợi Phật được chia thành tám phần để các vương quốc dựng tháp tưởng niệm. Đối với người học Phật, xá lợi có giá trị như một **di vật nhắc nhở** về cuộc đời và lời dạy của bậc giác ngộ, chứ không phải vật linh để cầu xin hay đo lường đạo hạnh.

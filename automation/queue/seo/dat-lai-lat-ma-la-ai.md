@@ -11,6 +11,8 @@ faq:
   - { q: "Đạt Lai Lạt Ma có phải là Phật sống không?", a: "Truyền thống Tây Tạng tin Đạt Lai Lạt Ma là hiện thân của Bồ-tát Quán Thế Âm. Đây là niềm tin tôn giáo của một truyền thống, mang ý nghĩa biểu tượng về lòng từ bi; bản thân vị thứ 14 thường tự nhận mình chỉ là 'một tu sĩ bình thường'." }
   - { q: "Người kế vị Đạt Lai Lạt Ma được chọn thế nào?", a: "Theo truyền thống, sau khi một vị viên tịch, các vị cao tăng tìm một em bé được xem là tái sinh của ngài, dựa vào dấu hiệu, thử nghiệm nhận đồ vật cũ và các nghi thức. Việc chọn vị thứ 15 hiện là vấn đề tôn giáo lẫn chính trị gây tranh cãi." }
 draft: false
+heroImage: "/images/posts/dat-lai-lat-ma-la-ai-hero-v1.webp"
+heroAlt: "Đạt Lai Lạt Ma là ai? Danh hiệu, truyền thống tái sinh, vai trò - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Đạt Lai Lạt Ma** (Dalai Lama) là **danh hiệu** của vị lãnh đạo tinh thần cao nhất dòng **Gelug** (Hoàng mạo) trong Phật giáo Tây Tạng, không phải tên một người. "Dalai" là tiếng Mông Cổ nghĩa là "biển cả", "Lạt Ma" là "bậc thầy". Truyền thống tin mỗi vị là tái sinh của vị trước và hiện thân của Bồ-tát Quán Thế Âm. Vị hiện nay là **Tenzin Gyatso**, đời thứ 14, sinh năm 1935.

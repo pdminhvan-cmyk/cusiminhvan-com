@@ -11,6 +11,8 @@ faq:
   - { q: "12 xứ, 18 giới và ngũ uẩn khác nhau thế nào?", a: "Đây là ba cách phân tích cùng một thực tại thân tâm: ngũ uẩn chia theo năm nhóm thành phần, 12 xứ chia theo căn và trần, 18 giới chia thêm cả thức. Đức Phật dùng nhiều cách để phù hợp với người nghe, mục đích chung là thấy không có cái tôi cố định." }
   - { q: "Vì sao Phật dạy 12 xứ, 18 giới?", a: "Để người tu thấy rằng mọi kinh nghiệm chỉ là sự gặp gỡ của căn, trần, thức theo duyên, không có một 'người thấy' độc lập đứng sau. Thấy vậy thì bớt chấp ngã và bớt bị cuốn theo đối tượng." }
 draft: false
+heroImage: "/images/posts/12-xu-18-gioi-hero-v1.webp"
+heroAlt: "12 xứ và 18 giới là gì? Bản đồ nhận thức trong đạo Phật - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **12 xứ** là sáu **căn** (mắt, tai, mũi, lưỡi, thân, ý) và sáu **trần** (sắc, thanh, hương, vị, xúc, pháp). **18 giới** là 12 xứ cộng **sáu thức** phát sinh khi căn gặp trần. Đây là "bản đồ nhận thức" của đạo Phật: mọi kinh nghiệm đều là sự gặp gỡ của căn, trần, thức theo duyên. Hiểu bản đồ này giúp ta thấy **vô ngã** và giữ chánh niệm nơi giác quan.

@@ -11,6 +11,8 @@ faq:
   - { q: "Nên bắt đầu thực hành tứ chánh cần từ đâu?", a: "Chọn một lĩnh vực cụ thể, ví dụ dùng điện thoại hay cơn nóng giận, rồi viết ra một việc cho mỗi nỗ lực. Bắt đầu nhỏ và xem lại mỗi tối trong ba phút." }
   - { q: "Tứ chánh cần thuộc nhóm nào trong 37 phẩm trợ đạo?", a: "Là nhóm thứ hai, sau Tứ niệm xứ và trước Tứ như ý túc, Ngũ căn, Ngũ lực, Thất giác chi, Bát chánh đạo." }
 draft: false
+heroImage: "/images/posts/tu-chanh-can-hero-v1.webp"
+heroAlt: "Tứ chánh cần là gì? Bốn nỗ lực đúng và cách thực hành mỗi ngày - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tứ chánh cần** là bốn nỗ lực đúng: **phòng hộ** điều bất thiện chưa sinh, **đoạn trừ** điều bất thiện đã sinh, **tu tập** điều thiện chưa có, **hộ trì** điều thiện đã có. Đây là nhóm thứ hai trong 37 phẩm trợ đạo. Bài này không nhắc lại lý thuyết tinh tấn chung, mà đi vào **cách làm cụ thể**: chọn lĩnh vực, đặt bốn việc nhỏ, tự xem lại mỗi tối.

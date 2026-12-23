@@ -11,6 +11,8 @@ faq:
   - { q: "Làm sao thoát khỏi luân hồi?", a: "Theo Phật giáo, luân hồi được duy trì bởi vô minh và tham ái. Thoát luân hồi là chấm dứt hai động lực này qua giới, định, tuệ, tức Bát chánh đạo, đưa đến Niết-bàn. Không có nghi lễ hay lời cầu nào thay thế được con đường tu tập." }
   - { q: "Luân hồi có được khoa học chứng minh không?", a: "Không. Khoa học hiện nay không có bằng chứng được chấp nhận rộng rãi về tái sinh. Có một số nghiên cứu ghi chép lời kể của trẻ em về 'tiền kiếp' nhưng đều gây tranh cãi về phương pháp. Người học Phật có thể giữ thái độ mở và tập trung vào phần kiểm chứng được." }
 draft: false
+heroImage: "/images/posts/luan-hoi-va-tai-sinh-hero-v1.webp"
+heroAlt: "Luân hồi và tái sinh khác nhau thế nào? Cách thoát luân hồi - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Luân hồi** (saṃsāra) là **vòng quay** sinh tử lặp lại, được xem là khổ; **tái sinh** là **từng lần** sự sống mới khởi lên trong vòng ấy. Phật giáo nói tái sinh mà **không có linh hồn bất biến**: cái tiếp nối là dòng nghiệp và tâm thức, như lửa mồi từ nến này sang nến khác. **Thoát luân hồi** là dứt vô minh và tham ái, đạt Niết-bàn. Khoa học chưa chứng minh tái sinh.

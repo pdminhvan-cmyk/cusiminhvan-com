@@ -10,6 +10,8 @@ faq:
   - { q: "Phật khuyên tránh những nghề nào?", a: "Theo Tăng Chi Bộ (AN 5.177), cư sĩ nên tránh năm nghề buôn bán: vũ khí, buôn người, buôn thịt (nuôi giết để bán), chất say nghiện và chất độc." }
   - { q: "Làm nhân viên công ty bình thường có phải chánh mạng không?", a: "Phần lớn công việc bình thường là chánh mạng nếu bạn làm trung thực, không lừa dối khách hàng, không làm hại người khác. Điều cần xét là cách làm, không chỉ tên nghề." }
 draft: false
+heroImage: "/images/posts/chanh-mang-la-gi-hero-v1.webp"
+heroAlt: "Chánh mạng là gì? Kiếm sống chân chính theo lời Phật dạy - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Chánh mạng** là chi thứ năm của Bát chánh đạo: **kiếm sống một cách chân chính** — bằng nghề lương thiện, không gây hại, không gian dối. Đức Phật khuyên người tại gia tránh năm nghề buôn bán: vũ khí, con người, thịt sống vật, chất say nghiện và chất độc. Chánh mạng không đòi hỏi nghèo khó; nó đòi hỏi đồng tiền kiếm được không làm khổ ai và không làm mình mất lương tâm.

@@ -11,6 +11,8 @@ faq:
   - { q: "Bị chồng/vợ ngoại tình, Phật giáo khuyên tha thứ hay chia tay?", a: "Phật giáo không ra quyết định thay bạn. Tha thứ là buông oán hận trong tâm, không bắt buộc phải tiếp tục hôn nhân. Hãy ưu tiên an toàn, sức khỏe tinh thần, con cái, và tìm tư vấn chuyên môn." }
   - { q: "Người đã ngoại tình có thể sám hối không?", a: "Có. Sám hối đúng nghĩa là thừa nhận, chấm dứt quan hệ, nói thật, chịu trách nhiệm và kiên nhẫn xây lại niềm tin nếu người kia cho cơ hội." }
 draft: false
+heroImage: "/images/posts/nghiep-ngoai-tinh-hero-v1.webp"
+heroAlt: "Ngoại tình theo Phật giáo: giới tà dâm và con đường chữa lành - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Ngoại tình là phạm **giới không tà dâm**, và thường kéo theo **nói dối**. Phật giáo không dùng ngoại tình để dọa "nghiệp báo khủng khiếp", mà chỉ ra **chuỗi hậu quả thật**: mất niềm tin, đổ vỡ, con cái tổn thương, tâm bất an. Với người bị phản bội: **tha thứ không đồng nghĩa phải ở lại**. Với người đã phản bội: **sám hối là dừng lại, nói thật, chịu trách nhiệm**. Bài nhạy cảm; khuyên tìm tư vấn tâm lý khi cần.

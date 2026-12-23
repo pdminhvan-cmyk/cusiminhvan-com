@@ -11,6 +11,8 @@ faq:
   - { q: "Có nên niệm Phật ban đêm không?", a: "Có thể. Niệm thầm trước khi ngủ giúp tâm lắng dịu. Nếu niệm ra tiếng, nên giữ âm lượng nhỏ để không làm phiền người khác." }
   - { q: "Đi đường có nên niệm Phật không?", a: "Đi bộ có thể niệm thầm theo bước chân. Khi lái xe, an toàn là trên hết: nên tập trung quan sát đường, chỉ niệm khi dừng đèn đỏ hoặc nghe nhẹ nếu không gây xao nhãng." }
 draft: false
+heroImage: "/images/posts/niem-phat-khi-nam-di-duong-hero-v1.webp"
+heroAlt: "Niệm Phật khi nằm, khi đi đường, không thắp hương có được không? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** [Niệm Phật](/tra-cuu/niem-phat/) là **nhớ nghĩ đến Phật**, nên có thể làm ở **mọi nơi, mọi lúc**, không cần thắp hương hay có bàn thờ. Có ba cách: **niệm ra tiếng**, **kim cang trì** (động môi, không ra tiếng) và **niệm thầm**. Khi nằm, khi tắm hay ở nơi không trang nghiêm, các thầy khuyên **niệm thầm**. Đi bộ thì niệm theo bước chân; **lái xe** thì an toàn giao thông là trên hết.

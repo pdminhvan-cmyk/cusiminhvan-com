@@ -10,6 +10,8 @@ faq:
   - { q: "Địa ngục trong Phật giáo có vĩnh viễn không?", a: "Không. Khác với một số tôn giáo, Phật giáo không có hình phạt đời đời. Khi nghiệp dẫn đến cảnh khổ hết sức tác động, chúng sinh sẽ tái sinh nơi khác." }
   - { q: "Ai phán xét người vào địa ngục?", a: "Trong Kinh Thiên Sứ có hình ảnh vua Diêm-ma (Yāma) hỏi tội, nhưng vua không phải người quyết định số phận. Vua chỉ nhắc: chính người ấy đã làm ác, nên chính người ấy nhận quả. Không có đấng nào trừng phạt." }
 draft: false
+heroImage: "/images/posts/dia-nguc-co-that-khong-hero-v1.webp"
+heroAlt: "Địa ngục có thật không? Kinh điển nói gì - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Kinh điển Phật giáo có nói về [địa ngục](/tra-cuu/dia-nguc/) như cảnh giới khổ đau do ác nghiệp dẫn đến. Truyền thống tin đây là một trong sáu cõi tái sinh, nhưng **không vĩnh viễn** và **không có đấng nào trừng phạt** — chính hành động của mỗi người đưa đến quả. Nhiều vị thầy còn hiểu địa ngục như trạng thái tâm bị lửa giận, nghiện ngập thiêu đốt. Mục đích nói về địa ngục là thức tỉnh, không phải hù doạ.

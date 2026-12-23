@@ -11,6 +11,8 @@ faq:
   - { q: "Thiền có tác dụng phụ không?", a: "Có thể có. Một số người gặp lo âu tăng, hồi ức sang chấn trỗi dậy, cảm giác tách rời. Người có tiền sử sang chấn, loạn thần nên tập dưới hướng dẫn của người có chuyên môn." }
   - { q: "Mỗi ngày nên thiền bao lâu để giảm lo âu?", a: "Các chương trình nghiên cứu như MBSR thường dùng khoảng 30–45 phút mỗi ngày trong 8 tuần. Với người mới, 10 phút đều đặn mỗi ngày đã là khởi đầu tốt; đều đặn quan trọng hơn thời lượng." }
 draft: false
+heroImage: "/images/posts/thien-tram-cam-lo-au-hero-v1.webp"
+heroAlt: "Thiền có giúp giảm lo âu, trầm cảm? Khoa học nói gì - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Nhiều nghiên cứu cho thấy **thiền chánh niệm có thể giúp giảm lo âu, căng thẳng** ở mức vừa phải, và chương trình **MBCT giúp giảm tái phát trầm cảm** ở người từng bị nhiều lần. Nhưng thiền **không thay thế điều trị y khoa**, hiệu quả khác nhau giữa từng người, và có thể có tác dụng phụ. Bài viết tóm tắt bằng chứng khoa học kèm **mức chắc chắn**, cùng góc nhìn Phật giáo về khổ đau tâm lý.

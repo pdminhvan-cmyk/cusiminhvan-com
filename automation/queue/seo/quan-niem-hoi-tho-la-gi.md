@@ -11,6 +11,8 @@ faq:
   - { q: "Mỗi ngày nên tập bao lâu?", a: "Người mới có thể bắt đầu 5 đến 10 phút, đều đặn mỗi ngày, rồi tăng dần. Đều đặn quan trọng hơn thời gian dài." }
   - { q: "Quán niệm hơi thở có chữa được bệnh không?", a: "Không nên xem là phương pháp chữa bệnh thay thế y khoa. Nhiều nghiên cứu ghi nhận thiền chánh niệm giúp giảm căng thẳng và hỗ trợ giấc ngủ, nhưng người có bệnh lý cần theo hướng dẫn của bác sĩ." }
 draft: false
+heroImage: "/images/posts/quan-niem-hoi-tho-la-gi-hero-v1.webp"
+heroAlt: "Quán niệm hơi thở là gì? Hướng dẫn theo Kinh Nhập Tức Xuất Tức Niệm - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Quán niệm hơi thở** (Pali *ānāpānasati*) là phương pháp thiền căn bản nhất của đạo Phật: **biết rõ hơi thở vào, hơi thở ra** với chánh niệm. Theo Kinh Nhập Tức Xuất Tức Niệm (MN 118), từ hơi thở người tập lần lượt quán thân, cảm thọ, tâm và các pháp — mười sáu bước — dẫn đến thất giác chi và giải thoát. Phương pháp đơn giản, không cần dụng cụ, ai cũng có thể bắt đầu ngay hôm nay.

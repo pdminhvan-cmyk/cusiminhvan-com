@@ -11,6 +11,8 @@ faq:
   - { q: "Nghiệp nặng phải làm sao?", a: "Thừa nhận lỗi, sám hối đúng nghĩa (thấy lỗi và quyết không tái phạm), sửa chữa trong khả năng, làm nhiều việc thiện, giữ giới và tu tập. Chuyện Angulimāla cho thấy người từng gây tội nặng vẫn có thể thay đổi." }
   - { q: "Phá thai có phải nghiệp nặng nhất không?", a: "Phá thai là hành động liên quan đến sát sinh theo nhiều truyền thống, nhưng không thuộc năm nghiệp vô gián. Người đã trải qua cần được nâng đỡ, không bị đe dọa; có thể sám hối và tìm hỗ trợ tâm lý nếu đau buồn kéo dài." }
 draft: false
+heroImage: "/images/posts/nghiep-nao-nang-nhat-hero-v1.webp"
+heroAlt: "Nghiệp nào nặng nhất? Ngũ nghịch và cách chuyển hóa nghiệp nặng - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Theo kinh và luận, nặng nhất là **năm nghiệp vô gián** (ngũ nghịch): giết mẹ, giết cha, giết A-la-hán, làm thân Phật chảy máu, phá hòa hợp Tăng. Kinh Tăng Chi còn xem **tà kiến cố định** là nguy hại nhất. Độ nặng phụ thuộc nhiều vào **ý định**, đối tượng và sự lặp lại. Nhưng Phật giáo **không dạy tuyệt vọng**: người mang nghiệp nặng vẫn có thể chuyển hóa bằng sám hối, sửa sai và tu tập.

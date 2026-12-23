@@ -11,6 +11,8 @@ faq:
   - { q: "Câu này nằm trong kinh nào?", a: "Trong Bát-nhã Ba-la-mật-đa Tâm Kinh, bản dịch chữ Hán của Ngài Huyền Trang (T251), một kinh rất ngắn được tụng hằng ngày trong Phật giáo Bắc tông." }
   - { q: "Hiểu tính không có ích gì trong đời sống?", a: "Giúp bớt chấp chặt vào hình tướng, danh vọng, quan điểm và cái tôi. Khi thấy mọi thứ do duyên mà có, ta bớt bám víu, bớt tuyệt vọng, và mở lòng hơn với khả năng thay đổi." }
 draft: false
+heroImage: "/images/posts/sac-tuc-thi-khong-khong-tuc-thi-sac-hero-v1.webp"
+heroAlt: "Sắc tức thị không, không tức thị sắc nghĩa là gì? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** "**Sắc tức thị không, không tức thị sắc**" là câu nổi tiếng nhất của **Bát-nhã Tâm Kinh**. "Sắc" là hình tướng vật chất; "không" là **tính không** — không có tự tính độc lập, cố định. Câu kinh nói: mọi hình tướng đều do duyên hợp nên không có thực thể riêng; và chính vì không cố định mà vạn vật mới có thể hiện ra, biến đổi. Tính không **không phải hư vô**, mà là cách nhìn sâu của duyên khởi.

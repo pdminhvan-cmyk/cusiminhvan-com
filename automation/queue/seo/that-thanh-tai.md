@@ -11,6 +11,8 @@ faq:
   - { q: "Tàm và quý khác nhau thế nào?", a: "Tàm là tự thấy xấu hổ khi làm điều sai, xuất phát từ lòng tự trọng. Quý là e ngại hậu quả và sự chê trách khi làm điều sai, xuất phát từ việc biết nhìn ra ngoài. Kinh gọi hai pháp này là người bảo vệ thế gian." }
   - { q: "Thất thánh tài có liên quan đến tiền bạc không?", a: "Không trực tiếp. Phật giáo không chê của cải chân chính, nhưng dạy rằng tài sản vật chất vô thường, còn bảy thánh tài theo ta lâu dài và đem lại bình an thật sự." }
 draft: false
+heroImage: "/images/posts/that-thanh-tai-hero-v1.webp"
+heroAlt: "Thất thánh tài là gì? Bảy tài sản bậc thánh không ai lấy được - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Thất thánh tài** là bảy tài sản tinh thần theo Kinh Tăng Chi: **tín, giới, tàm, quý, văn, thí, tuệ**. Khác với tiền bạc, nhà cửa có thể bị lửa, nước, trộm cướp lấy đi, bảy tài sản này ở trong tâm, không ai tước đoạt được. Đức Phật nói người có chúng thì **không nghèo**, dù giàu hay nghèo về vật chất. Đây là "danh mục đầu tư" bền vững nhất theo góc nhìn Phật giáo.

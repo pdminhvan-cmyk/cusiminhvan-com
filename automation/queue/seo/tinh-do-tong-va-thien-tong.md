@@ -11,6 +11,8 @@ faq:
   - { q: "Thiền và Tịnh có thể song tu không?", a: "Có. Từ đời Tống, thiền sư Vĩnh Minh Diên Thọ đã chủ trương Thiền Tịnh song tu, và đây là truyền thống phổ biến ở Phật giáo Việt Nam. Niệm Phật được xem như một cách giữ chánh niệm, còn thiền giúp hiểu tâm đang niệm." }
   - { q: "Cõi Cực Lạc có thật không?", a: "Truyền thống Tịnh Độ tin Cực Lạc là cõi Phật thật mà người niệm Phật nguyện sinh về; mức chắc chắn là niềm tin tôn giáo. Nhiều vị thầy cũng giảng theo nghĩa tâm: tâm tịnh thì cõi tịnh, Cực Lạc là trạng thái tâm thanh tịnh có thể nếm được ngay đời này." }
 draft: false
+heroImage: "/images/posts/tinh-do-tong-va-thien-tong-hero-v1.webp"
+heroAlt: "Tịnh Độ tông và Thiền tông: khác nhau và có thể song tu? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tịnh Độ tông** lấy **niệm danh hiệu Phật A-di-đà** và **nguyện sinh Cực Lạc** làm pháp môn chính, nhấn mạnh **niềm tin và nguyện lực**. **Thiền tông** chủ trương **quán chiếu, nhận ra tự tâm**, nhấn mạnh **tự lực**. Hai tông khác nhau về phương pháp nhưng **không đối lập**: Phật giáo Việt Nam có truyền thống **Thiền Tịnh song tu**, xem niệm Phật cũng là một cách **giữ chánh niệm**, và **tâm tịnh thì cõi tịnh**.

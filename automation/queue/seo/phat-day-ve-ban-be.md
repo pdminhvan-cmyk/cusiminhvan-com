@@ -12,6 +12,8 @@ faq:
   - { q: "Phật dạy có nên bỏ bạn xấu không?", a: "Kinh Pháp Cú khuyên không nên thân cận người ác, nếu không gặp bạn tốt hơn hay bằng mình thì thà đi một mình. Tuy vậy, tránh thân cận không có nghĩa là ghét bỏ; vẫn có thể giữ lòng tốt và khoảng cách lành mạnh." }
   - { q: "Thiện tri thức là gì?", a: "Thiện tri thức (kalyāṇamitta) là người bạn tốt về tinh thần: người có niềm tin, giới hạnh, rộng lượng, trí tuệ, giúp mình hướng thiện. Có thể là thầy, bạn hoặc bất kỳ ai." }
 draft: false
+heroImage: "/images/posts/phat-day-ve-ban-be-hero-v1.webp"
+heroAlt: "Phật dạy về bạn bè: chọn bạn tốt, tránh bạn xấu - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Đức Phật đặc biệt coi trọng **bạn bè**: Ngài nói **bạn lành là toàn bộ đời sống phạm hạnh**, không chỉ một nửa. Trong Kinh Thiện Sanh, Ngài chỉ rõ **bốn hạng bạn lành**: cùng chịu khổ vui, thương tưởng, khuyên điều lợi, giúp đỡ; và cảnh báo những hạng **bạn giả** chỉ biết lấy, nói suông, nịnh hót, rủ rê sa đọa. Đây là những lời khuyên rất thực tế cho người trẻ khi xây dựng các mối quan hệ.

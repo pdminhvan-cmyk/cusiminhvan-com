@@ -11,6 +11,8 @@ faq:
   - { q: "Gặp sư ở chùa thì chào thế nào?", a: "Chắp tay trước ngực, hơi cúi đầu và nói 'Mô Phật' hoặc 'A Di Đà Phật' (Bắc tông), hoặc chào bình thường 'Con chào thầy/sư cô'. Xưng con, gọi thầy với chư tăng, sư cô với chư ni." }
   - { q: "Người không theo đạo Phật đi chùa được không?", a: "Được. Chùa mở cửa cho mọi người. Bạn không cần lạy hay thắp hương nếu không muốn; chỉ cần giữ thái độ tôn trọng, nói nhỏ, ăn mặc lịch sự." }
 draft: false
+heroImage: "/images/posts/lan-dau-di-chua-hero-v1.webp"
+heroAlt: "Lần đầu đi chùa nên làm gì? Hướng dẫn cho người mới - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Lần đầu đi chùa**, bạn chỉ cần: **mặc kín đáo**, **giữ yên lặng**, **cởi giày** trước chánh điện, **chắp tay lễ Phật** (lạy hay cúi đầu đều được), thắp **một nén hương** ở nơi chùa quy định nếu muốn, và **chào chư tăng ni** bằng cách chắp tay. Không cần lễ vật đắt tiền, không cần thuộc kinh, không cần lo "sai lễ". Nên chọn chùa có **sinh hoạt cho người mới** như khóa tu một ngày, buổi giảng pháp.

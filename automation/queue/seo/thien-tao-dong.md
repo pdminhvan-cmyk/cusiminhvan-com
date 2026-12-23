@@ -10,6 +10,8 @@ faq:
   - { q: "Tào Động khác Lâm Tế thế nào?", a: "Lâm Tế chú trọng công án, thoại đầu, các phương tiện mạnh như hét, đánh để phá vỡ suy nghĩ. Tào Động chú trọng ngồi yên lặng, tâm sáng tỏ mà không bám vào đối tượng, xem việc ngồi thiền chính là biểu hiện của giác ngộ. Đây là khái quát; thực tế hai dòng có giao thoa." }
   - { q: "Thiền Tào Động có ở Việt Nam không?", a: "Có. Thế kỷ 17, thiền sư Thủy Nguyệt từ Đàng Ngoài sang Trung Hoa học và đem dòng Tào Động về miền Bắc. Ở Đàng Trong, thiền sư Thạch Liêm (Đại Sán) từ Trung Hoa sang Thuận Hóa truyền dạy. Dòng Tào Động vẫn còn ở một số chùa miền Bắc, như chùa Hòe Nhai (Hà Nội)." }
 draft: false
+heroImage: "/images/posts/thien-tao-dong-hero-v1.webp"
+heroAlt: "Thiền Tào Động là gì? Mặc chiếu thiền và Thiền Sōtō Nhật Bản - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Thiền Tào Động** là một trong **năm nhà Thiền tông** Trung Hoa, do **Động Sơn Lương Giới** và **Tào Sơn Bản Tịch** lập thế kỷ 9. Phương pháp đặc trưng là **mặc chiếu** (im lặng mà soi sáng) và ở Nhật là **chỉ quản đả tọa** (chỉ ngồi) của **Đạo Nguyên**. Tào Động hiện là tông Thiền **lớn nhất Nhật Bản (Sōtō)** và có mặt ở **Việt Nam** từ thế kỷ 17.

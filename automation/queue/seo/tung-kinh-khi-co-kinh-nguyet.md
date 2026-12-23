@@ -11,6 +11,8 @@ faq:
   - { q: "Vì sao có quan niệm kiêng kỵ?", a: "Quan niệm 'ô uế' khi có kinh nguyệt đến từ tín ngưỡng dân gian và một số tôn giáo khác ở Ấn Độ, Trung Hoa, rồi lan vào tập tục chùa chiền. Đây không phải lời Phật dạy." }
   - { q: "Đau bụng kinh nhiều có nên ngồi thiền?", a: "Có thể thử thiền nhẹ, thở chậm để thư giãn. Nhưng nếu đau dữ dội, kinh nguyệt bất thường, hãy đi khám bác sĩ phụ khoa; thiền không thay thế điều trị." }
 draft: false
+heroImage: "/images/posts/tung-kinh-khi-co-kinh-nguyet-hero-v1.webp"
+heroAlt: "Có kinh nguyệt có được tụng kinh, đi chùa không? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Phụ nữ có kinh nguyệt hoàn toàn có thể tụng kinh, niệm Phật, ngồi thiền và đi chùa.** Không có kinh điển Phật giáo nào cấm điều này. Quan niệm kiêng kỵ đến từ tập tục dân gian về "ô uế", không phải lời Phật. Điều kinh coi trọng là tâm cung kính và [chánh kiến](/tra-cuu/chanh-kien/). Khi đến nơi có nội quy riêng, nên tôn trọng như phép lịch sự.

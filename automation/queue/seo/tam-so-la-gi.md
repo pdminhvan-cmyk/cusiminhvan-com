@@ -11,6 +11,8 @@ faq:
   - { q: "Vì sao có nơi nói 51 tâm sở?", a: "Đó là cách phân loại của Duy thức học Bắc truyền (Bách pháp minh môn luận), gồm 51 tâm sở chia thành 6 nhóm. Hai hệ thống khác nhau về cách đếm nhưng cùng mục đích phân tích tâm." }
   - { q: "Tâm sở biến hành là gì?", a: "Là những tâm sở có mặt trong mọi tâm. Theravāda kể 7: xúc, thọ, tưởng, tư, nhất tâm, mạng quyền, tác ý. Duy thức kể 5: xúc, tác ý, thọ, tưởng, tư." }
 draft: false
+heroImage: "/images/posts/tam-so-la-gi-hero-v1.webp"
+heroAlt: "Tâm sở là gì? 52 tâm sở và tâm vương theo A-tì-đàm - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tâm sở** (Pāli *cetasika*) là các yếu tố tâm lý luôn sinh cùng với tâm, như xúc, thọ, tưởng, tham, sân, tín, niệm, tuệ. Nếu tâm là "cái biết", thì tâm sở là "màu sắc" của cái biết đó. Vi Diệu Pháp Theravāda kể **52 tâm sở**, chia ba nhóm: 13 tợ tha, 14 bất thiện, 25 tịnh hảo. Duy thức học Bắc truyền kể 51.

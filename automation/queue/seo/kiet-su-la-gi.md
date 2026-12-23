@@ -11,6 +11,8 @@ faq:
   - { q: "Kiết sử và triền cái khác nhau thế nào?", a: "Triền cái là năm chướng ngại che lấp tâm trong lúc tu tập, có thể tạm lắng khi tâm định. Kiết sử là những trói buộc sâu xa hơn, chỉ được đoạn tận bằng tuệ giác ở các tầng thánh quả." }
   - { q: "Kiết sử có phải là nghiệp chướng không?", a: "Không hẳn. Kiết sử là những khuynh hướng phiền não trong tâm, không phải món nợ định sẵn từ bên ngoài. Hiểu kiết sử là để nhận diện chúng trong chính mình và tu tập buông bỏ." }
 draft: false
+heroImage: "/images/posts/kiet-su-la-gi-hero-v1.webp"
+heroAlt: "Kiết sử là gì? 10 kiết sử và bốn tầng thánh quả - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Kiết sử** (Pāli *saṃyojana*) nghĩa là "sợi dây trói buộc". Kinh điển liệt kê **10 kiết sử**: năm hạ phần (thân kiến, hoài nghi, giới cấm thủ, dục tham, sân) và năm thượng phần (sắc ái, vô sắc ái, mạn, trạo cử, vô minh). Mỗi tầng thánh quả là một bước tháo gỡ các sợi dây này, đến A-la-hán thì đoạn tận cả mười.

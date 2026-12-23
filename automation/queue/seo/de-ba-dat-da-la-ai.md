@@ -10,6 +10,8 @@ faq:
   - { q: "Đề-bà-đạt-đa đã làm gì để hại Đức Phật?", a: "Theo Luật tạng, ông thuê người ám sát, lăn đá từ núi Linh Thứu làm chân Đức Phật chảy máu, và thả voi say Nālāgiri. Ông cũng xúi giục thái tử A-xà-thế giết vua cha Tần-bà-sa-la." }
   - { q: "Kinh Pháp Hoa nói gì về Đề-bà-đạt-đa?", a: "Phẩm Đề-bà-đạt-đa trong Kinh Pháp Hoa kể ông từng là thầy của Đức Phật trong một tiền kiếp và được thọ ký sẽ thành Phật. Ý nghĩa là không ai bị loại khỏi khả năng giác ngộ, kể cả người từng phạm tội nặng." }
 draft: false
+heroImage: "/images/posts/de-ba-dat-da-la-ai-hero-v1.webp"
+heroAlt: "Đề-bà-đạt-đa là ai? Người em họ chống đối Đức Phật - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Đề-bà-đạt-đa** (Pali *Devadatta*) là em họ của Đức Phật, xuất gia trong tăng đoàn, có tài năng nhưng mang tham vọng lớn. Theo kinh luật, ông đòi lãnh đạo tăng đoàn, khi bị từ chối thì chia rẽ tăng đoàn, cấu kết với thái tử A-xà-thế và ba lần tìm cách hãm hại Đức Phật. Câu chuyện của ông là bài học kinh điển về **đố kỵ, tham danh vọng** và việc tu hành hình thức mà không chuyển hoá tâm.

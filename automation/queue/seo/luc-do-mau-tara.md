@@ -12,6 +12,8 @@ faq:
   - { q: "Trì chú Lục Độ Mẫu có giúp tránh tai họa không?", a: "Truyền thống tin trì chú giúp được che chở. Cách hiểu thực hành là: trì chú giúp tâm tập trung, nuôi dưỡng lòng từ và sự can đảm, nhờ đó ta bình tĩnh hơn khi đối diện khó khăn. Không nên xem câu chú là bùa hộ mệnh thay cho hành động khôn ngoan." }
   - { q: "Mục Kiền Liên cứu độ mẫu thân có liên quan đến Lục Độ Mẫu không?", a: "Không. Mục Kiền Liên cứu mẹ là tích Vu Lan về lòng hiếu thảo. Lục Độ Mẫu là Bồ-tát Tara của Phật giáo Tây Tạng. Hai chủ đề khác nhau, dễ nhầm do cùng có chữ độ và mẫu." }
 draft: false
+heroImage: "/images/posts/luc-do-mau-tara-hero-v1.webp"
+heroAlt: "Lục Độ Mẫu (Tara) là ai? Biểu tượng từ bi trong Phật giáo Tây Tạng - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Lục Độ Mẫu** (Green Tārā) là hình tướng màu **xanh lục** của **Bồ-tát Tara**, vị Bồ-tát nữ được tôn kính rộng rãi trong **Phật giáo Tây Tạng**. Truyền thuyết kể Tara sinh ra từ **giọt nước mắt của Quán Thế Âm**. Bà là **biểu tượng của từ bi hành động nhanh**, giúp vượt qua sợ hãi. Hiểu đúng, thực hành Tara là nuôi dưỡng lòng từ và sự can đảm trong chính mình, không phải cầu xin một vị thần ban ơn.

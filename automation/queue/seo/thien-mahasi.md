@@ -11,6 +11,8 @@ faq:
   - { q: "Thiền Mahasi và thiền Goenka khác nhau thế nào?", a: "Cả hai đều là thiền minh sát (vipassanā) từ Myanmar. Mahasi dùng phương pháp ghi nhận bằng nhãn ngôn và chú ý phồng xẹp; phương pháp S.N. Goenka (theo dòng U Ba Khin) dùng quét cảm giác khắp thân. Mỗi cách phù hợp với những người khác nhau." }
   - { q: "Người mới có tự tập thiền Mahasi tại nhà được không?", a: "Có thể bắt đầu với thời gian ngắn mỗi ngày. Khi muốn tập khóa dài, nên có thiền sư hướng dẫn. Người đang có vấn đề tâm lý nặng nên hỏi ý kiến chuyên gia trước khi tham gia khóa thiền tích cực." }
 draft: false
+heroImage: "/images/posts/thien-mahasi-hero-v1.webp"
+heroAlt: "Thiền Mahasi là gì? Ngài Mahasi Sayadaw và pháp ghi nhận - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Thiền Mahasi** là phương pháp thiền minh sát (vipassanā) do **Mahasi Sayadaw** (1904–1982), thiền sư Myanmar, phổ biến. Đặc trưng là **ghi nhận** (noting): chú ý chuyển động **phồng – xẹp** của bụng, và thầm gọi tên mọi hiện tượng khởi lên như "suy nghĩ", "đau", "nghe". Phương pháp dựa trên [Tứ Niệm Xứ](/tra-cuu/tu-niem-xu/), lan rộng khắp châu Á và phương Tây, ảnh hưởng lớn đến phong trào chánh niệm hiện đại.

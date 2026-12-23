@@ -11,6 +11,8 @@ faq:
   - { q: "Xin tùy hỷ công đức có phải là xin tiền không?", a: "Nghĩa gốc thì không. Tuy nhiên ở Việt Nam, một số nơi dùng câu tùy hỷ công đức để kêu gọi quyên góp. Quyên góp là quyền tự nguyện; tùy hỷ đúng nghĩa là niềm vui trong lòng, không đo bằng tiền." }
   - { q: "Tùy hỷ hồi hướng là gì?", a: "Tùy hỷ là vui với điều thiện, hồi hướng là hướng điều thiện ấy đến lợi ích của mọi người. Hai thực tập này thường đi cùng nhau trong nghi thức tụng niệm Bắc tông, nhằm mở rộng tâm ra ngoài lợi ích riêng." }
 draft: false
+heroImage: "/images/posts/tuy-hy-cong-duc-hero-v1.webp"
+heroAlt: "Tùy hỷ là gì? 'Tùy hỷ công đức' nghĩa là gì - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tùy hỷ** là **vui theo điều tốt của người khác**: mừng khi bạn thành công, khi thấy ai làm việc thiện. Đây là biểu hiện của **tâm hỷ** (mudita) trong bốn tâm vô lượng và là **liều thuốc giải lòng ganh tị**. **Tùy hỷ công đức** nghĩa là hoan hỷ với việc lành của người, **không phải đóng tiền**. Tâm vui ấy nuôi chính ta trở nên rộng lượng, nhẹ nhõm hơn.

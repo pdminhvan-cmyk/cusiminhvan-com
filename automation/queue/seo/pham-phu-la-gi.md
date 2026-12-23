@@ -10,6 +10,8 @@ faq:
   - { q: "Gọi ai đó là phàm phu có phải là chê bai?", a: "Trong kinh, phàm phu là thuật ngữ mô tả, không phải lời mắng. Hầu hết chúng ta đều là phàm phu. Nhận ra điều đó là bước đầu của sự khiêm tốn và tu tập." }
   - { q: "Phàm phu khác bậc Thánh ở điểm nào?", a: "Điểm phân chia là sự thấy rõ chân lý lần đầu (quả Dự lưu): đoạn được thân kiến, nghi ngờ và chấp vào nghi lễ. Từ đó trở đi, người tu là bậc Thánh hữu học, dù còn phiền não vi tế." }
 draft: false
+heroImage: "/images/posts/pham-phu-la-gi-hero-v1.webp"
+heroAlt: "Phàm phu là gì? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Phàm phu** (*puthujjana*) là người **chưa thấy rõ sự thật** bằng kinh nghiệm trực tiếp, nên còn tin có một cái "tôi" cố định và bị tham, sân, si dẫn dắt. Kinh Pháp Môn Căn Bản (MN 1) mô tả phàm phu là người nhìn mọi thứ qua lăng kính "của ta, là ta". Đây là thuật ngữ mô tả, không phải lời chê bai: hầu hết chúng ta là phàm phu, và con đường tu tập là đi từ phàm phu đến bậc Thánh.

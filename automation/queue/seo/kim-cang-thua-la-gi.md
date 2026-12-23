@@ -11,6 +11,8 @@ faq:
   - { q: "Kim Cang thừa khác Đại thừa thế nào?", a: "Kim Cang thừa thường được xem là một nhánh hoặc một phát triển của Đại thừa: cùng lý tưởng Bồ Tát và triết học tánh Không, nhưng có thêm hệ thống phương pháp mật truyền và nhấn mạnh vai trò người thầy." }
   - { q: "Người mới có nên tự tu Mật tông không?", a: "Các truyền thống Tây Tạng đều khuyên không tự tu các pháp cao khi chưa có thầy hướng dẫn. Người mới nên bắt đầu với nền tảng: quy y, giới, từ bi, thiền định." }
 draft: false
+heroImage: "/images/posts/kim-cang-thua-la-gi-hero-v1.webp"
+heroAlt: "Kim Cang thừa là gì? Phật giáo Tây Tạng cho người mới - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Kim Cang thừa** (Vajrayana), còn gọi là Mật tông, là truyền thống Phật giáo phát triển ở Ấn Độ khoảng thế kỷ 6–7 rồi truyền sang Tây Tạng, Mông Cổ, Bhutan. Nó đứng trên nền [Đại thừa](/tra-cuu/dai-thua/), thêm các phương pháp như thần chú, quán tưởng, nghi lễ do thầy truyền. Mục đích vẫn là giác ngộ và từ bi, không phải bùa phép. Bài này giới thiệu khách quan, không so sánh hơn kém giữa các tông phái.

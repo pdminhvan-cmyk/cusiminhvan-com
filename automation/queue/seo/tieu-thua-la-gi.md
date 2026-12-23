@@ -11,6 +11,8 @@ faq:
   - { q: "Kinh Tiểu thừa gồm những kinh nào?", a: "Thường được hiểu là kinh A-hàm (Hán tạng) và Tam tạng Pāli: Trường Bộ, Trung Bộ, Tương Ưng Bộ, Tăng Chi Bộ, Tiểu Bộ, cùng Luật tạng và Luận tạng. Đây là lớp kinh điển cổ nhất còn lại." }
   - { q: "Phật tử Việt nên gọi thế nào cho đúng?", a: "Nên gọi Phật giáo Theravāda, Phật giáo Nguyên thủy hoặc Nam tông. Năm 1950, Hội Phật giáo Thế giới đã thống nhất tránh dùng 'Tiểu thừa' khi nói về Theravāda." }
 draft: false
+heroImage: "/images/posts/tieu-thua-la-gi-hero-v1.webp"
+heroAlt: "Tiểu thừa là gì? Vì sao nên gọi là Phật giáo Nguyên thủy/Theravāda - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tiểu thừa** (Hīnayāna) nghĩa là "cỗ xe nhỏ", là tên các kinh [Đại thừa](/tra-cuu/dai-thua/) dùng để phê phán những bộ phái chỉ hướng đến quả A-la-hán. Đây không phải tên tự gọi. Ngày nay, khi nói về truyền thống còn tồn tại ở Sri Lanka, Thái Lan, Myanmar và Nam Bộ Việt Nam, nên dùng **Theravāda**, Phật giáo Nguyên thủy hoặc Nam tông để tôn trọng và chính xác.

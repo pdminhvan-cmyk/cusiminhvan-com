@@ -10,6 +10,8 @@ faq:
   - { q: "Chưa quy y có được đi chùa, tụng kinh, niệm Phật không?", a: "Được. Chùa mở cửa cho tất cả mọi người. Ai cũng có thể lễ Phật, nghe pháp, tụng kinh, ngồi thiền, ăn chay, làm việc thiện mà không cần đã quy y." }
   - { q: "Quy y có bắt buộc không?", a: "Không. Quy y là lựa chọn tự nguyện khi một người thấy mình tin hiểu và muốn đi theo con đường Phật dạy. Không nên quy y vì bị thúc ép hay vì nghĩ quy y sẽ được che chở khỏi tai họa." }
 draft: false
+heroImage: "/images/posts/chua-quy-y-co-phai-phat-tu-hero-v1.webp"
+heroAlt: "Chưa quy y có được gọi là Phật tử không? Hiểu đúng chữ Phật tử - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Theo nghĩa chặt chẽ, **Phật tử** là người đã **quy y Tam Bảo**, tức chính thức nhận Phật, Pháp, Tăng làm nơi nương tựa. Người chưa quy y nhưng tin và học theo lời Phật có thể gọi là người học Phật, người có cảm tình với đạo Phật. Điều đó không làm giảm giá trị việc tu tập của họ: ai cũng có thể đi chùa, nghe pháp, giữ giới, ngồi thiền. Quy y là lựa chọn tự nguyện, không bắt buộc.

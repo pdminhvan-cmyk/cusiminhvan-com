@@ -11,6 +11,8 @@ faq:
   - { q: "Phẩm Phổ Hiền Khuyến Phát và Phổ Hiền Hạnh Nguyện khác nhau thế nào?", a: "Phẩm Phổ Hiền Khuyến Phát thuộc kinh Pháp Hoa. Phẩm Phổ Hiền Hạnh Nguyện (với mười đại nguyện) thuộc kinh Hoa Nghiêm, phẩm Nhập Bất Tư Nghì Giải Thoát Cảnh Giới Phổ Hiền Hạnh Nguyện. Hai phẩm đều nói về Phổ Hiền nhưng ở hai kinh khác nhau." }
   - { q: "Phổ Hiền cưỡi voi trắng sáu ngà có ý nghĩa gì?", a: "Voi trắng tượng trưng sức mạnh hiền hòa và bền bỉ; sáu ngà thường được giải thích là sáu ba-la-mật (lục độ). Đây là biểu tượng nghệ thuật của hạnh nguyện thực hành, không phải một con vật thần thoại để cầu xin." }
 draft: false
+heroImage: "/images/posts/pham-pho-hien-khuyen-phat-hero-v1.webp"
+heroAlt: "Phẩm Phổ Hiền Bồ Tát Khuyến Phát: phẩm cuối kinh Pháp Hoa - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Phẩm **Phổ Hiền Bồ Tát Khuyến Phát** là phẩm thứ 28, phẩm cuối của kinh Pháp Hoa. [Bồ-tát Phổ Hiền](/tra-cuu/pho-hien/) hỏi làm sao người đời sau được kinh; Đức Phật dạy **bốn điều**: được chư Phật hộ niệm, trồng gốc đức, vào chánh định tụ, phát tâm cứu độ chúng sinh. Phổ Hiền nguyện **cưỡi voi trắng sáu ngà** đến bảo hộ người thọ trì. Phẩm này khác với **Phổ Hiền Hạnh Nguyện** của kinh Hoa Nghiêm.

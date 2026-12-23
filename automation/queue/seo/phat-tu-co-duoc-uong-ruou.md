@@ -11,6 +11,8 @@ faq:
   - { q: "Vì sao rượu lại là một trong năm giới?", a: "Vì say làm mất chánh niệm, dễ dẫn đến phạm bốn giới kia: sát sinh, trộm cắp, tà dâm, nói dối. Kinh Thiện Sinh kể sáu tai hại của rượu." }
   - { q: "Nghiện rượu thì làm sao?", a: "Nghiện rượu là vấn đề sức khỏe cần điều trị. Hãy gặp bác sĩ, cơ sở y tế có chuyên khoa tâm thần – nghiện chất. Ngưng đột ngột khi nghiện nặng có thể nguy hiểm, cần có hướng dẫn y khoa." }
 draft: false
+heroImage: "/images/posts/phat-tu-co-duoc-uong-ruou-hero-v1.webp"
+heroAlt: "Phật tử có được uống rượu bia không? Giới thứ năm - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Người Phật tử đã thọ [năm giới](/tra-cuu/ngu-gioi/) giữ **giới thứ năm**: không dùng **rượu, bia và các chất gây say** làm mất chánh niệm. Lý do: say làm ta dễ phạm bốn giới còn lại. Kinh Thiện Sinh kể **sáu tai hại** của rượu. Người chưa thọ giới thì đây là lời khuyên. **Nghiện rượu** là bệnh cần bác sĩ, không chỉ là chuyện ý chí.

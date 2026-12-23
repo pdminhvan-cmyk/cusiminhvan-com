@@ -11,6 +11,8 @@ faq:
   - { q: "Ai sáng lập Phật giáo?", a: "Thái tử Tất-đạt-đa Cồ-đàm, sau khi giác ngộ được gọi là Đức Phật Thích Ca Mâu Ni. Ngài không tự xưng là thần linh mà là người đã tìm ra và chỉ lại con đường giải thoát." }
   - { q: "Phật giáo có trước hay sau Thiên Chúa giáo?", a: "Có trước khoảng 500 năm. Phật giáo ra đời khoảng thế kỷ 5 TCN, còn Kitô giáo hình thành vào thế kỷ 1 Công nguyên." }
 draft: false
+heroImage: "/images/posts/phat-giao-ra-doi-khi-nao-hero-v1.webp"
+heroAlt: "Phật giáo ra đời khi nào, ở đâu và do ai sáng lập? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Phật giáo ra đời ở **miền Bắc Ấn Độ cổ**, vùng lưu vực sông Hằng, vào khoảng **thế kỷ 6–5 trước Công nguyên**. Người sáng lập là **Thái tử Tất-đạt-đa Cồ-đàm**, sau khi giác ngộ được tôn xưng là Đức Phật Thích Ca Mâu Ni. Mốc "ra đời" thường tính từ lúc Ngài thành đạo dưới cội Bồ-đề và giảng bài pháp đầu tiên ở vườn Lộc Uyển. Niên đại chính xác còn tranh luận; bài này ghi rõ mức chắc chắn từng điểm.

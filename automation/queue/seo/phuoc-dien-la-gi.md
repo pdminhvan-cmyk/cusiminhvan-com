@@ -11,6 +11,8 @@ faq:
   - { q: "Ba ruộng phước gồm những gì?", a: "Truyền thống Bắc tông nói đến kính điền (Tam Bảo, bậc đáng kính), ân điền (cha mẹ, thầy, người có ơn) và bi điền (người nghèo khổ, bệnh tật, chúng sinh cần giúp)." }
   - { q: "Vì sao áo cà sa gọi là y phước điền?", a: "Theo Luật tạng, Đức Phật dạy may y theo hình những thửa ruộng lúa vuông vức ở xứ Magadha. Từ đó y của tu sĩ còn gọi là phước điền y." }
 draft: false
+heroImage: "/images/posts/phuoc-dien-la-gi-hero-v1.webp"
+heroAlt: "Phước điền là gì? Tam Bảo phước điền và ba ruộng phước - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Phước điền** là **ruộng phước**: một **ẩn dụ** so sánh việc bố thí với gieo hạt. Người nhận là ruộng, việc thiện là hạt giống, phước lành là mùa màng. Tăng đoàn được tụng là **ruộng phước vô thượng**. Bắc tông nói đến **ba ruộng phước**: **kính điền** (Tam Bảo), **ân điền** (cha mẹ, thầy) và **bi điền** (người khổ). Ruộng tốt quan trọng, nhưng **tâm người gieo** cũng quyết định mùa màng.

@@ -11,6 +11,8 @@ faq:
   - { q: "Nhân quả hiện tiền khác nhãn tiền không?", a: "Hai cụm gần nghĩa, đều chỉ quả báo hiện ra ngay trong hiện tại. 'Hiện tiền' nhấn mạnh tính hiện tại, 'nhãn tiền' nhấn mạnh thấy tận mắt." }
   - { q: "Vì sao người ác vẫn sống sung sướng?", a: "Theo kinh, quả có thể chín ngay, đời sau hoặc lâu hơn, tùy điều kiện. Người ác có thể đang hưởng quả thiện cũ; khi nghiệp ác chín, quả khổ mới đến." }
 draft: false
+heroImage: "/images/posts/nhan-qua-nhan-tien-hero-v1.webp"
+heroAlt: "Nhân quả nhãn tiền là gì? Nhân quả có thật không - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Nhân quả nhãn tiền** là quả báo hiện ngay **trước mắt**, trong đời này. Kinh gọi là **hiện báo**, một trong ba thời điểm quả có thể chín. **Nhân quả có thật không?** Phần trong đời này có thể **quan sát được**: thói quen nuôi tính cách, lời nói tạo quan hệ. Phần qua nhiều đời là **niềm tin tôn giáo**. Kinh Không Nghi Ngờ đưa ra lập luận: dù tin hay không, **sống thiện vẫn là lựa chọn an toàn**.

@@ -11,6 +11,8 @@ faq:
   - { q: "Có nên cầu xin chư thiên phù hộ không?", a: "Phật giáo không dạy cầu xin chư thiên ban phúc. Chư thiên cũng là chúng sinh đang tu học, và nhiều kinh kể họ đến nghe Phật giảng. Người Phật tử nương tựa Tam Bảo và nỗ lực của chính mình." }
   - { q: "Cõi trời có thật không?", a: "Truyền thống Phật giáo tin có các cõi trời. Khoa học không có cách kiểm chứng. Nhiều vị thầy cũng giải thích các cõi như trạng thái tâm: tâm an vui, rộng lượng là cõi trời ngay trong đời này. Hai cách hiểu có thể song hành." }
 draft: false
+heroImage: "/images/posts/chu-thien-la-gi-hero-v1.webp"
+heroAlt: "Chư thiên là gì? Trời trong Phật giáo có phải thần linh để cầu xin không? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Chư thiên** (deva) là các vị trời sống ở [cõi trời](/tra-cuu/coi-troi/) theo vũ trụ quan Phật giáo: sống lâu, an vui hơn người, nhưng **vẫn trong luân hồi, vẫn vô thường, chưa giác ngộ**. Trong kinh, chư thiên thường đến **nghe Phật dạy**, không phải để ban phúc. Vì vậy, Phật giáo không xem chư thiên là đấng để cầu xin. Nhiều vị thầy còn hiểu cõi trời như **trạng thái tâm** an vui do sống thiện lành.

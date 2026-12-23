@@ -11,6 +11,8 @@ faq:
   - { q: "Nhận hoa hồng có phạm giới trộm cắp không?", a: "Hoa hồng minh bạch, đúng quy định công ty và được các bên biết thì không phải trộm cắp. Còn nhận tiền lại quả bí mật làm thiệt hại người khác hoặc công ty thì là lấy của không được cho, đi ngược giới thứ hai." }
   - { q: "Lỡ phạm giới thì phải làm sao?", a: "Thừa nhận, sửa chữa nếu được, rút kinh nghiệm và phát nguyện giữ lại. Phật giáo không dạy tự dằn vặt; sám hối nghĩa là thấy rõ lỗi và quyết tâm không lặp lại." }
 draft: false
+heroImage: "/images/posts/giu-gioi-khi-di-lam-hero-v1.webp"
+heroAlt: "Giữ giới khi đi làm: nhậu, nói dối, hoa hồng xử lý sao - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Giữ giới** là tự nguyện **không làm điều gây hại** cho mình và người. Với Phật tử đi làm, khó nhất thường là **tiệc nhậu tiếp khách**, **nói dối để bán hàng**, **hoa hồng mập mờ** và **nghề liên quan sát sinh**. Nguyên tắc: **giữ theo khả năng**, minh bạch, nói thật khéo léo, biết đặt ranh giới. Giới không phải gông cùm mà là **hàng rào bảo vệ** sự bình an và uy tín nghề nghiệp của chính bạn.

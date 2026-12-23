@@ -10,6 +10,8 @@ faq:
   - { q: "Nhắm mắt thiền hay bị buồn ngủ thì làm sao?", a: "Thử mở hé mắt, nhìn xuống sàn cách khoảng một mét, ngồi thẳng lưng hơn, thiền nơi có ánh sáng, hoặc chuyển sang thiền hành vài phút. Buồn ngủ thường do thiếu ngủ hoặc ăn no, nên chọn giờ thiền phù hợp." }
   - { q: "Mở mắt thiền nên nhìn vào đâu?", a: "Nhìn xuống phía trước, ánh mắt thả lỏng, không chăm chú vào vật gì. Mắt mở khoảng một phần ba, mi mắt hơi khép. Không cần cố định ánh nhìn, chỉ để mắt nghỉ tự nhiên." }
 draft: false
+heroImage: "/images/posts/thien-co-can-nham-mat-hero-v1.webp"
+heroAlt: "Ngồi thiền có cần nhắm mắt không? Nhắm hay mở mắt tốt hơn - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Ngồi thiền không bắt buộc phải nhắm mắt.** Nhắm mắt giúp bớt phân tâm, hợp người mới và thiền niệm hơi thở; mở hé mắt nhìn xuống giúp tỉnh táo, tránh buồn ngủ, phổ biến trong Thiền tông. Đức Phật chú trọng sự tỉnh thức của tâm, không quy định cứng về mắt. Hãy chọn cách giúp bạn vừa lắng dịu vừa tỉnh táo, và đổi khi cần.

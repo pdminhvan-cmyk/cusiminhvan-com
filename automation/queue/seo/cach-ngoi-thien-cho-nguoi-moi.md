@@ -12,6 +12,8 @@ faq:
   - { q: "Thiền tâm, thiền buông thư khác nhau thế nào?", a: "Thiền buông thư (thư giãn) chú trọng thả lỏng thân, thường nằm, giúp giảm căng thẳng. Thiền tâm hay thiền định chú trọng an trú tâm vào một đối tượng như hơi thở. Người mới có thể kết hợp cả hai." }
   - { q: "Ngồi thiền có bị 'tẩu hỏa nhập ma' không?", a: "Với thực hành cơ bản như theo dõi hơi thở vài chục phút mỗi ngày, rủi ro rất thấp. Người có tiền sử rối loạn tâm thần, sang chấn nặng nên tập với người hướng dẫn có kinh nghiệm và trao đổi với bác sĩ." }
 draft: false
+heroImage: "/images/posts/cach-ngoi-thien-cho-nguoi-moi-hero-v1.webp"
+heroAlt: "Cách ngồi thiền cho người mới bắt đầu - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Ngồi thiền cho người mới** chỉ cần ba điều: một tư thế vững và thoải mái, một đối tượng để chú ý (thường là **hơi thở**), và thái độ kiên nhẫn đưa tâm trở về mỗi khi nó chạy đi. Bắt đầu 5–10 phút mỗi ngày, tăng dần. Thiền không phải làm tâm trống rỗng hay đạt trạng thái huyền bí, mà là **tập nhận biết** — kỹ năng được khoa học ghi nhận giúp giảm căng thẳng, tăng tập trung.

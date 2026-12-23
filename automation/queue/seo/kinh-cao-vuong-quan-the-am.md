@@ -11,6 +11,8 @@ faq:
   - { q: "Tụng đủ 1.000 biến kinh Cao Vương có được cứu khỏi tai nạn?", a: "Đây là lời hứa trong truyền thuyết. Phật giáo không xem tụng kinh như bùa phép đổi số mệnh. Tụng kinh giúp tâm an, khởi lòng từ bi, và đó mới là lợi ích thật." }
   - { q: "Có nên tụng kinh Cao Vương không?", a: "Có thể tụng như một bài niệm danh hiệu chư Phật, Bồ-tát để tâm an. Nên hiểu rõ nguồn gốc, tránh mê tín, và kết hợp tụng phẩm Phổ Môn (kinh Pháp Hoa) là kinh chính thống về Quan Thế Âm." }
 draft: false
+heroImage: "/images/posts/kinh-cao-vuong-quan-the-am-hero-v1.webp"
+heroAlt: "Kinh Quan Âm cứu khổ (Cao Vương kinh): nguồn gốc và cách hiểu - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** "Kinh Quan Âm cứu khổ" thường chỉ **Cao Vương Quan Thế Âm kinh**, một bài kinh ngắn rất phổ biến ở Việt Nam và Trung Hoa. Kinh **ra đời ở Trung Hoa** khoảng thế kỷ 5–6, **không có bản Phạn**, giới nghiên cứu xếp vào nhóm kinh bản địa. Có thể tụng như bài **niệm danh hiệu** để tâm an, nhưng **không nên xem như bùa hộ mệnh**. Kinh chính thống về Bồ-tát Quán Thế Âm là **phẩm Phổ Môn** của kinh Pháp Hoa.

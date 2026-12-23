@@ -11,6 +11,8 @@ faq:
   - { q: "Tương Ưng Bộ tương đương với kinh nào trong Hán tạng?", a: "Tương đương với Tạp A Hàm (Saṃyukta Āgama), bản dịch chữ Hán gồm 50 quyển, có lẽ thuộc Thuyết Nhất Thiết Hữu Bộ. Hai bộ trùng khớp rất nhiều về nội dung." }
   - { q: "Kinh Vô Ngã Tướng nằm ở đâu trong Tương Ưng Bộ?", a: "Kinh Vô Ngã Tướng (Anattalakkhaṇa Sutta) là SN 22.59, thuộc Tương Ưng Uẩn trong tập 3. Kinh Chuyển Pháp Luân là SN 56.11, thuộc Tương Ưng Sự Thật ở cuối tập 5." }
 draft: false
+heroImage: "/images/posts/kinh-tuong-ung-bo-hero-v1.webp"
+heroAlt: "Kinh Tương Ưng Bộ là gì? 56 chủ đề trong 5 tập - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Kinh Tương Ưng Bộ** (Pāli *Saṃyutta Nikāya*) là bộ thứ ba của Kinh tạng Pāli, gom **hàng nghìn bài kinh ngắn** theo **56 chủ đề** (tương ưng) trong **5 tập**: có kệ, nhân duyên, uẩn, sáu xứ và đại phẩm. Đây là nơi chứa những giáo lý cốt lõi nhất như duyên khởi, năm uẩn, Tứ diệu đế, Bát chánh đạo. Tương đương trong Hán tạng là **Tạp A Hàm**.

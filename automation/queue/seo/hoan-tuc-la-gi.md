@@ -11,6 +11,8 @@ faq:
   - { q: "Người hoàn tục có thể xuất gia lại không?", a: "Theo luật Theravāda, nam giới đã xả giới đúng cách có thể xuất gia lại. Với nữ, luật truyền thống có quy định chặt hơn. Thực tế ở Việt Nam còn tùy quy định của giáo hội và sự chấp thuận của vị thầy." }
   - { q: "Có nên kỳ thị người hoàn tục không?", a: "Không. Mỗi người có hoàn cảnh riêng: sức khỏe, gia đình, nhận ra mình không phù hợp. Quyết định trung thực với bản thân đáng được tôn trọng hơn là ở lại mà sống không đúng giới luật." }
 draft: false
+heroImage: "/images/posts/hoan-tuc-la-gi-hero-v1.webp"
+heroAlt: "Hoàn tục là gì? Xuất gia rồi có được hoàn tục không - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** [Hoàn tục](/tra-cuu/hoan-tuc/) là việc người xuất gia **xả bỏ giới tu sĩ**, trở về đời sống tại gia. Giới luật **cho phép** điều này: tỳ-kheo chỉ cần tuyên bố xả giới rõ ràng. Hoàn tục **không phải tội**, và người hoàn tục vẫn có thể là Phật tử tốt. Ở Thái Lan, Myanmar, Campuchia, việc **xuất gia ngắn hạn** rồi hoàn tục còn là phong tục phổ biến. Không nên kỳ thị người hoàn tục.

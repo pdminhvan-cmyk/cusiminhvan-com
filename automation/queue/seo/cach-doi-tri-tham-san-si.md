@@ -11,6 +11,8 @@ faq:
   - { q: "Có thể hết hoàn toàn tham sân si không?", a: "Theo kinh điển, bậc A-la-hán đã đoạn tận tham sân si. Với người bình thường, mục tiêu thực tế là để chúng không điều khiển lời nói và hành động của mình, và giảm dần cường độ theo thời gian." }
   - { q: "Đối trị tham sân si có giống kìm nén cảm xúc không?", a: "Không. Kìm nén là giả vờ không có, khiến cảm xúc dồn nén. Đối trị là thấy rõ cảm xúc, hiểu nguyên nhân, rồi chọn cách đáp ứng khôn ngoan. Nếu cơn giận hay ham muốn gây hại nghiêm trọng, nên tìm thêm hỗ trợ của chuyên gia tâm lý." }
 draft: false
+heroImage: "/images/posts/cach-doi-tri-tham-san-si-hero-v1.webp"
+heroAlt: "Cách đối trị tham, sân, si trong đời sống hằng ngày - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** [Tham, sân, si](/tra-cuu/tam-doc/) là ba gốc của khổ. Cách đối trị theo Phật giáo gồm ba bước: **nhận biết** khi chúng khởi, **hiểu** nguyên nhân và tác hại, rồi **thay** bằng phẩm chất ngược lại: **buông và bố thí** cho tham, **tâm từ và nhẫn** cho sân, **học hỏi và chánh niệm** cho si. Trung Bộ 20 còn dạy **năm cách chặn ý nghĩ xấu**. Đây là luyện tập lâu dài, không phải kìm nén.

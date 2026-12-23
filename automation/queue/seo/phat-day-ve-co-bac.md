@@ -11,6 +11,8 @@ faq:
   - { q: "Đánh bài vui Tết có sao không?", a: "Chơi vui, không tiền hoặc tiền rất nhỏ, có giới hạn, thì khác với cờ bạc ăn tiền. Tuy vậy, nhiều người bắt đầu nghiện từ những ván 'cho vui'; nên tự đặt giới hạn rõ ràng." }
   - { q: "Nghiện cờ bạc, cá độ thì làm sao?", a: "Rối loạn cờ bạc được y học công nhận là một dạng nghiện. Hãy gặp bác sĩ, chuyên gia tâm lý; nhờ người thân giữ tài chính; tránh xa ứng dụng, nhóm cá độ. Nếu bị đòi nợ đe dọa, báo công an." }
 draft: false
+heroImage: "/images/posts/phat-day-ve-co-bac-hero-v1.webp"
+heroAlt: "Phật dạy về cờ bạc: sáu tai hại và cách thoát ra - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Kinh Thiện Sinh xếp **cờ bạc** vào **sáu đường hao tài** và nêu **sáu tai hại**: thắng sinh oán, thua tiếc của, tài sản hao mất, lời nói mất uy tín, bị bạn bè coi thường, khó tìm hôn nhân (tóm ý). Ngày nay, cờ bạc có thêm hình thức **cá độ bóng đá, game đổi thưởng, sòng bạc online**. Nghiện cờ bạc là **bệnh** có thể điều trị; Phật giáo khuyên kết hợp chánh niệm với **hỗ trợ chuyên môn**.

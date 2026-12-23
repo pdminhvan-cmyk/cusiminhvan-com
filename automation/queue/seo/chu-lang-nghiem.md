@@ -11,6 +11,8 @@ faq:
   - { q: "Trì Chú Lăng Nghiêm có tác dụng gì?", a: "Truyền thống tin rằng chú có năng lực hộ trì người tu. Hiểu theo góc độ thực hành, trì một bài chú dài đòi hỏi chú tâm cao, giúp tâm định, nhiếp phục tán loạn và tạo nề nếp tu tập. Không nên xem chú như bùa trừ tà hay để cầu tài lộc." }
   - { q: "Người mới có thể tụng Chú Lăng Nghiêm tại nhà không?", a: "Có. Có thể bắt đầu bằng cách đọc theo bản in hoặc nghe tụng chậm, mỗi ngày một hội, rồi tăng dần. Không cần lo tụng sai âm bị tội; sự thành tâm và đều đặn quan trọng hơn." }
 draft: false
+heroImage: "/images/posts/chu-lang-nghiem-hero-v1.webp"
+heroAlt: "Chú Lăng Nghiêm là gì? Ý nghĩa và cách trì tụng - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Chú Lăng Nghiêm** là bài thần chú dài nằm trong **quyển 7 Kinh Thủ Lăng Nghiêm**, được tụng trong **thời khóa công phu khuya** ở chùa Bắc tông. Truyền thống tin chú có năng lực hộ trì; xét theo thực hành, trì một bài chú dài là cách **luyện định**, giữ tâm chuyên nhất, tạo nề nếp. Người mới có thể tụng tại nhà, **mỗi ngày một hội**. Chú không phải bùa trừ tà hay công cụ cầu tài.

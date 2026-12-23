@@ -11,6 +11,8 @@ faq:
   - { q: "Sao La Hầu, Kế Đô có thật sự gây họa?", a: "Đây là khái niệm chiêm tinh, chưa có bằng chứng khoa học nào cho thấy các 'sao chiếu mệnh' gây họa cho từng tuổi. Theo Phật giáo, khổ vui đến từ nghiệp và nhân duyên, không do sao định đoạt." }
   - { q: "Làm gì để năm mới bình an theo Phật giáo?", a: "Giữ năm giới, làm việc thiện, sám hối lỗi lầm, sống chánh niệm, chăm sóc sức khỏe và cẩn trọng trong công việc. Đó là cách 'giải hạn' bằng chính nhân lành của mình." }
 draft: false
+heroImage: "/images/posts/dang-sao-giai-han-hero-v1.webp"
+heroAlt: "Dâng sao giải hạn có trong Phật giáo không? Hiểu đúng để an tâm - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Dâng sao giải hạn** là tục cúng các "sao chiếu mệnh" (La Hầu, Kế Đô, Thái Bạch…) vào đầu năm để mong tránh tai ương. Tục này bắt nguồn từ chiêm tinh và Đạo giáo, **không có trong kinh Phật**. Phật giáo dạy khổ vui do [nghiệp](/tra-cuu/nghiep/) và nhân duyên, không do sao. Nếu tham dự, hãy hiểu như một buổi cầu nguyện nhắc mình sống thiện; cách chuyển "vận hạn" thật sự là sửa đổi thân, khẩu, ý.

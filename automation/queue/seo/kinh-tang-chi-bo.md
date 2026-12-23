@@ -11,6 +11,8 @@ faq:
   - { q: "Kinh Kālāma nằm ở đâu?", a: "Kinh Kālāma (Kesaputta Sutta) là AN 3.65, thuộc Chương Ba Pháp. Đây là bài kinh nổi tiếng về tinh thần tự kiểm chứng, không tin mù quáng." }
   - { q: "Tăng Chi Bộ tương đương kinh nào trong Hán tạng?", a: "Tương đương với Tăng Nhất A Hàm, bản chữ Hán gồm 51 quyển. Hai bản có nhiều bài tương ứng, nhưng Tăng Nhất A Hàm có thêm yếu tố Đại thừa và khác biệt khá nhiều." }
 draft: false
+heroImage: "/images/posts/kinh-tang-chi-bo-hero-v1.webp"
+heroAlt: "Kinh Tăng Chi Bộ là gì? Lời Phật dạy sắp theo con số - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Kinh Tăng Chi Bộ** (Pāli *Aṅguttara Nikāya*) là bộ thứ tư của Kinh tạng Pāli, gồm hàng nghìn bài kinh ngắn **sắp xếp theo con số**: Chương Một Pháp, Hai Pháp... đến Mười Một Pháp. Đây là kho lời dạy rất thực tế cho **người tại gia**: về tiền bạc, gia đình, sức khỏe, cách chọn bạn, và có cả **Kinh Kālāma** nổi tiếng về tinh thần tự kiểm chứng.

@@ -11,6 +11,8 @@ faq:
   - { q: "Học Phật mất bao lâu?", a: "Không có thời hạn cố định. Hiểu những điều căn bản mất vài tháng, nhưng thực hành để thay đổi thói quen là việc cả đời. Mỗi ngày 15 đến 30 phút đều đặn tốt hơn học dồn rồi bỏ." }
   - { q: "Học Phật online có được không?", a: "Được, nhiều nguồn chất lượng có sẵn. Tuy nhiên nên chọn nguồn uy tín, đối chiếu kinh điển, cẩn thận với kênh bán bùa, xem bói, hứa hẹn thần bí, và nếu được thì kết hợp sinh hoạt ở chùa hay đạo tràng thật." }
 draft: false
+heroImage: "/images/posts/bat-dau-hoc-phat-hero-v1.webp"
+heroAlt: "Bắt đầu học Phật từ đâu? Lộ trình cho người mới - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Người mới **bắt đầu học Phật** nên đi theo lộ trình đơn giản: **hiểu Tam bảo và cuộc đời Đức Phật**, nắm **Tứ diệu đế, Bát chánh đạo, nhân quả**, **giữ năm giới** theo khả năng, **tập thiền** 10 phút mỗi ngày, **đọc kinh ngắn** có giải thích, rồi tìm **cộng đồng tu học** uy tín. Không cần đi tu, ăn chay trường hay mua vật phẩm đắt tiền. Điều quan trọng nhất là **thực hành đều đặn** và **tự kiểm chứng**.

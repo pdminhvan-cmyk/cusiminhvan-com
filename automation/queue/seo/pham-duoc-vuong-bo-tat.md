@@ -11,6 +11,8 @@ faq:
   - { q: "Dược Vương Bồ Tát là ai?", a: "Dược Vương (Bhaiṣajyarāja) là vị Bồ-tát gắn với việc chữa lành, xuất hiện trong kinh Pháp Hoa và kinh Quán Dược Vương Dược Thượng nhị Bồ Tát. Không nên nhầm với Phật Dược Sư." }
   - { q: "Vì sao phẩm này được tụng nhiều?", a: "Vì phẩm chứa nhiều câu tán thán kinh Pháp Hoa, như kinh này là vua của các kinh, như mặt trời, như đèn sáng, như thuyền qua sông. Phẩm cũng được truyền thống Á Đông xem là nguồn cảm hứng cho tinh thần hy sinh vì đạo." }
 draft: false
+heroImage: "/images/posts/pham-duoc-vuong-bo-tat-hero-v1.webp"
+heroAlt: "Phẩm Dược Vương Bồ Tát: hiểu đúng chuyện đốt thân cúng dường - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Phẩm **Dược Vương Bồ Tát Bổn Sự** (phẩm 23 kinh Pháp Hoa) kể tiền thân của Bồ-tát Dược Vương **đốt thân** cúng dường Phật, rồi đời sau **đốt hai cánh tay** cúng dường tháp xá lợi. Đây là văn học **biểu tượng** về sự hiến dâng trọn vẹn và buông bỏ chấp ngã, **không phải** lời khuyên làm tổn hại thân thể. Phẩm còn nổi tiếng với những ví dụ tán thán [kinh Pháp Hoa](/tra-cuu/kinh-phap-hoa/) như vua các kinh.

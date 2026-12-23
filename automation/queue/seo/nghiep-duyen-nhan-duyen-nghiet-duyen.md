@@ -11,6 +11,8 @@ faq:
   - { q: "Có cách tính hay xem nghiệp duyên vợ chồng không?", a: "Không có phép tính nào trong kinh Phật để đo nghiệp duyên. Các dịch vụ xem nghiệp duyên theo ngày sinh là bói toán. Cách tốt nhất để hiểu một mối quan hệ là nhìn cách hai người đối xử với nhau ngay bây giờ." }
   - { q: "Làm sao hóa giải nghiệp duyên xấu?", a: "Không có nghi lễ nào xóa được. Chuyển hóa bằng cách thay đổi điều kiện: nói lời tử tế, giữ giới, biết tha thứ, và khi mối quan hệ có bạo lực thì cần rời đi, tìm hỗ trợ pháp lý và tâm lý." }
 draft: false
+heroImage: "/images/posts/nghiep-duyen-nhan-duyen-nghiet-duyen-hero-v1.webp"
+heroAlt: "Nghiệp duyên, nhân duyên, nghiệt duyên, lương duyên khác nhau thế nào? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Nhân duyên** là nguyên lý chung: mọi sự do nhân và duyên hợp lại. **Nghiệp duyên** nhấn mạnh phần do hành động có chủ ý của mình tạo ra. **Lương duyên**, **nghiệt duyên** là từ dân gian chỉ mối quan hệ tốt hay khổ. **Hữu duyên** là có điều kiện gặp gỡ, **tùy duyên** là thuận theo hoàn cảnh mà vẫn nỗ lực. Không có cách "tính" hay "hóa giải" nghiệp duyên bằng bói toán.

@@ -10,6 +10,8 @@ faq:
   - { q: "Người chưa quy y có tham gia được không?", a: "Nhiều chùa nhận cả người chưa quy y, nhưng thường yêu cầu đủ tuổi, sức khỏe, sự đồng ý của gia đình và cam kết giữ nội quy suốt khóa." }
   - { q: "Xuất gia gieo duyên 2027 đăng ký ở đâu?", a: "Mỗi nơi tổ chức có lịch, điều kiện và quy định riêng, thường được công bố trước vài tuần. Điều cần chuẩn bị trước hết là hiểu ý nghĩa khóa tu và sự đồng thuận của gia đình." }
 draft: false
+heroImage: "/images/posts/xuat-gia-gieo-duyen-hero-v1.webp"
+heroAlt: "Xuất gia gieo duyên là gì? Ý nghĩa và lưu ý - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Xuất gia gieo duyên** là hình thức sống như một tu sĩ trong thời gian ngắn — vài ngày đến vài tuần — để trải nghiệm giới luật, thiền tập và đời sống tập thể ở chùa. "Gieo duyên" nghĩa là tạo một điều kiện tốt cho việc tu học về sau, không phải mua phước hay cầu may. Giá trị thật nằm ở những thói quen tỉnh thức người tham gia mang về đời sống.

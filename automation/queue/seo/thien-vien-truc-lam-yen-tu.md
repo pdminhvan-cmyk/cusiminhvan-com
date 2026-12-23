@@ -11,6 +11,8 @@ faq:
   - { q: "Thiền viện Trúc Lâm Yên Tử và Thiền viện Trúc Lâm Đà Lạt có liên quan không?", a: "Có. Cả hai đều thuộc hệ thống thiền viện do Hòa thượng Thích Thanh Từ phục hưng Thiền phái Trúc Lâm. Thiền viện Đà Lạt xây năm 1993, sớm hơn." }
   - { q: "Có thể tham gia khóa tu ở Yên Tử không?", a: "Theo các thông tin được công bố, nhiều thiền viện Trúc Lâm có tổ chức khóa tu cho Phật tử, nhất là khóa tu mùa hè cho người trẻ." }
 draft: false
+heroImage: "/images/posts/thien-vien-truc-lam-yen-tu-hero-v1.webp"
+heroAlt: "Thiền viện Trúc Lâm Yên Tử: núi thiêng của Thiền phái Trúc Lâm - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Núi Yên Tử** (Quảng Ninh) là nơi vua **Trần Nhân Tông** xuất gia cuối thế kỷ 13 và khai lập **Thiền phái Trúc Lâm**, dòng thiền đậm bản sắc Việt. **Thiền viện Trúc Lâm Yên Tử** hiện nay xây năm 2002 trên nền chùa Lân cổ, do Hòa thượng Thích Thanh Từ chỉ đạo phục hưng. Tinh thần cốt lõi của Trúc Lâm là "cư trần lạc đạo": sống giữa đời mà vẫn an vui với đạo.

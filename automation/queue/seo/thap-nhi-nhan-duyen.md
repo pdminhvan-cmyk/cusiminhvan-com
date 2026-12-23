@@ -10,6 +10,8 @@ faq:
   - { q: "Thập nhị nhân duyên có trong kinh nào?", a: "Được dạy nhiều nhất trong Tương Ưng Bộ, chương Tương ưng Nhân duyên (SN 12), cùng Đại Kinh Nhân Duyên (DN 15) và Đại Kinh Đoạn Tận Ái (MN 38). Bản Hán tương đương có trong Tạp A-hàm và Trung A-hàm." }
   - { q: "Cắt đứt vòng mười hai nhân duyên ở đâu?", a: "Truyền thống nhấn mạnh hai điểm: diệt vô minh bằng trí tuệ, và ngay chỗ thọ sinh ái — khi có cảm giác dễ chịu hay khó chịu mà giữ chánh niệm, không để ái và thủ khởi lên." }
 draft: false
+heroImage: "/images/posts/thap-nhi-nhan-duyen-hero-v1.webp"
+heroAlt: "Thập nhị nhân duyên là gì? Mười hai mắt xích của khổ đau - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Thập nhị nhân duyên** là cách Đức Phật trình bày nguyên lý duyên khởi thành **mười hai mắt xích**, giải thích vì sao khổ đau và vòng tái sinh cứ tiếp diễn: vô minh → hành → thức → danh sắc → sáu xứ → xúc → thọ → ái → thủ → hữu → sinh → già chết. Không có thực thể cố định nào đi qua chuỗi ấy. Hiểu được chuỗi này là thấy chỗ có thể **cắt đứt**: diệt vô minh, và không để cảm thọ biến thành ái.

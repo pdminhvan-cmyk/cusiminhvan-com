@@ -11,6 +11,8 @@ faq:
   - { q: "Phạm giới thì sám hối thế nào?", a: "Nhận rõ lỗi, bày tỏ với thầy hoặc bạn đạo tin cậy nếu có thể, sửa chữa hậu quả với người bị hại, rồi nguyện giữ giới từ nay. Có thể tụng bài sám hối trước bàn Phật." }
   - { q: "Cứ phạm rồi sám hối có được không?", a: "Sám hối mà không có ý định sửa thì chỉ là hình thức. Sám hối thật sự đi kèm quyết tâm và các biện pháp cụ thể để không lặp lại." }
 draft: false
+heroImage: "/images/posts/pham-gioi-phai-lam-sao-hero-v1.webp"
+heroAlt: "Phạm giới phải làm sao? Phạm ngũ giới và cách sám hối - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Lỡ **phạm giới** là chuyện có thể xảy ra với bất kỳ ai đang tập tu. Với người tại gia, phạm giới **không làm mất quy y**. Cách làm theo lời Phật dạy: **nhận lỗi, bày tỏ** với người tin cậy, **sửa hậu quả**, **nguyện không tái phạm** và có thể **thọ lại giới**. Mục đích là lớn lên từ lỗi lầm, như trăng ra khỏi mây, chứ **không phải tự dằn vặt**.

@@ -11,6 +11,8 @@ faq:
   - { q: "Phật giáo có tin vào đời sau không?", a: "Kinh điển nói về tái sinh theo nghiệp. Tuy nhiên Phật giáo không dạy có một linh hồn bất biến đi đầu thai; đó là tiến trình tiếp nối nhân quả. Đức Phật cũng khuyên dù tin hay chưa tin đời sau, sống thiện ngay bây giờ vẫn là an toàn và có lợi." }
   - { q: "Làm gì khi người thân qua đời theo đạo Phật?", a: "Cho phép mình đau buồn, ở bên người thân, làm việc thiện và hồi hướng như cách bày tỏ tình thương và nuôi dưỡng điều tốt nơi người còn sống. Nghi lễ có giá trị an ủi, nhắc nhở; không nên tốn kém hay tin rằng tiền bạc mua được sự an lành cho người mất." }
 draft: false
+heroImage: "/images/posts/phat-day-ve-cai-chet-hero-v1.webp"
+heroAlt: "Phật dạy về cái chết: nhìn thẳng để sống trọn - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Đức Phật dạy **cái chết là điều chắc chắn**, là một phần của **vô thường**, không ai tránh được. Ngài không dạy sợ chết hay né tránh, mà khuyên **nhìn thẳng** vào nó để sống **tỉnh thức, không phóng dật**, làm điều thiện và buông bớt bám víu. Câu chuyện bà Kisā Gotamī và các bài kệ Pháp Cú cho thấy hiểu cái chết giúp ta thương người và trân trọng từng ngày đang sống.

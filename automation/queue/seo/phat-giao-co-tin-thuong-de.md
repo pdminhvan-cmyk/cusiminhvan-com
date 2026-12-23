@@ -11,6 +11,8 @@ faq:
   - { q: "Không tin Thượng đế thì đạo đức Phật giáo dựa vào đâu?", a: "Đạo đức Phật giáo dựa trên hiểu biết về nhân quả: hành động gây hại làm khổ người và làm khổ chính mình, hành động lành đem lại an ổn. Không cần mệnh lệnh của thần linh, mỗi người tự chịu trách nhiệm về việc mình làm." }
   - { q: "Phật giáo có phải là vô thần không?", a: "Nếu vô thần nghĩa là không tin đấng sáng tạo thì Phật giáo gần với vô thần. Nhưng Phật giáo không phủ nhận các tầng tồn tại khác theo truyền thống, và quan tâm chính của nó là chấm dứt khổ, không phải tranh luận về thần linh." }
 draft: false
+heroImage: "/images/posts/phat-giao-co-tin-thuong-de-hero-v1.webp"
+heroAlt: "Phật giáo có tin Thượng đế không? Đức Phật nói gì về đấng sáng tạo - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Phật giáo không tin có Thượng đế** theo nghĩa một đấng toàn năng sáng tạo và điều khiển thế giới. Thay vào đó, Đức Phật dạy **duyên khởi**: mọi thứ sinh ra do nhiều điều kiện kết hợp. Kinh có nói đến **Phạm thiên** và chư thiên, nhưng họ cũng vô thường và không phải đấng tạo hóa. Phật giáo không cầu xin đấng bên ngoài mà dạy mỗi người **tự chịu trách nhiệm** về hành động của mình.

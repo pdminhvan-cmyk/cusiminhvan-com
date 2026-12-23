@@ -10,6 +10,8 @@ faq:
   - { q: "Vì sao phải tu cả phước và huệ?", a: "Có phước mà thiếu huệ dễ thành người tốt nhưng mê lầm, dễ bị lợi dụng hoặc tự mãn. Có huệ mà thiếu phước dễ thành người hiểu nhiều nhưng khô khan, thiếu điều kiện và thiếu người giúp. Truyền thống ví như hai cánh chim, thiếu một cánh không bay được." }
   - { q: "Phước huệ song tu thân tâm thường an lạc nghĩa là gì?", a: "Đây là câu chúc quen thuộc trong chùa Việt, nghĩa là mong người cùng tu cả phước lẫn huệ để thân và tâm luôn bình an vui vẻ. An lạc ở đây là kết quả tự nhiên của nếp sống lành, không phải phần thưởng được ban xuống." }
 draft: false
+heroImage: "/images/posts/phuoc-hue-song-tu-hero-v1.webp"
+heroAlt: "Phước huệ song tu là gì? Vì sao cần cả hai - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Phước huệ song tu** là **vun trồng cùng lúc** hai phẩm chất: **phước** (việc lành, lòng tốt, như bố thí, giữ giới, giúp người) và **huệ** (trí tuệ thấy rõ sự thật). Truyền thống ví chúng như **hai cánh chim** hay **hai chân người đi**: thiếu một bên thì đi không vững. Phước **không phải món hàng đổi chác** với thần linh, mà là **chất lượng sống** do chính mình tạo ra.

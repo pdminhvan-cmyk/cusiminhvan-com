@@ -10,6 +10,8 @@ faq:
   - { q: "Sư Nam tông ăn mặn có phạm giới không?", a: "Không. Giới luật Pali cho phép tỳ-kheo nhận thức ăn khất thực, kể cả thịt cá, nếu không thấy, không nghe, không nghi con vật bị giết vì mình. Truyền thống ăn chay trường ở Việt Nam và Trung Hoa đến từ kinh Đại thừa và lệnh của vua Lương Võ Đế." }
   - { q: "Phật giáo Tây Tạng là Nam tông hay Bắc tông?", a: "Phật giáo Tây Tạng gần Bắc tông hơn vì theo Đại thừa, nhưng thường được xếp thành nhánh thứ ba gọi là Kim Cang thừa (Mật tông). Phật giáo Ấn Độ thời đầu thì có trước cả sự phân chia Nam, Bắc." }
 draft: false
+heroImage: "/images/posts/nam-tong-bac-tong-khac-nhau-hero-v1.webp"
+heroAlt: "Phật giáo Nam tông và Bắc tông khác nhau thế nào? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Nam tông** (Theravāda) và **Bắc tông** (Đại thừa) là hai dòng lớn của Phật giáo, gọi theo hướng lan truyền từ Ấn Độ. Nam tông dùng **kinh Pali**, hướng tới quả A-la-hán, sư đắp y vàng, đi khất thực, có thể ăn mặn. Bắc tông dùng **kinh Hán tạng**, đề cao lý tưởng **Bồ-tát**, ở Việt Nam thường ăn chay. Cả hai cùng chung nền tảng Tứ đế, Bát chánh đạo, Duyên khởi.

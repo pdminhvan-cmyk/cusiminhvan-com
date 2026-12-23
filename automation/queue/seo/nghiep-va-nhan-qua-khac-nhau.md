@@ -11,6 +11,8 @@ faq:
   - { q: "Nghiệp có phải là số phận không?", a: "Không. Đức Phật bác bỏ thuyết cho rằng mọi thứ đều do nghiệp quá khứ định sẵn. Nghiệp hiện tại, tức lựa chọn ngay bây giờ, luôn có vai trò, và nhiều điều xảy ra còn do các nhân duyên khác ngoài nghiệp." }
   - { q: "Có thể thay đổi nghiệp không?", a: "Có thể thay đổi hướng đi của mình bằng hành động mới: giữ giới, sửa thói quen, sống tử tế. Không có nghi lễ nào xoá được hành động đã làm, nhưng tâm đã đổi thì cách quả chín và cách mình đón nhận cũng đổi." }
 draft: false
+heroImage: "/images/posts/nghiep-va-nhan-qua-khac-nhau-hero-v1.webp"
+heroAlt: "Nghiệp và nhân quả khác nhau thế nào? Nghiệp báo là gì - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Nhân quả** là nguyên lý chung: có nhân, có duyên thì có quả. **Nghiệp** (karma) là **hành động có chủ ý** của con người qua thân, lời, ý, một phần nhỏ trong bức tranh nhân quả lớn. **Nghiệp báo** là quả mà hành động ấy đem lại cho chính người làm. Phật giáo nhấn mạnh: nghiệp **không phải định mệnh**; lựa chọn hiện tại luôn có giá trị và không có ai đứng trên ban thưởng hay trừng phạt.

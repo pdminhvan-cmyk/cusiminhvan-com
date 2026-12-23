@@ -11,6 +11,8 @@ faq:
   - { q: "Câu 'ai chửi mắng thì ta giả điếc' có phải lời Phật?", a: "Đây là câu lưu truyền, gần với tinh thần không tranh cãi, nhưng không tìm thấy nguyên văn trong kinh. Đừng hiểu là phải cam chịu mọi xúc phạm." }
   - { q: "Bị bắt nạt, xúc phạm trên mạng thì làm gì?", a: "Lưu bằng chứng, chặn, báo cáo nền tảng; nói với người tin cậy. Nếu bị đe dọa hay ảnh hưởng tâm lý nặng, hãy tìm hỗ trợ từ cơ quan chức năng hoặc chuyên gia tâm lý." }
 draft: false
+heroImage: "/images/posts/phat-day-khi-bi-noi-xau-hero-v1.webp"
+heroAlt: "Bị nói xấu, bị oan: Phật dạy ứng xử thế nào? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Bị nói xấu, bị oan, bị ghét là chuyện ai cũng gặp, kể cả Đức Phật. Lời dạy cốt lõi: **không nhận "món quà" sân hận** của người khác, giữ tâm bình tĩnh; **nói thật đúng lúc** khi cần làm rõ; **nhẫn** nhưng **không cam chịu** điều gây hại. Lòng từ giúp ta không biến mình thành người giống kẻ làm mình đau.

@@ -11,6 +11,8 @@ faq:
   - { q: "Biết đủ có nghĩa là không cần cố gắng kiếm tiền?", a: "Không. Biết đủ là không để lòng tham kéo mình chạy mãi, không đo hạnh phúc bằng tiền. Người biết đủ vẫn làm việc chăm chỉ, nhưng làm với tâm an chứ không phải với nỗi sợ thiếu." }
   - { q: "Cúng dường nhiều tiền có được giàu không?", a: "Không nên hiểu bố thí như khoản đầu tư để đổi lấy giàu có. Bố thí là tập buông lòng tham, giúp người cần giúp. Giàu hay nghèo phụ thuộc nhiều điều kiện, trước hết là cách mình làm ăn." }
 draft: false
+heroImage: "/images/posts/phat-day-ve-tien-bac-hero-v1.webp"
+heroAlt: "Phật dạy về tiền bạc: kiếm, giữ và tiêu tiền thế nào cho đúng - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Phật dạy về tiền bạc rất thực tế: **kiếm tiền chân chính** (không gây hại), **giữ tiền cẩn thận**, **chia tiền hợp lý** (tiêu dùng, đầu tư, dự phòng), **dùng tiền có ích** cho mình, gia đình và người khác. Đồng thời Ngài nhắc: tiền không bao giờ làm thoả mãn lòng tham, và **biết đủ là giàu nhất**. Đạo Phật không chê tiền; chỉ không để tiền làm chủ con người.

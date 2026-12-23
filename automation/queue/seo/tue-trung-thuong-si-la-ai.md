@@ -11,6 +11,8 @@ faq:
   - { q: "Thượng Sĩ Ngữ Lục là gì?", a: "Là tập ghi lời dạy, thơ kệ và hành trạng của Tuệ Trung, được Trần Nhân Tông và các học trò biên soạn, khắc in đời Trần. Trong đó có các bài nổi tiếng như Phật Tâm Ca, Phóng Cuồng Ngâm." }
   - { q: "Tuệ Trung có ăn thịt không?", a: "Theo Thượng Sĩ Hành Trạng, ông có lúc ăn cả thịt cá. Câu chuyện này thường được hiểu là cách ông phá chấp hình thức, chứ không phải lời khuyến khích bỏ giới; mức chắc chắn về chi tiết chỉ dựa vào một nguồn." }
 draft: false
+heroImage: "/images/posts/tue-trung-thuong-si-la-ai-hero-v1.webp"
+heroAlt: "Tuệ Trung Thượng Sĩ là ai? Cư sĩ thầy của Phật hoàng - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tuệ Trung Thượng Sĩ** là Trần Tung (khoảng 1230–1291), hoàng thân nhà Trần, tướng chống quân Nguyên và là thiền sư cư sĩ. Ông là thầy chỉ dạy thiền cho vua Trần Nhân Tông, người sau này sáng lập Thiền phái Trúc Lâm. Lời dạy của ông ghi trong **Thượng Sĩ Ngữ Lục**, nổi bật với tinh thần "quay về soi lại chính mình", tự do khỏi hình thức và chấp trước.

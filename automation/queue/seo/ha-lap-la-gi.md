@@ -11,6 +11,8 @@ faq:
   - { q: "Vì sao gọi là 'lạp'?", a: "Lạp vốn chỉ dịp cuối năm. Theo cách giải thích truyền thống, ngày kết thúc mùa an cư được xem như 'năm mới' của người xuất gia, nên mỗi mùa hạ trọn vẹn tính là một tuổi đạo." }
   - { q: "Khánh tuế là gì?", a: "Khánh tuế là lễ mừng tuổi đạo, tổ chức sau ngày mãn hạ để chúc mừng chư Tăng Ni thêm một hạ lạp. Phật tử thường dâng lời chúc và cúng dường trong dịp này." }
 draft: false
+heroImage: "/images/posts/ha-lap-la-gi-hero-v1.webp"
+heroAlt: "Hạ lạp là gì? Tuổi đạo của người xuất gia - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Hạ lạp** là "tuổi đạo" của người xuất gia, tính bằng số mùa **an cư kiết hạ** đã trải qua kể từ ngày thọ giới Tỳ-kheo (hoặc Tỳ-kheo-ni). Trong Tăng đoàn, thứ tự trên dưới xếp theo hạ lạp chứ không theo tuổi đời hay xuất thân. "Trụ thế" là tuổi đời. Sau mùa an cư có lễ **khánh tuế** mừng chư Tăng Ni thêm một tuổi đạo.

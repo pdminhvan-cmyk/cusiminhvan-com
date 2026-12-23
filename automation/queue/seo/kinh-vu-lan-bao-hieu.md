@@ -11,6 +11,8 @@ faq:
   - { q: "Chuyện Mục Kiền Liên cứu mẹ có ý nghĩa gì?", a: "Câu chuyện cho thấy dù thần thông đứng đầu cũng không tự mình thay đổi được nghiệp của người khác; cần sức mạnh tập thể của lòng thiện, sự tu tập và chia sẻ. Đó là bài học về hiếu đạo gắn với đạo đức, không phải phép màu." }
   - { q: "Người không theo đạo Phật có tụng kinh Vu Lan được không?", a: "Được. Nội dung chính là lòng biết ơn cha mẹ, một giá trị phổ quát. Bạn có thể đọc như một bài suy ngẫm về ơn sinh thành." }
 draft: false
+heroImage: "/images/posts/kinh-vu-lan-bao-hieu-hero-v1.webp"
+heroAlt: "Kinh Vu Lan Báo Hiếu: nội dung, ý nghĩa và cách tụng mùa Vu Lan - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Kinh Vu Lan Báo Hiếu** là cách gọi chung cho các bản kinh tụng mùa Vu Lan rằm tháng Bảy, chủ yếu là **Kinh Vu Lan Bồn** (chuyện Ngài Mục Kiền Liên cứu mẹ) và **Kinh Báo Ân Cha Mẹ**. Thông điệp cốt lõi: biết ơn và đền ơn cha mẹ bằng cả vật chất, tinh thần lẫn việc giúp cha mẹ hướng thiện. Tụng kinh là dịp nhìn lại cách mình sống với cha mẹ.

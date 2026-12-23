@@ -11,6 +11,8 @@ faq:
   - { q: "Đạo Phật có bao nhiêu pháp môn?", a: "Kinh điển Đại thừa hay nói 'tám vạn bốn ngàn pháp môn', đây là cách nói tượng trưng cho rất nhiều phương tiện phù hợp nhiều căn cơ, không phải con số đếm được." }
   - { q: "Các tông phái có mâu thuẫn nhau không?", a: "Có khác biệt về kinh điển và cách tu, nhưng cùng chung nền tảng: Tam Bảo, Tứ Diệu Đế, nhân quả, vô thường, vô ngã, lòng từ bi." }
 draft: false
+heroImage: "/images/posts/phat-giao-co-bao-nhieu-tong-phai-hero-v1.webp"
+heroAlt: "Phật giáo có bao nhiêu tông phái? Bản đồ các truyền thống - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Phật giáo không có một con số tông phái cố định. Cách chia phổ biến nhất là **ba truyền thống lớn**: **Nam truyền** (Theravāda), **Bắc truyền Đại thừa** và **Kim Cương thừa** (Mật tông Tây Tạng). Trong Đại thừa Đông Á có các **tông** như Thiền, Tịnh độ, Thiên Thai, Hoa Nghiêm, Duy Thức, Luật, Mật. Ở Việt Nam, các hệ phái chính là **Bắc tông, Nam tông và Khất sĩ**. Các tông khác nhau về phương pháp nhưng chung nền tảng giáo lý.

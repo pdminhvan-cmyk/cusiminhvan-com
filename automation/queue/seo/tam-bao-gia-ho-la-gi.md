@@ -11,6 +11,8 @@ faq:
   - { q: "Từ bi gia hộ là gì?", a: "Là cụm chúc nguyện mong lòng từ bi của chư Phật, Bồ-tát che chở cho ai đó. Cách hiểu sâu hơn là mong người ấy được nuôi dưỡng bằng tình thương và tự khơi dậy tâm từ bi trong mình." }
   - { q: "Cầu Tam Bảo gia hộ có phải mê tín không?", a: "Không, nếu hiểu là nương tựa và tự nhắc mình sống theo Pháp. Sẽ thành mê tín nếu coi đó là đổi chác, cúng nhiều để được nhiều, hoặc bỏ việc nên làm chỉ chờ gia hộ." }
 draft: false
+heroImage: "/images/posts/tam-bao-gia-ho-la-gi-hero-v1.webp"
+heroAlt: "'Tam Bảo gia hộ' là gì? Cầu gia hộ hiểu sao cho đúng - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **"Gia hộ"** nghĩa là che chở, nâng đỡ. **"Nguyện Tam Bảo gia hộ"** là lời chúc mong ai đó được Phật, Pháp, Tăng nâng đỡ tinh thần. **"Tam Bảo chứng minh"** là xin Tam Bảo **chứng giám** lời nguyện, lời sám hối. Theo kinh, sự che chở bền chắc nhất là **Pháp bảo vệ người sống đúng Pháp**. Cầu gia hộ đúng nghĩa là **nương tựa và tự tu**, không phải đổi chác.

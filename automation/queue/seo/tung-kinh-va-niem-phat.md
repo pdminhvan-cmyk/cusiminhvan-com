@@ -11,6 +11,8 @@ faq:
   - { q: "Nên tụng kinh hay niệm Phật?", a: "Tùy căn cơ và thời gian. Người thích tìm hiểu giáo lý hợp với tụng kinh có giải nghĩa; người bận rộn, lớn tuổi hoặc cần sự đơn giản hợp với niệm Phật. Nhiều người kết hợp cả hai." }
   - { q: "Tụng kinh niệm Phật vào buổi sáng có tốt hơn không?", a: "Buổi sáng tâm thường tỉnh, yên tĩnh nên dễ tập trung; buổi tối thích hợp để nhìn lại ngày. Không có giờ nào linh thiêng hơn; giờ tốt là giờ bạn duy trì được đều đặn." }
 draft: false
+heroImage: "/images/posts/tung-kinh-va-niem-phat-hero-v1.webp"
+heroAlt: "Tụng kinh và niệm Phật khác nhau thế nào? Nên chọn cách nào - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tụng kinh** là đọc thành tiếng một bài kinh, giúp tâm lắng và **thấm giáo lý**. **Niệm Phật** là lặp lại danh hiệu Phật, như "Nam mô A Di Đà Phật", để giữ tâm **chuyên nhất**. **Trì chú** dùng các câu thần chú âm Phạn. Cả ba đều là phương tiện **luyện tâm**, không phải cầu xin. Nên chọn theo thời gian và tính cách; thời khóa ngắn mà đều tốt hơn dài mà bỏ dở.

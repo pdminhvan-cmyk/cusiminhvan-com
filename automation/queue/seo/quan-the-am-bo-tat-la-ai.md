@@ -10,6 +10,8 @@ faq:
   - { q: "Quan Âm và Phật Bà là một?", a: "Người Việt quen gọi Quan Âm là 'Phật Bà' vì lòng kính mến. Về giáo lý, Quán Thế Âm là một vị Bồ Tát, không phải Phật. Truyền thống Đại thừa cũng có thuyết cho rằng Ngài đã thành Phật từ lâu và hiện làm Bồ Tát để cứu độ." }
   - { q: "Quan Âm Thị Kính, Quan Âm Nam Hải có phải cùng một vị?", a: "Quan Âm Nam Hải là hình tượng Quán Thế Âm gắn với biển, từ truyền thuyết núi Phổ Đà. Quan Âm Thị Kính là nhân vật truyện cổ Việt Nam, được dân gian tôn làm Quan Âm vì đức nhẫn nhục. Đây là những lớp văn hoá khác nhau quanh cùng một biểu tượng từ bi." }
 draft: false
+heroImage: "/images/posts/quan-the-am-bo-tat-la-ai-hero-v1.webp"
+heroAlt: "Quan Thế Âm Bồ Tát là ai? Nam hay nữ, vì sao có nhiều hình tướng? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Quan Thế Âm Bồ Tát** (*Avalokiteśvara*) là vị Bồ Tát biểu tượng cho **lòng đại bi** trong Phật giáo Đại thừa — người "lắng nghe tiếng khổ của thế gian". Ở Ấn Độ, Ngài mang hình tướng nam; ở Trung Hoa và Việt Nam, hình tượng **Quan Âm nữ** dần phổ biến từ khoảng thế kỷ 10. Theo giáo lý, Bồ Tát vượt ngoài giới tính và hiện nhiều hình tướng tuỳ người cần giúp — tức lòng bi biết thích nghi.

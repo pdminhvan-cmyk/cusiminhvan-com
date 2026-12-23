@@ -12,6 +12,8 @@ faq:
   - { q: "Thiền thực hành lòng biết ơn làm thế nào?", a: "Ngồi yên vài phút, nhớ lại một người hoặc một điều đã giúp mình hôm nay, cảm nhận cảm giác ấm áp trong thân, rồi gửi lời cảm ơn trong tâm hoặc nói trực tiếp. Có thể ghi nhật ký ba điều biết ơn mỗi tối." }
   - { q: "Tứ trọng ân là gì?", a: "Trong truyền thống Bắc tông, tứ trọng ân gồm ơn cha mẹ, ơn thầy tổ (hoặc ơn Tam bảo), ơn quốc gia xã hội và ơn chúng sinh. Danh sách có khác nhau tùy kinh, nhưng ý chung là nhận ra mạng lưới nâng đỡ mình." }
 draft: false
+heroImage: "/images/posts/phat-day-ve-long-biet-on-hero-v1.webp"
+heroAlt: "Phật dạy về lòng biết ơn: người tri ân là người hiếm - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Đức Phật dạy **người biết ơn và nhớ ơn** (kataññū katavedī) là người **hiếm có ở đời**, là dấu hiệu của bậc chân nhân. Lòng biết ơn trong đạo Phật không phải món nợ hay phép đổi chác, mà là **cái nhìn duyên khởi**: thấy rõ mình sống được nhờ cha mẹ, thầy, bạn và vô số người khác. Tâm lý học hiện đại cũng cho thấy thực hành biết ơn giúp tăng cảm giác hạnh phúc và cải thiện các mối quan hệ.

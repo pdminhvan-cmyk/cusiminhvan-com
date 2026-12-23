@@ -10,6 +10,8 @@ faq:
   - { q: "Phật dạy gì về sự cô đơn?", a: "Đức Phật phân biệt cô đơn bất an với 'độc cư' (sống một mình an tịnh). Ngài khen ngợi việc ở một mình với tâm không bám víu quá khứ, không lo lắng tương lai, đồng thời đề cao giá trị của bạn lành và cộng đồng tu tập." }
   - { q: "Cô đơn kéo dài có nguy hiểm không?", a: "Có. Nhiều nghiên cứu cho thấy cô đơn kéo dài liên quan đến trầm cảm, lo âu và cả sức khỏe thể chất. Nếu cảm giác cô đơn đi kèm buồn bã kéo dài hoặc ý nghĩ tự hại, hãy tìm đến người thân, bác sĩ hoặc cơ sở y tế gần nhất." }
 draft: false
+heroImage: "/images/posts/co-don-theo-phat-giao-hero-v1.webp"
+heroAlt: "Cô đơn là gì? Phật dạy về sự cô đơn và an trú một mình - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Cô đơn** là cảm giác thiếu kết nối, khác với **ở một mình**. Đức Phật phân biệt nỗi cô đơn bất an với **độc cư**: ở một mình mà tâm an, không bị quá khứ, tương lai kéo đi. Ngài cũng dạy giá trị của **bạn lành** và nuôi **tâm từ**. Chăm sóc cô đơn theo Phật giáo là vừa học **làm bạn với chính mình**, vừa mở lòng kết nối thật với người khác.

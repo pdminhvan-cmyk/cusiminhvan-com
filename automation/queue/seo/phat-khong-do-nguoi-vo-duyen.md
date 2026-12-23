@@ -11,6 +11,8 @@ faq:
   - { q: "Phật từ bi sao lại không độ người vô duyên?", a: "Không phải Phật không muốn, mà là không thể làm thay. Phật như thầy thuốc kê thuốc; người bệnh không uống thì thầy thuốc cũng đành. Lòng từ bi vẫn bao trùm tất cả." }
   - { q: "Làm sao để có duyên với Phật pháp?", a: "Duyên có thể tạo ra: đọc một bài kinh, tham gia nhóm học, gần bạn lành, giữ một giới nhỏ, đặt câu hỏi. Duyên không phải định mệnh cố định." }
 draft: false
+heroImage: "/images/posts/phat-khong-do-nguoi-vo-duyen-hero-v1.webp"
+heroAlt: "'Phật không độ người vô duyên' nghĩa là gì? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** "**Phật không độ người vô duyên**" nằm trong câu "**Phật có ba điều không làm được**" được gán cho **Thiền sư Nguyên Khuê** đời Đường, không phải lời kinh Pāli. Ý chính: giác ngộ **không ai làm thay được**; người chưa có **lòng tin, sự cởi mở, ý muốn học** thì chưa nhận được lời dạy. Điều này **không mâu thuẫn từ bi**. Duyên **có thể vun đắp**, và không nên dùng câu này để phán xét ai.

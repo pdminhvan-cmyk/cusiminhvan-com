@@ -11,6 +11,8 @@ faq:
   - { q: "Phật có dạy gì về giấc ngủ không?", a: "Kinh có nhắc người tu nằm nghiêng bên phải, chánh niệm tỉnh giác, ghi nhớ thời điểm thức dậy (tư thế sư tử). Kinh cũng nói người tu tâm từ thì ngủ an lành, thức dậy an lành. Đây là tóm ý, không phải nguyên văn." }
   - { q: "Mất ngủ kéo dài thì làm gì?", a: "Nếu mất ngủ trên vài tuần, ảnh hưởng ban ngày, kèm lo âu, buồn chán nặng hoặc ngáy to, ngưng thở khi ngủ, hãy đi khám bác sĩ. Thiền là hỗ trợ, không thay thế chẩn đoán và điều trị." }
 draft: false
+heroImage: "/images/posts/thien-giup-ngu-ngon-hero-v1.webp"
+heroAlt: "Thiền giúp ngủ ngon: bài tập 10 phút trước khi ngủ - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Thiền trước khi ngủ không phải "bùa ngủ", mà là cách **đặt xuống** những suy nghĩ của ngày. Bài tập 10 phút gồm ba phần: **thả lỏng cơ thể** (3 phút), **theo dõi hơi thở** (4 phút), **rải tâm từ** (3 phút). Kinh điển có nhắc người tu tâm từ thì "ngủ an lành" (tóm ý). Nếu mất ngủ kéo dài hoặc kèm lo âu, trầm cảm, hãy gặp bác sĩ; thiền chỉ là phần hỗ trợ.

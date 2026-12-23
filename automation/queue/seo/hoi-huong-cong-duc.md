@@ -11,6 +11,8 @@ faq:
   - { q: "Hồi hướng hết công đức thì mình có mất công đức không?", a: "Không. Truyền thống ví công đức như ngọn nến: thắp sang nến khác thì nến mình không tối đi. Tâm rộng lượng khi hồi hướng lại chính là một điều thiện mới." }
   - { q: "Có cần đọc tên người được hồi hướng không?", a: "Không bắt buộc, nhưng nêu tên giúp tâm mình tập trung và cụ thể. Có thể nêu tên cha mẹ, người thân, cả người mình đang có mâu thuẫn." }
 draft: false
+heroImage: "/images/posts/hoi-huong-cong-duc-hero-v1.webp"
+heroAlt: "Cách hồi hướng công đức sau khi tụng kinh, cho cha mẹ và người đã mất - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Hồi hướng công đức** là bước kết thúc mỗi buổi tụng kinh, niệm Phật hay làm việc thiện: ta hướng điều tốt vừa làm đến cha mẹ, người đã mất và mọi chúng sinh. Bài phổ biến nhất là "Nguyện đem công đức này…". Hồi hướng không phải "chuyển khoản phước" mà là **mở rộng tâm**, không giữ điều thiện làm của riêng — chính sự mở lòng ấy làm việc tu tập có ý nghĩa trọn vẹn.

@@ -10,6 +10,8 @@ faq:
   - { q: "Quan hệ vợ chồng ngày mùng một có xui không?", a: "Không có lời Phật dạy nào nói quan hệ vợ chồng vào ngày mùng một hay ngày rằm gây xui rủi. Đó là quan niệm dân gian. Việc chọn tiết chế vào ngày chay, nếu có, là để tu tập sự thanh tịnh, không phải để tránh điềm xấu." }
   - { q: "Ăn chay trường có phải kiêng quan hệ vợ chồng không?", a: "Không. Ăn chay trường là chế độ ăn, không liên quan đến đời sống vợ chồng. Người tại gia ăn chay trường vẫn sống hôn nhân bình thường, chung thủy và tôn trọng nhau." }
 draft: false
+heroImage: "/images/posts/an-chay-quan-he-vo-chong-hero-v1.webp"
+heroAlt: "Ăn chay có được quan hệ vợ chồng không? Giới luật nói gì - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Ăn chay không bắt buộc kiêng quan hệ vợ chồng.** Năm giới của Phật tử tại gia chỉ cấm **tà dâm**, tức quan hệ ngoài hôn nhân hoặc gây tổn hại. Chỉ khi thọ **Bát quan trai** hay tự phát nguyện giữ tịnh hạnh trong ngày chay thì mới tạm kiêng. Quan niệm quan hệ ngày rằm, mùng một bị xui là dân gian, không phải lời Phật dạy.

@@ -11,6 +11,8 @@ faq:
   - { q: "Ngày vía Quan Âm nên làm gì?", a: "Ăn chay, đi chùa hoặc tụng kinh Phổ Môn tại nhà, niệm danh hiệu Quan Thế Âm, làm một việc từ thiện cụ thể, và tập lắng nghe người thân. Đó là cách tưởng nhớ phẩm chất từ bi của Bồ Tát." }
   - { q: "Đi chùa ngày vía Quan Âm có cần sắm lễ lớn không?", a: "Không cần. Hoa tươi, trái cây, nhang là đủ. Không cần vàng mã, không cần lễ mặn. Lòng thành và hành động từ bi quý hơn mâm lễ." }
 draft: false
+heroImage: "/images/posts/ngay-via-quan-am-hero-v1.webp"
+heroAlt: "Ngày vía Quan Âm là ngày nào? Ba ngày vía và ý nghĩa - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Ngày vía Quan Âm** có ba ngày trong năm: **19/2** (đản sinh), **19/6** (thành đạo) và **19/9** (xuất gia) âm lịch. Năm 2027, các ngày này là **26/3, 22/7 và 18/10** dương lịch. Ba ngày vía bắt nguồn từ truyền thuyết công chúa Diệu Thiện ở Trung Hoa, không có trong kinh điển. Ý nghĩa đẹp nhất của ngày vía là dịp để nuôi dưỡng lòng từ bi, lắng nghe, và làm một việc tốt cho người đang khổ.

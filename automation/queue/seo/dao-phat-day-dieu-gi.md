@@ -11,6 +11,8 @@ faq:
   - { q: "Đạo Phật dạy về chữ hiếu thế nào?", a: "Đức Phật dạy công ơn cha mẹ rất lớn, con cái nên phụng dưỡng, giữ gìn truyền thống tốt và giúp cha mẹ sống thiện, có niềm tin đúng. Hiếu thảo vừa là chăm lo vật chất vừa là chăm lo tinh thần." }
   - { q: "Học Phật có cần tin tuyệt đối không?", a: "Không. Trong Kinh Kalama, Đức Phật khuyên không tin chỉ vì truyền thống, kinh sách hay uy tín người nói, mà hãy tự thẩm xét điều gì đem lại an lạc, không gây hại, rồi mới thực hành." }
 draft: false
+heroImage: "/images/posts/dao-phat-day-dieu-gi-hero-v1.webp"
+heroAlt: "Đạo Phật dạy con người điều gì? 7 bài học cốt lõi - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Đạo Phật dạy con người **hiểu khổ và cách hết khổ** qua [Tứ diệu đế](/tra-cuu/tu-dieu-de/). Từ đó có bảy bài học cốt lõi: sống có **trách nhiệm** với nhân quả, chấp nhận **vô thường**, **buông bỏ** sự bám víu, nuôi **từ bi**, giữ **chữ hiếu**, sống **đạo đức** và **tự mình thắp đuốc**, kiểm chứng thay vì tin mù quáng. Đây là con đường sống, không phải hệ thống cầu xin.

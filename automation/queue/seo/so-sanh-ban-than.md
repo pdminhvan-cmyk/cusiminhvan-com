@@ -11,6 +11,8 @@ faq:
   - { q: "Làm sao để ngừng so sánh bản thân trên mạng xã hội?", a: "Nhận ra lúc mình đang so sánh, giảm thời gian và lọc nguồn nội dung gây khó chịu, tập tùy hỷ với niềm vui người khác, so với chính mình hôm qua và ghi lại những gì mình biết ơn." }
   - { q: "So sánh có lúc nào tốt không?", a: "Có, khi nó giúp học hỏi: thấy người giỏi để biết đường đi, không phải để tự hạ thấp hay ganh ghét. Phật giáo gọi đó là gần gũi bậc hiền trí để học theo." }
 draft: false
+heroImage: "/images/posts/so-sanh-ban-than-hero-v1.webp"
+heroAlt: "Ngừng so sánh bản thân với người khác: góc nhìn Phật giáo - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **So sánh bản thân với người khác** là thói quen đặt mình lên bàn cân hơn, bằng, kém. Phật giáo gọi gốc của nó là **mạn**: cả tự cao lẫn tự ti đều xuất phát từ cái tôi đo đếm. Mạng xã hội làm thói quen này mạnh hơn vì ta chỉ thấy phần đẹp nhất của người khác. Cách chuyển hóa: **nhận ra, giảm kích thích, tập tùy hỷ, biết đủ** và so với chính mình hôm qua.

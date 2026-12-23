@@ -11,6 +11,8 @@ faq:
   - { q: "Chuyện người mù sờ voi có trong kinh nào?", a: "Có trong Phật Tự Thuyết, phẩm 6. Đức Phật kể chuyện để chỉ những người chấp chặt một phần quan điểm rồi tranh cãi với nhau." }
   - { q: "Kinh Bāhiya dạy điều gì?", a: "Kinh Bāhiya (Ud 1.10) dạy thực hành: trong cái thấy chỉ là cái thấy, trong cái nghe chỉ là cái nghe. Đây là lời dạy về chánh niệm, không thêm phán xét và chấp thủ vào kinh nghiệm." }
 draft: false
+heroImage: "/images/posts/kinh-phat-tu-thuyet-udana-hero-v1.webp"
+heroAlt: "Kinh Phật Tự Thuyết (Udāna): những lời cảm hứng của Đức Phật - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Kinh Phật Tự Thuyết** (Udāna) là tập kinh thuộc Tiểu Bộ, gồm 80 bài trong 8 phẩm. Mỗi bài kể một sự việc rồi kết bằng **lời cảm hứng** do [Đức Phật](/tra-cuu/duc-phat/) tự nói lên. Nổi bật có Kinh Bāhiya về cái thấy chỉ là cái thấy, Kinh Mucalinda về an lạc của sự viễn ly, và ẩn dụ người mù sờ voi. Văn ngắn, sinh động, dễ tiếp cận.

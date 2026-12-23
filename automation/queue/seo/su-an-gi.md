@@ -11,6 +11,8 @@ faq:
   - { q: "Nhà sư có được ăn thịt không?", a: "Nam tông: được nhận thịt cá nếu không thấy, không nghe, không nghi con vật bị giết riêng cho mình. Bắc tông Việt Nam: ăn chay trường theo tinh thần từ bi của kinh Đại thừa." }
   - { q: "Sư đi xin ăn gọi là gì?", a: "Gọi là khất thực (Pali: piṇḍapāta), tức ôm bát đi nhận thức ăn từ người dân vào buổi sáng. Đây là truyền thống từ thời Đức Phật, vẫn còn phổ biến ở Nam tông." }
 draft: false
+heroImage: "/images/posts/su-an-gi-hero-v1.webp"
+heroAlt: "Nhà sư ăn gì? Vì sao chư Tăng không ăn chiều - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Nhà sư **Nam tông** ăn những gì nhận được khi **khất thực**, có thể có món mặn với điều kiện con vật không bị giết riêng cho mình. Nhà sư **Bắc tông** Việt Nam **ăn chay trường**. Theo giới luật, chư Tăng **không ăn sau giờ ngọ** (khoảng 12 giờ trưa), vì ăn một buổi giúp thân nhẹ, ít bệnh, tâm dễ định. Bữa ăn của người tu là để nuôi thân tu tập, không phải để hưởng thụ.

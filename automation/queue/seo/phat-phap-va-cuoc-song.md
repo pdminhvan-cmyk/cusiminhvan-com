@@ -11,6 +11,8 @@ faq:
   - { q: "Phật giáo có mâu thuẫn với khoa học không?", a: "Nhiều phần cốt lõi như vô thường, duyên khởi, phân tích tâm lý khá hòa hợp với tinh thần khoa học. Một số mô tả vũ trụ cổ (núi Tu Di, các cõi) không khớp với thiên văn hiện đại. Đức Đạt Lai Lạt Ma từng nói nếu khoa học chứng minh điều gì sai, Phật giáo nên điều chỉnh." }
   - { q: "Tâm linh trong Phật giáo là gì?", a: "Tâm linh theo nghĩa Phật giáo trước hết là đời sống nội tâm: hiểu và chuyển hóa tham, sân, si. Các niềm tin về cõi giới, tái sinh là một phần của truyền thống, nhưng Đức Phật nhấn mạnh việc thấy khổ và diệt khổ ngay trong đời này." }
 draft: false
+heroImage: "/images/posts/phat-phap-va-cuoc-song-hero-v1.webp"
+heroAlt: "Phật pháp và cuộc sống: vũ trụ, tâm linh, khoa học - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Phật giáo **không có thuyết sáng thế**: con người và vũ trụ có mặt do vô số nhân duyên, không có điểm khởi đầu tuyệt đối. Kinh mô tả vũ trụ gồm vô số thế giới thành rồi hoại theo chu kỳ. Với những câu hỏi siêu hình không giúp diệt khổ, Đức Phật chọn **không trả lời**. Phật pháp và cuộc sống gặp nhau ở chỗ hiểu tâm mình và sống tỉnh thức, điều có thể kiểm chứng ngay hôm nay.

@@ -11,6 +11,8 @@ faq:
   - { q: "Tượng Phật chưa an vị có thờ được không?", a: "Được. Quan niệm tượng phải được làm lễ mới có linh là tín ngưỡng dân gian. Theo tinh thần Phật giáo, tượng là biểu tượng nhắc nhở về đức tính giác ngộ; sự tôn kính và thực hành của người thờ mới là điều quan trọng." }
   - { q: "Đặt bàn thờ Phật ở đâu trong nhà?", a: "Nơi cao ráo, sạch sẽ, yên tĩnh, ngang tầm mắt trở lên, không đối diện nhà vệ sinh hay chỗ ồn ào. Nếu nhà có cả bàn thờ gia tiên, bàn Phật thường đặt cao hơn hoặc ở giữa." }
 draft: false
+heroImage: "/images/posts/le-an-vi-phat-hero-v1.webp"
+heroAlt: "Lễ an vị Phật là gì? Cách an vị tượng Phật tại gia đúng tinh thần - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Lễ an vị Phật** là nghi thức **đặt tượng Phật vào chỗ thờ** một cách trang nghiêm, thường có tụng kinh, để đánh dấu **một không gian tu tập** mới ở chùa hay tại gia. Tượng Phật là **biểu tượng nhắc nhở** về trí tuệ và từ bi, không phải vật linh thiêng cần "nhập vía". Tại gia có thể **mời thầy** hoặc **tự làm đơn giản**: bàn thờ sạch, tụng kinh, phát nguyện. Điều quan trọng nhất là **thực hành sau buổi lễ**.

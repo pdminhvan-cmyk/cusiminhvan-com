@@ -11,6 +11,8 @@ faq:
   - { q: "Quán Thế Âm có thật không?", a: "Quán Thế Âm là nhân vật của kinh điển Đại thừa, không phải nhân vật lịch sử như Đức Thích Ca. Truyền thống tin vào sự hiện hữu và cảm ứng của Ngài; theo cách hiểu thực hành, Quán Thế Âm là hiện thân của lòng từ bi mà mỗi người có thể vun trồng." }
   - { q: "Quán Thế Âm và Quan Âm Thị Kính có phải một không?", a: "Không. Quan Âm Thị Kính là nhân vật trong truyện thơ và chèo Việt Nam, kể về người phụ nữ chịu oan khuất, nhẫn nhục và được tôn là Quan Âm. Đây là sáng tác dân gian chịu ảnh hưởng hình tượng Quán Thế Âm." }
 draft: false
+heroImage: "/images/posts/quan-the-am-nam-hay-nu-hero-v1.webp"
+heroAlt: "Quán Thế Âm là nam hay nữ? Vì sao tượng Quan Âm mang dáng nữ - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Về giáo lý, [Quán Thế Âm](/tra-cuu/quan-the-am/) là Bồ-tát **vượt ngoài nam nữ**. Về lịch sử nghệ thuật, ở Ấn Độ Ngài mang **dáng nam**; ở Trung Hoa khoảng thế kỷ X–XII dần chuyển sang **dáng nữ**, rồi lan đến Việt Nam. Phẩm Phổ Môn kể **33 ứng thân**, gồm cả thân nữ, để nói rằng lòng từ bi hiện ra dưới mọi hình tướng phù hợp. Hình tượng là phương tiện, không phải chân dung.

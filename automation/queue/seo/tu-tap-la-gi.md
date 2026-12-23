@@ -11,6 +11,8 @@ faq:
   - { q: "'Tu là cội phúc' có nghĩa gì?", a: "Đây là câu ca dao 'Tu là cội phúc, tình là dây oan', nói rằng sống tu dưỡng đạo đức là gốc của hạnh phúc. Câu này mang tính dân gian, không phải lời kinh, nhưng phù hợp tinh thần nhân quả." }
   - { q: "Không xuất gia có tu được không?", a: "Được. Kinh ghi nhận nhiều cư sĩ chứng quả thánh. Tu tại gia bắt đầu từ năm giới, bố thí, và vài phút thiền mỗi ngày." }
 draft: false
+heroImage: "/images/posts/tu-tap-la-gi-hero-v1.webp"
+heroAlt: "Tu tập là gì? Tu là sửa: bắt đầu từ đâu - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** "Tu" theo cách nói quen thuộc là **sửa**: sửa thói quen xấu của thân, lời, ý. Trong kinh, tu tập (bhāvanā) là **vun bồi** những phẩm chất tốt qua **giới, định, tuệ**. Tu không nhất thiết phải vào chùa hay cạo tóc; người tại gia tu bằng cách giữ năm giới, làm việc thiện, tập chánh niệm và học hiểu giáo pháp. Bắt đầu nhỏ, đều đặn, quan trọng hơn bắt đầu lớn rồi bỏ.

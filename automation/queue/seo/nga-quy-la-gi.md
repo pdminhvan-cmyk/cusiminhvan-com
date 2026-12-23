@@ -11,6 +11,8 @@ faq:
   - { q: "Cúng cô hồn tháng Bảy có phải để cho ngạ quỷ ăn?", a: "Truyền thống Bắc tông có nghi thức thí thực cho ngạ quỷ. Ý nghĩa sâu xa là nuôi dưỡng lòng thương cả những chúng sinh khổ nhất, không phải để 'đút lót' cho khỏi bị quấy phá." }
   - { q: "Ngạ quỷ có thật không?", a: "Kinh điển mô tả ngạ quỷ như một cảnh giới có thật trong vũ trụ quan cổ. Dù tin hay không, người học Phật đều có thể kiểm nghiệm tầng nghĩa tâm lý: tâm tham khiến người ta sống như quỷ đói ngay trong đời này." }
 draft: false
+heroImage: "/images/posts/nga-quy-la-gi-hero-v1.webp"
+heroAlt: "Ngạ quỷ là gì? Cõi ngạ quỷ trong kinh điển Phật giáo - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Ngạ quỷ** (quỷ đói, Pāḷi *peta*) là chúng sinh trong một cảnh giới khổ, luôn đói khát mà không bao giờ thỏa mãn — một trong ba đường ác của **lục đạo**. Kinh điển cho rằng nhân dẫn vào cõi này là lòng tham lam, keo kiệt. Ngoài nghĩa vũ trụ quan, ngạ quỷ còn là hình ảnh chính xác về **trạng thái tâm** của người luôn thấy thiếu, và là lời nhắc nuôi dưỡng sự rộng lượng.

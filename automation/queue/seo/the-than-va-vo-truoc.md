@@ -11,6 +11,8 @@ faq:
   - { q: "Tịnh Độ Luận của Thế Thân nói gì?", a: "Tịnh Độ Luận (tên khác nghĩa là luận về nguyện sinh Tịnh độ) trình bày năm môn niệm: lễ bái, tán thán, phát nguyện, quán sát, hồi hướng. Truyền thống Tịnh độ rất coi trọng luận này; có thể hiểu năm môn như phương pháp rèn tâm chuyên chú và hướng thiện." }
   - { q: "Chuyện Vô Trước gặp Bồ-tát Di Lặc có thật không?", a: "Đây là truyền thuyết. Truyền thống tin Vô Trước nhận giáo pháp từ Di Lặc ở cõi Đâu Suất. Một số học giả cho rằng Maitreya-nātha là một vị thầy có thật. Mức chắc chắn thấp; nên đọc như câu chuyện biểu tượng về sự kiên trì." }
 draft: false
+heroImage: "/images/posts/the-than-va-vo-truoc-hero-v1.webp"
+heroAlt: "Ngài Thế Thân và Vô Trước là ai? Hai anh em khai sáng Duy thức - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Vô Trước** (Asaṅga) và **Thế Thân** (Vasubandhu) là hai anh em luận sư Ấn Độ khoảng thế kỷ 4–5, được xem là người **khai sáng trường phái Duy thức** (Du-già hành). Vô Trước viết Nhiếp Đại Thừa Luận; Thế Thân viết **Câu Xá Luận**, rồi **Duy Thức Tam Thập Tụng**. Tư tưởng của hai ngài giúp hiểu cách tâm thức xây dựng nên thế giới ta trải nghiệm, rất gần với tâm lý học hiện đại.

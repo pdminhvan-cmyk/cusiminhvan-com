@@ -11,6 +11,8 @@ faq:
   - { q: "Chùa Bái Đính có những kỷ lục gì?", a: "Các kỷ lục thường nêu gồm: tượng Phật bằng đồng lớn, hành lang có 500 tượng La Hán bằng đá, chuông đồng lớn và giếng ngọc lớn. Số liệu cụ thể nên xem như thông tin tham khảo từ tài liệu giới thiệu." }
   - { q: "Chùa Bái Đính của ai?", a: "Chùa là cơ sở tôn giáo do Giáo hội Phật giáo Việt Nam quản lý về mặt tu học; công trình xây dựng và khu du lịch có sự đầu tư của doanh nghiệp tư nhân." }
 draft: false
+heroImage: "/images/posts/chua-bai-dinh-hero-v1.webp"
+heroAlt: "Chùa Bái Đính: lịch sử chùa cổ, quần thể mới và những kỷ lục - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Chùa Bái Đính** ở Gia Viễn, Ninh Bình gồm hai phần: **chùa cổ** trong hang núi gắn với thiền sư Nguyễn Minh Không thời Lý, và **quần thể mới** khởi công 2003, khánh thành 2010, từng đón Đại lễ Vesak Liên Hợp Quốc 2014. Quần thể nổi tiếng vì nhiều kỷ lục về quy mô. Hiểu đúng: kỷ lục nói về công trình, còn giá trị của chùa là nơi học lời Phật dạy.

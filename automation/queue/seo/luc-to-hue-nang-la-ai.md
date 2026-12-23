@@ -11,6 +11,8 @@ faq:
   - { q: "Lục Tổ Huệ Năng có thật không biết chữ?", a: "Theo Pháp Bảo Đàn Kinh, ngài xuất thân nghèo, đốn củi nuôi mẹ, không biết chữ. Câu chuyện nhấn mạnh rằng giác ngộ không phụ thuộc vào học vấn chữ nghĩa." }
   - { q: "Pháp Bảo Đàn Kinh là gì?", a: "Là tập ghi lại các bài giảng và cuộc đời Lục Tổ, do đệ tử Pháp Hải ghi chép. Đây là văn bản duy nhất của Trung Hoa được tôn xưng là kinh dù không phải lời Phật." }
 draft: false
+heroImage: "/images/posts/luc-to-hue-nang-la-ai-hero-v1.webp"
+heroAlt: "Lục Tổ Huệ Năng là ai? Người không biết chữ khai mở Thiền tông - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Huệ Năng** (638-713) là Tổ thứ sáu của Thiền tông Trung Hoa, người làm nên bước ngoặt "đốn ngộ" (giác ngộ tức thời). Xuất thân nghèo khó ở Lĩnh Nam, không biết chữ, ngài nghe Kinh Kim Cang mà ngộ, được Ngũ Tổ Hoằng Nhẫn truyền y bát. Lời dạy của ngài được ghi trong **Pháp Bảo Đàn Kinh**, cốt lõi là: [Phật tánh](/tra-cuu/phat-tanh/) sẵn có trong mỗi người, chỉ cần thấy tâm mình.

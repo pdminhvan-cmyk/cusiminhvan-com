@@ -11,6 +11,8 @@ faq:
   - { q: "Ưng vô sở trụ nhi sanh kỳ tâm nghĩa là gì?", a: "Nghĩa là 'nên không trụ vào đâu mà sinh tâm'. Tâm vẫn hoạt động, vẫn thương, vẫn làm, nhưng không dính mắc vào hình tướng, khen chê, được mất. Theo truyền thống, Lục tổ Huệ Năng khai ngộ khi nghe câu này." }
   - { q: "Tụng kinh Kim Cang có lợi ích gì?", a: "Kinh tự nói người thọ trì, giảng giải được phước lớn. Lợi ích thực tế là thấm dần cái nhìn không chấp trước, giúp sống nhẹ nhàng hơn trước được mất, khen chê." }
 draft: false
+heroImage: "/images/posts/kinh-kim-cang-la-gi-hero-v1.webp"
+heroAlt: "Kinh Kim Cang là gì? Tóm tắt và ý nghĩa cốt lõi - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Kinh Kim Cang** (Kim Cang Bát Nhã Ba La Mật) là bộ kinh Đại thừa ngắn, ghi lại cuộc đối thoại giữa Đức Phật và Tôn giả Tu-bồ-đề về cách giữ tâm của người tu Bồ Tát đạo. Thông điệp cốt lõi: **làm mọi việc lành nhưng không chấp vào tướng** — không bám vào ý niệm "ta", "người", "của ta". Câu nổi tiếng nhất là "ưng vô sở trụ nhi sanh kỳ tâm": nên sinh tâm mà không trụ vào đâu.

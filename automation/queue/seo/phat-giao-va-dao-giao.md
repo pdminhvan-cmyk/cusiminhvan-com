@@ -11,6 +11,8 @@ faq:
   - { q: "Đạo giáo và Đạo Phật có phải là một?", a: "Không. Ở Việt Nam, đạo Phật thường được gọi là Đạo Phật, dễ nhầm với Đạo giáo. Hai tôn giáo khác nguồn gốc và giáo lý, dù có nhiều giao thoa trong văn hoá." }
   - { q: "Thiền tông có chịu ảnh hưởng Đạo giáo không?", a: "Nhiều học giả cho rằng có, nhất là về ngôn ngữ và tinh thần tự nhiên, giản dị. Mức độ ảnh hưởng còn được tranh luận." }
 draft: false
+heroImage: "/images/posts/phat-giao-va-dao-giao-hero-v1.webp"
+heroAlt: "Phật giáo và Đạo giáo khác nhau thế nào? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Phật giáo** khởi nguồn từ **Ấn Độ** (thế kỷ 5–6 TCN), mục tiêu **chấm dứt khổ** bằng tuệ giác **vô ngã**, đạt Niết-bàn. **Đạo giáo** khởi nguồn từ **Trung Hoa**, gồm triết học **Lão – Trang** (sống thuận theo Đạo, vô vi) và **Đạo giáo tôn giáo** (tu luyện, trường sinh, thành tiên). Hai bên **giao thoa nhiều** ở Trung Hoa và Việt Nam nhưng **khác nhau căn bản** về cái tôi, cái chết và mục tiêu tu.

@@ -11,6 +11,8 @@ faq:
   - { q: "Chú Dược Sư là gì?", a: "Là bài thần chú (dhāraṇī) ngắn gắn với Đức Phật Dược Sư, bắt đầu bằng 'Nam mô bạc già phạt đế, bệ sát xã, lũ rô thích lưu ly…'. Chú được trì tụng để giữ tâm chuyên nhất và nhớ đến hạnh nguyện chữa lành của Phật Dược Sư." }
   - { q: "Nên niệm Phật Dược Sư khi nào?", a: "Bất cứ lúc nào, đặc biệt khi bản thân hay người thân đau ốm, hoặc trong ngày vía Phật Dược Sư (30/9 âm lịch theo truyền thống Bắc tông)." }
 draft: false
+heroImage: "/images/posts/cach-niem-phat-duoc-su-hero-v1.webp"
+heroAlt: "Cách niệm Phật Dược Sư: danh hiệu, ý nghĩa và lưu ý - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Niệm Phật Dược Sư** là xưng niệm danh hiệu "Nam mô Dược Sư Lưu Ly Quang Vương Phật", vị Phật được ví như vị thầy thuốc chữa lành thân tâm chúng sinh. Có thể niệm ra tiếng, niệm thầm, hay trì chú Dược Sư, khoảng 10–20 phút mỗi ngày. Ý nghĩa sâu nhất là chữa lành **phiền não** — gốc của khổ — và nuôi tâm an trong lúc bệnh; niệm Phật hỗ trợ tinh thần chứ **không thay thế** việc khám chữa bệnh.

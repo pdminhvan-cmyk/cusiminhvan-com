@@ -11,6 +11,8 @@ faq:
   - { q: "Vị tha có phải là chịu đựng mọi tổn thương không?", a: "Không. Tha thứ là buông oán hận trong lòng mình, không có nghĩa là để người khác tiếp tục làm hại. Người vị tha vẫn có quyền đặt ranh giới và bảo vệ bản thân." }
   - { q: "Làm sao tập lòng vị tha mỗi ngày?", a: "Bắt đầu từ việc nhỏ: lắng nghe trọn vẹn, giúp một người mà không chờ cảm ơn, gửi tâm từ đến một người khó thương trong vài phút mỗi tối." }
 draft: false
+heroImage: "/images/posts/phat-day-ve-long-vi-tha-hero-v1.webp"
+heroAlt: "Lời Phật dạy về lòng vị tha: sống vì người và tha thứ - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Trong tiếng Việt, **vị tha** vừa là sống vì người khác, vừa là rộng lượng tha thứ. Lời Phật dạy về cả hai rất rõ: kinh Từ bi khuyên thương mọi loài như mẹ thương con một; Pháp Cú dạy hận thù chỉ dứt bằng không hận thù; ví dụ cái cưa dạy giữ tâm không oán ngay cả khi bị hại. Vị tha **không phải nhu nhược**, mà là sức mạnh của trái tim tự do.

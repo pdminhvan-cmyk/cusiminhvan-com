@@ -11,6 +11,8 @@ faq:
   - { q: "Hết duyên nghĩa là gì?", a: "Hết duyên là các điều kiện duy trì một mối quan hệ không còn đủ: hoàn cảnh, mong muốn, giá trị của hai người đã đổi khác. Hiểu như vậy giúp chia tay nhẹ nhàng, không oán trách, nhưng cũng không nên dùng chữ hết duyên để né tránh trách nhiệm." }
   - { q: "Duyên phận có phải do kiếp trước quyết định?", a: "Dân gian hay nói vậy. Theo đạo Phật, quá khứ có thể là một trong nhiều điều kiện, nhưng hành động hiện tại như cách ta đối xử, giao tiếp, vun đắp mới là điều quyết định một mối quan hệ có bền hay không." }
 draft: false
+heroImage: "/images/posts/phat-day-ve-duyen-gap-go-hero-v1.webp"
+heroAlt: "Phật dạy về duyên gặp gỡ: tùy duyên tùy phận - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Trong đạo Phật, **duyên** là **điều kiện**, không phải sợi dây định mệnh. Theo **duyên khởi**, mọi cuộc gặp gỡ sinh ra do nhiều điều kiện hợp lại và đổi thay khi điều kiện đổi thay. **Tùy duyên** nghĩa là làm hết phần mình rồi chấp nhận kết quả, không cưỡng cầu, khác hẳn buông xuôi. Hiểu đúng chữ duyên giúp ta trân trọng người đang ở bên, chia tay không oán hận và chủ động **gieo duyên lành**.

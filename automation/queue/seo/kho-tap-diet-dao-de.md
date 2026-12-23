@@ -11,6 +11,8 @@ faq:
   - { q: "Diệt đế được hiểu là gì?", a: "Diệt đế là chân lý về sự chấm dứt khổ, tức Niết-bàn: khi ái được buông bỏ hoàn toàn thì khổ lắng dịu. Diệt ở đây là diệt nguyên nhân khổ, không phải diệt bản thân hay tiêu diệt cuộc sống." }
   - { q: "Đạo đế gồm những gì?", a: "Đạo đế là con đường đưa đến chấm dứt khổ, tức Bát Chánh Đạo: chánh kiến, chánh tư duy, chánh ngữ, chánh nghiệp, chánh mạng, chánh tinh tấn, chánh niệm, chánh định. Tám chi này thường gom thành ba nhóm giới, định, tuệ." }
 draft: false
+heroImage: "/images/posts/kho-tap-diet-dao-de-hero-v1.webp"
+heroAlt: "Khổ, Tập, Diệt, Đạo đế: giải thích chi tiết từng chân lý - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** [Tứ Diệu Đế](/tra-cuu/tu-dieu-de/) gồm bốn chân lý: **Khổ đế** (khổ có mặt), **Tập đế** (khổ có nguyên nhân, chủ yếu là ái), **Diệt đế** (khổ có thể chấm dứt, tức Niết-bàn) và **Đạo đế** (con đường chấm dứt khổ, tức Bát Chánh Đạo). Cấu trúc này giống cách một thầy thuốc làm việc: nhận diện bệnh, tìm nguyên nhân, xác định có thể khỏi, và kê phương thuốc.

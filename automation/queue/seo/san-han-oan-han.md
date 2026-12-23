@@ -11,6 +11,8 @@ faq:
   - { q: "Oán hận khác giận dữ thế nào?", a: "Giận dữ thường bùng lên rồi tắt. Oán hận là cơn giận được nuôi lâu, nhắc đi nhắc lại trong đầu, có khi kéo dài nhiều năm. Kinh Pháp Cú nói người cứ nghĩ 'nó mắng tôi, đánh tôi' thì hận thù không nguôi." }
   - { q: "Buông oán hận có phải là chấp nhận bất công?", a: "Không. Buông oán hận là không để cơn hận tiếp tục làm khổ mình, không phải bỏ qua đúng sai. Bạn vẫn có thể bảo vệ bản thân, đặt ranh giới, dùng pháp luật khi cần, nhưng làm điều đó với tâm sáng suốt." }
 draft: false
+heroImage: "/images/posts/san-han-oan-han-hero-v1.webp"
+heroAlt: "Sân hận và oán hận là gì? Vì sao ôm hận làm khổ chính mình - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Sân hận** là tâm chống đối, ghét bỏ; **oán hận** là cơn giận được nuôi lâu dài. Phật giáo xem [sân](/tra-cuu/san/) là một trong **ba độc**, gây khổ cho người mang nó trước tiên. Kinh Pháp Cú dạy: hận thù không thể dập tắt bằng hận thù, chỉ có **lòng từ** mới dập tắt được. Buông hận không phải là chấp nhận bất công, mà là thôi tự đốt mình bằng ngọn lửa ấy.

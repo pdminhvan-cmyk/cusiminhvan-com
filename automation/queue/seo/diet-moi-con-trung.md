@@ -10,6 +10,8 @@ faq:
   - { q: "Giết muỗi để phòng sốt xuất huyết có tội không?", a: "Về giới, cố ý giết vẫn là sát sinh. Nhưng bảo vệ sức khỏe gia đình là trách nhiệm chính đáng. Nên ưu tiên phòng ngừa: dọn nước đọng, ngủ màn, dùng lưới chắn, kem xua muỗi, để giảm tối đa việc phải giết." }
   - { q: "Vô tình giẫm chết kiến có tội không?", a: "Không phạm giới sát vì không có ý giết. Đức Phật dạy nghiệp chính là tác ý. Tuy vậy, nên đi đứng cẩn thận, chú ý xung quanh, đó là cách nuôi lòng từ và chánh niệm." }
 draft: false
+heroImage: "/images/posts/diet-moi-con-trung-hero-v1.webp"
+heroAlt: "Phật tử có được diệt mối, muỗi, gián không? Giới sát và đời thực - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Cố ý diệt mối, muỗi, gián vẫn là sát sinh** theo giới thứ nhất, vì giới áp dụng cho mọi loài có sự sống. Nhưng nghiệp nặng nhẹ tùy tâm và hoàn cảnh, và Phật tử tại gia cũng có trách nhiệm bảo vệ sức khỏe, nhà cửa. Cách tốt nhất là **phòng ngừa, xua đuổi** trước; khi bắt buộc phải xử lý, hãy làm với ý thức, không ác tâm, rồi sám hối và làm việc thiện bù đắp.

@@ -10,6 +10,8 @@ faq:
   - { q: "Vì sao tháp chùa thường có số tầng lẻ?", a: "Tháp thường có 3, 5, 7, 9 hoặc 13 tầng. Số lẻ được xem là số dương, tượng trưng cho sự phát triển đi lên trong quan niệm Á Đông. Có nơi gắn số tầng với các tầng tu chứng, nhưng đây là diễn giải biểu tượng, không phải quy định kinh điển." }
   - { q: "Tháp chùa có phải là mộ không?", a: "Có hai loại: bảo tháp thờ xá-lợi Phật hoặc kinh sách, và tháp mộ (tháp tổ) chứa di cốt các vị sư đã viên tịch. Vườn tháp phía sau chùa chủ yếu là tháp mộ." }
 draft: false
+heroImage: "/images/posts/thap-trong-chua-viet-hero-v1.webp"
+heroAlt: "Tháp trong chùa Việt: bảo tháp, tháp mộ và ý nghĩa - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tháp chùa** (bảo tháp, phù đồ) bắt nguồn từ **stūpa** Ấn Độ, nơi tôn trí [xá-lợi](/tra-cuu/xa-loi/) của Đức Phật sau khi ngài nhập Niết-bàn. Ở Việt Nam có hai loại chính: **bảo tháp** thờ xá-lợi, kinh, tượng; và **tháp mộ** chứa di cốt các vị sư. Tháp là biểu tượng tưởng niệm và nhắc nhở về con đường giác ngộ, không phải nơi cầu xin.

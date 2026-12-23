@@ -11,6 +11,8 @@ faq:
   - { q: "Vì sao Phật tôn kính Pháp?", a: "Kinh Tương Ưng kể rằng sau khi giác ngộ, Đức Phật suy nghĩ nên tôn kính ai và quyết định tôn kính chính Pháp mà Ngài đã chứng ngộ (tóm ý). Điều này cho thấy Pháp là chỗ nương tựa cao nhất." }
   - { q: "Câu hỏi này có quan trọng với việc tu không?", a: "Nó giúp hiểu đúng thái độ: không thần thánh hóa người, mà nương tựa vào sự thật. Đức Phật dặn hãy lấy Pháp làm hải đảo, làm chỗ nương tựa." }
 draft: false
+heroImage: "/images/posts/phat-va-phap-cai-nao-co-truoc-hero-v1.webp"
+heroAlt: "Phật và Pháp cái nào có trước? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Câu trả lời phụ thuộc vào nghĩa của chữ "Pháp". Nếu Pháp là **chân lý** (như [duyên khởi](/tra-cuu/duyen-khoi/)), thì Pháp có trước: kinh nói dù Như Lai xuất hiện hay không, quy luật ấy vẫn thường trú (tóm ý). Nếu Pháp là **lời dạy**, thì Phật có trước vì Ngài giác ngộ rồi mới giảng. Đức Phật là người khám phá và chỉ đường, không phải người tạo ra chân lý.

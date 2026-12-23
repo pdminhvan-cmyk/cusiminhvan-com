@@ -11,6 +11,8 @@ faq:
   - { q: "Tâm có phải là quả tim không?", a: "Không. Trong Phật giáo, tâm (citta, mano) chỉ khả năng biết, cảm nhận, suy nghĩ, ý định. Đây là khái niệm về tinh thần, không phải cơ quan trong lồng ngực." }
   - { q: "Làm sao để tu tâm mỗi ngày?", a: "Quan sát ý nghĩ trước khi nói, làm; tập chánh niệm vài phút mỗi ngày; thay ý nghĩ bất thiện bằng ý nghĩ thiện; và tối về nhìn lại tâm trong ngày." }
 draft: false
+heroImage: "/images/posts/phat-day-ve-chu-tam-hero-v1.webp"
+heroAlt: "Phật dạy về chữ tâm: 'tâm dẫn đầu các pháp' hiểu thế nào - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Lời Phật dạy về **chữ tâm** nổi tiếng nhất là câu mở đầu Pháp Cú: "Ý dẫn đầu các pháp". Ý định trong tâm đi trước, quyết định lời nói và hành động, nên quyết định khổ hay vui theo sau. Đây không phải lời khuyên "chỉ cần tâm tốt là đủ", mà là chỉ ra chỗ bắt đầu: muốn đổi đời sống thì bắt đầu từ việc thấy và chuyển hóa tâm.

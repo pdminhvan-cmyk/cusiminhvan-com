@@ -11,6 +11,8 @@ faq:
   - { q: "Tứ Diệu Đế và Bát Chánh Đạo liên quan thế nào?", a: "Bát Chánh Đạo chính là sự thật thứ tư (Đạo đế) trong Tứ Diệu Đế: con đường tám chi phần dẫn đến chấm dứt khổ." }
   - { q: "Vì sao gọi là 'diệu' đế?", a: "Pāḷi là ariya-sacca, 'sự thật của bậc Thánh' hoặc 'sự thật cao quý'. Bản Hán dịch là Thánh đế; người Việt quen gọi Tứ Diệu Đế, nghĩa là bốn sự thật mầu nhiệm, cao quý." }
 draft: false
+heroImage: "/images/posts/tu-dieu-de-la-gi-hero-v1.webp"
+heroAlt: "Tứ Diệu Đế là gì? Khổ, Tập, Diệt, Đạo giải thích dễ hiểu - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tứ Diệu Đế** là bốn sự thật mà Đức Phật giảng trong bài pháp đầu tiên: **Khổ** (đời sống có bất toại nguyện), **Tập** (nguyên nhân là tham ái), **Diệt** (khổ có thể chấm dứt) và **Đạo** (con đường chấm dứt khổ là Bát Chánh Đạo). Cấu trúc này giống một bác sĩ: chẩn đoán bệnh, tìm nguyên nhân, xác nhận có thể khỏi, kê phác đồ. Mọi giáo lý Phật giáo khác đều xoay quanh bốn sự thật này.

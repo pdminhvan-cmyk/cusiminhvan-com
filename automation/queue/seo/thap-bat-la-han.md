@@ -10,6 +10,8 @@ faq:
   - { q: "18 vị La Hán có thật không?", a: "Một số vị như Tân-đầu-lô Phả-la-đọa, La-hầu-la, Bán-thác-ca có tên trong kinh điển sơ kỳ và nhiều khả năng là nhân vật lịch sử thuộc Tăng đoàn thời Đức Phật. Còn việc các vị 'trụ thế' sống mãi và danh sách 18 vị là truyền thống hình thành về sau, mức chắc chắn lịch sử thấp." }
   - { q: "Truyền thuyết 18 La Hán là 18 tên cướp có đúng không?", a: "Đây là truyện dân gian kể 18 tên cướp được Phật cảm hóa rồi tu thành La Hán. Không có trong kinh điển. Có thể hiểu như một câu chuyện ngụ ngôn: ai cũng có thể thay đổi nếu biết quay đầu." }
 draft: false
+heroImage: "/images/posts/thap-bat-la-han-hero-v1.webp"
+heroAlt: "Thập bát La Hán là ai? 18 vị La Hán trong chùa Việt - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Thập bát La Hán** là 18 vị [A-la-hán](/tra-cuu/a-la-han/), bậc thánh đã đoạn tận phiền não, được tôn kính trong Phật giáo Bắc truyền. Gốc là **16 vị La Hán** được truyền thống cho là ở lại đời hộ trì chánh pháp; người Trung Hoa thêm hai vị thành 18. Tượng La Hán trong chùa Việt mang nhiều dáng vẻ đời thường, nhắc rằng bậc thánh từng là người bình thường biết tu tập.

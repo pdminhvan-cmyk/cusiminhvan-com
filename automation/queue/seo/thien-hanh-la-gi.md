@@ -12,6 +12,8 @@ faq:
   - { q: "Thiền hành có tốt cho sức khỏe không?", a: "Đi bộ nhẹ vốn có lợi cho tuần hoàn và tiêu hóa. Một số nghiên cứu nhỏ cho thấy đi bộ chánh niệm có thể giúp giảm căng thẳng. Tuy nhiên thiền hành không phải phương pháp chữa bệnh; mục đích chính là rèn tâm." }
   - { q: "Đi thiền ở đâu cũng được không?", a: "Được, miễn an toàn: hành lang, sân nhà, công viên, đường từ bãi xe vào công ty. Không nên tập kiểu đi rất chậm ở nơi đông xe cộ; khi đó chỉ cần đi bình thường nhưng biết rõ từng bước." }
 draft: false
+heroImage: "/images/posts/thien-hanh-la-gi-hero-v1.webp"
+heroAlt: "Thiền hành là gì? Cách đi thiền đơn giản cho người bận rộn - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Thiền hành** là thực tập **chánh niệm khi đi**: biết rõ từng bước chân, cảm giác bàn chân chạm đất, phối hợp nhẹ với hơi thở. Nó bắt nguồn từ **kinh hành** thời Đức Phật và được kinh Niệm Xứ nhắc đến. Yếu chỉ: **biết rõ, không vội, nhẹ nhàng đưa tâm về**. Người bận rộn có thể tập 5 phút mỗi ngày trên những đoạn đường quen thuộc mà không cần thời gian riêng.

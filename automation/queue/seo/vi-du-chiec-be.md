@@ -10,6 +10,8 @@ faq:
   - { q: "Pháp còn phải bỏ huống là phi pháp nghĩa là gì?", a: "Nghĩa là ngay cả giáo pháp đúng đắn cũng chỉ là phương tiện để qua sông khổ đau, không nên bám chấp vào nó như mục đích; huống gì những điều sai trái. Không có nghĩa là vứt bỏ giáo pháp khi chưa qua sông." }
   - { q: "Ví dụ con rắn dạy gì?", a: "Người học pháp chỉ để tranh luận hay khoe khoang giống như người bắt rắn nắm đằng đuôi, bị rắn quay lại cắn. Học pháp đúng là để hiểu ý nghĩa và thực hành, như người bắt rắn bằng gậy chạc ba kẹp đúng cổ rắn." }
 draft: false
+heroImage: "/images/posts/vi-du-chiec-be-hero-v1.webp"
+heroAlt: "Ví dụ chiếc bè: pháp còn phải bỏ huống là phi pháp - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Kinh **Ví Dụ Con Rắn** (Trung Bộ 22) có hai hình ảnh nổi tiếng. **Con rắn**: học pháp sai mục đích (để tranh luận, khoe khoang) như **bắt rắn đằng đuôi**, sẽ bị cắn. **Chiếc bè**: giáo pháp như **chiếc bè để qua sông**, qua rồi thì **không vác bè trên vai**. Từ đây có câu **"pháp còn phải bỏ, huống là phi pháp"**: đừng bám chấp ngay cả vào điều đúng. Bài này tóm ý, không trích nguyên văn.

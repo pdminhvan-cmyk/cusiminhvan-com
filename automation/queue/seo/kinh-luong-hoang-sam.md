@@ -11,6 +11,8 @@ faq:
   - { q: "Tụng Lương Hoàng Sám có tác dụng gì?", a: "Giúp người tụng nhìn lại lỗi lầm, phát nguyện sửa đổi, nuôi lòng từ bi với mọi chúng sinh. Truyền thống tin có ích cho người đã mất; điều chắc chắn hơn là lợi ích cho tâm người tụng." }
   - { q: "Lương Hoàng Sám có xoá được tội không?", a: "Không theo nghĩa xoá sổ. Phật giáo dạy nghiệp đã làm vẫn có hệ quả; sám hối giúp không tái phạm, làm việc thiện, và chuyển hướng dòng tâm thức. Không nên hiểu là mua sự tha thứ." }
 draft: false
+heroImage: "/images/posts/kinh-luong-hoang-sam-hero-v1.webp"
+heroAlt: "Lương Hoàng Sám là gì? Nguồn gốc và ý nghĩa sám hối - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Lương Hoàng Sám** (Từ Bi Đạo Tràng Sám Pháp) là **nghi văn sám hối 10 quyển** của Phật giáo Trung Hoa, tương truyền ra đời thời **Lương Vũ Đế** (thế kỷ 6). Đây **không phải kinh do Phật thuyết**, mà là văn bản nghi lễ tổng hợp từ nhiều kinh. Truyện **hoàng hậu Hy thị hoá rắn** là **truyền thuyết**. Ý nghĩa thật của **[sám hối](/tra-cuu/sam-hoi/)**: nhìn lại lỗi lầm, **phát nguyện sửa đổi**, không phải "xoá tội".

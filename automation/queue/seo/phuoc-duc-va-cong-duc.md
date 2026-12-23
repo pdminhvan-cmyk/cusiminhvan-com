@@ -11,6 +11,8 @@ faq:
   - { q: "Công đức vô lượng nghĩa là gì?", a: "Là cách nói trong kinh Đại thừa về giá trị lớn không đo đếm được của một hành động thiện làm với tâm rộng mở. Không nên hiểu như một con số tích lũy để đổi lấy phần thưởng." }
   - { q: "Xây chùa, cúng dường có phải là công đức không?", a: "Theo cách phân biệt của Thiền tông, đó trước hết là phước đức. Nó trở thành công đức khi người làm thấy rõ tâm mình, buông được sự dính mắc vào việc mình đã làm." }
 draft: false
+heroImage: "/images/posts/phuoc-duc-va-cong-duc-hero-v1.webp"
+heroAlt: "Phước đức và công đức khác nhau thế nào? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Phước đức** là những kết quả tốt đẹp đến từ việc làm lành hướng ra bên ngoài — bố thí, giúp người, cúng dường — đem lại hoàn cảnh thuận lợi trong đời. **Công đức** là phẩm chất nội tâm có được nhờ tu tập — bớt tham sân si, thêm trí tuệ, từ bi — đưa đến giải thoát. Hai thứ không đối lập: làm phước với tâm không dính mắc thì phước trở thành công đức.

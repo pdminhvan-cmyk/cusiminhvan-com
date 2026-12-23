@@ -11,6 +11,8 @@ faq:
   - { q: "Tự tứ tăng nghĩa là gì?", a: "Là cách gọi chư Tăng vào ngày Tự tứ, khi các vị vừa hoàn tất ba tháng an cư tu tập. Kinh Vu Lan dạy cúng dường chư Tăng ngày này để báo hiếu cha mẹ, vì đây là lúc Tăng đoàn thanh tịnh và hòa hợp." }
   - { q: "Người tại gia có làm Tự tứ được không?", a: "Không có nghi thức chính thức cho người tại gia, nhưng tinh thần Tự tứ rất dễ áp dụng: định kỳ mời người thân, đồng nghiệp góp ý chân thành cho mình và lắng nghe mà không tự vệ." }
 draft: false
+heroImage: "/images/posts/tu-tu-la-gi-hero-v1.webp"
+heroAlt: "Tự tứ là gì? Ngày Tự tứ cuối mùa an cư - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tự tứ** (pavāraṇā) là nghi thức cuối ba tháng [an cư](/tra-cuu/an-cu/), khi mỗi vị tu sĩ thỉnh cầu cả Tăng chúng chỉ ra lỗi lầm của mình, dựa trên những gì đã thấy, đã nghe hoặc nghi ngờ. Ở Bắc tông Việt Nam, ngày Tự tứ thường trùng rằm tháng Bảy, gắn với **lễ Vu Lan**. Nghi thức này là bài học sâu sắc về sự khiêm tốn và tinh thần cầu tiến: chủ động mời người khác góp ý để sửa mình.

@@ -10,6 +10,8 @@ faq:
   - { q: "Cả câu 'chiếu kiến ngũ uẩn giai không, độ nhất thiết khổ ách' nghĩa là gì?", a: "Câu này trong Bát Nhã Tâm Kinh nói Bồ-tát Quán Tự Tại khi thực hành trí tuệ sâu xa, soi thấy năm uẩn đều không, nên vượt qua mọi khổ ách. Ý chính: thấy rõ thân tâm không có cái tôi cố định thì khổ được giải tỏa." }
   - { q: "Ngũ uẩn giai không có phải là hư vô, chẳng có gì không?", a: "Không phải. Thân tâm vẫn vận hành, vẫn có cảm xúc, suy nghĩ. 'Không' chỉ là không có bản chất cố định riêng biệt. Kinh còn nói 'sắc chẳng khác Không, Không chẳng khác sắc' để tránh hiểu thành hư vô." }
 draft: false
+heroImage: "/images/posts/ngu-uan-giai-khong-hero-v1.webp"
+heroAlt: "'Chiếu kiến ngũ uẩn giai không' nghĩa là gì? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** "**Chiếu kiến ngũ uẩn giai không, độ nhất thiết khổ ách**" là câu mở đầu Bát Nhã Tâm Kinh: Bồ-tát [Quán Tự Tại](/tra-cuu/quan-the-am/) dùng trí tuệ sâu xa **soi thấy năm uẩn đều Không**, nên **vượt qua mọi khổ ách**. "Không" ở đây nghĩa là **không có tự tính cố định**, do duyên hợp và luôn đổi thay, chứ không phải hư vô. Thấy vậy thì bớt bám vào cái tôi, và khổ đau được nới lỏng.

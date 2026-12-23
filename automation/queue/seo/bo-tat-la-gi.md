@@ -11,6 +11,8 @@ faq:
   - { q: "Có những vị Bồ tát nào?", a: "Phổ biến ở Việt Nam: Quán Thế Âm (bi), Văn Thù (trí), Phổ Hiền (hạnh), Địa Tạng (nguyện), Di Lặc (Phật tương lai), Đại Thế Chí (cùng Quán Thế Âm hầu Phật A-di-đà)." }
   - { q: "Người thường có thể làm Bồ tát không?", a: "Theo Đại thừa, ai phát Bồ-đề tâm và thực hành vì lợi ích của người khác đều đang đi trên con đường Bồ tát. Bồ tát không chỉ là các vị trên điện thờ." }
 draft: false
+heroImage: "/images/posts/bo-tat-la-gi-hero-v1.webp"
+heroAlt: "Bồ tát là gì? Các vị Bồ tát và kinh Bồ tát - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Bồ tát** (*bodhisattva*, "chúng sinh hướng đến giác ngộ") là người đã **phát nguyện thành Phật để giúp mọi chúng sinh**, và đang thực hành sáu ba-la-mật. Trong kinh Nguyên thuỷ, chữ này chủ yếu chỉ Đức Phật trước khi thành đạo; trong Đại thừa, nó trở thành lý tưởng cho mọi người. Các vị Bồ tát quen thuộc như Quán Thế Âm, Văn Thù, Phổ Hiền, Địa Tạng là **hình mẫu phẩm chất** để học theo.

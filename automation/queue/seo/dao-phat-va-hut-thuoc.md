@@ -11,6 +11,8 @@ faq:
   - { q: "Người tu hành có được hút thuốc không?", a: "Người xuất gia sống theo giới luật nghiêm hơn và là hình ảnh cho người khác noi theo, nên hút thuốc bị xem là không phù hợp với oai nghi. Ngoài ra, khói thuốc hại cho chính mình và người xung quanh." }
   - { q: "Muốn bỏ thuốc lá thì bắt đầu từ đâu?", a: "Chánh niệm giúp nhận ra cơn thèm và để nó trôi qua thay vì phản ứng ngay. Nhưng nghiện nicotine là vấn đề sức khỏe thật sự; hãy tìm đến người thân, bác sĩ hoặc cơ sở y tế gần nhất để được hỗ trợ." }
 draft: false
+heroImage: "/images/posts/dao-phat-va-hut-thuoc-hero-v1.webp"
+heroAlt: "Phật tử có được hút thuốc không? Giới thứ năm và cà phê - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Năm giới** không nhắc đích danh thuốc lá, nên Phật tử hút thuốc không "mất quy y". Nhưng giới thứ năm nhắm đến mọi chất gây nghiện làm mờ tâm và hại thân, còn giới thứ nhất dạy không gây hại, kể cả hại người hít khói thụ động. Vì vậy đạo Phật **khuyến khích bỏ thuốc**. Cà phê, trà thì không làm say nên **không phạm giới**, chỉ cần dùng có chừng mực.

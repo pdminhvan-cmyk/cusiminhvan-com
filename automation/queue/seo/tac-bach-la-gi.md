@@ -11,6 +11,8 @@ faq:
   - { q: "Ai nên đọc lời tác bạch?", a: "Thường là đại diện gia đình, đại diện ban hộ tự hoặc người được giao trong buổi lễ. Người đọc nên mặc áo tràng hoặc trang phục kín đáo, quỳ hoặc đứng chắp tay tùy nghi thức." }
   - { q: "Tác bạch cúng dường trai tăng 49 ngày cho mẹ nói gì?", a: "Nên nêu ngắn gọn: lời đảnh lễ chư Tăng, giới thiệu gia đình, lý do (tuần 49 ngày của mẹ), lời cúng dường và lời nguyện hồi hướng công đức cho mẹ, cuối cùng là lời cảm niệm. Bài viết có mẫu tham khảo." }
 draft: false
+heroImage: "/images/posts/tac-bach-la-gi-hero-v1.webp"
+heroAlt: "Tác bạch là gì? Cách đọc lời tác bạch cúng dường, thỉnh pháp - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tác bạch** là lời thưa trình trang trọng trước chư Tăng hoặc Tam Bảo. Gốc từ Luật tạng, nơi tác bạch là lời đề nghị trong các buổi họp của Tăng đoàn. Ngày nay Phật tử dùng tác bạch khi cúng dường trai tăng, thỉnh pháp, cảm tạ, dâng y. Lời tác bạch không phải kinh; nên ngắn gọn, chân thành, đủ ba ý: kính lễ, trình bày lý do, phát nguyện.

@@ -10,6 +10,8 @@ faq:
   - { q: "Người hiền gặp nạn có phải do nghiệp cũ không?", a: "Không phải mọi chuyện đều do nghiệp cũ. Kinh Sivaka dạy cảm thọ có thể do mật, đàm, gió, thời tiết, bất cẩn, tác động từ bên ngoài, hoặc do nghiệp. Đổ hết cho nghiệp cũ là hiểu sai và dễ thành vô cảm với người đang khổ." }
   - { q: "Nhân quả có phải là sự trừng phạt không?", a: "Không. Đạo Phật không có đấng nào xét xử và trừng phạt. Nhân quả là quy luật: hành động có chủ ý tạo khuynh hướng và hệ quả tương ứng, giống hạt giống gặp đủ điều kiện thì nảy mầm." }
 draft: false
+heroImage: "/images/posts/nhan-qua-co-cong-bang-khong-hero-v1.webp"
+heroAlt: "Luật nhân quả có công bằng không? Vì sao người ác vẫn sung sướng - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Luật nhân quả** trong đạo Phật không phải cán cân thưởng phạt tức thời, nên nhìn trong một thời điểm sẽ thấy "không công bằng". Kinh dạy nghiệp có lúc chín nhanh, có lúc chín chậm, và nhiều chuyện xảy ra do điều kiện khác chứ không chỉ do nghiệp. Hiểu đúng giúp ta bớt oán trách, không vô cảm với người khổ, và tập trung vào việc tạo nhân lành ngay bây giờ.

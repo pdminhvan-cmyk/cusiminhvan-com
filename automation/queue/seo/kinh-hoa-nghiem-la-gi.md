@@ -11,6 +11,8 @@ faq:
   - { q: "Mười đại nguyện Phổ Hiền là gì?", a: "Là kính lễ chư Phật, khen ngợi Như Lai, rộng tu cúng dường, sám hối nghiệp chướng, tùy hỷ công đức, thỉnh Phật thuyết pháp, thỉnh Phật ở đời, thường học theo Phật, hằng thuận chúng sinh và hồi hướng khắp tất cả." }
   - { q: "Kinh Hoa Nghiêm có bao nhiêu bản dịch?", a: "Hán tạng có ba bản chính: bản 60 quyển (ngài Phật Đà Bạt Đà La dịch), bản 80 quyển (ngài Thật Xoa Nan Đà dịch) và bản 40 quyển chỉ gồm phẩm Nhập Pháp Giới (ngài Bát Nhã dịch). Tiếng Việt có bản dịch của HT. Thích Trí Tịnh." }
 draft: false
+heroImage: "/images/posts/kinh-hoa-nghiem-la-gi-hero-v1.webp"
+heroAlt: "Kinh Hoa Nghiêm là gì? Phẩm Nhập Pháp Giới và hạnh Phổ Hiền - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Kinh Hoa Nghiêm** là một trong những bộ kinh Đại thừa đồ sộ nhất, trình bày thế giới như một **mạng lưới nương tựa lẫn nhau**: một chứa tất cả, tất cả trong một. Phẩm cuối, **Nhập Pháp Giới**, kể hành trình Thiện Tài đi học với 53 vị thầy thuộc đủ mọi nghề nghiệp, kết thúc với **mười đại nguyện Phổ Hiền**. Kinh dạy rằng tu tập là biến hiểu biết thành hành động phục vụ, ngay giữa đời.

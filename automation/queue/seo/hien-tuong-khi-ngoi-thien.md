@@ -11,6 +11,8 @@ faq:
   - { q: "Ngồi thiền bị chóng mặt, khó thở thì làm gì?", a: "Mở mắt, thở bình thường, không cố điều khiển hơi thở, đổi sang tư thế thoải mái hoặc đứng dậy đi chậm. Nếu chóng mặt, khó thở, đau ngực lặp lại hoặc kèm triệu chứng khác, hãy tìm đến người thân, bác sĩ hoặc cơ sở y tế gần nhất." }
   - { q: "Vì sao ngồi thiền hay bị giật mình?", a: "Giật mình thường xảy ra khi ta sắp ngủ gật: não chuyển trạng thái, cơ co giật đột ngột, giống giật mình lúc chợp mắt. Đó là dấu hiệu tâm đang chìm vào hôn trầm, nên ngồi thẳng lưng, mở mắt hé, hoặc thiền đi một lúc." }
 draft: false
+heroImage: "/images/posts/hien-tuong-khi-ngoi-thien-hero-v1.webp"
+heroAlt: "Ngồi thiền bị rung lắc, chảy nước mắt, chóng mặt: hiểu đúng - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Ngồi thiền bị **rung lắc, chảy nước mắt, chảy nước miếng, chóng mặt, giật mình** phần lớn là phản ứng bình thường của thân khi thả lỏng, khi tư thế chưa đúng hoặc khi tâm sắp rơi vào buồn ngủ. Đây không phải điềm báo hay năng lực đặc biệt. Cách xử lý chung: ghi nhận, không bám, chỉnh tư thế, thở tự nhiên; nếu khó chịu kéo dài thì dừng và đi khám.

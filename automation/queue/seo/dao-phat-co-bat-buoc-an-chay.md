@@ -11,6 +11,8 @@ faq:
   - { q: "Phật tử có được ăn cá chép không?", a: "Kinh không có điều cấm riêng về cá chép. Kiêng cá chép ngày ông Công ông Táo là tín ngưỡng dân gian (cá chép hóa rồng chở Táo quân), không phải giới luật Phật giáo." }
   - { q: "Ăn chay có phải là tu không?", a: "Ăn chay là cách nuôi lòng từ, giảm sát hại; nhưng tu chính là giữ giới, thiền định, trí tuệ. Người ăn chay mà nóng giận, nói ác thì chưa phải là tu tốt." }
 draft: false
+heroImage: "/images/posts/dao-phat-co-bat-buoc-an-chay-hero-v1.webp"
+heroAlt: "Đạo Phật có bắt buộc ăn chay không? Vì sao có nơi ăn mặn - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Đạo Phật **không bắt buộc mọi Phật tử ăn chay**. [Năm giới](/tra-cuu/ngu-gioi/) cấm **giết hại**, không cấm ăn thịt. Truyền thống **Nam tông** (Thái Lan, Myanmar, Sri Lanka, Khmer) cho phép ăn thịt cá "thanh tịnh" theo ba điều kiện; **Bắc tông** ở Việt Nam, Trung Hoa, Hàn Quốc thì tăng ni **ăn chay trường** dựa vào kinh Đại thừa. Ăn chay là cách tốt để nuôi lòng từ, nhưng không phải thước đo duy nhất của người tu.

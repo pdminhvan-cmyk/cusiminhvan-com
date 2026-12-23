@@ -11,6 +11,8 @@ faq:
   - { q: "Giới định tuệ liên hệ thế nào với Bát Chánh Đạo?", a: "Kinh Trung Bộ 44 xếp chánh ngữ, chánh nghiệp, chánh mạng vào giới; chánh tinh tấn, chánh niệm, chánh định vào định; chánh kiến, chánh tư duy vào tuệ." }
   - { q: "Người tại gia tập giới định tuệ thế nào?", a: "Giữ năm giới làm nền, mỗi ngày dành ít phút thiền tập để tâm lắng, và học hiểu giáo lý rồi quan sát nó trong đời sống. Ba việc làm song song, không cần chờ xong việc này mới làm việc kia." }
 draft: false
+heroImage: "/images/posts/tam-vo-lau-hoc-hero-v1.webp"
+heroAlt: "Tam vô lậu học giới định tuệ là gì? Ba trụ cột của đường tu - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tam vô lậu học** là ba môn học dẫn đến chỗ dứt sạch phiền não: **giới** (sống đúng đắn qua thân và lời), **định** (tâm vững, tập trung), **tuệ** (thấy rõ vô thường, khổ, vô ngã). Ba học nâng đỡ nhau như ba chân của cái kiềng: giới giúp tâm không hối hận nên dễ định, định giúp tâm sáng nên tuệ sinh. Đây là khung tổng quát của toàn bộ Bát Chánh Đạo.

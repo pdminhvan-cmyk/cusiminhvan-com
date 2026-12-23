@@ -11,6 +11,8 @@ faq:
   - { q: "Có bao nhiêu phúc lành trong kinh?", a: "Truyền thống Nam tông đếm 38 phúc lành, từ không gần kẻ ác đến tâm an ổn, vô sầu. Cách đếm có thể khác nhau chút ít tùy bản chú giải." }
   - { q: "Người không theo Phật giáo đọc Kinh Hạnh Phúc được không?", a: "Rất nên. Bài kinh gần như một bản hướng dẫn sống tốt: chọn bạn, học hỏi, chăm sóc gia đình, làm việc lương thiện, giữ tâm bình an." }
 draft: false
+heroImage: "/images/posts/kinh-hanh-phuc-hero-v1.webp"
+heroAlt: "Kinh Hạnh Phúc (Điềm Lành): 38 phúc lành cho người tại gia - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Kinh Hạnh Phúc** (Maṅgala Sutta, còn gọi Kinh Điềm Lành) là bài kinh Pāli ngắn, trong đó Đức Phật trả lời câu hỏi: đâu là phúc lành cao nhất? Câu trả lời không phải bùa may hay điềm báo, mà là **38 điều sống tốt**: không gần kẻ ác, gần người trí, học hỏi, hiếu kính cha mẹ, làm việc lương thiện, giữ tâm an. Đây là bài kinh rất được tụng trong truyền thống Nam tông.

@@ -11,6 +11,8 @@ faq:
   - { q: "Tắm Phật tại nhà như thế nào?", a: "Đặt tượng Phật đản sanh nhỏ trong một chậu sạch, dùng nước thơm (nước sạch pha hoa) múc dội nhẹ lên tượng ba lần, vừa dội vừa nguyện gột rửa tham, sân, si trong tâm mình. Không có tượng thì không bắt buộc làm nghi thức này." }
   - { q: "Tắm Phật có ý nghĩa gì?", a: "Tắm Phật nhắc lại truyền thuyết chín rồng phun nước tắm cho thái tử lúc đản sinh. Ý nghĩa thực hành là soi lại và làm sạch tâm mình; nước không có phép màu và nghi thức không đem lại may rủi." }
 draft: false
+heroImage: "/images/posts/cach-mung-phat-dan-tai-nha-hero-v1.webp"
+heroAlt: "Cách mừng Phật Đản tại nhà: bàn thờ, hoa, tắm Phật - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Mừng **Phật Đản** (rằm tháng Tư âm lịch, năm 2027 là **20/05**) tại nhà rất đơn giản: **dọn bàn thờ**, **cắm hoa**, thắp đèn, có thể làm **lễ tắm Phật** với tượng Phật đản sanh, tụng một bài kinh ngắn hoặc ngồi thiền, rồi **làm một việc thiện**. Ý nghĩa thật không nằm ở mâm cỗ mà ở việc nhớ lời Phật dạy và sống tử tế hơn.

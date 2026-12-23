@@ -11,6 +11,8 @@ faq:
   - { q: "Bài học chính của truyện là gì?", a: "Lòng từ không chỉ cho bản thân hay người thân mà cho cả kẻ yếu nhất; người lãnh đạo chân chính chịu thiệt về mình để bảo vệ người khác; và lòng từ có thể chuyển hóa cả người có quyền lực." }
   - { q: "Câu 'thân cận nai Nigrodha' nghĩa là gì?", a: "Kệ trong truyện khuyên nên theo nai Nigrodha, chớ theo nai Sākha; nghĩa là nên gần người có lòng từ và trí tuệ, dù cuộc sống bên họ có thể khó khăn hơn." }
 draft: false
+heroImage: "/images/posts/tien-than-nai-chua-hero-v1.webp"
+heroAlt: "Chuyện tiền thân nai chúa Nigrodha: lòng từ cứu cả bầy - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Chuyện tiền thân nai chúa Nigrodha** (Jātaka 12) kể Bồ-tát là nai chúa, xin chết thay một nai mẹ mang thai. Nhà vua đi săn cảm động, tha cho nai chúa, rồi theo lời xin của nai, tha cho mọi loài thú, chim, cá. Truyện ca ngợi [lòng từ](/tra-cuu/tu-bi/) không phân biệt và tinh thần lãnh đạo dám chịu thiệt. Đây là truyện ngụ ngôn, giàu ý nghĩa về [bất sát sanh](/tra-cuu/bat-sat-sanh/).

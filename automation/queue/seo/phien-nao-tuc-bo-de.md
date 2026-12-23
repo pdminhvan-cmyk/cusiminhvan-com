@@ -11,6 +11,8 @@ faq:
   - { q: "Phiền não tức Bồ-đề và 'phiền não vô tận thệ nguyện đoạn' có mâu thuẫn không?", a: "Không mâu thuẫn. Thệ nguyện đoạn phiền não nói về nỗ lực tu tập; phiền não tức Bồ-đề nói về bản chất của phiền não khi được thấy rõ. Đoạn phiền não không phải bằng cách đè nén, mà bằng cách thấu hiểu và chuyển hóa nó." }
   - { q: "Áp dụng câu này trong đời sống thế nào?", a: "Khi có cơn giận, nỗi buồn, đừng vội xua đuổi hay tự trách. Hãy quan sát nó bằng chánh niệm: nó sinh từ đâu, cảm giác thế nào, tan đi ra sao. Chính sự hiểu biết đó là trí tuệ, và cơn giận đã trở thành bài học." }
 draft: false
+heroImage: "/images/posts/phien-nao-tuc-bo-de-hero-v1.webp"
+heroAlt: "'Phiền não tức Bồ-đề' nghĩa là gì? Hiểu đúng để không lạm dụng - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** "**Phiền não tức Bồ-đề**" là tư tưởng Đại thừa cho rằng phiền não và giác ngộ **không tách rời**: chính nơi phiền não, khi được **thấy rõ bằng trí tuệ**, là chỗ giác ngộ phát sinh, như **hoa sen mọc từ bùn**. Câu này **không** cho phép buông thả theo tham sân si. Với người chưa có trí tuệ chiếu soi, phiền não vẫn là phiền não. Ý nghĩa thực hành: **đừng chạy trốn phiền não, hãy hiểu nó để chuyển hóa**.

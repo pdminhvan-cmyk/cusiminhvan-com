@@ -12,6 +12,8 @@ faq:
   - { q: "Trai tăng 49 ngày có ý nghĩa gì?", a: "Trong truyền thống Bắc tông, 49 ngày sau khi mất là thời gian gia đình làm phước hồi hướng cho người đã khuất. Cúng dường trai tăng vào dịp này là cách gieo phước lành và hồi hướng với lòng thương nhớ." }
   - { q: "Chư Tăng Nam tông có ăn sau giờ ngọ không?", a: "Không. Theo luật, Tỳ-kheo chỉ thọ thực từ sáng đến trước giữa trưa. Vì vậy lễ trai tăng nên tổ chức buổi sáng, kết thúc bữa ăn trước khoảng 12 giờ." }
 draft: false
+heroImage: "/images/posts/cung-duong-trai-tang-cach-lam-hero-v1.webp"
+heroAlt: "Cúng dường trai tăng: chuẩn bị gì, bao nhiêu là đủ, làm tại nhà được không - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Cúng dường trai tăng** là dâng bữa ăn và vật dụng cần thiết lên chư Tăng Ni. Đây là một hình thức [bố thí](/tra-cuu/bo-thi/) có từ thời Đức Phật, với ý nghĩa nuôi dưỡng Tăng đoàn tu học và vun bồi tâm rộng lượng của người cúng. Không có mức tiền bắt buộc; điều quan trọng là tâm thành, của cải chân chính và làm trong khả năng. Nên tổ chức buổi sáng, trước giờ ngọ.

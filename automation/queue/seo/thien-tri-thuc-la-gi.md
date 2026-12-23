@@ -10,6 +10,8 @@ faq:
   - { q: "Làm sao nhận ra thiện tri thức thật?", a: "Nhìn vào việc họ làm: giữ giới, trung thực, khuyến khích ta tự suy xét, không lợi dụng niềm tin để trục lợi hay đòi phục tùng tuyệt đối." }
   - { q: "Vì sao Đức Phật nói bạn lành là toàn bộ đời sống phạm hạnh?", a: "Vì môi trường và những người xung quanh định hình thói quen, suy nghĩ và lựa chọn của ta. Có bạn lành, việc giữ giới và thực hành trở nên tự nhiên hơn nhiều." }
 draft: false
+heroImage: "/images/posts/thien-tri-thuc-la-gi-hero-v1.webp"
+heroAlt: "Thiện tri thức là gì? Người bạn lành trên đường tu - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Thiện tri thức** (Pāḷi *kalyāṇamitta*, "người bạn tốt lành") là người giúp ta sống thiện, hiểu đúng và đi đúng hướng trên con đường tu học. Đó có thể là thầy, bạn, người thân hay một cộng đồng. Đức Phật xem bạn lành là điều kiện quan trọng bậc nhất của đời sống phạm hạnh — một nhận xét rất gần với những gì tâm lý học xã hội ngày nay mô tả về ảnh hưởng của môi trường.

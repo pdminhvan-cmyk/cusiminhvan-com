@@ -10,6 +10,8 @@ faq:
   - { q: "Phật giáo Nguyên thủy có Tịnh độ không?", a: "Không có giáo lý Tịnh độ A Di Đà. Đây là truyền thống phát triển trong Đại thừa, dựa trên các kinh Vô Lượng Thọ, Quán Vô Lượng Thọ và A-di-đà." }
   - { q: "Tu Tịnh độ có cần bỏ đời sống gia đình?", a: "Không. Pháp môn Tịnh độ phổ biến chính vì hợp với cư sĩ tại gia: niệm Phật, giữ giới, làm lành ngay trong công việc và gia đình." }
 draft: false
+heroImage: "/images/posts/tinh-do-la-gi-hero-v1.webp"
+heroAlt: "Tịnh độ là gì? Cõi Cực Lạc và pháp môn Tịnh độ - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tịnh độ** nghĩa là "cõi đất trong sạch" — cõi của một vị Phật, nơi điều kiện tu học thuận lợi và không có những khổ não như cõi đời. Nổi tiếng nhất là **Cực Lạc** của Phật A Di Đà, mô tả trong Kinh A-di-đà. Pháp môn Tịnh độ lấy niệm Phật làm chính. Hiểu cho đúng, Tịnh độ vừa là niềm tin truyền thống, vừa là lời nhắc: **tâm sạch thì nơi mình sống cũng sạch**.

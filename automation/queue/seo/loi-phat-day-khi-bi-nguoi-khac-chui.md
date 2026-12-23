@@ -11,6 +11,8 @@ faq:
   - { q: "Nhẫn nhục có phải là chịu đựng để người ta bắt nạt không?", a: "Không. Nhẫn nhục là không để cơn giận điều khiển mình. Bạn vẫn có quyền rời đi, đặt ranh giới, báo cho người có trách nhiệm hay nhờ pháp luật bảo vệ, nhưng làm điều đó với tâm tỉnh táo chứ không phải để trả thù." }
   - { q: "Làm sao để không nhớ mãi lời chửi?", a: "Nhận ra rằng cứ nhai lại câu chửi là tự mình chửi mình thêm nhiều lần. Tập đưa sự chú ý về hơi thở, viết ra rồi gác lại, và thực hành tâm từ với chính mình trước." }
 draft: false
+heroImage: "/images/posts/loi-phat-day-khi-bi-nguoi-khac-chui-hero-v1.webp"
+heroAlt: "Lời Phật dạy khi bị người khác chửi: giữ tâm thế nào cho đúng - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Khi bị người khác chửi mắng, lời Phật dạy có thể tóm trong ba điều: **không đáp ác bằng ác** (hận thù không dứt được hận thù), **không nhận lấy** lời xúc phạm như không nhận một món quà mình không muốn, và **xét lại một cách bình tĩnh** xem có điều gì đúng để sửa. Nhẫn nhục theo đạo Phật không phải cam chịu bị bắt nạt; đó là giữ quyền làm chủ tâm mình, rồi hành động sáng suốt.

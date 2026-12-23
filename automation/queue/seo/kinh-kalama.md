@@ -10,6 +10,8 @@ faq:
   - { q: "Kinh Kalama có nghĩa là không cần tin gì không?", a: "Không. Kinh không cổ vũ hoài nghi mọi thứ, mà dạy cách tin có cơ sở: tự quan sát xem điều gì dẫn đến tham, sân, si, khổ đau thì bỏ; điều gì dẫn đến an vui, lợi ích, được người trí tán thán thì thực hành." }
   - { q: "Có phải Đức Phật nói đừng tin cả lời Ngài?", a: "Kinh có ý không nên tin chỉ vì 'vị sa-môn này là thầy ta'. Điều đó áp dụng cho cả lời Phật: hãy thực hành và tự thấy kết quả. Tuy nhiên kinh vẫn coi trọng lời khuyên của người trí làm một tiêu chuẩn tham khảo." }
 draft: false
+heroImage: "/images/posts/kinh-kalama-hero-v1.webp"
+heroAlt: "Kinh Kalama: 10 điều 'chớ vội tin' của Đức Phật - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Kinh Kalama** (Tăng Chi Bộ, AN 3.65) ghi lại lời Đức Phật nói với dân làng Kalama đang bối rối vì nhiều thầy giảng khác nhau. Phật khuyên **đừng vội tin** chỉ vì **truyền thống, sách vở, suy luận hay uy tín người thầy**, mà hãy **tự quan sát**: điều gì dẫn đến **tham, sân, si, khổ** thì bỏ; điều gì đem lại **an vui, lợi ích** và được người trí khen thì làm. Bài này tóm ý, không trích nguyên văn.

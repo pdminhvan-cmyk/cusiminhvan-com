@@ -11,6 +11,8 @@ faq:
   - { q: "Nên đọc bản dịch Pháp Cú nào?", a: "Bản dịch thơ của HT. Thích Minh Châu rất phổ biến ở Việt Nam. Ngoài ra có bản của HT. Thích Thiện Siêu, Tịnh Minh. Có thể đọc kèm chú giải để hiểu bối cảnh." }
   - { q: "Có cần tụng kinh Pháp Cú theo nghi thức không?", a: "Không bắt buộc. Pháp Cú phù hợp để đọc và suy ngẫm mỗi ngày một hai bài kệ, hơn là tụng nhanh cả quyển." }
 draft: false
+heroImage: "/images/posts/kinh-phap-cu-la-gi-hero-v1.webp"
+heroAlt: "Kinh Pháp Cú là gì? Cấu trúc 26 phẩm và cách đọc - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Kinh Pháp Cú** (Pāḷi *Dhammapada*, "những câu về Pháp") là tập **423 câu kệ** chia thành **26 phẩm**, thuộc Tiểu Bộ kinh trong Tam tạng Pāḷi. Đây là tập lời Phật dạy được dịch và đọc nhiều nhất thế giới, cô đọng những bài học về tâm, nghiệp, đạo đức và giải thoát. Mỗi câu kệ ngắn gọn như một câu châm ngôn, gắn với một câu chuyện trong Chú giải, rất hợp để đọc chậm mỗi ngày.

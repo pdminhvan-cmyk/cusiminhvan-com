@@ -11,6 +11,8 @@ faq:
   - { q: "Kinh Di Giáo nguyên thủy là kinh nào?", a: "Trong kinh điển Pāli, những ngày cuối của Đức Phật được ghi trong Kinh Đại Bát Niết-bàn (Trường Bộ 16). Lời cuối cùng ở đó là: các pháp hữu vi đều vô thường, hãy tinh tấn, chớ phóng dật. Kinh Di Giáo Hán văn có nội dung tương đồng nhưng là một văn bản khác." }
   - { q: "Nội dung chính của Kinh Di Giáo là gì?", a: "Kinh dạy lấy giới làm thầy, chế ngự năm căn và tâm, ăn uống tiết độ, không ngủ nghỉ buông lung, nhẫn nhục, không kiêu mạn, ít muốn biết đủ, sống viễn ly, tinh tấn, chánh niệm, thiền định, trí tuệ, và nhớ rằng mọi hợp tất phải tan." }
 draft: false
+heroImage: "/images/posts/kinh-di-giao-hero-v1.webp"
+heroAlt: "Kinh Di Giáo: lời dạy cuối cùng của Đức Phật - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Kinh Di Giáo** là lời dạy tóm tắt Đức Phật để lại trong đêm cuối trước khi nhập Niết-bàn. Bản Hán văn do ngài Cưu Ma La Thập dịch, thường dùng để dạy người mới xuất gia. Nội dung cốt lõi: **lấy giới làm thầy**, chế ngự tâm, **ít muốn biết đủ**, tinh tấn, chánh niệm, và chấp nhận vô thường. Kinh Nguyên thủy tương ứng là Kinh Đại Bát Niết-bàn, với lời cuối: các pháp hữu vi đều vô thường, hãy tinh tấn.

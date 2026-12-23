@@ -11,6 +11,8 @@ faq:
   - { q: "Phẩm nào là cốt lõi của Kinh Pháp Hoa?", a: "Truyền thống Thiên Thai xem phẩm 2 Phương Tiện (cốt lõi của phần Tích môn) và phẩm 16 Như Lai Thọ Lượng (cốt lõi của phần Bản môn) là hai trụ cột của kinh." }
   - { q: "Phẩm Đề Bà Đạt Đa nói gì?", a: "Phẩm 12 kể Đức Phật thọ ký cho Đề-bà-đạt-đa sẽ thành Phật, và kể chuyện Long nữ tám tuổi thành Phật. Thông điệp là mọi chúng sanh, kể cả người từng gây hại hay bị xem thường, đều có khả năng giác ngộ." }
 draft: false
+heroImage: "/images/posts/kinh-phap-hoa-28-pham-hero-v1.webp"
+heroAlt: "Kinh Pháp Hoa có 28 phẩm: tóm tắt từng phẩm quan trọng - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Kinh Pháp Hoa** (Diệu Pháp Liên Hoa Kinh) bản dịch của Ngài Cưu-ma-la-thập có **28 phẩm**, chia làm hai phần lớn: **Tích môn** (phẩm 1-14) nói về "Nhất thừa", ai cũng có thể thành Phật; **Bản môn** (phẩm 15-28) nói về thọ mạng vô lượng của Như Lai và hạnh Bồ-tát. Các phẩm được tụng nhiều nhất là phẩm 2 Phương Tiện, 16 Như Lai Thọ Lượng và 25 Phổ Môn.

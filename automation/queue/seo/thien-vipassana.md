@@ -11,6 +11,8 @@ faq:
   - { q: "Thiền có chữa được bệnh không?", a: "Thiền không phải thuốc chữa bệnh. Nghiên cứu cho thấy thiền có thể hỗ trợ giảm căng thẳng, lo âu, cải thiện giấc ngủ ở mức vừa phải. Người có bệnh vẫn phải điều trị y khoa; thiền chỉ nên là phần hỗ trợ." }
   - { q: "Khóa thiền Vipassana 10 ngày là gì?", a: "Đó là khóa thiền im lặng theo truyền thống của ông S. N. Goenka, học trò của U Ba Khin (Myanmar), tổ chức miễn phí ở nhiều nước. Khóa tu khá nghiêm khắc, người có vấn đề tâm lý nặng nên hỏi ý kiến chuyên gia trước khi tham gia." }
 draft: false
+heroImage: "/images/posts/thien-vipassana-hero-v1.webp"
+heroAlt: "Thiền Vipassana là gì? Thiền định có chữa được bệnh không - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Vipassana** (minh sát) là pháp thiền **quan sát thân và tâm** để thấy rõ mọi thứ đều sinh diệt, không có cái tôi cố định. Nó khác **thiền chỉ** (samatha) vốn nhằm làm tâm lắng yên, nhưng hai pháp bổ trợ nhau. Thiền **không chữa được bệnh** theo nghĩa thay thuốc; nghiên cứu chỉ cho thấy thiền hỗ trợ giảm căng thẳng, lo âu và cải thiện giấc ngủ ở mức vừa phải.

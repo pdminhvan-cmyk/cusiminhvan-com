@@ -11,6 +11,8 @@ faq:
   - { q: "Cúng Phật có được phù hộ không?", a: "Đạo Phật không dạy cúng để đổi lấy sự phù hộ. Ý nghĩa của việc cúng là bày tỏ lòng biết ơn, tập buông xả và nhắc mình sống theo lời dạy; lợi ích đến từ sự thay đổi trong tâm và hành động." }
   - { q: "Cúng Phật vào thời điểm nào?", a: "Có thể cúng hằng ngày vào buổi sáng hoặc tối, và đặc biệt vào ngày rằm, mùng một. Quan trọng là đều đặn và thành tâm, không cần chọn giờ tốt xấu." }
 draft: false
+heroImage: "/images/posts/cung-phat-hero-v1.webp"
+heroAlt: "Cúng Phật: ý nghĩa thật và cách cúng đơn giản tại nhà - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Cúng Phật** là dâng hoa, đèn, nước, hương, trái cây lên Đức Phật để bày tỏ lòng biết ơn và tôn kính bậc thầy. Theo kinh điển, cúng dường cao nhất không phải lễ vật mà là **sống đúng lời Phật dạy** — gọi là pháp cúng dường. Cúng Phật không phải đổi lễ lấy phước hay cầu xin phù hộ; mỗi lễ vật là một biểu tượng nhắc người cúng tu dưỡng tâm mình.

@@ -11,6 +11,8 @@ faq:
   - { q: "Vì sao Ngài tự thiêu?", a: "Để phản đối chính sách phân biệt đối xử với Phật giáo của chính quyền Ngô Đình Diệm, sau sự kiện cấm treo cờ Phật giáo và vụ đàn áp tại Huế ngày 8/5/1963. Ngài để lại thư kêu gọi chính quyền thực thi bình đẳng tôn giáo." }
   - { q: "Phật giáo có khuyến khích tự thiêu không?", a: "Không. Giới luật Phật giáo đặt sự sống lên hàng đầu. Hành động của Hòa thượng được hiểu trong hoàn cảnh lịch sử đặc biệt, không phải mẫu hình để noi theo. Nếu bạn hoặc ai đó có ý nghĩ tự hại, hãy tìm tới người thân và chuyên gia sức khỏe tâm thần ngay." }
 draft: false
+heroImage: "/images/posts/bo-tat-thich-quang-duc-hero-v1.webp"
+heroAlt: "Bồ tát Thích Quảng Đức là ai? Ý nghĩa sự kiện 1963 - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Hòa thượng Thích Quảng Đức** (1897–1963) là vị tu sĩ đã **tự thiêu ngày 11/6/1963** giữa Sài Gòn để phản đối chính sách đàn áp Phật giáo thời Ngô Đình Diệm. Hình ảnh Ngài ngồi kiết già bất động trong lửa gây chấn động thế giới. Đây là một sự kiện **lịch sử – chính trị** đặc biệt, được tưởng niệm như biểu tượng hy sinh cho bình đẳng tôn giáo, **không phải một hình thức tu tập để noi theo**.

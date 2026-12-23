@@ -11,6 +11,8 @@ faq:
   - { q: "Phật giáo là tôn giáo hay triết học?", a: "Có cả hai mặt. Có Tam Bảo, nghi lễ, niềm tin, tu viện như một tôn giáo; có phân tích về tâm, nhận thức, nhân quả như một triết học. Nhiều người còn xem đây là một phương pháp thực hành, lối sống." }
   - { q: "Phật giáo có tin Thượng đế không?", a: "Phật giáo không chấp nhận một đấng sáng tạo toàn năng điều khiển thế giới. Mọi hiện tượng sinh khởi do nhân duyên." }
 draft: false
+heroImage: "/images/posts/phat-giao-duy-tam-hay-duy-vat-hero-v1.webp"
+heroAlt: "Phật giáo là duy tâm hay duy vật? Tôn giáo hay triết học - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Phật giáo **không hẳn duy tâm, cũng không hẳn duy vật**. Kinh dạy **danh (tâm) và sắc (vật chất) nương nhau** mà có, theo **duyên khởi**; không có cái nào là bản thể sinh ra tất cả. Duy Thức tông nhấn mạnh vai trò của thức nhưng cũng xem thức là **vô ngã**. Về tính chất, Phật giáo vừa có mặt **tôn giáo**, vừa có mặt **triết học**, nhưng cốt lõi là **con đường thực hành** để bớt khổ.

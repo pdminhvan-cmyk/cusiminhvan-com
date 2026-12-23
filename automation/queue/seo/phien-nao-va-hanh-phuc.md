@@ -11,6 +11,8 @@ faq:
   - { q: "Phiền não có xấu hoàn toàn không?", a: "Phiền não gây khổ, nhưng nó cũng là chất liệu để tu tập. Thiền tông có câu phiền não tức Bồ-đề: nhìn sâu vào phiền não, ta hiểu mình và tìm ra lối chuyển hóa." }
   - { q: "Làm sao để bớt phiền não?", a: "Nhận diện cảm xúc khi nó khởi lên, không phản ứng ngay; quán vô thường; sống giản dị, biết đủ; nuôi các niềm vui lành như tình bạn, sự giúp người, thiền tập. Nếu khổ đau kéo dài, nên tìm thêm hỗ trợ tâm lý." }
 draft: false
+heroImage: "/images/posts/phien-nao-va-hanh-phuc-hero-v1.webp"
+heroAlt: "Phiền não và hạnh phúc: 12 chữ phiền não của con người - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Câu "phiền não của con người xoay quanh **12 chữ**" (không buông được, không nhìn thấu, không nghĩ thông, không quên được) là lời lan truyền trên mạng, **không có trong kinh**. Nhưng nó gần với giáo lý Phật: gốc của phiền não là **tham ái** và chấp thủ, nuôi bởi vô minh. Hạnh phúc theo Phật giáo không đến từ có thêm, mà từ hiểu rõ và buông bớt những gì trói buộc tâm.

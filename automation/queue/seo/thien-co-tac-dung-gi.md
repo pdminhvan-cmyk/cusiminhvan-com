@@ -11,6 +11,8 @@ faq:
   - { q: "Thiền bao lâu thì thấy tác dụng?", a: "Các chương trình nghiên cứu phổ biến như MBSR kéo dài 8 tuần, tập hằng ngày. Một số người thấy dễ chịu sớm hơn, nhưng thay đổi bền vững cần đều đặn." }
   - { q: "Thiền có hại không?", a: "Đa số người tập thấy an toàn, nhưng một số có thể gặp lo âu, ký ức đau buồn trỗi dậy. Người có tiền sử rối loạn tâm thần nặng nên tập dưới hướng dẫn và tham khảo chuyên gia." }
 draft: false
+heroImage: "/images/posts/thien-co-tac-dung-gi-hero-v1.webp"
+heroAlt: "Thiền có tác dụng gì? Lợi ích theo kinh điển và nghiên cứu - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Theo kinh điển, thiền có hai tác dụng chính: **[chỉ](/tra-cuu/chi-quan/)** làm tâm lắng dịu, định tĩnh; **quán** giúp thấy rõ sự thật, buông tham sân si. Nghiên cứu khoa học ghi nhận thiền chánh niệm **giảm lo âu, trầm cảm, căng thẳng ở mức vừa phải**; nhiều tuyên bố khác **còn tranh cãi**. Thiền không phải thuốc chữa bách bệnh, cũng không nhằm thần thông. Người có bệnh tâm thần nặng nên tập có hướng dẫn.

@@ -10,6 +10,8 @@ faq:
   - { q: "Ví dụ dễ hiểu về vô thường?", a: "Cơ thể thay tế bào liên tục, cảm xúc vui buồn đổi trong ngày, một mối quan hệ thân thiết có thể nhạt đi, công nghệ hôm nay mai đã cũ. Tất cả đều là vô thường." }
   - { q: "Hiểu vô thường có làm người ta bi quan không?", a: "Không nếu hiểu đúng. Vô thường cũng có nghĩa nỗi buồn sẽ qua, thói quen xấu có thể đổi, người xấu có thể thành tốt. Thấy vô thường giúp trân trọng hiện tại và bớt bám víu." }
 draft: false
+heroImage: "/images/posts/vo-thuong-la-gi-hero-v1.webp"
+heroAlt: "Vô thường là gì trong Phật giáo? Ví dụ dễ hiểu - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Vô thường** (Pali *anicca*) nghĩa là không có gì đứng yên mãi: mọi hiện tượng do điều kiện tạo thành đều **sinh, biến đổi và diệt**. Cơ thể, cảm xúc, các mối quan hệ, xã hội — tất cả đang thay đổi từng khoảnh khắc. Vô thường cùng với khổ và vô ngã là ba dấu ấn của mọi pháp. Hiểu vô thường không làm ta bi quan, mà giúp bớt bám víu và trân trọng hiện tại.

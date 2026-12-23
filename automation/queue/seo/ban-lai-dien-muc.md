@@ -10,6 +10,8 @@ faq:
   - { q: "Câu 'bản lai diện mục' xuất phát từ đâu?", a: "Theo Pháp Bảo Đàn Kinh, khi Huệ Minh đuổi theo Lục Tổ để giành y bát rồi xin pháp, Lục Tổ bảo: không nghĩ thiện, không nghĩ ác, ngay lúc ấy cái gì là bản lai diện mục của thượng tọa Minh? Huệ Minh nghe xong liền tỉnh ngộ." }
   - { q: "Bản lai diện mục có phải là linh hồn không?", a: "Không. Thiền tông không nói về một linh hồn bất biến ẩn trong thân. Bản lai diện mục chỉ tính chất rỗng lặng, sáng biết của tâm, gắn với giáo lý tánh Không và vô ngã, không phải một thực thể riêng." }
 draft: false
+heroImage: "/images/posts/ban-lai-dien-muc-hero-v1.webp"
+heroAlt: "Bản lai diện mục là gì? Câu hỏi thiền của Lục Tổ - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Bản lai diện mục** (本來面目) nghĩa là **"khuôn mặt xưa nay"**, cách Thiền tông gọi **bản tánh thật của tâm**: cái biết trong sáng có mặt **trước khi** ta khoác lên đó các khái niệm thiện ác, ta người, được mất. Câu nói nổi tiếng từ **Lục Tổ Huệ Năng** hỏi Huệ Minh: không nghĩ thiện, không nghĩ ác, ngay lúc đó đâu là khuôn mặt thật của ông? Đây là **ẩn dụ**, **không phải linh hồn** bất biến.

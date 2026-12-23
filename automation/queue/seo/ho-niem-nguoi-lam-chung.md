@@ -12,6 +12,8 @@ faq:
   - { q: "Người thân không theo đạo Phật có nên hộ niệm không?", a: "Nên tôn trọng niềm tin và ý nguyện của chính người bệnh. Có thể chỉ ngồi bên cạnh, nói lời yêu thương, cầu chúc an lành mà không áp đặt nghi lễ." }
   - { q: "Cần mời thầy hay ban hộ niệm không?", a: "Không bắt buộc. Gia đình tự niệm với lòng chân thành vẫn có ý nghĩa. Nếu mời ban hộ niệm, nên tìm nhóm uy tín, không đòi hỏi chi phí bất thường." }
 draft: false
+heroImage: "/images/posts/ho-niem-nguoi-lam-chung-hero-v1.webp"
+heroAlt: "Hộ niệm là gì? Niệm Phật cho người bệnh nặng, lâm chung - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Hộ niệm** là ở bên người bệnh nặng hay sắp mất, cùng [niệm Phật](/tra-cuu/niem-phat/), nhắc điều thiện họ đã làm, giúp họ giữ **tâm bình an**, bớt sợ hãi. Đây là chăm sóc tinh thần, **không thay** điều trị y tế hay chăm sóc giảm nhẹ. Cần tôn trọng **ý nguyện** người bệnh, giữ không khí yên tĩnh, tránh khóc lóc ồn ào, và vẫn tuân thủ **thủ tục bệnh viện, pháp lý**.

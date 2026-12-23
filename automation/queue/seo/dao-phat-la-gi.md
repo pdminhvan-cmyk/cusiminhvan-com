@@ -11,6 +11,8 @@ faq:
   - { q: "Đức Phật có phải là thần không?", a: "Không. Đức Phật là một con người lịch sử, thái tử Tất-đạt-đa Cồ-đàm, sống ở miền bắc Ấn Độ khoảng thế kỷ 5 trước Công nguyên, đã giác ngộ và dạy lại con đường ấy. Phật nghĩa là người đã tỉnh thức." }
   - { q: "Kinh Phật có bao nhiêu bộ?", a: "Kinh điển Phật giáo rất lớn, được sắp xếp thành Tam tạng: Kinh, Luật, Luận. Truyền thống Pali có ba tạng với năm bộ Nikāya; Hán tạng có hàng nghìn bộ, gồm cả kinh Đại thừa." }
 draft: false
+heroImage: "/images/posts/dao-phat-la-gi-hero-v1.webp"
+heroAlt: "Đạo Phật là gì? Có phải là tôn giáo không - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Đạo Phật** là con đường do Đức Phật Thích-ca chỉ dạy cách đây khoảng 2.500 năm, nhằm **hiểu rõ và chấm dứt khổ đau** bằng giới, định, tuệ. "Phật" nghĩa là **người tỉnh thức**, không phải thần linh. Đạo Phật có tăng đoàn, nghi lễ, kinh điển nên là một tôn giáo theo nghĩa xã hội, nhưng không thờ một đấng sáng tạo và đề cao tự kiểm chứng; vì vậy nhiều người xem đó là con đường tu tập hay triết lý sống.

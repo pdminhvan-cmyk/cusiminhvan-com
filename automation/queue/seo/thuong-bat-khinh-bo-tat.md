@@ -11,6 +11,8 @@ faq:
   - { q: "Câu nói của Thường Bất Khinh có ý nghĩa gì?", a: "Câu nói thể hiện niềm tin rằng mọi người đều có Phật tánh, khả năng giác ngộ. Tôn trọng một người không phải vì họ đã tốt, mà vì tiềm năng tốt đẹp trong họ." }
   - { q: "Tôn trọng mọi người có nghĩa là chấp nhận hành vi sai trái không?", a: "Không. Tôn trọng con người khác với đồng ý mọi hành động của họ. Có thể vừa tôn trọng phẩm giá một người, vừa từ chối, phản đối hoặc đặt ranh giới với hành vi gây hại." }
 draft: false
+heroImage: "/images/posts/thuong-bat-khinh-bo-tat-hero-v1.webp"
+heroAlt: "Bồ Tát Thường Bất Khinh là ai? Bài học không khinh ai - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Bồ Tát **Thường Bất Khinh** (Sadāparibhūta) xuất hiện trong phẩm 20 kinh Pháp Hoa. Gặp ai Ngài cũng lễ và nói: "**Tôi không dám khinh các ngài, vì các ngài đều sẽ thành Phật**" (tóm ý). Bị đánh mắng, Ngài vẫn không giận. Kinh nói Ngài là tiền thân của Đức Thích Ca. Câu chuyện dạy về [Phật tánh](/tra-cuu/phat-tanh/): mọi người đều có khả năng giác ngộ, nên đáng được tôn trọng.

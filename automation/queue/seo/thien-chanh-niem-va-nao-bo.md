@@ -11,6 +11,8 @@ faq:
   - { q: "Thiền chánh niệm có chữa được trầm cảm, lo âu không?", a: "Các phân tích tổng hợp cho thấy tác dụng ở mức vừa phải với lo âu, trầm cảm và đau mạn tính, tương đương một số liệu pháp khác. Chương trình MBCT giúp giảm tái phát trầm cảm. Thiền không thay thế điều trị chuyên môn." }
   - { q: "Thiền có tác dụng phụ không?", a: "Có thể có. Một số người gặp lo âu tăng, hồi tưởng sang chấn hoặc cảm giác mất thực tại, nhất là khi thiền rất nhiều giờ. Người có tiền sử sang chấn hay rối loạn tâm thần nên tập dưới hướng dẫn." }
 draft: false
+heroImage: "/images/posts/thien-chanh-niem-va-nao-bo-hero-v1.webp"
+heroAlt: "Thiền chánh niệm và não bộ: khoa học đã chứng minh được gì? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Mindfulness (chánh niệm)** là chú ý có chủ đích vào hiện tại mà không phán xét. Khoa học có bằng chứng khá tốt rằng các chương trình chánh niệm giúp **giảm căng thẳng, lo âu, trầm cảm ở mức vừa phải** và giảm tái phát trầm cảm. Còn chuyện "thiền làm não thay đổi cấu trúc" thì **bằng chứng chưa chắc**: nghiên cứu lớn gần đây không lặp lại được. Thiền có ích, nhưng không phải phép màu.

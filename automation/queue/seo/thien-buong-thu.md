@@ -11,6 +11,8 @@ faq:
   - { q: "Ngủ quên khi đang thiền buông thư có sao không?", a: "Không sao, nhất là khi tập vào buổi tối. Nếu muốn tập để rèn chánh niệm vào ban ngày, hãy nằm trên sàn cứng hơn, mắt hé mở, hoặc chuyển sang tư thế ngồi." }
   - { q: "Thiền buông thư có trong kinh điển không?", a: "Tên gọi 'buông thư' là cách diễn đạt hiện đại. Nội dung của nó dựa trên quán thân trong Kinh Niệm Xứ và Kinh Quán Niệm Hơi Thở, nơi Đức Phật dạy biết rõ toàn thân và làm an tịnh thân hành." }
 draft: false
+heroImage: "/images/posts/thien-buong-thu-hero-v1.webp"
+heroAlt: "Thiền buông thư là gì? Cách thiền nằm thư giãn trước khi ngủ - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Thiền buông thư** là cách nằm (hoặc ngồi) thư giãn toàn thân trong chánh niệm: theo dõi hơi thở, lần lượt đưa sự chú ý qua từng bộ phận cơ thể, nhận biết và buông bỏ căng thẳng. Tên gọi là hiện đại, nhưng gốc rễ nằm ở **quán thân** và câu "an tịnh thân hành" trong kinh. Tập 15-20 phút trước khi ngủ giúp nhiều người thư giãn, dù không thay thế điều trị mất ngủ.

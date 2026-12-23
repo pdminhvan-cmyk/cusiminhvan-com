@@ -11,6 +11,8 @@ faq:
   - { q: "Phật có mặc áo cà sa không?", a: "Có. Kinh điển mô tả Đức Phật và chư Tăng đều mặc y ca-sa may từ vải vụn, vải bỏ đi được giặt sạch, nhuộm màu." }
   - { q: "'Mặc áo cà sa chưa hẳn là Phật' nghĩa là gì?", a: "Là ý nhắc rằng hình thức không làm nên phẩm chất. Kinh Pháp Cú có ý: người mặc y ca-sa mà không giữ giới, không chân thật thì không xứng với y (tóm ý câu 9-10)." }
 draft: false
+heroImage: "/images/posts/ao-ca-sa-la-gi-hero-v1.webp"
+heroAlt: "Áo cà sa là gì? Màu sắc, nguồn gốc và ý nghĩa - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Áo cà sa** (y ca-sa, Pali *kāsāva*) là y phục của người xuất gia, nghĩa gốc là "màu hoại sắc", nhuộm từ vỏ cây, rễ cây cho ra màu không rực rỡ. Y được may từ nhiều mảnh ghép lại theo hình **thửa ruộng**, tượng trưng cho [ruộng phước](/tra-cuu/phuoc-dien/). Tỳ-kheo có ba y. Màu sắc khác nhau tùy truyền thống, nhưng ý nghĩa chung là buông bỏ trang sức, sống giản dị.

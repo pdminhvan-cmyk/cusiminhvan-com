@@ -11,6 +11,8 @@ faq:
   - { q: "Hư Không Tạng Bồ Tát là nam hay nữ?", a: "Bồ-tát vượt ngoài phân biệt nam nữ. Hình tượng thường là dáng thanh tịnh, trang nghiêm, đôi khi đội mão, tay cầm kiếm trí tuệ hoặc ngọc như ý." }
   - { q: "Kinh nào nói về Hư Không Tạng Bồ Tát?", a: "Có kinh Hư Không Tạng Bồ Tát (Ākāśagarbha Sūtra) trong Hán tạng, chủ yếu nói về sám hối và tu tập. Ngài cũng được nhắc trong một số kinh Đại thừa và Mật giáo." }
 draft: false
+heroImage: "/images/posts/hu-khong-tang-bo-tat-hero-v1.webp"
+heroAlt: "Hư Không Tạng Bồ Tát là ai? Có phải Phật bản mệnh tuổi Sửu, Dần? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Hư Không Tạng Bồ Tát (Ākāśagarbha) là vị [Bồ-tát](/tra-cuu/bo-tat/) Đại thừa có tên nghĩa là "**kho tàng như hư không**", biểu tượng cho phước đức và trí tuệ rộng lớn, cho đi không cạn. Việc gọi Ngài là "Phật bản mệnh tuổi Sửu, Dần" **không có trong kinh**, đó là tín ngưỡng dân gian. Ý nghĩa thật khi tôn kính Ngài là học tâm rộng mở như hư không và sám hối, sửa mình.

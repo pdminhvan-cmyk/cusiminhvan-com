@@ -11,6 +11,8 @@ faq:
   - { q: "Thiền xuất hồn có nguy hiểm không?", a: "Phật giáo không dạy 'xuất hồn'. Những trải nghiệm lạ khi thiền có thể gây sợ hãi; nếu thấy hoảng loạn, mất ngủ, nghe thấy tiếng nói lạ, nên ngưng tập và gặp bác sĩ, chuyên gia tâm lý." }
   - { q: "Phật tử có tập yoga được không?", a: "Được, nếu xem yoga như bài tập thể chất và thư giãn. Điều cần giữ là chánh kiến: không xem các trạng thái năng lượng là giác ngộ." }
 draft: false
+heroImage: "/images/posts/thien-phat-giao-khac-yoga-luan-xa-hero-v1.webp"
+heroAlt: "Thiền Phật giáo khác thiền yoga, luân xa, năng lượng thế nào? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Mọi loại thiền đều dùng sự chú ý, hơi thở, tư thế; nên nhìn ngoài thì giống nhau. Khác biệt nằm ở **mục đích**: thiền Phật giáo nhằm **thấy rõ thân tâm như nó là** (vô thường, khổ, vô ngã) để buông chấp thủ, chấm dứt khổ. Thiền luân xa, reiki, "năng lượng" hay "xuất hồn" **không có trong kinh tạng Phật giáo sơ kỳ**. Yoga có thể là bài tập tốt cho thân; chỉ cần đừng nhầm cảm giác dễ chịu với giác ngộ.

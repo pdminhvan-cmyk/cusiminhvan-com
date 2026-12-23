@@ -11,6 +11,8 @@ faq:
   - { q: "Có cần mang lễ vật lớn đi chùa?", a: "Không. Hoa, nước, trái cây đơn giản là đủ. Nếu muốn cúng dường, đóng góp cho các hoạt động từ thiện, giáo dục của chùa có ý nghĩa hơn đốt vàng mã hay mâm lễ lớn." }
   - { q: "Phát nguyện khác cầu xin chỗ nào?", a: "Cầu xin là trông chờ người khác ban cho mình, không phải tự làm. Phát nguyện là tự cam kết điều mình sẽ làm. Phát nguyện đặt trách nhiệm vào chính mình, đúng tinh thần tự lực của đạo Phật." }
 draft: false
+heroImage: "/images/posts/di-chua-dau-nam-cau-gi-hero-v1.webp"
+heroAlt: "Đi chùa đầu năm cầu gì cho đúng tinh thần Phật dạy? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Đi chùa đầu năm theo tinh thần Phật dạy là để **phát nguyện**, không phải để cầu xin tài lộc. Tết Đinh Mùi rơi vào **thứ Bảy 06/02/2027**. Kinh Điềm Lành dạy rằng điều lành thật sự là những việc ta làm: gần người trí, hiếu dưỡng cha mẹ, làm nghề chân chính, biết đủ, biết ơn. Vì vậy câu hỏi đầu năm không nên là "xin gì", mà là "năm nay mình sẽ sống thế nào".

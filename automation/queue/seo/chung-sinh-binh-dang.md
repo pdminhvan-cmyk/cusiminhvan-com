@@ -11,6 +11,8 @@ faq:
   - { q: "'Chúng sinh là chủ nhân của nghiệp' nghĩa là gì?", a: "Câu này trong kinh Pali nói mỗi người là chủ, là người thừa hưởng hành động của chính mình. Không ai sinh ra cao quý hay thấp hèn do dòng dõi; giá trị của một người do việc làm quyết định." }
   - { q: "'Ta là Phật đã thành, chúng sinh là Phật sẽ thành' nghĩa là gì?", a: "Đây là câu trong giới bản Bồ-tát (kinh Phạm Võng Đại thừa), khẳng định mọi người đều có khả năng giác ngộ như Đức Phật. Ý nghĩa thực hành là tôn trọng mọi người và tin vào khả năng thay đổi của chính mình." }
 draft: false
+heroImage: "/images/posts/chung-sinh-binh-dang-hero-v1.webp"
+heroAlt: "Chúng sinh bình đẳng nghĩa là gì? Phật tánh và lòng từ - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Chúng sinh** là **mọi loài có tâm thức, biết vui khổ**: con người, loài vật và các cõi khác theo vũ trụ quan Phật giáo. **Chúng sinh bình đẳng** nghĩa là ai cũng **muốn hạnh phúc, sợ khổ đau**, ai cũng là **chủ nhân của nghiệp** mình, và theo Đại thừa ai cũng có **Phật tánh**. Bình đẳng không có nghĩa là giống nhau, mà là **đáng được tôn trọng và thương yêu** như nhau.

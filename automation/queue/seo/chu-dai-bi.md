@@ -11,6 +11,8 @@ faq:
   - { q: "Trì Chú Đại Bi có linh ứng, trừ tà không?", a: "Truyền thống tin vào năng lực gia trì của thần chú. Theo tinh thần Phật giáo, lợi ích chắc chắn là tâm được gom về, lắng dịu và nuôi lòng từ bi. Không nên xem chú như bùa phép đổi lấy may mắn hay thay cho việc sửa mình." }
   - { q: "Không hiểu nghĩa có nên tụng không?", a: "Có thể tụng như một thực tập định tâm. Nhưng nên tìm hiểu ý nghĩa tổng quát và nhớ rằng tinh thần của chú là đại bi; tụng mà không nuôi lòng bi thì chỉ là lặp âm thanh." }
 draft: false
+heroImage: "/images/posts/chu-dai-bi-hero-v1.webp"
+heroAlt: "Chú Đại Bi: nguồn gốc, ý nghĩa và cách trì tụng - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Chú Đại Bi** là bài đà-la-ni (thần chú) 84 câu trong kinh *Đại Bi Tâm Đà-la-ni*, gắn với Bồ Tát Quán Thế Âm nghìn tay nghìn mắt, được tụng hằng ngày ở hầu hết chùa Bắc tông Việt Nam. Truyền thống tin vào năng lực gia trì của chú; hiểu theo tinh thần Phật giáo, trì chú là **gom tâm, nuôi lòng bi**, không phải dùng bùa phép để đổi lấy may mắn.

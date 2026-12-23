@@ -10,6 +10,8 @@ faq:
   - { q: "Nên niệm Phật thành tiếng hay niệm thầm khi ngồi thiền?", a: "Khi ngồi thiền thường niệm thầm hoặc niệm theo hơi thở, ví dụ hít vào niệm Nam mô, thở ra niệm A Di Đà Phật. Niệm thành tiếng hợp khi tâm quá tán loạn hoặc khi buồn ngủ." }
   - { q: "Người tu thiền có cần niệm Phật không?", a: "Không bắt buộc. Có người chuyên niệm hơi thở, có người chuyên niệm Phật. Mỗi phương pháp đều nhằm giúp tâm định tĩnh và sáng suốt; chọn cách hợp với mình và thực hành đều đặn là đủ." }
 draft: false
+heroImage: "/images/posts/ngoi-thien-co-nen-niem-phat-hero-v1.webp"
+heroAlt: "Ngồi thiền có nên niệm Phật không? Thiền và niệm Phật kết hợp - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Ngồi thiền có thể niệm Phật**, vì theo kinh Pali, **niệm Phật** (Buddhānussati) vốn là một đề mục thiền: nhớ nghĩ đến các đức tính của Đức Phật để tâm an tịnh và hoan hỷ. Truyền thống Đông Á cũng có lối thiền tịnh song tu. Điều cần là chọn một đề mục chính cho mỗi thời ngồi, niệm với sự chú tâm, không biến thành đọc máy móc.

@@ -11,6 +11,8 @@ faq:
   - { q: "Thọ giới Bồ-tát là gì?", a: "Là nhận giới của người phát tâm Bồ-tát theo Đại thừa, có cho cả xuất gia và tại gia. Bản phổ biến ở Việt Nam dựa trên Kinh Phạm Võng: 10 giới trọng, 48 giới khinh." }
   - { q: "Thọ giới rồi lỡ phạm thì sao?", a: "Tùy mức độ, người phạm sám hối theo luật định. Giới là phương tiện rèn luyện; phạm thì nhận lỗi, sửa đổi và tiếp tục giữ." }
 draft: false
+heroImage: "/images/posts/tho-gioi-la-gi-hero-v1.webp"
+heroAlt: "Thọ giới là gì? Các bậc giới từ cư sĩ đến Tỳ-kheo - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Thọ giới** là chính thức nhận giữ một bộ giới trước Tam Bảo, thường qua nghi lễ do chư Tăng truyền. Có nhiều bậc: **ngũ giới** cho cư sĩ, **Bát quan trai** một ngày đêm, **Sa-di** (10 giới) cho người mới xuất gia, **Tỳ-kheo cụ túc** (hơn 200 giới), và **Bồ-tát giới** của Đại thừa. Giới không phải xiềng xích mà là hàng rào bảo vệ tâm, giúp sống tự do hơn.

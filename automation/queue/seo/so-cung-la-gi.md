@@ -11,6 +11,8 @@ faq:
   - { q: "Sớ cúng Phật khác sớ cúng khai trương, cúng đất thế nào?", a: "Sớ cúng Phật dùng trong các khóa lễ cầu an, cầu siêu tại chùa, nội dung hướng về Tam Bảo. Sớ cúng khai trương, cúng đất, động thổ là tín ngưỡng dân gian hướng về thần linh. Cần phân biệt hai loại." }
   - { q: "Không có sớ thì cầu nguyện có được không?", a: "Được. Theo Phật giáo, lời nguyện chân thành và việc làm thiện là cốt lõi. Lá sớ chỉ là hình thức văn bản hóa lời nguyện, không thay được hành động." }
 draft: false
+heroImage: "/images/posts/so-cung-la-gi-hero-v1.webp"
+heroAlt: "Sớ cúng là gì? Nguồn gốc lá sớ và quan điểm Phật giáo - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Sớ cúng** là văn bản ghi lời cầu nguyện theo thể văn trang trọng, thường đọc rồi đốt trong lễ. Sớ **không có trong kinh Phật**; nó bắt nguồn từ lối văn tấu trình của triều đình và nghi lễ Đạo giáo Trung Hoa, rồi đi vào chùa Bắc tông. Theo Phật giáo, lá sớ chỉ là hình thức; điều làm nên ý nghĩa là **tâm thành và việc thiện**. Không nên tin rằng sớ "mua" được phước hay "xóa" được nghiệp.

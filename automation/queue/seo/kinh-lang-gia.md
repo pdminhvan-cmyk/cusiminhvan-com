@@ -11,6 +11,8 @@ faq:
   - { q: "Kinh Lăng Già có mấy bản dịch chữ Hán?", a: "Còn ba bản: bản 4 quyển của Cầu-na-bạt-đà-la (443), bản 10 quyển của Bồ-đề-lưu-chi (513) và bản 7 quyển của Thật-xoa-nan-đà (700–704). Có bản tiếng Việt của HT. Thích Thanh Từ và một số dịch giả khác." }
   - { q: "Kinh Lăng Già có khó đọc không?", a: "Khá khó vì văn phong cô đọng, nhiều thuật ngữ duy thức. Người mới nên đọc bài giảng giải hoặc đọc sau khi đã hiểu căn bản về tám thức và tánh không." }
 draft: false
+heroImage: "/images/posts/kinh-lang-gia-hero-v1.webp"
+heroAlt: "Kinh Lăng Già là gì? Bộ kinh tâm ấn của Thiền tông - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Kinh Lăng Già** (Laṅkāvatāra Sūtra) là kinh Đại thừa ghi cuộc vấn đáp giữa Đức Phật và **Bồ-tát Đại Huệ**, bàn về **tâm**, tám thức, **A-lại-da thức**, **Như Lai tạng** và việc vượt khỏi ngôn ngữ phân biệt. Theo truyền thống, **Bồ Đề Đạt Ma** trao bản Lăng Già bốn quyển cho **Huệ Khả** làm "tâm ấn", nên kinh gắn với thời kỳ đầu của Thiền tông. Bài này chỉ tóm lược, không trích nguyên văn.

@@ -11,6 +11,8 @@ faq:
   - { q: "Làm sao tha thứ khi quá đau?", a: "Không cần ép mình tha thứ ngay. Bắt đầu bằng việc nhận diện cơn giận, chăm sóc nỗi đau, rồi tập tâm từ với chính mình trước, sau đó mới mở rộng dần. Tha thứ là một tiến trình, có thể mất nhiều thời gian." }
   - { q: "Có cần tha thứ cho chính mình không?", a: "Có. Đạo Phật khuyên nhận lỗi, sám hối và sửa đổi, rồi buông bỏ sự tự dằn vặt. Sám hối không phải xin xóa tội, mà là thành thật nhìn lại và quyết tâm không lặp lại." }
 draft: false
+heroImage: "/images/posts/phat-day-ve-tha-thu-hero-v1.webp"
+heroAlt: "Phật dạy về tha thứ: buông oán để tự do - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Đức Phật dạy **"hận thù không diệt được hận thù, chỉ có không hận thù mới diệt được hận thù"** (Pháp Cú 5). Tha thứ là **buông oán trong tâm mình**, trước hết để mình được tự do, không phải để chấp nhận bị đối xử tệ. Con đường tha thứ gồm **nhận diện cơn giận, nhẫn nhục, tâm từ** và đặt ranh giới lành mạnh. Bài viết trích nguyên văn Pháp Cú 3–5, 223 và gợi ý thực tập từng bước.

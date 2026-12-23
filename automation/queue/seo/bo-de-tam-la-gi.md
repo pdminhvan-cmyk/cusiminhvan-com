@@ -10,6 +10,8 @@ faq:
   - { q: "Phát Bồ-đề tâm là làm gì?", a: "Là chính thức xác lập động lực sống và tu tập vì lợi ích của tất cả. Có thể qua nghi thức phát nguyện ở chùa, nhưng cốt lõi là thay đổi thái độ: mỗi việc mình làm đều hướng về lợi ích chung." }
   - { q: "Người bình thường có phát Bồ-đề tâm được không?", a: "Được. Bồ-đề tâm bắt đầu từ những việc rất nhỏ: học tập, làm việc với ý nghĩ 'để mình có khả năng giúp người tốt hơn'. Không cần thành tựu lớn mới phát tâm." }
 draft: false
+heroImage: "/images/posts/bo-de-tam-la-gi-hero-v1.webp"
+heroAlt: "Bồ đề tâm là gì? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Bồ-đề tâm** (*bodhicitta*) là tâm hướng đến giác ngộ (*bodhi*) với động lực **vì lợi ích của tất cả chúng sinh**, không chỉ vì riêng mình. Đây là trái tim của lý tưởng Bồ Tát trong Phật giáo Đại thừa. Truyền thống phân biệt **Bồ-đề tâm tương đối** (lòng mong cầu và hành động vì người khác) và **Bồ-đề tâm tuyệt đối** (trí tuệ thấy tánh Không). Phát Bồ-đề tâm là chọn một động lực sống rộng lớn, bắt đầu từ việc nhỏ.

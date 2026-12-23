@@ -11,6 +11,8 @@ faq:
   - { q: "10 triền cái là gì?", a: "Một số kinh tách năm triền cái thành mười bằng cách chia nội và ngoại (ví dụ tham dục đối với nội thân và ngoại cảnh), hoặc tách hôn trầm với thụy miên, trạo cử với hối quá. Đây là cách đếm khác, không phải mười thứ mới." }
   - { q: "Triền cái khác kiết sử thế nào?", a: "Triền cái là chướng ngại đang hoạt động, có thể tạm lắng khi tâm định. Kiết sử là trói buộc sâu xa hơn, chỉ đoạn tận bằng tuệ giác ở các tầng thánh quả." }
 draft: false
+heroImage: "/images/posts/nam-trien-cai-hero-v1.webp"
+heroAlt: "Năm triền cái là gì? 5 chướng ngại khi thiền và cách vượt qua - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Năm triền cái** (Pāli *nīvaraṇa*) là năm chướng ngại che lấp tâm, nhất là khi thiền: **tham dục, sân hận, hôn trầm thụy miên, trạo hối, hoài nghi**. Kinh ví tâm như chậu nước: tham như nước pha màu, sân như nước sôi, hôn trầm như nước phủ rêu, trạo hối như nước gợn sóng, nghi như nước đục để trong tối. Nhận biết đúng tên từng triền cái là bước đầu để vượt qua.

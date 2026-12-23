@@ -11,6 +11,8 @@ faq:
   - { q: "Mật tông thờ ai?", a: "Mật tông tôn kính Đức Phật Thích Ca, chư Phật như Đại Nhật Như Lai, A Di Đà, các Bồ-tát như Quan Âm, Văn Thù, Độ Mẫu Tara, các vị hộ pháp và đặc biệt là vị thầy (guru, lama). Các hình tượng được xem là biểu tượng cho phẩm chất giác ngộ để quán tưởng." }
   - { q: "Thần chú Mật tông có phép màu không?", a: "Kinh luận Mật tông xem thần chú là phương tiện tập trung tâm và nuôi dưỡng phẩm chất như từ bi, trí tuệ. Truyền thống tin vào năng lực gia trì, nhưng không có cơ sở khoa học cho các hiệu quả thần bí. Hiểu theo nghĩa thực hành, giá trị nằm ở sự chuyển hóa tâm." }
 draft: false
+heroImage: "/images/posts/mat-tong-la-gi-hero-v1.webp"
+heroAlt: "Mật tông là gì? Kim Cương thừa và Phật giáo Tây Tạng - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Mật tông** (Vajrayāna, Kim Cương thừa) là nhánh Phật giáo dựa trên nền Đại thừa, dùng các phương tiện như **thần chú, ấn quyết, quán tưởng, mạn-đà-la** và nhấn mạnh quan hệ thầy trò. Mật tông Tây Tạng có **bốn dòng chính**: Nyingma, Kagyu, Sakya, Gelug. Những hình ảnh tưởng như huyền bí của Mật tông chủ yếu là **biểu tượng** để rèn luyện tâm, không phải phép thuật.

@@ -11,6 +11,8 @@ faq:
   - { q: "Đắp y tượng Phật là gì?", a: "Là tục khoác tấm vải hoặc y lên tượng Phật, phổ biến ở một số chùa Nam tông và trong lễ dâng y. Đây là cách tỏ lòng tôn kính, giống như dâng y cho chư Tăng, không làm tượng 'linh' hơn." }
   - { q: "Người tại gia có được đắp y không?", a: "Y ca-sa dành cho người đã thọ giới xuất gia. Người tại gia khi đi chùa mặc áo tràng (áo lam); một số truyền thống có y riêng cho cư sĩ như 'mạn y' khi thọ Bồ Tát giới, tùy quy định từng nơi." }
 draft: false
+heroImage: "/images/posts/dap-y-la-gi-hero-v1.webp"
+heroAlt: "Đắp y là gì? Cách đắp y Bắc tông, Nam tông và đắp y tượng Phật - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Đắp y** là khoác y ca-sa theo nghi thức. Khi lễ Phật, đảnh lễ bậc trên, vị Tỳ-kheo thường **trịch y bày vai phải** để tỏ lòng cung kính; khi vào làng khất thực thì **trùm kín hai vai**. Bắc tông Việt Nam thường đắp y vàng ngoài áo tràng khi hành lễ; Nam tông mặc y hằng ngày. **Đắp y tượng Phật** là cách tỏ lòng tôn kính, không làm tượng linh hơn.

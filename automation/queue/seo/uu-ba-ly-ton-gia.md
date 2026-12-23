@@ -10,6 +10,8 @@ faq:
   - { q: "Vì sao Ưu Ba Ly được xuất gia trước các hoàng tử?", a: "Theo Luật tạng, các hoàng tử Thích Ca xin cho Ưu Ba Ly xuất gia trước để bớt kiêu mạn dòng dõi, vì trong Tăng đoàn ai thọ giới trước là bậc trên. Câu chuyện thể hiện việc Đức Phật không chấp nhận phân biệt giai cấp trong Tăng già." }
   - { q: "Ưu Ba Ly có vai trò gì trong Kết tập kinh điển?", a: "Tại Kết tập lần thứ nhất ở Vương Xá sau khi Phật nhập Niết-bàn, Ưu Ba Ly đọc tụng toàn bộ giới luật, làm nền cho Luật tạng; Tôn giả A Nan đọc tụng kinh." }
 draft: false
+heroImage: "/images/posts/uu-ba-ly-ton-gia-hero-v1.webp"
+heroAlt: "Tôn giả Ưu Ba Ly: người thợ cạo thành bậc trì luật đệ nhất - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tôn giả Ưu Ba Ly** (Upāli) xuất thân là **thợ cạo** của hoàng tộc Thích Ca, tầng lớp bị xem thấp trong xã hội Ấn Độ. Ngài được Đức Phật cho xuất gia **trước các hoàng tử**, nên các hoàng tử phải đảnh lễ ngài, một bài học về bình đẳng. Ngài được tôn là **trì luật đệ nhất** trong mười đại đệ tử và đọc tụng **Luật tạng** tại Kết tập kinh điển lần thứ nhất.

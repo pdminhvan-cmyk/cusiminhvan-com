@@ -11,6 +11,8 @@ faq:
   - { q: "Bài kệ Mộc trung nguyên hữu hỏa nói gì?", a: "Đây là bài kệ ngài để lại trước khi mất, đại ý: trong gỗ vốn có lửa, có lửa thì lửa lại sinh; nếu bảo gỗ không có lửa thì cọ xát sao lại bật lửa. Bài kệ nói về Phật tánh sẵn có trong mỗi người, cần tu tập để hiển lộ." }
   - { q: "Chuyện Khuông Việt mộng thấy thần Tỳ Sa Môn có thật không?", a: "Thiền Uyển Tập Anh kể ngài nằm mộng thấy thiên vương Tỳ Sa Môn hứa giúp giữ nước, rồi lập đền thờ. Đây là truyền thuyết trong tư liệu Phật giáo, phản ánh niềm tin thời ấy; nên hiểu như biểu tượng của tinh thần hộ quốc." }
 draft: false
+heroImage: "/images/posts/khuong-viet-quoc-su-hero-v1.webp"
+heroAlt: "Khuông Việt Quốc sư là ai? Thiền sư Ngô Chân Lưu thời Đinh-Lê - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Khuông Việt Quốc sư** là Thiền sư **Ngô Chân Lưu** (933–1011), đời thứ tư dòng thiền Vô Ngôn Thông. Năm 971, vua Đinh Tiên Hoàng phong ngài làm **Tăng thống**, ban hiệu Khuông Việt (giúp nước Việt). Ngài là cố vấn tinh thần và ngoại giao thời Đinh, Tiền Lê, tác giả bài từ tiễn sứ **"Vương lang quy"** và bài kệ **"lửa trong gỗ"** nổi tiếng về Phật tánh.

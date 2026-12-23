@@ -11,6 +11,8 @@ faq:
   - { q: "Thập như thị liên quan gì đến nhất niệm tam thiên?", a: "Ngài Trí Khải (Thiên Thai tông) lấy mười pháp giới, mỗi giới có đủ mười giới (thành 100), nhân với thập như thị (1.000), nhân với ba thế gian (3.000), thành học thuyết nhất niệm tam thiên: một niệm tâm bao hàm ba nghìn thế gian." }
   - { q: "Có cần hiểu thập như thị để tụng kinh Pháp Hoa không?", a: "Không bắt buộc. Nhưng hiểu thập như thị giúp thấy kinh Pháp Hoa không chỉ là những câu chuyện mà còn có chiều sâu triết học về cách nhìn sự vật." }
 draft: false
+heroImage: "/images/posts/thap-nhu-thi-hero-v1.webp"
+heroAlt: "Thập như thị là gì? Mười 'như thị' trong kinh Pháp Hoa - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** [Thập như thị](/tra-cuu/thap-nhu-thi/) là **mười phương diện của thực tướng các pháp** trong phẩm Phương Tiện kinh Pháp Hoa: **tướng, tánh, thể, lực, tác, nhân, duyên, quả, báo** và **bản mạt cứu cánh đẳng**. Đây là cách nhìn một sự vật toàn diện: hình dáng, bản chất, năng lực, hoạt động, nguyên nhân, điều kiện, kết quả và sự nhất quán từ đầu đến cuối. Thiên Thai tông dùng nó làm nền cho học thuyết **nhất niệm tam thiên**.

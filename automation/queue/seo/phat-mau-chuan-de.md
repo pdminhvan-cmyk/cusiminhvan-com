@@ -11,6 +11,8 @@ faq:
   - { q: "Vì sao Bát Nhã được gọi là mẹ của chư Phật?", a: "Đó là ẩn dụ: trí tuệ Bát Nhã là cái 'sinh ra' sự giác ngộ, nên được ví như người mẹ. Không có nghĩa là có một vị nữ thần sinh ra các vị Phật." }
   - { q: "Tụng thần chú có làm điều ước thành hiện thực không?", a: "Không nên hiểu như vậy. Theo cách hiểu chánh tín, trì chú là phương tiện giúp tâm tập trung, thanh tịnh và nhắc nhở hạnh nguyện; kết quả trong đời sống vẫn đến từ hành động và nhân duyên." }
 draft: false
+heroImage: "/images/posts/phat-mau-chuan-de-hero-v1.webp"
+heroAlt: "Phật Mẫu Chơn Kinh là gì? Lưu ý khi tìm hiểu - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Từ khóa "Phật Mẫu" dễ gây nhầm vì chỉ ít nhất ba điều khác nhau: **Phật Mẫu Chơn Kinh** — theo hiểu biết phổ biến là kinh tụng của đạo Cao Đài; **Phật Mẫu Chuẩn Đề** — một vị Bồ-tát trong Mật tông Phật giáo; và **Bát Nhã là mẹ chư Phật** — một ẩn dụ chỉ trí tuệ. Bài này giúp phân biệt nguồn gốc, ý nghĩa và cách tìm hiểu tỉnh táo, tránh hiểu theo lối cầu xin nhiệm màu.

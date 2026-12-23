@@ -11,6 +11,8 @@ faq:
   - { q: "Bà bầu có được đi chùa, lạy Phật không?", a: "Được. Không có giới cấm nào trong kinh. Chỉ cần chú ý sức khỏe: tránh đứng lâu, tránh nơi đông đúc chen lấn, hạn chế lạy quỳ khi bụng lớn; có thể chắp tay cúi chào thay lạy. Hỏi bác sĩ nếu thai kỳ có nguy cơ." }
   - { q: "Có cần tụng kinh mỗi ngày mới tốt cho con?", a: "Không bắt buộc. Một thời ngắn 10–15 phút mỗi ngày, đều đặn và thoải mái, tốt hơn ép mình tụng dài khi mệt. Nếu mệt, có thể nghe kinh hoặc chỉ ngồi thở và gửi lời thương đến con." }
 draft: false
+heroImage: "/images/posts/co-bau-tung-kinh-gi-hero-v1.webp"
+heroAlt: "Có bầu nên tụng kinh gì? Thai giáo theo tinh thần Phật giáo - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Mẹ bầu nên chọn **kinh ngắn, hiền hòa, dễ hiểu**: kinh Từ Bi, kinh Hạnh Phúc, Bát Nhã Tâm Kinh, phẩm Phổ Môn, hoặc niệm danh hiệu Phật. "Thai giáo" theo tinh thần Phật giáo là **mẹ sống bình an, tử tế**, gửi tình thương đến con. Khoa học **chưa chứng minh** tụng kinh làm con thông minh hơn, nhưng mẹ bớt căng thẳng là điều có lợi. Luôn ưu tiên **sức khỏe** và lời khuyên của bác sĩ.

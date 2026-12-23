@@ -11,6 +11,8 @@ faq:
   - { q: "Thất Phật diệt tội chân ngôn có tác dụng gì?", a: "Đây là một bài chú trong nghi thức tụng niệm Bắc tông, truyền thống tin giúp tiêu trừ tội lỗi. Hiểu đúng, tụng chú là để tâm lắng lại, khởi ý ăn năn và quyết tâm sửa đổi; tội lỗi chỉ thật sự chuyển hóa khi ta thay đổi hành động, không phải nhờ âm thanh tự nó xóa tội." }
   - { q: "Có thật có bảy vị Phật trước Đức Thích Ca không?", a: "Đây là giáo lý trong kinh điển, mang tính truyền thống và biểu tượng; lịch sử chỉ xác minh được Đức Thích Ca. Ý nghĩa chính là chân lý không do một người phát minh, mà được nhiều bậc giác ngộ khám phá lại." }
 draft: false
+heroImage: "/images/posts/bay-vi-phat-qua-khu-hero-v1.webp"
+heroAlt: "Bảy vị Phật quá khứ là ai? Thất Phật và Phật Ca Diếp - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** "Thất Phật" là **bảy vị Phật quá khứ** được kể trong kinh Đại Bổn: Tỳ Bà Thi, Thi Khí, Tỳ Xá Phù, Câu Lưu Tôn, Câu Na Hàm Mâu Ni, **Ca Diếp** và Thích Ca. Phật Ca Diếp là vị thứ sáu, **khác** với ngài Ma Ha Ca Diếp, đệ tử của Đức Thích Ca. Ý nghĩa: chân lý được nhiều bậc giác ngộ **khám phá lại**. Lịch sử chỉ xác minh được Đức Thích Ca; các vị khác thuộc truyền thống kinh điển.

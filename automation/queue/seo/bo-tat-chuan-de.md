@@ -11,6 +11,8 @@ faq:
   - { q: "Chú Chuẩn Đề có tác dụng gì?", a: "Chú Chuẩn Đề nằm trong Thập chú của nghi thức tụng niệm Bắc tông. Truyền thống tin chú có nhiều công năng; hiểu đúng, trì chú là phương tiện giúp tâm tập trung, thanh tịnh, nhắc mình sống thiện. Chú không phải công thức cầu tài hay trừ tà." }
   - { q: "Chuẩn Đề và Thiên Thủ Thiên Nhãn khác nhau thế nào?", a: "Thiên Thủ Thiên Nhãn là hình tượng Quán Thế Âm nghìn tay nghìn mắt. Chuẩn Đề thường có 18 tay. Cả hai đều dùng nhiều tay để biểu tượng cho nhiều phương tiện cứu giúp, nhưng là hai hình tượng khác nhau trong truyền thống." }
 draft: false
+heroImage: "/images/posts/bo-tat-chuan-de-hero-v1.webp"
+heroAlt: "Bồ Tát Chuẩn Đề là ai? Chú Chuẩn Đề và ý nghĩa thật - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Bồ Tát Chuẩn Đề (Cundī), thường gọi **Phật Mẫu Chuẩn Đề**, là vị [Bồ-tát](/tra-cuu/bo-tat/) trong Đại thừa và Mật giáo, tượng trưng cho **sự thanh tịnh** và lòng từ. Hình tượng phổ biến có **18 tay**, mỗi tay cầm một pháp khí biểu tượng. **Chú Chuẩn Đề** nằm trong Thập chú Bắc tông; trì chú là phương tiện **tập trung, thanh lọc tâm**, không phải bùa cầu tài hay trừ tà.

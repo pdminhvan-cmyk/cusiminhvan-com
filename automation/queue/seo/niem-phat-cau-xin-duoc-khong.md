@@ -11,6 +11,8 @@ faq:
   - { q: "Niệm Phật cầu thi đỗ có được không?", a: "Niệm Phật giúp tâm tĩnh, bớt run khi thi. Kết quả thi chủ yếu đến từ quá trình học. Đừng đặt niềm tin vào câu niệm thay cho việc ôn bài." }
   - { q: "Niệm Phật có xua được tà ma, xả xui không?", a: "Phật giáo không dạy niệm Phật như bùa trừ tà. Cảm giác sợ hãi, xui xẻo thường do tâm bất an; niệm Phật giúp tâm vững lại. Nếu sợ hãi kéo dài, nên tìm chuyên gia tâm lý." }
 draft: false
+heroImage: "/images/posts/niem-phat-cau-xin-duoc-khong-hero-v1.webp"
+heroAlt: "Niệm Phật cầu con, cầu thi đỗ, hết bệnh được không? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Có thể niệm Phật kèm **mong ước lành** cho con, cho kỳ thi, cho người bệnh. Nhưng theo kinh, điều tốt đẹp **không đến từ cầu xin** mà từ **hành động đúng**. [Niệm Phật](/tra-cuu/niem-phat/) giúp tâm **an, tỉnh, bớt sợ**, từ đó ta học tốt hơn, chăm con tốt hơn, chữa bệnh kiên trì hơn. Niệm Phật **không thay** việc học, việc khám chữa bệnh, và không phải bùa trừ tà hay xả xui.

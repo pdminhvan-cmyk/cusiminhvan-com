@@ -11,6 +11,8 @@ faq:
   - { q: "Vì sao Đức Phật im lặng trước một số câu hỏi?", a: "Với các câu hỏi siêu hình như thế giới thường hay vô thường, Như Lai sau khi chết còn hay không, Ngài không trả lời vì chúng không giúp chấm dứt khổ. Đó gọi là các vấn đề 'vô ký'." }
   - { q: "Im lặng khi thấy điều sai có đúng không?", a: "Không phải lúc nào cũng đúng. Kinh khen người nói lời chân thật, có ích, đúng thời dù lời ấy không dễ nghe. Im lặng trước bất công gây hại cho người khác không phải là tu." }
 draft: false
+heroImage: "/images/posts/phat-day-im-lang-hero-v1.webp"
+heroAlt: "Phật dạy về im lặng: khi nào nên nói, khi nào nên im - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Đức Phật dạy các vị tỳ-kheo khi gặp nhau chỉ nên **nói về Pháp** hoặc giữ **sự im lặng của bậc Thánh** (Trung Bộ 26, tóm ý). Im lặng trong Phật giáo không phải câm nín hay lạnh lùng, mà là **im lặng có chánh niệm**: không nói điều vô ích, không gây tổn thương. Ngược lại, khi lời nói **đúng sự thật, có lợi ích, đúng lúc**, Phật dạy nên nói. "Im lặng là vàng" là tục ngữ, không phải lời Phật.

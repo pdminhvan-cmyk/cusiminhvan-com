@@ -10,6 +10,8 @@ faq:
   - { q: "Lời dạy cuối cùng của Đức Phật là gì?", a: "Theo bản Pali, lời cuối của Đức Phật, tóm ý, là: các pháp hữu vi đều vô thường, hãy tinh tấn, chớ có phóng dật. Trước đó Ngài dặn hãy lấy chính mình và chánh pháp làm hòn đảo, làm chỗ nương tựa." }
   - { q: "Kinh Đại Bát Niết Bàn bản Pali và Đại thừa khác nhau thế nào?", a: "Bản Pali là tường thuật lịch sử và giáo huấn thực tế. Bản Đại thừa (do Đàm Vô Sấm dịch thế kỷ 5) dài hơn nhiều, nhấn mạnh mọi chúng sinh đều có Phật tánh và Niết-bàn mang bốn đức thường, lạc, ngã, tịnh. Hai bản cùng tên nhưng nội dung và lịch sử hình thành khác nhau." }
 draft: false
+heroImage: "/images/posts/kinh-dai-bat-niet-ban-hero-v1.webp"
+heroAlt: "Kinh Đại Bát Niết Bàn: những ngày cuối của Đức Phật - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Kinh Đại Bát Niết Bàn** có **hai bản khác nhau**. Bản **Pali** (Trường Bộ 16) kể **những tháng cuối đời Đức Phật**: hành trình đến Câu-thi-na, bữa ăn của Thuần-đà, lời dặn **lấy pháp làm chỗ nương tựa**, và lời cuối **"các pháp hữu vi vô thường, hãy tinh tấn"**. Bản **Đại thừa** là bộ kinh dài, giảng về **Phật tánh** của mọi chúng sinh. Bài này tóm ý, không trích nguyên văn.

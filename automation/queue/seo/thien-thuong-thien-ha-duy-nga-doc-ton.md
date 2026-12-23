@@ -10,6 +10,8 @@ faq:
   - { q: "Câu này có trong kinh Pali không?", a: "Kinh Pali có ý tương tự. Kinh Hy hữu vị tằng hữu pháp (Trung Bộ, kinh số 123) kể Bồ-tát vừa sinh đi bảy bước và nói: Ta là bậc tối thượng ở đời, đây là đời sống cuối cùng, nay không còn tái sinh nữa. Câu bốn chữ quen thuộc là cách diễn đạt trong các bản kinh Hán." }
   - { q: "Đứa trẻ sơ sinh đi và nói được có phải chuyện thật không?", a: "Nên hiểu đây là cách kinh điển dùng hình ảnh để diễn tả ý nghĩa sự ra đời của một bậc giác ngộ. Bảy bước, hoa sen, lời tuyên bố mang tính biểu tượng. Điều quan trọng là thông điệp: con người có thể tự giải thoát khỏi khổ đau." }
 draft: false
+heroImage: "/images/posts/thien-thuong-thien-ha-duy-nga-doc-ton-hero-v1.webp"
+heroAlt: "Vì sao Phật chỉ tay lên trời? Thiên thượng thiên hạ duy ngã độc tôn - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Tượng **Phật sơ sinh một tay chỉ trời, một tay chỉ đất** diễn tả câu **"Thiên thượng thiên hạ, duy ngã độc tôn"** mà kinh kể Bồ-tát nói sau bảy bước đi. Chữ "ngã" không phải cái tôi kiêu ngạo, mà là tuyên bố về sự giác ngộ: đây là đời cuối, sẽ chấm dứt luân hồi. Nhiều thầy còn giảng rộng thành: ai cũng có khả năng giác ngộ, và đó là điều tôn quý nhất.

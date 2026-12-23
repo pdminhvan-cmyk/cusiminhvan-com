@@ -11,6 +11,8 @@ faq:
   - { q: "Làm sao buông bỏ một mối tình đã kết thúc?", a: "Cho phép mình buồn, quan sát nỗi nhớ như một cảm xúc đến rồi đi, hạn chế nuôi lại ký ức bằng việc theo dõi người cũ, và dần đặt năng lượng vào những điều nuôi dưỡng mình. Buông là một quá trình, không phải một quyết định một lần." }
   - { q: "Câu 'pháp còn phải bỏ huống gì phi pháp' nghĩa là gì?", a: "Câu này từ ví dụ chiếc bè trong kinh MN 22: ngay cả giáo pháp cũng là phương tiện để qua sông, không phải để vác theo mãi. Huống gì những điều sai trái thì càng phải buông." }
 draft: false
+heroImage: "/images/posts/loi-phat-day-buong-bo-hero-v1.webp"
+heroAlt: "Lời Phật dạy về buông bỏ: buông cái gì và buông thế nào? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Lời Phật dạy về buông bỏ** không bảo ta từ bỏ cuộc sống, mà bảo buông **sự bám chấp**: bám vào "ta, của ta", vào quan điểm, vào cảm xúc. Kinh Pháp Cú nói người ngu khổ vì nghĩ "con tôi, tài sản tôi"; kinh Ví dụ con rắn dạy ngay cả giáo pháp cũng như chiếc bè, dùng để qua sông chứ không để vác mãi. Buông bỏ là một kỹ năng tập luyện được, đem lại sự nhẹ nhõm có thật.

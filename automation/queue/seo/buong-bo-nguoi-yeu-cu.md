@@ -11,6 +11,8 @@ faq:
   - { q: "Làm sao buông bỏ người không yêu mình?", a: "Chấp nhận sự thật rằng tình cảm không thể ép buộc, tôn trọng lựa chọn của người kia, giảm tiếp xúc để tâm có thời gian lành, và hướng năng lượng về chăm sóc bản thân, bạn bè, mục tiêu riêng." }
   - { q: "Khi nào nên tìm hỗ trợ chuyên môn?", a: "Khi nỗi buồn kéo dài nhiều tuần, ảnh hưởng ăn ngủ, học tập, công việc, hoặc có ý nghĩ làm hại bản thân. Lúc đó hãy nói với người thân và gặp chuyên gia tâm lý, bác sĩ; nếu nguy cấp hãy gọi cấp cứu." }
 draft: false
+heroImage: "/images/posts/buong-bo-nguoi-yeu-cu-hero-v1.webp"
+heroAlt: "Buông bỏ người yêu cũ, người không yêu mình: Phật dạy gì - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Chia tay đau vì ta đã **gắn bó**, và gắn bó đó không biến mất trong một đêm. Phật giáo không bảo bạn đừng buồn, mà giúp hiểu nỗi đau: **ái** sinh ra sầu, mọi mối quan hệ đều **vô thường**, và không ai là sở hữu của ai. Buông bỏ không phải quên, mà là thôi để người cũ điều khiển cảm xúc của mình. Đi từng bước: cho phép buồn, giảm tiếp xúc, chăm sóc bản thân, tập tâm từ và tâm xả.

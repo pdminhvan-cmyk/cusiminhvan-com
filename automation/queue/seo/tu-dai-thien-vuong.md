@@ -11,6 +11,8 @@ faq:
   - { q: "Tên Tứ Đại Thiên Vương có nghĩa gì?", a: "Trì Quốc là giữ gìn đất nước; Tăng Trưởng là làm cho điều lành lớn lên; Quảng Mục là mắt nhìn rộng; Đa Văn là nghe nhiều, học rộng. Mỗi tên gợi một phẩm chất người tu nên có." }
   - { q: "Tứ Đại Thiên Vương Trung Quốc có phải là Ma gia tứ tướng không?", a: "Không phải. Ma gia tứ tướng là nhân vật tiểu thuyết Phong Thần Diễn Nghĩa, về sau dân gian Trung Hoa gán ghép với Tứ Thiên Vương. Nguồn gốc của Tứ Thiên Vương là kinh điển Phật giáo Ấn Độ." }
 draft: false
+heroImage: "/images/posts/tu-dai-thien-vuong-hero-v1.webp"
+heroAlt: "Tứ Đại Thiên Vương là ai? Bốn vị hộ thế trong chùa - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tứ Đại Thiên Vương** là bốn vị vua trời trấn giữ bốn phương: **Trì Quốc** (Đông, cầm đàn), **Tăng Trưởng** (Nam, cầm kiếm), **Quảng Mục** (Tây, cầm rồng hoặc rắn), **Đa Văn** (Bắc, cầm lọng hoặc tháp). Theo kinh, các vị cai quản cõi trời thấp nhất của dục giới và phát nguyện hộ trì Phật pháp. Trong chùa, tượng Tứ Thiên Vương là **biểu tượng** của sự bảo vệ và bốn phẩm chất người tu cần có.

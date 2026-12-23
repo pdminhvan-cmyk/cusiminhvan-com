@@ -11,6 +11,8 @@ faq:
   - { q: "Gặp thiên tai, tai nạn có phải do cộng nghiệp nặng không?", a: "Không nên dùng chữ cộng nghiệp để giải thích hay phán xét nạn nhân. Kinh Pali còn nói rõ không phải mọi cảm thọ đều do nghiệp cũ; thời tiết, bệnh tật, sự bất cẩn của người khác cũng là nguyên nhân. Thái độ đúng là cứu giúp và cùng sửa nguyên nhân." }
   - { q: "Có thể thay đổi cộng nghiệp không?", a: "Có. Vì nghiệp là hành động có chủ ý, nên khi một cộng đồng thay đổi cách hành xử như giảm rác thải, sống trung thực, thì hoàn cảnh chung cũng dần đổi khác. Mỗi người góp phần bằng biệt nghiệp lành của mình." }
 draft: false
+heroImage: "/images/posts/cong-nghiep-biet-nghiep-hero-v1.webp"
+heroAlt: "Cộng nghiệp và biệt nghiệp là gì? Nghiệp chung, nghiệp riêng - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Cộng nghiệp** là những hành động mà **nhiều người cùng tạo**, dẫn đến một hoàn cảnh chung như môi trường, văn hóa, xã hội. **Biệt nghiệp** là **nghiệp riêng** khiến mỗi người trong cùng hoàn cảnh ấy lại cảm nhận và phản ứng khác nhau. Hiểu đúng hai khái niệm này giúp ta **sống có trách nhiệm** với cả bản thân lẫn cộng đồng, chứ **không phải định mệnh** và càng không phải lý do để đổ lỗi cho nạn nhân.

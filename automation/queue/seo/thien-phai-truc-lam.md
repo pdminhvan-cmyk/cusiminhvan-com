@@ -11,6 +11,8 @@ faq:
   - { q: "Tư tưởng chính của Thiền phái Trúc Lâm là gì?", a: "Đạo không tách đời: tu ngay giữa đời sống (cư trần lạc đạo), Phật ở trong tâm, tùy duyên mà sống, kết hợp thiền với trách nhiệm xã hội và lòng yêu nước." }
   - { q: "Thiền phái Trúc Lâm ngày nay còn không?", a: "Có. Từ thập niên 1970, Hòa thượng Thích Thanh Từ phục hưng Thiền tông Việt Nam theo tinh thần Trúc Lâm, với hệ thống thiền viện như Thường Chiếu, Trúc Lâm Đà Lạt, Trúc Lâm Yên Tử." }
 draft: false
+heroImage: "/images/posts/thien-phai-truc-lam-hero-v1.webp"
+heroAlt: "Thiền phái Trúc Lâm Yên Tử: lịch sử và tư tưởng - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Thiền phái Trúc Lâm là **dòng thiền thuần Việt** do vua **Trần Nhân Tông** khai sáng ở núi **Yên Tử** cuối thế kỷ 13, với ba vị tổ: Trần Nhân Tông, Pháp Loa, Huyền Quang. Tư tưởng nổi bật: **tu ngay giữa đời** ("cư trần lạc đạo"), **Phật ở trong tâm**, sống tùy duyên mà vẫn có trách nhiệm với đất nước. Dòng thiền suy yếu từ thế kỷ 15 và được **phục hưng** từ thế kỷ 20.

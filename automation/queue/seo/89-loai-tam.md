@@ -11,6 +11,8 @@ faq:
   - { q: "Tâm ở đây có phải là linh hồn không?", a: "Không. Citta trong Vi Diệu Pháp là từng khoảnh khắc biết đối tượng, sinh và diệt liên tục. 89 loại tâm là phân loại các kiểu khoảnh khắc tâm, không phải 89 cái tâm riêng biệt hay một linh hồn." }
   - { q: "Học 89 loại tâm có ích gì?", a: "Giúp nhận diện rõ trạng thái tâm của mình: lúc nào có tham, sân, si; lúc nào có tâm từ, trí tuệ. Đây là bản đồ tâm lý giúp thực hành chánh niệm cụ thể hơn." }
 draft: false
+heroImage: "/images/posts/89-loai-tam-hero-v1.webp"
+heroAlt: "89 loại tâm trong Vi Diệu Pháp: chia thế nào cho dễ nhớ - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Vi Diệu Pháp** (Abhidhamma) phân loại tâm thành **89 loại** dựa trên cõi (dục giới, sắc giới, vô sắc giới, siêu thế) và tính chất (thiện, bất thiện, quả, duy tác). Công thức dễ nhớ: **54 + 15 + 12 + 8 = 89**. Nếu tính chi tiết tâm siêu thế theo năm bậc thiền thì thành **121**. Đây không phải 89 linh hồn, mà là **bản đồ các kiểu khoảnh khắc tâm**, rất giống một hệ thống phân loại của tâm lý học.

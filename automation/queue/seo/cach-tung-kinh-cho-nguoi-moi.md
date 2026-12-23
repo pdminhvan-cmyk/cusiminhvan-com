@@ -12,6 +12,8 @@ faq:
   - { q: "Tụng kinh không hiểu nghĩa có lợi ích không?", a: "Có chút lợi ích như giữ tâm tập trung vào âm thanh. Nhưng kinh là lời dạy; không hiểu nghĩa thì mất phần quý nhất. Nên dành thời gian đọc bản dịch và lời giảng." }
   - { q: "Tụng kinh có cần phải ăn chay không?", a: "Không bắt buộc. Ăn chay là khuyến khích trong truyền thống Bắc tông, nhưng không phải điều kiện để được tụng kinh." }
 draft: false
+heroImage: "/images/posts/cach-tung-kinh-cho-nguoi-moi-hero-v1.webp"
+heroAlt: "Cách tụng kinh cho người mới bắt đầu: chuẩn bị, nghi thức, giữ tâm - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tụng kinh cho người mới** nên bắt đầu đơn giản: chọn một bài kinh ngắn, đọc hiểu nghĩa trước, tụng 10–15 phút mỗi ngày vào giờ cố định, theo trình tự **mở đầu – tụng kinh – ngồi yên – hồi hướng**. Không cần nghi lễ cầu kỳ hay kiêng cữ phức tạp. Tụng kinh là **nghe lại lời Phật dạy bằng chính giọng mình** để nhớ, suy ngẫm và sống theo, không phải đọc thần chú cầu may.

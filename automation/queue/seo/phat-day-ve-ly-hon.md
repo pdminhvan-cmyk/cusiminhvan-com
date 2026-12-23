@@ -11,6 +11,8 @@ faq:
   - { q: "Bị bạo lực gia đình có nên nhẫn nhục chịu đựng không?", a: "Không. Nhẫn nhục trong Phật giáo không có nghĩa là chấp nhận bị hành hạ. Hãy ưu tiên an toàn cho bản thân và con cái, tìm đến người thân, bác sĩ hoặc cơ sở y tế gần nhất." }
   - { q: "Sau ly hôn làm sao để bớt đau khổ?", a: "Cho phép mình buồn, chăm sóc sức khỏe, tìm người tin cậy để chia sẻ, thực tập thiền hơi thở và tâm từ, tránh nuôi oán hận. Nếu đau buồn kéo dài, ảnh hưởng công việc và giấc ngủ, hãy tìm chuyên gia tâm lý." }
 draft: false
+heroImage: "/images/posts/phat-day-ve-ly-hon-hero-v1.webp"
+heroAlt: "Phật giáo nói gì về ly hôn? Khi hôn nhân không thể tiếp tục - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Kinh Phật **không có điều luật cấm hay cho phép ly hôn**; hôn nhân của cư sĩ là việc dân sự. Phật giáo khuyến khích **gìn giữ hôn nhân** bằng tôn trọng, chung thủy, chia sẻ, nhưng **không ép ai ở lại trong khổ đau hay nguy hiểm**. Khi có **bạo lực gia đình**, **an toàn là ưu tiên số một**. Với người đã ly hôn, Phật giáo nhìn bằng **từ bi, không phán xét**.

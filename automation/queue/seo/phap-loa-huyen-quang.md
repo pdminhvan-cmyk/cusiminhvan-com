@@ -11,6 +11,8 @@ faq:
   - { q: "Pháp loa có nghĩa là gì?", a: "Pháp loa là chiếc loa (tù và ốc) của Chánh pháp, ẩn dụ cho tiếng giảng dạy vang xa. Đây là pháp hiệu vua Trần Nhân Tông đặt cho Ngài." }
   - { q: "Chuyện Huyền Quang và cung nữ Điểm Bích có thật không?", a: "Đây là giai thoại xuất hiện trong sách đời sau như Tam Tổ Thực Lục, nhiều nhà nghiên cứu cho là truyện được thêm vào. Mức chắc chắn lịch sử thấp; nên đọc như truyện kể về sự thanh tịnh trước thử thách." }
 draft: false
+heroImage: "/images/posts/phap-loa-huyen-quang-hero-v1.webp"
+heroAlt: "Pháp Loa và Huyền Quang là ai? Nhị tổ, Tam tổ Trúc Lâm - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Pháp Loa** (1284–1330) và **Huyền Quang** (1254–1334) là **Nhị tổ và Tam tổ của Thiền phái Trúc Lâm Yên Tử**, nối tiếp Sơ tổ là vua Trần Nhân Tông. Pháp Loa giỏi tổ chức: lập Giáo hội, sổ Tăng tịch, in Đại tạng kinh. Huyền Quang là Trạng nguyên xuất gia, để lại nhiều bài thơ thiền đẹp. Hai vị giúp Trúc Lâm trở thành dòng Thiền mang bản sắc Việt rõ rệt nhất.

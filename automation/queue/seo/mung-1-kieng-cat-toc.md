@@ -11,6 +11,8 @@ faq:
   - { q: "Đức Phật dạy thế nào về ngày tốt xấu?", a: "Trong kinh Tăng Chi, Đức Phật dạy ngày nào sống thiện về thân, khẩu, ý thì ngày ấy là ngày tốt, giờ tốt. Chuyện tiền thân Nakkhatta cũng chê người mải xem sao mà bỏ lỡ việc cần làm." }
   - { q: "Gia đình vẫn muốn kiêng thì nên làm sao?", a: "Có thể tôn trọng mong muốn của người thân, dời việc cắt tóc sang hôm khác nếu không ảnh hưởng gì. Điều quan trọng là làm vì hòa thuận gia đình, không phải vì sợ hãi." }
 draft: false
+heroImage: "/images/posts/mung-1-kieng-cat-toc-hero-v1.webp"
+heroAlt: "Mùng 1 có nên cắt tóc không? Phật giáo nhìn chuyện kiêng cữ - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Kiêng cắt tóc ngày mùng 1 là **tục lệ dân gian**, không có trong lời Phật dạy và không có cơ sở khoa học. Đạo Phật dạy ngày tốt là ngày ta sống thiện; họa phúc do nghiệp, không do ngày giờ. Thú vị là ở nhiều chùa Việt, người xuất gia lại **cạo tóc vào dịp rằm, mùng 1**. Nếu gia đình muốn kiêng, có thể chiều lòng vì hòa thuận, nhưng không cần lo sợ.

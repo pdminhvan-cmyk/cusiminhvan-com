@@ -11,6 +11,8 @@ faq:
   - { q: "Làm việc thiện có nên hồi hướng không?", a: "Nên. Hồi hướng là mở rộng tâm, mong điều lành đến với người khác, giúp ta không giữ việc thiện như của riêng mình." }
   - { q: "Làm thiện mà vẫn gặp chuyện xấu thì sao?", a: "Nhân quả có nhiều nhân duyên đan xen và thời gian chín khác nhau. Việc thiện làm tâm vững vàng hơn khi gặp nghịch cảnh, chứ không phải tấm vé đảm bảo đời không gặp khó." }
 draft: false
+heroImage: "/images/posts/phat-day-ve-lam-viec-thien-hero-v1.webp"
+heroAlt: "Phật dạy về làm việc thiện: làm sao cho đúng, không cầu danh - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Phật dạy **làm việc thiện** là hành động, lời nói, ý nghĩ xuất phát từ tâm không tham, không sân, không si, đem lợi ích cho mình và người. Khung cơ bản là [mười nghiệp thiện](/tra-cuu/thap-thien-nghiep-dao/). Việc thiện đúng nghĩa không cần lớn, không cần ai biết; điều quyết định là tâm trong lúc làm. Hồi hướng giúp việc thiện không trở thành "tài sản" để khoe hay để đổi chác.

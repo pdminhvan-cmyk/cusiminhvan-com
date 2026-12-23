@@ -11,6 +11,8 @@ faq:
   - { q: "Các cõi trời, địa ngục có thật không?", a: "Truyền thống tin các cõi này có thật như nơi tái sinh. Nhiều vị thầy cũng giải thích chúng như trạng thái tâm. Đây là vấn đề niềm tin, chưa có bằng chứng khoa học; nên tiếp cận với sự cởi mở và không dùng để hù dọa." }
   - { q: "Tam giới là gì?", a: "Tam giới là ba cõi: dục giới (cõi còn ham muốn giác quan), sắc giới (cõi của người đắc thiền có thân vi tế) và vô sắc giới (cõi chỉ có tâm, không có thân)." }
 draft: false
+heroImage: "/images/posts/tam-gioi-co-bao-nhieu-coi-hero-v1.webp"
+heroAlt: "Tam giới có bao nhiêu cõi, bao nhiêu tầng trời? Hiểu như bản đồ tâm - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Theo truyền thống Theravāda, **tam giới có 31 cõi**: **dục giới 11 cõi** (4 cõi khổ, cõi người, 6 tầng trời dục), **sắc giới 16 cõi** và **vô sắc giới 4 cõi**, trong đó có **26 tầng trời**. Bắc tông thường nói **28 tầng trời**. Truyền thống xem đây là các nơi tái sinh; nhiều vị thầy còn giải thích chúng như **bản đồ các trạng thái tâm**, giúp người hiện đại hiểu mà không rơi vào mê tín hay sợ hãi.

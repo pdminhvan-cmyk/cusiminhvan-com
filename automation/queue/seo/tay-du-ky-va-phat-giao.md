@@ -11,6 +11,8 @@ faq:
   - { q: "Tôn Ngộ Không tượng trưng cho điều gì?", a: "Nhiều nhà nghiên cứu xem Ngộ Không là hình ảnh của tâm viên, tâm như con khỉ chạy nhảy không yên. Vòng kim cô là giới luật và sự tự chế giúp tâm ấy được điều phục để đi đến đích." }
   - { q: "Phật Tổ Như Lai trong Tây Du Ký có giống kinh Phật không?", a: "Không hoàn toàn. Hình ảnh Như Lai úp tay nhốt Ngộ Không dưới núi là hư cấu. Trong kinh điển, Đức Phật là bậc giác ngộ dạy con đường tự thân tu tập, không cai quản trời đất hay trừng phạt ai." }
 draft: false
+heroImage: "/images/posts/tay-du-ky-va-phat-giao-hero-v1.webp"
+heroAlt: "Tây Du Ký và Phật giáo: đâu là tiểu thuyết, đâu là lịch sử - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tây Du Ký** là tiểu thuyết thời Minh (thế kỷ XVI), **không phải kinh Phật**. Truyện lấy cảm hứng từ chuyến đi có thật của ngài **[Huyền Trang](/tra-cuu/huyen-trang/)** sang Ấn Độ thỉnh kinh (629–645), rồi thêm thần thoại, yêu quái và yếu tố Đạo giáo. Đọc như văn học, truyện chứa nhiều ẩn dụ tu tập đẹp: Ngộ Không là tâm viên, vòng kim cô là giới luật, tám mươi mốt nạn là chướng ngại trên đường tu.

@@ -11,6 +11,8 @@ faq:
   - { q: "Nhục thân bất hoại là gì?", a: "Là thi thể một vị tu hành còn giữ được hình dạng sau khi mất. Ở Việt Nam, hai pho nhục thân chùa Đậu được bảo quản bằng kỹ thuật sơn ta truyền thống, nên gọi là tượng táng." }
   - { q: "Xá lợi răng Phật ở đâu?", a: "Theo truyền thống, xá lợi răng Đức Phật được thờ tại chùa Răng (Sri Dalada Maligawa) ở Kandy, Sri Lanka. Đây là di tích được tôn kính lâu đời; tính xác thực lịch sử không thể kiểm chứng tuyệt đối." }
 draft: false
+heroImage: "/images/posts/nhuc-than-bat-hoai-xa-loi-rang-hero-v1.webp"
+heroAlt: "Nhục thân bất hoại, xá lợi răng, tóc: hiểu đúng thế nào? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Xá lợi** là di cốt còn lại sau lễ hỏa táng Đức Phật hay các bậc tu hành; việc chia xá lợi được ghi trong kinh. **Xá lợi răng** ở Kandy (Sri Lanka), **xá lợi tóc** ở Shwedagon (Myanmar) là truyền thống tôn kính lâu đời. **Nhục thân** chùa Đậu là kỹ thuật tượng táng. Chuyện xá lợi tự sinh, đổi màu là **truyền thuyết**, khoa học chưa kiểm chứng. Giá trị thật: nhắc ta nhớ **lời dạy**, không phải bùa hộ mệnh.

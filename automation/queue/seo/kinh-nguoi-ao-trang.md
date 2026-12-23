@@ -11,6 +11,8 @@ faq:
   - { q: "Kinh Người Áo Trắng có liên quan đến Thiền sư Nhất Hạnh không?", a: "Thiền sư Nhất Hạnh đã dịch và giảng kinh này (Kinh Ưu-bà-tắc) cho cộng đồng Làng Mai, gắn với Năm Giới Tân Tu. Nội dung gốc vẫn là năm giới và bốn niềm tin." }
   - { q: "Người trẻ có cần thọ giới mới thực hành theo kinh này?", a: "Không bắt buộc. Có thể bắt đầu bằng việc tự quan sát hành vi theo năm giới. Thọ giới chính thức là một cam kết công khai giúp mình giữ vững hơn, nên làm khi đã hiểu và sẵn sàng." }
 draft: false
+heroImage: "/images/posts/kinh-nguoi-ao-trang-hero-v1.webp"
+heroAlt: "Kinh Người Áo Trắng là gì? Năm giới và bốn niềm tin của cư sĩ - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Kinh Người Áo Trắng** là lời Đức Phật dạy cho cư sĩ Cấp Cô Độc về người tại gia sống tốt: **giữ năm giới** (không sát sinh, không trộm cắp, không tà dâm, không nói dối, không dùng chất say) và có **bốn niềm tin vững chắc** vào Phật, Pháp, Tăng và giới hạnh. Kinh cho thấy người tại gia vẫn có thể sống an lạc, tự tin, không sợ hãi ngay trong đời này, không cần chờ phép lạ nào.

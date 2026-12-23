@@ -11,6 +11,8 @@ faq:
   - { q: "Hiểu 'nghiệp ai nấy gánh' thế nào cho đúng?", a: "Dùng để nhắc mình chịu trách nhiệm, không đổ lỗi; không dùng để thờ ơ với nỗi khổ người khác hay biện minh cho việc không giúp đỡ." }
   - { q: "Hồi hướng phước cho người khác được không?", a: "Có thể hồi hướng, chia sẻ phước. Theo truyền thống, người nhận cần tùy hỷ (vui theo) thì mới được lợi ích. Hồi hướng không phải chuyển nghiệp như chuyển tiền." }
 draft: false
+heroImage: "/images/posts/nghiep-ai-nay-ganh-hero-v1.webp"
+heroAlt: "Nghiệp ai nấy gánh, phước ai nấy hưởng: hiểu sao cho đúng - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** "Nghiệp ai nấy gánh, phước ai nấy hưởng" là cách nói dân gian của một ý có trong kinh: **mỗi người là chủ nhân của nghiệp mình**. Câu này nhắc ta **tự chịu trách nhiệm**, không đổ lỗi, không lo "gánh hộ" hay "trả thay". Nhưng nó **không** có nghĩa là thờ ơ với nỗi khổ của người khác. Phật giáo vừa dạy trách nhiệm cá nhân, vừa dạy lòng từ bi và sự liên đới.

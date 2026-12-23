@@ -11,6 +11,8 @@ faq:
   - { q: "Dâng y Kathina là gì?", a: "Là lễ cư sĩ dâng vải may y cho chư Tăng sau ba tháng an cư, phổ biến ở Nam tông. Đây là truyền thống có từ thời Đức Phật, ghi trong Luật tạng." }
   - { q: "Cúng dường bao nhiêu thì đủ?", a: "Không có mức nào bắt buộc. Kinh dạy giá trị cúng dường nằm ở tâm trong sạch của người cho, người nhận và cách có được vật cúng, không ở số lượng." }
 draft: false
+heroImage: "/images/posts/cung-duong-tam-bao-hero-v1.webp"
+heroAlt: "Cúng dường Tam Bảo là gì? Cúng dường thế nào cho đúng pháp - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Cúng dường** nghĩa là dâng tặng để nuôi dưỡng và tôn kính [Tam Bảo](/tra-cuu/tam-bao/): Phật, Pháp, Tăng. Có thể cúng dường bằng vật chất (thức ăn, y áo, thuốc men, chỗ ở), bằng công sức, và cao nhất là **pháp cúng dường**: sống theo lời Phật dạy. Kinh Phân Biệt Cúng Dường dạy rằng giá trị không nằm ở số lượng, mà ở sự trong sạch của người cho và người nhận.

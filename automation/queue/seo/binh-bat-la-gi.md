@@ -11,6 +11,8 @@ faq:
   - { q: "Vì sao nhà sư đi khất thực?", a: "Để sống giản dị, không tích trữ, buông bỏ kiêu mạn, tạo cơ hội cho người tại gia thực hành bố thí, và giữ mối liên hệ gần gũi giữa Tăng đoàn với đời sống người dân." }
   - { q: "Ở Việt Nam có còn khất thực không?", a: "Có. Hệ phái Khất sĩ và Phật giáo Nam tông duy trì khất thực ở nhiều nơi. Cần phân biệt với người giả sư xin tiền trên phố, vốn không đúng luật." }
 draft: false
+heroImage: "/images/posts/binh-bat-la-gi-hero-v1.webp"
+heroAlt: "Bình bát là gì trong Phật giáo? Bát khất thực của chư Tăng - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Bình bát** là cái bát mà chư Tăng dùng để nhận thức ăn khi **khất thực**. Cùng với y, bát là vật dụng căn bản của người xuất gia, nên có cụm "[y bát](/tra-cuu/y-bat/)". Khất thực không phải xin ăn vì nghèo, mà là nếp sống giản dị, không tích trữ, buông bỏ kiêu mạn. Người tại gia cúng dường thức ăn vào bát là thực hành bố thí.

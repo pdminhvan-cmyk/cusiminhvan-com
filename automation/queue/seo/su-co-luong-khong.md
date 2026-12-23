@@ -11,6 +11,8 @@ faq:
   - { q: "Sư có được giữ tiền không?", a: "Theo luật Pali gốc, Tỳ-kheo không tự tay nhận và giữ vàng bạc, tiền. Thực tế ngày nay, nhiều chùa có cư sĩ hoặc ban quản lý giữ quỹ chung, cũng có nơi tu sĩ tự quản lý chi tiêu cá nhân. Mức độ giữ luật khác nhau tùy truyền thống, tự viện." }
   - { q: "Làm sao biết tiền cúng dường được dùng đúng?", a: "Có thể hỏi chùa về việc công khai thu chi, tham gia các hoạt động cụ thể như mua thuốc, gạo, sách cho chư Tăng hoặc từ thiện. Cúng dường trực tiếp bằng vật dụng cần thiết cũng là cách tốt." }
 draft: false
+heroImage: "/images/posts/su-co-luong-khong-hero-v1.webp"
+heroAlt: "Nhà sư có lương không? Chư Tăng sống bằng gì - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Theo giới luật, **nhà sư không có lương** theo nghĩa làm thuê kiếm tiền cho bản thân. Chư Tăng sống nhờ **bốn vật dụng** (y phục, thức ăn, chỗ ở, thuốc men) do cộng đồng cúng dường. Chùa hoạt động nhờ công đức của Phật tử và đôi khi tự túc. Một số tu sĩ làm việc giáo dục, xã hội có thể nhận thù lao theo quy định nơi làm việc. Điều quan trọng là **sống thiểu dục** và **minh bạch** tài chính chung.

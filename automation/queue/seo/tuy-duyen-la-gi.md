@@ -10,6 +10,8 @@ faq:
   - { q: "Sống tùy duyên có phải là buông xuôi không?", a: "Không. Buông xuôi là không làm gì, mặc kệ. Tùy duyên là vẫn nỗ lực hết sức với những điều kiện mình có thể thay đổi, đồng thời chấp nhận bình thản những gì ngoài tầm tay." }
   - { q: "Vạn sự tùy duyên nghĩa là gì?", a: "Vạn sự tùy duyên nghĩa là mọi việc đều do nhân duyên hợp lại mà thành, nên đừng quá cố chấp vào kết quả. Câu này nhắc giữ tâm an, nhưng không có nghĩa là thôi cố gắng." }
 draft: false
+heroImage: "/images/posts/tuy-duyen-la-gi-hero-v1.webp"
+heroAlt: "Tùy duyên là gì? Tùy duyên bất biến khác buông xuôi - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tùy duyên** là **thuận theo các điều kiện đang có**, ứng xử linh hoạt, không cưỡng ép mọi thứ theo ý mình. Nhưng tùy duyên đúng nghĩa luôn đi cùng **bất biến**: giữ vững đạo đức, mục tiêu và tâm tỉnh thức. Vì vậy tùy duyên **không phải buông xuôi**: vẫn làm hết sức phần mình, rồi bình thản với phần nằm ngoài tầm tay. Câu gọn: **tùy duyên mà bất biến, bất biến mà tùy duyên**.

@@ -11,6 +11,8 @@ faq:
   - { q: "Tụng kinh Địa Tạng cho người mất thế nào?", a: "Truyền thống tụng trong 49 ngày sau khi mất, mỗi ngày một phần, kèm niệm danh hiệu và hồi hướng. Gia đình nên làm thêm việc thiện nhân danh người mất, vì chính kinh nhấn mạnh giá trị của việc làm lành." }
   - { q: "Đang mang thai có tụng kinh Địa Tạng được không?", a: "Được. Chính kinh có đoạn nói về việc tụng kinh, niệm danh hiệu cho người sắp sinh nở. Người mang thai nên tụng nhẹ nhàng, ngồi tư thế thoải mái, chọn đoạn ngắn nếu mệt." }
 draft: false
+heroImage: "/images/posts/cach-tung-kinh-dia-tang-tai-nha-hero-v1.webp"
+heroAlt: "Cách tụng kinh Địa Tạng tại nhà: nghi thức và lưu ý - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tụng kinh Địa Tạng tại nhà** thường chia ba quyển trong ba ngày hoặc một đến hai phẩm mỗi ngày, mỗi buổi 30–70 phút, theo trình tự: tán hương, kệ khai kinh, tụng kinh, niệm danh hiệu Bồ Tát Địa Tạng, hồi hướng. Kinh có thể tụng bất kỳ giờ nào; các lời đồn "tụng ban đêm gọi vong" là mê tín. Điều quan trọng là hiểu thông điệp hiếu đạo và nhân quả, rồi đưa nó vào đời sống.

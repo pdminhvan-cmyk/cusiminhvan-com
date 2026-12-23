@@ -11,6 +11,8 @@ faq:
   - { q: "Pháp môn Làng Mai là gì?", a: "Là cách gọi chung các thực tập chánh niệm do Thiền sư Thích Nhất Hạnh và cộng đồng Làng Mai hướng dẫn: thiền thở, thiền đi, thiền ăn, thiền buông thư, làm mới, thắp sáng, nghe chuông. Đặc điểm là đơn giản, ứng dụng vào đời sống hằng ngày." }
   - { q: "Làm sao nhận biết pháp môn lừa đảo?", a: "Cảnh giác khi một nhóm tự xưng pháp môn mà thu tiền cao, hứa chữa bệnh, giải nghiệp, đọc được kiếp trước, yêu cầu bỏ gia đình, tôn sùng một cá nhân, hoặc cấm thành viên tiếp xúc người ngoài. Pháp môn chân chính khuyến khích tự kiểm chứng và tôn trọng tự do." }
 draft: false
+heroImage: "/images/posts/phap-mon-la-gi-hero-v1.webp"
+heroAlt: "Pháp môn là gì? '84.000 pháp môn' và chọn pháp môn hợp mình - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Pháp môn** nghĩa là **cánh cửa vào giáo pháp**, tức **một phương pháp tu tập** cụ thể: niệm Phật, thiền hơi thở, tụng kinh, quán từ bi… Câu **"84.000 pháp môn"** là con số tượng trưng: vì mỗi người có căn cơ khác nhau nên có **nhiều phương tiện** khác nhau. Chọn pháp môn nên dựa trên **sự phù hợp và hiệu quả thật**. Cần **cảnh giác** các nhóm tự xưng "pháp môn" để **thu tiền, hứa phép màu**.

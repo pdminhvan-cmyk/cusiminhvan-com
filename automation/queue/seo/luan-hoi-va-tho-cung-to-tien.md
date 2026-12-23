@@ -10,6 +10,8 @@ faq:
   - { q: "Phật giáo có ủng hộ thờ cúng tổ tiên không?", a: "Đạo Phật tôn trọng truyền thống thờ cúng tổ tiên như biểu hiện của lòng hiếu thảo, và hướng nó về cách làm có ý nghĩa: hồi hướng công đức, làm việc thiện nhân danh người đã mất, sống tốt để không phụ công ơn ông bà." }
   - { q: "Cúng nhiều đồ ăn, vàng mã có giúp người mất không?", a: "Không cần. Lòng thành và việc thiện quan trọng hơn mâm cao cỗ đầy. Đốt vàng mã không có trong lời Phật dạy; nên dùng tiền ấy làm việc thiện rồi hồi hướng cho người đã khuất." }
 draft: false
+heroImage: "/images/posts/luan-hoi-va-tho-cung-to-tien-hero-v1.webp"
+heroAlt: "Nếu có luân hồi thì thờ cúng tổ tiên để làm gì? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Nếu người thân đã **tái sinh**, thờ cúng tổ tiên vẫn có ý nghĩa. Theo kinh **Janussoni** (Tăng Chi, AN 10.177), lễ vật đến được với người thân đang ở cõi ngạ quỷ; dù họ ở cõi khác, việc bố thí, hồi hướng vẫn không uổng công, vì người làm được phước. Quan trọng hơn, thờ cúng là cách nuôi **lòng biết ơn**, nhắc con cháu sống tốt để tiếp nối phúc đức gia đình.

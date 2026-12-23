@@ -11,6 +11,8 @@ faq:
   - { q: "Đức Phật bỏ vợ con có đúng không?", a: "Thái tử rời cung khi con vừa sinh, là sự thật trong truyền thống. Nhưng ngài trở về và đem lại cho vợ con con đường giải thoát; cả hai đều xuất gia và chứng quả." }
   - { q: "Da Du Đà La có trong kinh Pāli không?", a: "Trong kinh Pāli, bà thường được gọi là mẹ của Rāhula. Tên Yasodharā và chi tiết cuộc đời chủ yếu đến từ chú giải và các tiểu sử về sau." }
 draft: false
+heroImage: "/images/posts/da-du-da-la-la-ai-hero-v1.webp"
+heroAlt: "Da Du Đà La là ai? Người vợ của Thái tử Tất Đạt Đa - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Da Du Đà La** (Yasodharā) là công chúa kết hôn với Thái tử Tất Đạt Đa năm 16 tuổi, mẹ của [La Hầu La](/tra-cuu/rahula/). Khi chồng xuất gia, bà ở lại cung, sống giản dị theo cách tu của chồng. Về sau bà xuất gia, trở thành **Thánh ni** chứng A-la-hán, theo truyền thống được tôn là đệ nhất về đại thần thông trong các vị ni. Đó là câu chuyện về sức mạnh và giải thoát.

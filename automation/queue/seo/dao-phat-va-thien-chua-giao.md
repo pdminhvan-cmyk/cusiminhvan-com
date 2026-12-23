@@ -11,6 +11,8 @@ faq:
   - { q: "Người theo đạo Phật và đạo Chúa có lấy nhau được không?", a: "Pháp luật Việt Nam không cấm hôn nhân khác tôn giáo. Về tôn giáo, Phật giáo không có giới cấm kết hôn khác đạo; Giáo hội Công giáo có quy định riêng về hôn phối khác đạo, cần hỏi linh mục. Điều quan trọng là hai người tôn trọng niềm tin của nhau và thống nhất cách giáo dục con cái." }
   - { q: "Hai tôn giáo có điểm chung nào?", a: "Cả hai đề cao lòng thương người, tha thứ, sống giản dị, không làm hại người khác, chăm sóc người nghèo, người bệnh. Nhiều tu sĩ hai bên đã đối thoại và học hỏi lẫn nhau." }
 draft: false
+heroImage: "/images/posts/dao-phat-va-thien-chua-giao-hero-v1.webp"
+heroAlt: "Đạo Phật và Thiên Chúa giáo khác nhau thế nào? Đạo nào có trước - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Đạo Phật có trước** (khoảng thế kỷ 5–6 TCN), **Kitô giáo** bắt đầu từ thế kỷ 1. Khác biệt cốt lõi: Kitô giáo tin **một Thiên Chúa sáng tạo** và **ơn cứu độ**; đạo Phật không đặt trọng tâm vào đấng sáng tạo, mà dạy **tự tu tập** theo luật nhân duyên để thoát khổ. Hai tôn giáo gặp nhau ở **lòng thương người, tha thứ, phục vụ**. Bài trình bày khách quan, tôn trọng cả hai, không nhằm hơn thua.

@@ -10,6 +10,8 @@ faq:
   - { q: "Tụng giới để làm gì?", a: "Để chư tăng nhắc lại giới luật, tự xét mình, sám hối nếu có lỗi trước khi tụng, giữ sự thanh tịnh và hòa hợp của Tăng đoàn. Đây là sinh hoạt định kỳ quan trọng nhất của đời sống tu viện." }
   - { q: "Lễ Bố-tát khác Bồ-tát thế nào?", a: "Bố-tát (Uposatha) là nghi thức tụng giới. Bồ-tát (Bodhisattva) là người phát tâm giác ngộ để cứu độ chúng sinh. Hai từ phát âm gần giống nhau trong tiếng Việt nhưng hoàn toàn khác nghĩa." }
 draft: false
+heroImage: "/images/posts/le-bo-tat-uposatha-hero-v1.webp"
+heroAlt: "Lễ Bố-tát là gì? Ngày tụng giới và ý nghĩa với người tại gia - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Lễ Bố-tát** (Uposatha) là **ngày trai giới** trong Phật giáo. Với chư tăng, đây là ngày **họp mỗi nửa tháng** (rằm và cuối tháng âm lịch) để **tụng giới bổn**, tự xét và sám hối, giữ Tăng đoàn **thanh tịnh, hòa hợp**. Với người tại gia, đây là dịp **thọ tám giới** (bát quan trai), nghe pháp, sống như người tu một ngày. Ý nghĩa: định kỳ **dừng lại, nhìn lại và làm mới** đời sống đạo đức.

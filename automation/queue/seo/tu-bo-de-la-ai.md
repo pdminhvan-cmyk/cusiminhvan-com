@@ -11,6 +11,8 @@ faq:
   - { q: "Tu Bồ Đề có vai trò gì trong Kinh Kim Cang?", a: "Ngài là người đứng dậy thưa hỏi: người phát tâm Bồ-đề nên an trụ tâm thế nào và hàng phục tâm thế nào. Toàn bộ kinh là cuộc đối thoại giữa Đức Phật và ngài về tâm không chỗ trụ." }
   - { q: "Vô tranh nghĩa là gì?", a: "Vô tranh (araṇa) nghĩa là sống không xung đột, không tranh cãi, không làm tổn hại ai. Theo chú giải, ngài Tu Bồ Đề khi thuyết pháp không khen chê ai, không đứng về phe nào, nên không gây tranh chấp." }
 draft: false
+heroImage: "/images/posts/tu-bo-de-la-ai-hero-v1.webp"
+heroAlt: "Tu Bồ Đề là ai? Giải không đệ nhất trong Kinh Kim Cang - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tu Bồ Đề** (Subhūti) là đại đệ tử của Đức Phật, được kinh Pāli gọi là **đệ nhất vô tranh** (sống không tranh chấp) và đệ nhất xứng đáng nhận cúng dường. Trong các kinh Bát-nhã Đại thừa, ngài được tôn là **giải không đệ nhất**, người hiểu tánh không sâu nhất, và là người đối đáp chính với Phật trong **Kinh Kim Cang**. Bài học từ ngài: hiểu tánh không thì sống mềm mại, không tranh hơn thua.

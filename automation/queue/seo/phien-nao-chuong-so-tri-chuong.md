@@ -11,6 +11,8 @@ faq:
   - { q: "Hai chướng này khác nhau thế nào?", a: "Phiền não chướng chủ yếu cản trở giải thoát (thoát khổ), còn sở tri chướng cản trở giác ngộ viên mãn (trí tuệ toàn diện). Theo Duy thức, đoạn phiền não chướng thì chứng Niết-bàn, đoạn sở tri chướng thì chứng Bồ-đề." }
   - { q: "Lý chướng và sự chướng trong Kinh Viên Giác là gì?", a: "Kinh Viên Giác gọi lý chướng là chướng ngại cho chánh tri kiến, tương ứng với sở tri chướng; sự chướng là chướng ngại khiến sinh tử tiếp nối, tương ứng với phiền não chướng." }
 draft: false
+heroImage: "/images/posts/phien-nao-chuong-so-tri-chuong-hero-v1.webp"
+heroAlt: "Phiền não chướng và sở tri chướng là gì? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Phật giáo Đại thừa nói có **hai lớp che chướng**. **Phiền não chướng** là các phiền não như tham, sân, si, gốc ở chấp ngã, cản trở sự giải thoát khỏi khổ. **Sở tri chướng** là sự che lấp cái biết, gốc ở chấp pháp (cho rằng mọi thứ có tự tính cố định), cản trở trí tuệ trọn vẹn. Kinh Viên Giác gọi chúng là **sự chướng** và **lý chướng**. Tu tập là vừa bớt phiền não, vừa mở rộng cách nhìn.

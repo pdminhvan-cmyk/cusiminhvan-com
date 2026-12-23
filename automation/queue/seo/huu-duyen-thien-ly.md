@@ -11,6 +11,8 @@ faq:
   - { q: "Duyên có phải là định mệnh không?", a: "Không. Định mệnh cho rằng mọi thứ đã được sắp đặt sẵn. Duyên khởi trong đạo Phật nói mọi việc do nhiều điều kiện hợp lại, và hành động hiện tại của ta là một điều kiện quan trọng, nên duyên có thể vun bồi hoặc thay đổi." }
   - { q: "Hết duyên thì nên làm gì?", a: "Khi một mối quan hệ không còn đủ điều kiện để tiếp tục, đạo Phật khuyên chấp nhận vô thường, biết ơn những gì đã có, rút ra bài học và buông nhẹ nhàng, thay vì oán trách hay cố níu kéo bằng mọi giá." }
 draft: false
+heroImage: "/images/posts/huu-duyen-thien-ly-hero-v1.webp"
+heroAlt: "Hữu duyên thiên lý năng tương ngộ: nghĩa và góc nhìn duyên khởi - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **"Hữu duyên thiên lý năng tương ngộ, vô duyên đối diện bất tương phùng"** nghĩa là **có duyên thì cách nghìn dặm vẫn gặp, không duyên thì đối mặt cũng không quen**. Đây là **thành ngữ dân gian**, không phải câu kinh. Theo đạo Phật, "duyên" là **các điều kiện nương nhau** mà thành, trong đó có hành động của chính ta, nên duyên **không phải định mệnh** cố định.

@@ -11,6 +11,8 @@ faq:
   - { q: "Lễ Phật nhập Niết-bàn vào ngày nào?", a: "Phật giáo Bắc tông ở Việt Nam kỷ niệm vào rằm tháng Hai âm lịch. Phật giáo Nam tông gộp ba sự kiện đản sinh, thành đạo, nhập Niết-bàn vào ngày Vesak, rằm tháng Tư." }
   - { q: "Tại sao Đức Phật cũng chết?", a: "Vì thân thể do duyên hợp thì vô thường, kể cả thân của Đức Phật. Điều khác biệt là tâm Ngài đã hết tham, sân, si nên sự ra đi ấy được gọi là nhập Niết-bàn trọn vẹn, không còn tái sinh." }
 draft: false
+heroImage: "/images/posts/duc-phat-nhap-niet-ban-hero-v1.webp"
+heroAlt: "Đức Phật nhập Niết-bàn như thế nào? Năm nào, bao nhiêu tuổi - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Theo **Kinh Đại Bát Niết-bàn** (Trường Bộ 16), Đức Phật **nhập Niết-bàn năm 80 tuổi** tại **Câu-thi-na**, nằm nghiêng bên phải giữa hai cây sa-la, sau bữa ăn cuối do ông **Thuần-đà** dâng. Lời dạy cuối, tóm ý: mọi pháp hữu vi đều vô thường, hãy tinh tấn. **Năm nhập diệt chưa chắc chắn** (truyền thống: 544/543 TCN; học giả: khoảng 480 hoặc 400 TCN). "Nhập Niết-bàn" nghĩa là thân hoại mà tâm đã giải thoát, không còn tái sinh.

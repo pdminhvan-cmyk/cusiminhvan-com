@@ -11,6 +11,8 @@ faq:
   - { q: "Thiền nằm chữa bệnh được không?", a: "Thiền không thay thế điều trị y khoa. Một số nghiên cứu về các chương trình chánh niệm cho thấy có thể giúp giảm căng thẳng và cải thiện cách người bệnh sống chung với đau mạn tính; hãy dùng như phần hỗ trợ, theo dõi cùng bác sĩ." }
   - { q: "Khi quét cơ thể thấy khó chịu thì làm sao?", a: "Có thể mở mắt, cử động nhẹ, quay về hơi thở hoặc một vùng trung tính như bàn tay. Người từng trải qua sang chấn nên tập với người hướng dẫn có chuyên môn." }
 draft: false
+heroImage: "/images/posts/thien-quet-co-the-hero-v1.webp"
+heroAlt: "Thiền quét cơ thể: cách thực hành và gốc Phật giáo - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Thiền quét cơ thể (body scan) là đưa sự chú ý **lần lượt qua từng vùng của thân**, nhận biết cảm giác đang có mà **không phán xét, không cố thay đổi**. Gốc Phật giáo của nó là **quán thân và quán thọ** trong kinh Niệm Xứ; dạng bài tập hiện đại được phổ biến bởi thiền Miến Điện và chương trình MBSR. Bài viết hướng dẫn 15 phút, cùng những lưu ý cho người có đau mạn tính hay từng trải qua sang chấn.

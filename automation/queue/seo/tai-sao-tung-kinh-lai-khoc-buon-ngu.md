@@ -11,6 +11,8 @@ faq:
   - { q: "Chép kinh Địa Tạng bị đau đầu có phải trổ nghiệp?", a: "Không có cơ sở kinh điển cho rằng chép kinh gây bệnh. Đau đầu thường do ngồi sai tư thế, mỏi mắt, thiếu ngủ. Nếu đau kéo dài hoặc dữ dội, hãy đi khám bác sĩ." }
   - { q: "Nghe kinh Phật lại thấy sợ là vì sao?", a: "Có thể do nội dung mô tả địa ngục, do giọng tụng trầm buồn gợi tang lễ, hoặc do lo âu sẵn có. Hãy chọn kinh nhẹ nhàng hơn; nếu sợ hãi kéo dài, nên gặp chuyên gia tâm lý." }
 draft: false
+heroImage: "/images/posts/tai-sao-tung-kinh-lai-khoc-buon-ngu-hero-v1.webp"
+heroAlt: "Vì sao tụng kinh, niệm Phật lại khóc, buồn ngủ, ngáp? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Khóc, buồn ngủ, ngáp, mỏi mệt khi [tụng kinh](/tra-cuu/tung-kinh/) hay [niệm Phật](/tra-cuu/niem-phat/) là chuyện **rất thường gặp**. Khóc thường do lời kinh chạm vào tình cảm. Buồn ngủ là **hôn trầm**, một trong năm triền cái mà kinh đã chỉ cách đối trị. Ngáp, đau đầu, khó thở thường do tư thế, hơi thở, thiếu ngủ. Gọi đó là "trổ nghiệp" là **không có cơ sở**; triệu chứng kéo dài thì nên đi khám.

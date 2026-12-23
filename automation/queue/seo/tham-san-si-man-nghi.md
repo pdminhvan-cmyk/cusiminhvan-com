@@ -11,6 +11,8 @@ faq:
   - { q: "Mạn là gì?", a: "Mạn là tâm so sánh mình với người: cho mình hơn, bằng hoặc kém. Ngay cả nghĩ 'mình kém' cũng là một dạng mạn vì vẫn lấy cái tôi làm trung tâm." }
   - { q: "Làm sao bớt tham sân si mạn nghi?", a: "Mỗi phiền não có cách đối trị riêng: bố thí đối tham, từ bi đối sân, học hỏi quán chiếu đối si, khiêm cung đối mạn, tìm hiểu và thực hành đối nghi. Gốc chung là chánh niệm nhận ra chúng khi khởi lên." }
 draft: false
+heroImage: "/images/posts/tham-san-si-man-nghi-hero-v1.webp"
+heroAlt: "Tham sân si mạn nghi là gì? Năm phiền não căn bản - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tham, sân, si, mạn, nghi** là năm phiền não gốc, thường gọi là **ngũ độn sử**. Thêm **ác kiến** (cái thấy sai) thì thành **sáu phiền não căn bản** trong Duy thức học. Tham là bám víu, sân là bực bội, si là mê mờ, mạn là so sánh hơn thua, nghi là do dự không tin. Cả sáu đều có thể **nhận ra và chuyển hóa** bằng chánh niệm và các pháp đối trị cụ thể.

@@ -10,6 +10,8 @@ faq:
   - { q: "Vì sao gọi chánh niệm là năng lượng?", a: "Vì chánh niệm có thể được nuôi lớn qua thực tập và tạo ra thay đổi rõ ràng: càng tập, khả năng tập trung và bình tĩnh càng mạnh, giống như cơ bắp càng tập càng khỏe. Chữ năng lượng giúp diễn tả cảm nhận đó." }
   - { q: "Khoa học đã chứng minh gì về chánh niệm?", a: "Các nghiên cứu cho thấy thực tập chánh niệm đều đặn giúp giảm căng thẳng, cải thiện khả năng tập trung và điều hòa cảm xúc ở mức vừa phải. Một số kết quả về thay đổi cấu trúc não còn đang được kiểm chứng thêm." }
 draft: false
+heroImage: "/images/posts/nang-luong-chanh-niem-hero-v1.webp"
+heroAlt: "Năng lượng chánh niệm là gì? Giải thích theo khoa học - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** "Năng lượng chánh niệm" là **cách nói ẩn dụ**, chỉ sức mạnh của sự chú tâm vào hiện tại: biết mình đang thở, đang cảm thấy gì, đang làm gì. Nó **không phải năng lượng thần bí** phát ra hay truyền đi được. Khoa học giải thích qua cơ chế **điều hướng chú ý** và **điều hòa cảm xúc** của não: càng tập, khả năng nhận biết và bình tĩnh càng mạnh, giống cơ bắp càng tập càng khỏe.

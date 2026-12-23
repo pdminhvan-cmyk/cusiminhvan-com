@@ -10,6 +10,8 @@ faq:
   - { q: "Vì sao Nam tông kỷ niệm thành đạo vào rằm tháng Tư?", a: "Truyền thống Nam tông xem Đản sinh, Thành đạo và Niết-bàn cùng diễn ra vào ngày trăng tròn tháng Vesākha, nên gộp chung trong lễ Vesak. Ngày 8/12 âm là truyền thống Bắc tông Đông Á." }
   - { q: "Tục ăn cháo ngày thành đạo có ý nghĩa gì?", a: "Nhiều nơi nấu cháo để nhớ bát cháo sữa nàng Sujātā dâng Bồ-tát trước đêm thành đạo — biểu tượng của việc từ bỏ khổ hạnh cực đoan để đi theo Trung đạo." }
 draft: false
+heroImage: "/images/posts/ngay-phat-thanh-dao-hero-v1.webp"
+heroAlt: "Ngày Phật thành đạo mùng 8 tháng Chạp: ý nghĩa và nên làm gì - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Theo truyền thống Bắc tông, **mùng 8 tháng Chạp** là ngày Đức Phật thành đạo; năm nay rơi vào **thứ Sáu 15/01/2027**. Đêm ấy, dưới cội Bồ-đề ở Uruvelā, Bồ-tát Siddhattha thấy rõ lý **duyên khởi** và con đường chấm dứt khổ. Kỷ niệm ngày này không phải để cầu xin, mà để nhớ rằng giác ngộ là việc **một con người đã làm được** bằng nỗ lực và trí tuệ.

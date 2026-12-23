@@ -11,6 +11,8 @@ faq:
   - { q: "Tùy miên khác phiền não thường thế nào?", a: "Phiền não khi đang khởi (như cơn giận đang bùng) là triền phược, có thể thấy rõ. Tùy miên là dạng tiềm ẩn, giống hạt giống dưới đất hay than hồng dưới tro, chưa biểu hiện nhưng chưa mất." }
   - { q: "Làm sao diệt được tùy miên?", a: "Theo kinh, tùy miên chỉ được đoạn tận bằng tuệ giác ở các tầng thánh. Trong đời sống, ta làm suy yếu chúng bằng chánh niệm với cảm thọ: biết rõ dễ chịu, khó chịu, trung tính mà không phản ứng theo thói quen." }
 draft: false
+heroImage: "/images/posts/tuy-mien-la-gi-hero-v1.webp"
+heroAlt: "Tùy miên là gì? 7 phiền não ngủ ngầm trong tâm - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tùy miên** (Pāli *anusaya*) là những khuynh hướng phiền não **ngủ ngầm** trong tâm, như than hồng dưới lớp tro, gặp duyên là bùng lên. Kinh Pāli kể **7 tùy miên**: dục ái, sân, kiến, nghi, mạn, hữu ái, vô minh. Chúng gắn chặt với cảm thọ: cảm giác dễ chịu đánh thức tham, khó chịu đánh thức sân, trung tính đánh thức vô minh.

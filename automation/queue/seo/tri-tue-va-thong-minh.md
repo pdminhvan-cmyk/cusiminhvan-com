@@ -11,6 +11,8 @@ faq:
   - { q: "Trí tuệ và trí huệ có khác nhau không?", a: "Không khác. Trí huệ là cách đọc theo âm Hán Việt cũ, trí tuệ là cách đọc phổ biến hiện nay; cả hai đều chỉ paññā trong tiếng Pāli." }
   - { q: "Làm sao để tăng trí tuệ?", a: "Theo Phật giáo, trí tuệ phát triển qua ba bước: học hỏi (văn tuệ), suy ngẫm kiểm nghiệm (tư tuệ) và thực hành thiền quán (tu tuệ), trên nền tảng giữ giới và tâm định." }
 draft: false
+heroImage: "/images/posts/tri-tue-va-thong-minh-hero-v1.webp"
+heroAlt: "Trí tuệ và thông minh khác nhau thế nào theo Phật giáo? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Thông minh** là năng lực xử lý thông tin nhanh; **kiến thức** là cái biết tích lũy; **trí tuệ** (paññā) theo Phật giáo là **thấy rõ sự thật** của đời sống (vô thường, khổ, vô ngã, nhân quả) và **biết sống bớt khổ**. Người thông minh vẫn có thể thiếu trí tuệ. Trí tuệ phát triển qua **văn, tư, tu**: học, suy ngẫm, thực hành, trên nền giới và định.

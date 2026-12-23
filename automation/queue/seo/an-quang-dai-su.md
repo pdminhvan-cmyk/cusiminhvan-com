@@ -11,6 +11,8 @@ faq:
   - { q: "Ấn Quang Văn Sao là gì?", a: "Là tuyển tập thư từ, bài viết, lời tựa của Ngài, phần lớn trả lời câu hỏi của cư sĩ về niệm Phật, nhân quả, luân lý gia đình. Gia Ngôn Lục và Tinh Hoa Lục là các bản trích yếu từ Văn Sao." }
   - { q: "Lời khai thị niệm Phật quan trọng nhất của Ngài là gì?", a: "Ngài thường nhấn mạnh 'đôn luân tận phận, nhàn tà tồn thành, chư ác mạc tác, chúng thiện phụng hành': làm tròn bổn phận, giữ lòng chân thành, tránh ác làm lành, rồi chí thành niệm Phật." }
 draft: false
+heroImage: "/images/posts/an-quang-dai-su-hero-v1.webp"
+heroAlt: "Ấn Quang Đại Sư là ai? Tổ Tịnh độ thứ 13 - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Ấn Quang Đại Sư** (1862-1940) là cao tăng Trung Hoa cận đại, được tôn là **Tổ thứ 13 của Tịnh độ tông**. Ngài nổi tiếng nhờ đời sống khổ hạnh, khiêm cung và bộ **Ấn Quang Văn Sao** gồm các thư khai thị về niệm Phật, nhân quả, đạo làm người. Truyền thống tin Ngài là hóa thân Đại Thế Chí; đó là niềm tin tôn kính, còn Ngài tự gọi mình là "vị tăng luôn hổ thẹn".

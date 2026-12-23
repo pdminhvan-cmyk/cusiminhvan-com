@@ -11,6 +11,8 @@ faq:
   - { q: "Có nên tụng kinh trước bàn thờ gia tiên?", a: "Được. Nhiều gia đình tụng kinh trước bàn thờ gia tiên để tưởng nhớ ông bà, đặc biệt dịp giỗ. Đây là truyền thống đẹp kết hợp hiếu đạo và tu tập." }
   - { q: "Tụng Kinh Pháp Hoa ở nhà được không?", a: "Được. Kinh Pháp Hoa dài, có thể tụng mỗi ngày một phẩm. Không có điều cấm kỵ nào khi tụng tại gia." }
 draft: false
+heroImage: "/images/posts/tung-kinh-tai-nha-hoi-dap-hero-v1.webp"
+heroAlt: "Tụng kinh tại nhà: ban đêm, không bàn thờ, trước bàn thờ gia tiên? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Tụng kinh tại nhà **không có giờ cấm**, không bắt buộc phải có bàn thờ Phật, và tụng trước bàn thờ gia tiên là truyền thống tốt đẹp. Những lời đồn như "tụng đêm khuya gọi vong" không có cơ sở trong kinh điển. Điều cần quan tâm thực sự là: tâm có chú ý không, có hiểu lời kinh không, và có làm phiền người xung quanh không.

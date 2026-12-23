@@ -11,6 +11,8 @@ faq:
   - { q: "Câu chuyện có khuyến khích hy sinh thân mình không?", a: "Không. Đây là truyện ngụ ngôn biểu tượng cho tâm bố thí trọn vẹn. Phật giáo không khuyến khích tự làm hại thân. Bài học là sẵn lòng chia sẻ những gì mình có, trong khả năng và an toàn." }
   - { q: "Truyện này có trong kinh nào?", a: "Đó là Sasa Jātaka (số 316) trong tập Chuyện Tiền Thân thuộc Tiểu Bộ, và cũng xuất hiện trong Cariyāpiṭaka cùng nhiều văn bản Phật giáo khác." }
 draft: false
+heroImage: "/images/posts/tien-than-con-tho-hero-v1.webp"
+heroAlt: "Chuyện tiền thân con thỏ hiến thân: vì sao có thỏ trên mặt trăng - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Chuyện tiền thân con thỏ** (Sasa Jātaka, số 316) kể Bồ-tát là một con thỏ, không có gì để cho người đói ngoài chính thân mình, nên sẵn lòng nhảy vào lửa. Người xin là trời Đế Thích thử lòng; lửa không làm thỏ bị thương, và hình thỏ được vẽ lên mặt trăng. Đây là **truyện biểu tượng** về tâm [bố thí](/tra-cuu/bo-thi/) trọn vẹn, không khuyến khích ai làm hại thân mình.

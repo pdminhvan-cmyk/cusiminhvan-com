@@ -11,6 +11,8 @@ faq:
   - { q: "Chùa Hương ở tỉnh nào?", a: "Chùa Hương (Hương Sơn) ở huyện Mỹ Đức cũ, thành phố Hà Nội. Ngoài ra ở Hà Tĩnh có chùa Hương Tích trên núi Hồng Lĩnh, là một chùa khác." }
   - { q: "Đi chùa Hương có nên xin lộc không?", a: "Phật giáo không dạy xin lộc như giao dịch với thần linh. Có thể đi lễ để nguyện sống thiện, tri ân, và thưởng ngoạn cảnh đẹp với tâm an tĩnh." }
 draft: false
+heroImage: "/images/posts/chua-huong-hero-v1.webp"
+heroAlt: "Chùa Hương: động Hương Tích, Quán Âm và lễ hội đầu năm - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Chùa Hương** là quần thể chùa, đền, hang động ở vùng núi Hương Sơn, Mỹ Đức, Hà Nội. Trung tâm là **động Hương Tích**, được chúa Trịnh Sâm khen là "Nam thiên đệ nhất động". Nơi đây thờ Phật và Bồ Tát Quán Thế Âm, gắn với tích Quán Âm Diệu Thiện. Lễ hội chùa Hương khai mạc mùng 6 Tết và kéo dài tới khoảng tháng Ba âm lịch, là một trong những lễ hội lớn nhất Việt Nam.

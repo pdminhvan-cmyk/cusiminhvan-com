@@ -11,6 +11,8 @@ faq:
   - { q: "Có cần cúng giải nghiệp gia tiên không?", a: "Không có kinh nào dạy cúng để giải nghiệp cho dòng họ. Cách chuyển hoá thật là sống tốt, sửa thói quen xấu trong nhà, làm việc thiện tưởng nhớ ông bà. Cẩn thận với dịch vụ giải nghiệp tốn tiền." }
   - { q: "Cha mẹ làm ác thì con có bị quả báo không?", a: "Theo nguyên lý nghiệp cá nhân, quả của việc ác thuộc về người làm. Con cái có thể chịu hệ quả xã hội như danh tiếng, kinh tế, nhưng đó là duyên hoàn cảnh, không phải gánh tội thay." }
 draft: false
+heroImage: "/images/posts/nghiep-gia-toc-hero-v1.webp"
+heroAlt: "Nghiệp gia tộc có thật không? Phật giáo nói gì - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Kinh điển Phật giáo **không dạy "nghiệp gia tộc"** theo nghĩa con cháu phải **gánh tội tổ tiên**. Phật nói mỗi người là **[chủ nhân của nghiệp](/tra-cuu/kammassaka/)** mình. Điều có thật là **thói quen, cách ứng xử, hoàn cảnh** truyền qua thế hệ, có thể gọi là **cộng nghiệp và duyên**. Chuyển hoá bằng **sống tốt, sửa thói quen**, không cần lễ "giải nghiệp" tốn kém.

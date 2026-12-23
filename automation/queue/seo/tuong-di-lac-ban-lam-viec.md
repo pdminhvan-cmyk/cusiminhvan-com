@@ -11,6 +11,8 @@ faq:
   - { q: "Tượng Phật Di Lặc ở núi Bà Đen làm bằng gì?", a: "Chúng tôi chưa xác minh được thông số chính thức về chất liệu, kích thước tượng Di Lặc ở khu du lịch núi Bà Đen. Bạn nên xem thông tin từ ban quản lý khu di tích hoặc nguồn báo chí chính thống để có số liệu chính xác." }
   - { q: "Đặt tượng Di Lặc trên bàn làm việc có phạm gì không?", a: "Không có điều cấm kỵ nào trong kinh. Chỉ cần giữ tượng sạch sẽ, đặt ở chỗ trang trọng, không để lẫn với đồ ăn, rác hay vật dụng bừa bộn, như cách ta tôn trọng một biểu tượng có ý nghĩa." }
 draft: false
+heroImage: "/images/posts/tuong-di-lac-ban-lam-viec-hero-v1.webp"
+heroAlt: "Tượng Di Lặc: ý nghĩa thật và chuyện đặt trên bàn làm việc - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Tượng **Di Lặc** bụng lớn cười tươi rất phổ biến trên bàn làm việc, quầy kinh doanh. Nhiều người tin tượng **chiêu tài, hút lộc** theo phong thủy dân gian, nhưng Phật giáo **không dạy** như vậy. Ý nghĩa thật của tượng là lời nhắc: **vui vẻ, bao dung, biết đủ**. Đặt tượng trên bàn không có gì sai, miễn hiểu nó như một biểu tượng giúp mình sống tốt hơn, không phải bùa may.

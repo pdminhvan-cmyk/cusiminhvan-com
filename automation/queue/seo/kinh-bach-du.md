@@ -11,6 +11,8 @@ faq:
   - { q: "Kinh Bách Dụ có phải lời Phật dạy trực tiếp không?", a: "Không. Đây là tác phẩm văn học Phật giáo do một luận sư soạn khoảng thế kỷ 5, mượn truyện dân gian để minh họa giáo lý. Nó có giá trị giáo dục cao nhưng không thuộc kinh điển nguyên thủy." }
   - { q: "Vì sao Kinh Bách Dụ được dùng trong giáo dục?", a: "Truyện ngắn, hài hước, dễ nhớ, phù hợp dạy đạo đức cho thiếu nhi và người mới học Phật. Ở Việt Nam, nhiều truyện được đưa vào sách giáo dục Phật giáo và giáo án gia đình Phật tử." }
 draft: false
+heroImage: "/images/posts/kinh-bach-du-hero-v1.webp"
+heroAlt: "Kinh Bách Dụ là gì? 98 truyện ngụ ngôn cười mà thấm - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Kinh Bách Dụ** (Bách Dụ Kinh) là tập **98 truyện ngụ ngôn** hài hước do Pháp sư **Tăng Già Tư Na** (Saṅghasena) soạn, dịch sang chữ Hán năm **492**. Mỗi truyện kể về một người ngốc làm việc ngớ ngẩn, rồi ví với một lỗi tu tập hay lối sống. Nổi tiếng nhất là truyện **người ngu ăn muối**: thấy muối làm canh ngon nên ăn toàn muối. Tác phẩm dạy đạo lý bằng tiếng cười.

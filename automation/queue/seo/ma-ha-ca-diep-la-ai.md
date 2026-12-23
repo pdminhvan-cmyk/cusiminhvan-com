@@ -11,6 +11,8 @@ faq:
   - { q: "Ngài Ma Ha Ca Diếp còn sống không?", a: "Theo truyền thuyết Bắc tông, ngài nhập định trong núi Kê Túc chờ Phật Di Lặc ra đời để trao y bát. Đây là truyền thuyết mang ý nghĩa biểu tượng về sự trao truyền chánh pháp, không có cơ sở lịch sử để xem là sự thật." }
   - { q: "Vì sao Ma Ha Ca Diếp là Tổ thứ nhất Thiền tông?", a: "Theo truyền thống Thiền tông Trung Hoa, Phật đưa cành hoa, chỉ ngài Ca Diếp mỉm cười, và Phật truyền tâm ấn cho ngài. Câu chuyện này xuất hiện muộn (khoảng thế kỷ 11), các học giả xem là truyền thuyết của Thiền tông." }
 draft: false
+heroImage: "/images/posts/ma-ha-ca-diep-la-ai-hero-v1.webp"
+heroAlt: "Ma Ha Ca Diếp là ai? Hạnh đầu đà và Tổ thứ nhất Thiền tông - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Ma Ha Ca Diếp** (Mahākassapa) là đại đệ tử của Đức Phật, được tôn là **đầu đà đệ nhất** vì sống giản dị, nghiêm khắc với chính mình. Sau khi Phật nhập diệt, ngài chủ trì kỳ kết tập kinh điển đầu tiên. Thiền tông tôn ngài là **Tổ thứ nhất** qua tích "niêm hoa vi tiếu". Chuyện ngài còn nhập định chờ Phật Di Lặc là truyền thuyết mang ý nghĩa biểu tượng.

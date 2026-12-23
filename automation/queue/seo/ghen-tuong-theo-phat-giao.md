@@ -11,6 +11,8 @@ faq:
   - { q: "Ghen tuông mù quáng là gì?", a: "Là khi ghen chi phối hành vi: kiểm tra điện thoại, theo dõi, cấm đoán, nghi ngờ không có căn cứ, thậm chí bạo lực. Đây là dấu hiệu cần dừng lại, và nếu không tự kiểm soát được thì nên tìm chuyên gia tâm lý." }
   - { q: "Làm sao bớt ghen tuông?", a: "Nhận diện cảm xúc khi nó khởi lên, tìm nỗi sợ nằm bên dưới, nói chuyện thẳng thắn với người kia thay vì kiểm tra lén, chăm sóc giá trị bản thân và tập lòng từ, tâm xả." }
 draft: false
+heroImage: "/images/posts/ghen-tuong-theo-phat-giao-hero-v1.webp"
+heroAlt: "Ghen tuông theo Phật giáo: vì sao ghen và cách chuyển hóa - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Ghen tuông** là cảm giác khó chịu khi sợ mất người mình yêu vào tay người khác. Phật giáo nhìn ra ba gốc: **ái** (muốn giữ cho riêng mình), **sợ mất** và **chấp "của tôi"**. Ghen là cảm xúc bình thường, nhưng không phải thước đo tình yêu. Chuyển hóa bằng **chánh niệm, đối thoại thật lòng, tâm từ và tâm xả**; nếu ghen dẫn đến kiểm soát hay bạo lực, cần tìm hỗ trợ chuyên môn.

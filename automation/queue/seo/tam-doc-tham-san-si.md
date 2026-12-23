@@ -10,6 +10,8 @@ faq:
   - { q: "Trong tam độc, độc nào nguy hiểm nhất?", a: "Si được xem là gốc sâu nhất, vì do không thấy rõ sự thật nên mới tham cái mình thích và sân cái mình ghét. Kinh nói tham ít lỗi nhưng chậm phai, sân nhiều lỗi nhưng mau phai, si nhiều lỗi và chậm phai." }
   - { q: "Tam độc hoàn là gì?", a: "Tam độc hoàn là tên một bài thuốc trong Đông y, không liên quan đến khái niệm tam độc trong Phật giáo. Nếu cần dùng thuốc, hãy hỏi ý kiến thầy thuốc có chuyên môn." }
 draft: false
+heroImage: "/images/posts/tam-doc-tham-san-si-hero-v1.webp"
+heroAlt: "Tam độc tham sân si là gì? Ba gốc khổ và cách chuyển hóa - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tam độc** là **tham, sân, si**: ham muốn bám víu, giận dữ ghét bỏ, và mê lầm không thấy đúng sự thật. Kinh Pali gọi là **ba gốc rễ bất thiện**, nguồn của mọi hành động gây khổ. Phật giáo không bảo ta "diệt" chúng bằng cách đè nén, mà **chuyển hóa**: tham bằng **bố thí, biết đủ**; sân bằng **từ bi, nhẫn nại**; si bằng **trí tuệ, chánh niệm**. Đây là trục chính của mọi pháp tu.

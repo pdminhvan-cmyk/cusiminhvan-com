@@ -11,6 +11,8 @@ faq:
   - { q: "Chùa Vĩnh Nghiêm có từ bao giờ?", a: "Theo truyền thống, chùa Vĩnh Nghiêm Bắc Giang có từ thời Lý và trở thành trung tâm của Thiền phái Trúc Lâm thời Trần. Niên đại chính xác ban đầu có mức chắc chắn trung bình." }
   - { q: "Chùa Vĩnh Nghiêm có xin xăm không?", a: "Xin xăm là tục dân gian, không phải pháp tu Phật giáo. Nhiều chùa khuyến khích Phật tử thay việc xin xăm bằng nghe pháp, tụng kinh và tự chiêm nghiệm." }
 draft: false
+heroImage: "/images/posts/chua-vinh-nghiem-hero-v1.webp"
+heroAlt: "Chùa Vĩnh Nghiêm: mộc bản kinh Phật và Thiền phái Trúc Lâm - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Chùa Vĩnh Nghiêm** cổ ở Bắc Giang (nay thuộc Bắc Ninh) là tổ đình của **Thiền phái Trúc Lâm** thời Trần, nơi ba vị tổ Phật hoàng Trần Nhân Tông, Pháp Loa, Huyền Quang từng giảng dạy. Chùa nổi tiếng với kho **mộc bản kinh Phật**, được UNESCO ghi danh di sản tư liệu châu Á - Thái Bình Dương năm 2012. Chùa Vĩnh Nghiêm ở TP.HCM xây năm 1964 để nối tiếp truyền thống này.

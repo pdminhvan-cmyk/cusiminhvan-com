@@ -11,6 +11,8 @@ faq:
   - { q: "Chùa Khmer gọi là gì?", a: "Trong tiếng Khmer, chùa gọi là 'wat' (vọt). Tên nhiều chùa ở Nam Bộ có tiền tố này, ví dụ chùa Dơi (Wat Mahatup) ở Sóc Trăng." }
   - { q: "Chùa Khmer có tượng Phật nằm không?", a: "Có. Nhiều chùa Khmer có tượng Phật nhập Niết-bàn (tượng nằm), như chùa ở núi Cấm hay một số chùa ở Trà Vinh, Sóc Trăng. Tượng nhắc về sự vô thường và an tịnh." }
 draft: false
+heroImage: "/images/posts/chua-khmer-kien-truc-hero-v1.webp"
+heroAlt: "Chùa Khmer Nam Bộ: kiến trúc, sala và đời sống Nam tông - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Chùa Khmer Nam Bộ** (wat) theo Phật giáo **Nam tông**, tập trung nhiều ở Sóc Trăng, Trà Vinh, An Giang, Kiên Giang. Một ngôi chùa thường có chính điện (vihara) hướng đông, **sala** (nhà hội), tăng xá, tháp cốt và hàng rào bao quanh. Các biểu tượng như rắn thần Naga, chim thần Krud, tiên nữ Kâyno đến từ văn hóa Ấn Độ - Khmer. Chùa là trung tâm tôn giáo, giáo dục và văn hóa của phum sóc.

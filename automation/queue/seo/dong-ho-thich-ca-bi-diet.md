@@ -10,6 +10,8 @@ faq:
   - { q: "Đức Phật có ngăn cản vua Tỳ Lưu Ly không?", a: "Truyện kể Đức Phật ba lần ngồi dưới gốc cây khô bên đường quân đi qua, nói với nhà vua rằng bóng mát của thân tộc là mát nhất. Nhà vua ba lần lui quân. Lần thứ tư, Ngài biết không thể ngăn và không ngồi đó nữa." }
   - { q: "Câu chuyện này có phải sử thật không?", a: "Kinh tạng gốc chỉ nhắc Tỳ Lưu Ly là con vua Ba Tư Nặc. Chi tiết cuộc tàn sát và ba lần Phật ngăn quân nằm trong văn học chú giải và truyện tiền thân, được soạn sau. Nên xem đây là truyện kể mang ý nghĩa giáo dục, sử liệu chưa chắc chắn." }
 draft: false
+heroImage: "/images/posts/dong-ho-thich-ca-bi-diet-hero-v1.webp"
+heroAlt: "Vì sao dòng họ Thích Ca bị diệt vong, Đức Phật không cứu? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Theo chú giải kinh Pháp Cú, **dòng họ Thích Ca bị diệt** bởi vua Tỳ Lưu Ly nước Kosala, người ôm hận vì từng bị họ Thích Ca sỉ nhục về xuất thân. Đức Phật ba lần ngồi bên đường khiến nhà vua lui quân, nhưng đến lần thứ tư thì không ngăn được. Câu chuyện nhắc rằng ngay cả bậc giác ngộ cũng không xóa được nhân quả của người khác; mỗi người tự chịu trách nhiệm hành động của mình.

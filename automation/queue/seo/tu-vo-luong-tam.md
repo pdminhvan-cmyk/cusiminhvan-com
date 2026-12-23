@@ -10,6 +10,8 @@ faq:
   - { q: "Vì sao gọi là vô lượng?", a: "Vì bốn tâm này được phát triển đến mức không giới hạn đối tượng: không chỉ người thân mà cả người xa lạ, người mình không ưa, mọi loài, mọi phương hướng." }
   - { q: "Xả có phải là thờ ơ không?", a: "Không. Thờ ơ là không quan tâm; xả là quan tâm nhưng không bị dao động, hiểu rằng mỗi người có nghiệp và lựa chọn riêng. Kinh luận gọi thờ ơ là 'kẻ thù gần' của xả vì dễ nhầm lẫn." }
 draft: false
+heroImage: "/images/posts/tu-vo-luong-tam-hero-v1.webp"
+heroAlt: "Từ bi hỷ xả là gì? Tứ vô lượng tâm - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tứ vô lượng tâm** là bốn phẩm chất tâm được nuôi lớn đến không giới hạn: **Từ** (mong người khác hạnh phúc), **Bi** (mong người khác hết khổ), **Hỷ** (vui với niềm vui của người) và **Xả** (bình thản, không thiên vị). Trong kinh, bốn tâm này còn gọi là **Phạm trú** — "chỗ ở cao quý" của tâm. Đây không phải cảm xúc thoáng qua mà là kỹ năng có thể luyện tập qua thiền và đời sống hằng ngày.

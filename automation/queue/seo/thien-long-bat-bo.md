@@ -11,6 +11,8 @@ faq:
   - { q: "Tiểu thuyết Thiên Long Bát Bộ của Kim Dung liên quan gì?", a: "Kim Dung mượn tên tám bộ chúng để đặt tên tiểu thuyết, ngụ ý các nhân vật như tám bộ: có sức mạnh nhưng đầy tham, sân, si. Đây là tác phẩm văn học, không phải kinh Phật." }
   - { q: "Có nên thờ cúng tám bộ chúng để được phù hộ không?", a: "Không cần. Kinh mô tả họ là chúng sinh hộ pháp, không phải đối tượng để cầu xin. Cách tôn trọng tốt nhất là tự mình sống theo chánh pháp." }
 draft: false
+heroImage: "/images/posts/thien-long-bat-bo-hero-v1.webp"
+heroAlt: "Thiên long bát bộ là gì? Tám bộ chúng trong kinh Phật - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Thiên long bát bộ** là tám loài phi nhân thường có mặt trong các pháp hội kinh Đại thừa: Thiên, Long, Dạ-xoa, Càn-thát-bà, [A-tu-la](/tra-cuu/a-tu-la/), Ca-lâu-la, Khẩn-na-la, Ma-hầu-la-già. Họ nghe pháp và hộ trì Phật pháp. Đây là hình ảnh mượn từ thần thoại Ấn Độ, mang ý nghĩa biểu tượng: mọi loài đều có thể chuyển hóa. Tiểu thuyết của Kim Dung chỉ mượn tên, không phải kinh.

@@ -11,6 +11,8 @@ faq:
   - { q: "Khất sĩ là Nam tông hay Bắc tông?", a: "Hệ phái Khất sĩ tự xem là dung hợp: giữ hình thức khất thực, y vàng, ngày ăn một bữa gần với Nam tông, nhưng dùng tiếng Việt, đọc cả kinh Đại thừa và tinh thần nhập thế gần Bắc tông." }
   - { q: "Hệ phái Khất sĩ có thuộc Giáo hội Phật giáo Việt Nam không?", a: "Có. Hệ phái Khất sĩ là một trong các hệ phái thành viên của Giáo hội Phật giáo Việt Nam thành lập năm 1981, bên cạnh Bắc tông và Nam tông." }
 draft: false
+heroImage: "/images/posts/he-phai-khat-si-hero-v1.webp"
+heroAlt: "Hệ phái Khất sĩ là gì? Tổ sư Minh Đăng Quang và hạnh khất thực - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Hệ phái Khất sĩ** là một dòng Phật giáo **ra đời ở miền Nam Việt Nam năm 1944**, do **Tổ sư Minh Đăng Quang** khai sáng. Đặc điểm nổi bật: chư tăng ni **đi khất thực**, mặc y vàng, ăn ngày một bữa, sống theo **tứ y pháp**, tụng kinh **bằng tiếng Việt** và **dung hợp Nam tông với Bắc tông**. Ngày nay hệ phái là thành viên của Giáo hội Phật giáo Việt Nam, có hàng trăm tịnh xá trong và ngoài nước.

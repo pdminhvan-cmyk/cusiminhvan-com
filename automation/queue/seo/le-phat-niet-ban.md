@@ -10,6 +10,8 @@ faq:
   - { q: "Nhập Niết bàn có nghĩa là Phật chết không?", a: "Về thân thể, đó là sự qua đời của Đức Phật lịch sử ở tuổi 80 tại Câu-thi-na. Phật giáo gọi là Bát Niết-bàn (parinibbāna), tức Niết-bàn trọn vẹn, chấm dứt mọi tái sinh. Niết-bàn tự thân là sự dập tắt tham sân si, Phật đã chứng từ lúc thành đạo." }
   - { q: "Ngày lễ Niết bàn nên làm gì?", a: "Đến chùa tụng kinh Di Giáo hoặc kinh Đại Bát Niết Bàn, nghe giảng, ngồi thiền quán vô thường, làm việc thiện. Tại gia có thể đọc lời di giáo của Phật và tự hỏi mình đã sống tinh tấn chưa." }
 draft: false
+heroImage: "/images/posts/le-phat-niet-ban-hero-v1.webp"
+heroAlt: "Lễ Phật nhập Niết bàn là ngày nào? Ý nghĩa và cách tưởng niệm - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Lễ Phật nhập Niết bàn** tưởng niệm ngày **Đức Phật qua đời** ở tuổi 80 tại **Câu-thi-na**. Bắc tông Việt Nam tổ chức vào **rằm tháng 2 âm lịch**; Nam tông gộp vào **lễ Vesak** rằm tháng 4. Đây không phải ngày tang tóc, mà là dịp nhớ lời dạy cuối cùng: **mọi pháp hữu vi đều vô thường, hãy tinh tấn**. Cách tưởng niệm đẹp nhất là **tụng kinh Di Giáo, quán vô thường và sống tỉnh thức**.

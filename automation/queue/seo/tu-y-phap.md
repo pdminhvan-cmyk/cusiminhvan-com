@@ -10,6 +10,8 @@ faq:
   - { q: "Tứ y pháp của hệ phái Khất sĩ khác gì?", a: "Trong truyền thống Luật và hệ phái Khất sĩ, 'tứ y' còn chỉ bốn nếp sống giản dị của người xuất gia: mặc y phấn tảo (vải bỏ), ăn đồ khất thực, ở dưới gốc cây, dùng thuốc trần khí (thuốc đơn giản). Đây là nghĩa khác với bốn nguyên tắc học pháp." }
   - { q: "Y pháp bất y nhân nghĩa là gì?", a: "Nghĩa là lấy giáo pháp làm chuẩn, không lấy cá nhân người giảng làm chuẩn. Dù người nói nổi tiếng đến đâu, nếu lời nói trái chánh pháp thì không theo; dù người nói bình thường, nếu đúng pháp thì vẫn nên nghe." }
 draft: false
+heroImage: "/images/posts/tu-y-phap-hero-v1.webp"
+heroAlt: "Tứ y pháp là gì? Y pháp bất y nhân và bốn nơi nương tựa - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tứ y pháp** là **bốn nguyên tắc nương tựa** để học Phật không lạc hướng: **y pháp bất y nhân** (theo pháp, không theo người), **y nghĩa bất y ngữ** (theo ý nghĩa, không kẹt chữ), **y trí bất y thức** (theo trí tuệ, không theo phân biệt cảm tính), **y liễu nghĩa bất y bất liễu nghĩa** (theo giáo lý rốt ráo). Ngoài ra, "tứ y" còn chỉ **bốn nếp sống giản dị** của người xuất gia.

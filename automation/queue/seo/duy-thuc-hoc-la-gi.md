@@ -11,6 +11,8 @@ faq:
   - { q: "Bách Pháp Minh Môn Luận là gì?", a: "Là luận ngắn của ngài Thế Thân, phân loại mọi pháp thành 100 pháp trong 5 nhóm: 8 tâm vương, 51 tâm sở, 11 sắc pháp, 24 bất tương ưng hành pháp, 6 vô vi pháp." }
   - { q: "Duy thức có phải phủ nhận thế giới bên ngoài?", a: "Các học giả còn tranh luận. Nhiều người hiểu Duy thức không phủ nhận thế giới, mà nói rằng ta chỉ biết thế giới qua thức, và cái thấy của ta bị thức tô màu." }
 draft: false
+heroImage: "/images/posts/duy-thuc-hoc-la-gi-hero-v1.webp"
+heroAlt: "Duy thức học là gì? Nhập môn cho người mới - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Duy thức học** (Yogācāra) là trường phái Phật giáo Đại thừa chuyên nghiên cứu tâm thức, do ngài Vô Trước và Thế Thân phát triển ở Ấn Độ thế kỷ 4-5. Duy thức chia tâm thành **tám thức** và 51 tâm sở, giải thích ký ức, thói quen, nghiệp qua **hạt giống trong tàng thức**. Mục tiêu không phải lý thuyết mà là **chuyển thức thành trí**: chuyển hóa tâm mê lầm thành tâm giác ngộ.

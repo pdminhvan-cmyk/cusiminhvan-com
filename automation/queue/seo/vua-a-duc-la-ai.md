@@ -11,6 +11,8 @@ faq:
   - { q: "Vua A Dục làm lợi ích gì cho Phật giáo?", a: "Ông bảo trợ kỳ kết tập kinh điển lần thứ ba tại Pāṭaliputta (theo truyền thống Theravāda), cử các phái đoàn truyền giáo đến nhiều vùng, trong đó có Sri Lanka, xây dựng nhiều tháp và trụ đá, giúp Phật giáo trở thành tôn giáo quốc tế." }
   - { q: "Có bằng chứng lịch sử về vua A Dục không?", a: "Có. Hơn 30 bia ký và trụ đá của ông được tìm thấy khắp tiểu lục địa Ấn Độ, là nguồn sử liệu trực tiếp rất quý. Tuy nhiên nhiều truyện kể về ông trong kinh sách Phật giáo mang màu sắc huyền thoại." }
 draft: false
+heroImage: "/images/posts/vua-a-duc-la-ai-hero-v1.webp"
+heroAlt: "Vua A Dục (Ashoka) là ai? Đóng góp cho Phật giáo - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Vua A Dục** (Ashoka, trị vì khoảng 268-232 TCN) là hoàng đế thứ ba của đế chế Maurya, thống nhất gần như toàn bộ tiểu lục địa Ấn Độ. Sau cuộc chiến **Kalinga** đẫm máu, ông hối hận, từ bỏ chiến tranh xâm lược và cai trị bằng **Chánh pháp** (Dhamma). Ông bảo trợ Phật giáo, cử phái đoàn truyền giáo đi nhiều nơi, để lại hơn 30 **bia ký** là nguồn sử liệu trực tiếp quý giá.

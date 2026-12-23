@@ -12,6 +12,8 @@ faq:
   - { q: "Phụ nữ đến ngày kinh nguyệt có được tụng kinh không?", a: "Được. Kinh điển không cấm điều này; quan niệm kiêng kỵ là tập tục dân gian. Điều cần là thân thể sạch sẽ và tâm thành kính." }
   - { q: "Kinh nói niệm Quan Âm thì lửa không cháy, nước không trôi là thật sao?", a: "Nên hiểu đó là ngôn ngữ biểu tượng của kinh Đại thừa: lửa là sân hận, nước là tham ái, giặc cướp là nỗi sợ. Niệm Quan Âm là khơi dậy lòng bi và sự bình tĩnh để vượt qua những 'tai nạn' ấy." }
 draft: false
+heroImage: "/images/posts/cach-tung-kinh-pho-mon-tai-nha-hero-v1.webp"
+heroAlt: "Cách tụng kinh Phổ Môn tại nhà: nghi thức và lưu ý - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Kinh Phổ Môn** là phẩm 25 của kinh Pháp Hoa, nói về hạnh nguyện lắng nghe và cứu khổ của Bồ Tát Quan Thế Âm. Tụng tại nhà chỉ cần một bản kinh, một góc yên tĩnh và khoảng 30 phút: tán hương, tụng kinh, niệm danh hiệu, hồi hướng. Điều quan trọng nhất là hiểu nghĩa những hình ảnh cứu nạn trong kinh, để việc tụng nuôi dưỡng lòng từ bi và sự vững chãi chứ không thành cầu khẩn may rủi.

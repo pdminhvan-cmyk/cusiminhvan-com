@@ -11,6 +11,8 @@ faq:
   - { q: "La Hầu La có thành Phật không?", a: "Theo kinh Pāli, ngài chứng quả A-la-hán. Kinh Pháp Hoa (Đại thừa) có đoạn Đức Phật thọ ký La Hầu La sẽ thành Phật trong tương lai." }
   - { q: "La Hầu La nghĩa là gì?", a: "Rāhula thường được giải thích là sự trói buộc, chướng ngại. Một số học giả cho rằng tên này liên quan tới Rāhu, vị thần nuốt mặt trăng gây nguyệt thực trong thần thoại Ấn Độ." }
 draft: false
+heroImage: "/images/posts/la-hau-la-la-ai-hero-v1.webp"
+heroAlt: "La Hầu La là ai? Con trai Đức Phật, mật hạnh đệ nhất - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **La Hầu La** (Rāhula) là con trai duy nhất của Đức Phật và công chúa Da Du Đà La. Ngài xuất gia khoảng 7 tuổi, trở thành vị Sa-di đầu tiên, về sau chứng A-la-hán và được tôn là **"mật hạnh đệ nhất"**: tu tập kín đáo, khiêm tốn. Những bài kinh Đức Phật dạy La Hầu La, như ví dụ chiếc gương, là bài học đạo đức kinh điển cho người trẻ.

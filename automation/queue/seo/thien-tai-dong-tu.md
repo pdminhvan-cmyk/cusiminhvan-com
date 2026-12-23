@@ -11,6 +11,8 @@ faq:
   - { q: "Vì sao Thiện Tài thường đứng cạnh tượng Quan Âm?", a: "Trong phẩm Nhập Pháp Giới, Thiện Tài có đến học với Bồ-tát Quán Thế Âm ở núi Bổ Đà Lạc Ca. Từ đó trong nghệ thuật Trung Hoa, Việt Nam, Thiện Tài và Long Nữ thường được tạc đứng hầu hai bên Quan Âm. Đây là biểu tượng của người học đạo, không phải vị thần hầu cận." }
   - { q: "Phẩm Nhập Pháp Giới dạy điều gì?", a: "Phẩm dạy rằng con đường giác ngộ là quá trình học hỏi không ngừng từ mọi người, mọi hoàn cảnh, kết thúc ở hạnh nguyện Phổ Hiền: đem hiểu biết thành hành động lợi ích cho đời." }
 draft: false
+heroImage: "/images/posts/thien-tai-dong-tu-hero-v1.webp"
+heroAlt: "Thiện Tài Đồng Tử là ai? Hành trình tham vấn 53 thiện tri thức - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Thiện Tài Đồng Tử** là nhân vật chính trong **phẩm Nhập Pháp Giới**, phẩm cuối và dài nhất của **Kinh Hoa Nghiêm**. Được Bồ-tát Văn Thù khuyến khích, Thiện Tài đi qua nhiều xứ để **tham vấn 53 thiện tri thức**, từ tu sĩ, vua chúa đến người lái thuyền, kỹ nữ, trẻ em, và cuối cùng gặp Bồ-tát Phổ Hiền. Hành trình là hình ảnh đẹp về **học hỏi suốt đời** và tâm khiêm tốn.

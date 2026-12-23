@@ -11,6 +11,8 @@ faq:
   - { q: "Làm việc tốt mà bị lợi dụng thì có nên tiếp tục?", a: "Nên tiếp tục làm điều thiện nhưng kèm trí tuệ: biết giúp đúng người, đúng cách, giữ ranh giới để không bị lừa hoặc tiếp tay cho điều sai." }
   - { q: "'Lành' theo Phật giáo là gì?", a: "Không chỉ là may mắn bên ngoài, mà quan trọng hơn là tâm an, không hối hận, được người tin cậy, và tiến bộ trên con đường giải thoát." }
 draft: false
+heroImage: "/images/posts/o-hien-gap-lanh-hero-v1.webp"
+heroAlt: "'Ở hiền gặp lành' theo Phật giáo: vì sao người tốt vẫn gặp khổ - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** "Ở hiền gặp lành" là **tục ngữ Việt**, không phải nguyên văn kinh, nhưng **đúng tinh thần nhân quả**: hành động thiện đưa đến quả an vui. Tuy vậy, quả **không đến ngay** và **không đến theo cách ta mong**; người tốt vẫn có thể gặp khổ vì nghiệp cũ, vì nhiều nguyên nhân khác ngoài nghiệp, và vì đời vốn vô thường. Theo Phật giáo, cái "lành" sâu nhất là **tâm an, không hối hận**, không chỉ là may mắn bên ngoài.

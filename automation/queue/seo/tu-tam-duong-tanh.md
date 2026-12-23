@@ -11,6 +11,8 @@ faq:
   - { q: "Tu tâm tích đức khác gì nhau?", a: "Tu tâm là chuyển hóa bên trong; tích đức là làm việc lành bên ngoài. Hai việc nâng đỡ nhau: tâm tốt thì việc làm tốt, việc làm tốt nuôi lại tâm." }
   - { q: "Người bận rộn tu tâm thế nào?", a: "Bắt đầu nhỏ: 10 phút ngồi yên mỗi sáng, chú tâm khi ăn, dừng lại thở trước khi phản ứng giận dữ, mỗi ngày làm một việc tốt nhỏ." }
 draft: false
+heroImage: "/images/posts/tu-tam-duong-tanh-hero-v1.webp"
+heroAlt: "Tu tâm dưỡng tính là gì? Cách tu tâm tích đức trong đời thường - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tu tâm dưỡng tính** là rèn tâm cho bình tĩnh, sáng suốt và nuôi dưỡng tính tình hiền hòa. Theo Phật giáo, việc này chính là thực hành **Giới, Định, Tuệ**: sống có đạo đức, luyện sự tập trung và thấy rõ bản chất sự việc. Tu không cần xa lánh đời: ăn, làm việc, nói chuyện đều là chỗ tu. Điều quan trọng là đều đặn và [tinh tấn](/tra-cuu/chanh-tinh-tan/) đúng cách, không gồng ép.

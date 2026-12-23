@@ -10,6 +10,8 @@ faq:
   - { q: "Giải thoát có phải là chết đi hay biến mất?", a: "Không. Đức Phật và các vị A-la-hán sau khi giải thoát vẫn sống, giảng dạy, giúp đời nhiều năm. Giải thoát là sự chấm dứt phiền não, không phải chấm dứt sự sống." }
   - { q: "Người tại gia có giải thoát được không?", a: "Kinh ghi nhận nhiều cư sĩ tại gia đạt các quả Thánh. Mức độ giải thoát tuỳ vào sự tu tập, không tuỳ vào hình thức xuất gia hay tại gia." }
 draft: false
+heroImage: "/images/posts/giai-thoat-la-gi-hero-v1.webp"
+heroAlt: "Giải thoát là gì? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Giải thoát** (*vimutti*) là sự **tự do của tâm** khỏi những trói buộc của tham, sân, si — và vì thế khỏi khổ đau. Kinh phân biệt **tâm giải thoát** (tâm không còn bị dục vọng kéo đi) và **tuệ giải thoát** (trí tuệ đã cắt đứt vô minh). Giải thoát trọn vẹn đồng nghĩa với Niết-bàn. Nhưng giải thoát không phải trốn đời hay biến mất: đó là sống giữa đời mà không bị đời trói buộc.

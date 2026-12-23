@@ -12,6 +12,8 @@ faq:
   - { q: "Người đau khớp gối, cột sống có nên lạy không?", a: "Người có bệnh khớp, cột sống, huyết áp, đang mang thai nên hỏi bác sĩ trước. Có thể thay bằng chắp tay cúi đầu, lạy ngồi, hoặc đọc chậm và chú tâm vào từng chữ. Không bắt buộc phải lạy năm vóc sát đất." }
   - { q: "Lạy sám hối thai nhi có đúng không?", a: "Nhiều người lạy sám hối sau khi phá thai. Sám hối có ý nghĩa khi giúp người ấy nhận trách nhiệm, đối diện cảm xúc và sống tử tế hơn. Không nên để các lời dọa về 'vong thai nhi' khiến mình sợ hãi hay tốn kém; nếu cảm giác tội lỗi kéo dài, hãy tìm hỗ trợ tâm lý." }
 draft: false
+heroImage: "/images/posts/lay-kinh-phap-hoa-hero-v1.webp"
+heroAlt: "Lạy kinh Pháp Hoa là gì? Cách lạy tại nhà và ý nghĩa - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Lạy kinh Pháp Hoa** là lạy theo **từng chữ** của Kinh Diệu Pháp Liên Hoa, mỗi chữ một lạy, kèm câu xướng kính lễ. Đây là pháp tu kết hợp **thân, khẩu, ý**, giúp tâm **khiêm cung, định tĩnh** và nuôi ý chí sám hối, sửa mình. Lạy không "xoá nghiệp" theo kiểu đổi chác; giá trị nằm ở sự chuyển hóa tâm. Người mới nên lạy **vừa sức**, chú ý **khớp gối, cột sống**; người có bệnh nên hỏi bác sĩ.

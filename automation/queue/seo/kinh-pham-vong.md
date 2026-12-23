@@ -11,6 +11,8 @@ faq:
   - { q: "Kinh Phạm Võng Bồ-tát giới có phải lời Phật nói trực tiếp?", a: "Truyền thống Đại thừa xem đây là kinh Phật thuyết, tương truyền do La Thập dịch. Nhiều học giả hiện đại cho rằng kinh được biên soạn ở Trung Hoa khoảng thế kỷ 5. Đây là vấn đề còn tranh luận; giá trị đạo đức của bộ giới vẫn được các tông phái tôn trọng." }
   - { q: "Cư sĩ có thọ Bồ-tát giới theo Kinh Phạm Võng được không?", a: "Được. Ở Việt Nam, nhiều chùa truyền Bồ-tát giới tại gia, thường dựa trên kinh Ưu-bà-tắc giới với 6 giới trọng 28 giới khinh. Giới xuất gia theo Kinh Phạm Võng có 10 trọng 48 khinh." }
 draft: false
+heroImage: "/images/posts/kinh-pham-vong-hero-v1.webp"
+heroAlt: "Kinh Phạm Võng là gì? Hai bộ kinh trùng tên: Trường Bộ và Bồ-tát giới - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Kinh Phạm Võng** là tên chung của hai bộ kinh khác nhau. Một là **kinh đầu tiên của Trường Bộ** (DN 1), nơi Đức Phật phân tích **62 tà kiến** về bản ngã và thế giới. Hai là **Kinh Phạm Võng Bồ-tát giới** của Đại thừa, nêu **10 giới trọng, 48 giới khinh** cho người tu Bồ-tát đạo. Biết phân biệt hai kinh giúp tránh nhầm lẫn khi tìm đọc, nghe giảng.

@@ -10,6 +10,8 @@ faq:
   - { q: "Tại sao người ta nói ma quỷ sợ Phật?", a: "Trong cách hiểu dân gian, Phật là biểu tượng của ánh sáng và lòng từ, nên được xem là khắc chế điều xấu. Theo giáo lý, điều bảo vệ con người là tâm từ bi, giới hạnh và chánh niệm. Kinh Từ Bi kể Đức Phật dạy các vị tỳ-kheo rải tâm từ khi sợ hãi trong rừng, không dạy dùng bùa chú." }
   - { q: "Gặp chuyện ma quái, sợ hãi thì Phật tử nên làm gì?", a: "Giữ bình tĩnh, bật đèn, thở chậm, niệm Phật hoặc rải tâm từ để tâm an. Nhiều hiện tượng có giải thích tự nhiên như bóng đè, ảo giác khi mệt. Nếu sợ hãi, mất ngủ, nghe thấy âm thanh lạ kéo dài, hãy tìm đến người thân, bác sĩ hoặc cơ sở y tế gần nhất." }
 draft: false
+heroImage: "/images/posts/phat-giao-co-tin-ma-quy-hero-v1.webp"
+heroAlt: "Đạo Phật có tin ma quỷ không? Hiểu cho tỉnh táo - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Kinh Phật có nói đến **ngạ quỷ** (peta), một cõi khổ của chúng sinh bị đói khát do tham lam, keo kiệt. Nhưng đạo Phật **không đặt trọng tâm vào ma quỷ**, không dạy sợ hãi, thờ cúng hay trừ tà. Điều bảo vệ con người là giới hạnh, tâm từ và trí tuệ. Nhiều hiện tượng "ma quái" có giải thích tự nhiên; khi sợ hãi kéo dài, nên chăm sóc sức khỏe tinh thần.

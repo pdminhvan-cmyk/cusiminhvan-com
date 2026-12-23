@@ -11,6 +11,8 @@ faq:
   - { q: "A-la-hán và Bồ-tát ai cao hơn?", a: "Câu trả lời tùy truyền thống. Nam tông xem A-la-hán đã hoàn tất giải thoát. Đại thừa xem Bồ-tát lớn tâm hơn vì nguyện độ hết chúng sinh. Quan trọng hơn so cao thấp là học các phẩm chất: buông phiền não của A-la-hán và lòng từ bi của Bồ-tát." }
   - { q: "La Hán và A-la-hán có phải là một?", a: "Đúng. La Hán là cách gọi tắt của A-la-hán, phiên âm từ Arahant. Thập Bát La Hán là mười tám vị A-la-hán thường được tạc tượng ở chùa Bắc tông, phần lớn mang tính truyền thuyết và nghệ thuật." }
 draft: false
+heroImage: "/images/posts/a-la-han-bo-tat-phat-khac-nhau-hero-v1.webp"
+heroAlt: "A-la-hán, Bồ-tát và Phật khác nhau thế nào? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **A-la-hán** (arahant) là bậc đã dứt sạch tham sân si, chứng Niết-bàn nhờ theo lời Phật dạy. **Bồ-tát** (bodhisattva) là người phát nguyện thành Phật để giúp mọi chúng sinh, đang trên đường tu. **Phật** là bậc tự giác ngộ, tìm ra con đường và dạy lại cho đời. Nam tông lấy A-la-hán làm lý tưởng chính, Đại thừa đề cao Bồ-tát. Cả hai đều cùng hướng về giải thoát và từ bi.

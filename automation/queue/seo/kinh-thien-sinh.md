@@ -11,6 +11,8 @@ faq:
   - { q: "Kinh Thiện Sinh dạy gì về tiền bạc?", a: "Kinh chỉ ra các đường hao tài như rượu chè, cờ bạc, la cà đêm khuya, mê hội hè, chơi với bạn xấu, lười biếng; và khuyên chia thu nhập hợp lý, một phần chi dùng, phần lớn đầu tư làm ăn, một phần để dành phòng khi khó khăn." }
   - { q: "Kinh Thiện Sinh có còn hợp với thời nay không?", a: "Phần lớn còn rất hợp: quản lý tài chính, chọn bạn, quan hệ gia đình và nơi làm việc. Một số chi tiết phản ánh xã hội Ấn Độ cổ (như quan hệ chủ và người hầu) cần hiểu theo tinh thần: tôn trọng và đối xử công bằng." }
 draft: false
+heroImage: "/images/posts/kinh-thien-sinh-hero-v1.webp"
+heroAlt: "Kinh Thiện Sinh: Phật dạy đạo làm người tại gia - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Kinh Thiện Sinh** (Trung A-hàm 135, Trường Bộ 31) là bài kinh Đức Phật dạy chàng trai **Thiện Sinh** về đạo làm người tại gia. Ngài giải thích lại tục **lễ sáu phương** thành sáu mối quan hệ: cha mẹ, thầy, vợ chồng, bạn bè, người cộng sự, bậc tu hành. Kinh còn dạy tránh **bốn nghiệp ác**, nhận diện **đường hao tài**, phân biệt **bạn lành và bạn xấu**. Vì vậy kinh được gọi là "giới luật của người tại gia".

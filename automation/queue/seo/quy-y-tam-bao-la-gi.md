@@ -11,6 +11,8 @@ faq:
   - { q: "Có thể quy y Tam Bảo tại nhà không?", a: "Có thể tự phát nguyện quy y trước bàn thờ Phật tại nhà như một cam kết cá nhân. Tuy vậy, quy y trước một vị thầy và tăng đoàn giúp có người hướng dẫn và cộng đồng tu học, nên vẫn được khuyến khích." }
   - { q: "Quy y rồi có được che chở khỏi tai hoạ không?", a: "Không nên hiểu như vậy. Quy y là chọn hướng sống. Sự an ổn đến từ việc giữ giới, hiểu Pháp và tu tâm, không đến từ việc được một đấng nào bảo hộ." }
 draft: false
+heroImage: "/images/posts/quy-y-tam-bao-la-gi-hero-v1.webp"
+heroAlt: "Quy y Tam Bảo là gì? Ý nghĩa, nghi thức và những điều cần biết - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Quy y Tam Bảo** là tự nguyện nương tựa vào **Phật** (người thầy đã giác ngộ), **Pháp** (con đường Ngài chỉ dạy) và **Tăng** (cộng đồng thực hành) — đây là bước chính thức trở thành Phật tử. Quy y **không phải đi tu**, không cần bỏ gia đình hay nghề nghiệp. Điều cần nhất không phải lễ vật hay giấy tờ, mà là hiểu mình đang chọn điều gì và sẵn sàng sống theo năm giới trong khả năng của mình.

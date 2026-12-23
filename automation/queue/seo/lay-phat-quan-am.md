@@ -11,6 +11,8 @@ faq:
   - { q: "Lạy Phật có phải là thờ thần không?", a: "Không. Lạy Phật là bày tỏ lòng kính trọng một bậc thầy và tập hạ cái tôi xuống, không phải cầu xin một vị thần ban ơn." }
   - { q: "Không lạy được (đau lưng, mang thai) thì sao?", a: "Chỉ cần đứng hoặc ngồi chắp tay cúi đầu. Kinh không bắt buộc hình thức, sự cung kính trong tâm mới là chính." }
 draft: false
+heroImage: "/images/posts/lay-phat-quan-am-hero-v1.webp"
+heroAlt: "Lạy Phật Quan Âm và lạy Phật: mấy lạy, ý nghĩa từng động tác - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Lạy Phật** là cách bày tỏ lòng kính trọng Đức Phật và các vị Bồ-tát như Quan Thế Âm, đồng thời là bài tập hạ thấp cái tôi. Phổ biến nhất là **ba lạy** (kính Phật, Pháp, Tăng) theo kiểu năm vóc sát đất: hai đầu gối, hai khuỷu tay và trán chạm đất. Động tác chậm, đều, đi cùng hơi thở. Lạy không phải để xin xỏ, mà để thấy mình nhỏ lại và tâm mềm ra.

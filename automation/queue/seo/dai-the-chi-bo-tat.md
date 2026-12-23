@@ -11,6 +11,8 @@ faq:
   - { q: "Niệm Phật viên thông chương là gì?", a: "Là một đoạn trong Kinh Lăng Nghiêm, Bồ-tát Đại Thế Chí kể cách ngài nhờ nhớ Phật, niệm Phật mà tâm được thông suốt. Chương này được Tịnh độ tông xem là kinh căn bản." }
   - { q: "Ngày vía Đại Thế Chí là ngày nào?", a: "Truyền thống Việt Nam và Trung Hoa lấy ngày 13 tháng 7 âm lịch. Ngày vía là quy ước truyền thống, không có trong kinh điển." }
 draft: false
+heroImage: "/images/posts/dai-the-chi-bo-tat-hero-v1.webp"
+heroAlt: "Đại Thế Chí Bồ Tát là ai? Niệm Phật viên thông chương - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Đại Thế Chí Bồ Tát** (Mahāsthāmaprāpta) là vị Bồ-tát đứng bên phải Đức [Phật A Di Đà](/tra-cuu/a-di-da/), cùng Quán Thế Âm hợp thành Tây Phương Tam Thánh. Nếu Quán Thế Âm biểu trưng lòng từ bi thì Đại Thế Chí biểu trưng **trí tuệ**. Ngài nổi tiếng nhất qua chương Niệm Phật viên thông trong Kinh Lăng Nghiêm, nơi ngài dạy nhớ Phật như con nhớ mẹ.

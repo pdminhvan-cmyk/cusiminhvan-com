@@ -11,6 +11,8 @@ faq:
   - { q: "Nên niệm Phật thầm hay niệm lớn?", a: "Tùy hoàn cảnh. Niệm lớn giúp tỉnh táo khi buồn ngủ; niệm thầm hoặc niệm nhỏ (kim cang trì) phù hợp nơi đông người hoặc khi mệt. Điều quan trọng là tâm chú ý vào câu niệm." }
   - { q: "Niệm Phật có phải chỉ để được vãng sanh?", a: "Không chỉ vậy. Theo truyền thống Tịnh độ tông, vãng sanh là mục tiêu được nhấn mạnh. Hiểu theo nghĩa thực hành, niệm Phật còn là cách giữ tâm an, nhớ đến phẩm chất giác ngộ và sống tốt ngay bây giờ. Cả hai cách hiểu đều cần đi cùng đạo đức." }
 draft: false
+heroImage: "/images/posts/co-bao-nhieu-cach-niem-phat-hero-v1.webp"
+heroAlt: "Có bao nhiêu cách niệm Phật? Trì danh, quán tưởng, thật tướng - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Truyền thống Tịnh độ chia **bốn cách niệm Phật**: **trì danh** (niệm danh hiệu), **quán tượng** (nhìn tượng Phật), **quán tưởng** (hình dung theo kinh Quán Vô Lượng Thọ) và **thật tướng** (quán bản chất). Kinh Pali có **Phật tùy niệm**: nhớ đến chín đức hiệu của Đức Phật. Người mới nên bắt đầu với trì danh kết hợp hơi thở. Cách nào cũng cần tâm chú ý và đời sống đạo đức đi kèm.

@@ -11,6 +11,8 @@ faq:
   - { q: "Mở máy niệm Phật trong nhà có trừ tà không?", a: "Không có cơ sở kinh điển nào nói máy niệm Phật trừ tà. Máy chỉ là công cụ nhắc nhở; lợi ích thực tế là giúp bạn nhớ niệm theo và tạo không khí yên tĩnh." }
   - { q: "Máy niệm Phật bao nhiêu tiền?", a: "Giá dao động từ vài chục nghìn đến vài trăm nghìn đồng tùy loại; ngày nay điện thoại cũng có thể phát bài niệm Phật miễn phí. Không cần mua loại đắt vì 'linh' hơn." }
 draft: false
+heroImage: "/images/posts/tung-kinh-trong-phong-ngu-hero-v1.webp"
+heroAlt: "Tụng kinh trong phòng ngủ, mở máy tụng kinh cả ngày có nên không? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Bạn **có thể tụng kinh trong phòng ngủ** và vào buổi tối; kinh điển không cấm, chỉ cần chỗ ngồi gọn gàng và tâm cung kính. **Máy niệm Phật** là công cụ nhắc nhở, không có tác dụng trừ tà hay mang phước tự động. Mở máy cả ngày mà không ai nghe thì chủ yếu tốn điện. Giá trị thật của [tụng kinh](/tra-cuu/tung-kinh/) nằm ở việc bạn hiểu lời kinh và giữ chánh niệm.

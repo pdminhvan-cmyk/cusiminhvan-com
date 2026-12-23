@@ -10,6 +10,8 @@ faq:
   - { q: "Tượng Quan Âm nghìn mắt nghìn tay ở chùa Bút Tháp có gì đặc biệt?", a: "Tượng bằng gỗ, tạc năm 1656, có 42 tay lớn và hơn 900 tay nhỏ xếp thành vầng hào quang, mỗi bàn tay có một con mắt. Tượng được công nhận là bảo vật quốc gia và được xem là kiệt tác điêu khắc gỗ Việt Nam." }
   - { q: "Thờ tượng Quan Âm nghìn tay tại nhà có được không?", a: "Được, nếu bạn hiểu đúng ý nghĩa và đặt ở nơi trang nghiêm. Tượng là lời nhắc nuôi dưỡng lòng từ bi và hiểu biết, không phải vật trấn trạch hay cầu tài lộc." }
 draft: false
+heroImage: "/images/posts/quan-am-nghin-mat-nghin-tay-hero-v1.webp"
+heroAlt: "Tượng Quan Âm nghìn mắt nghìn tay: ý nghĩa biểu tượng - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Quan Âm nghìn mắt nghìn tay** (Thiên Thủ Thiên Nhãn) là hình tượng Bồ-tát [Quán Thế Âm](/tra-cuu/quan-the-am/) với vô số tay, mỗi tay có một con mắt. **Nghìn mắt** là thấy rõ mọi nỗi khổ, **nghìn tay** là giúp đỡ bằng muôn cách, **mắt trong tay** là từ bi luôn đi cùng trí tuệ. Tượng nổi tiếng nhất Việt Nam là tượng gỗ ở **chùa Bút Tháp** (1656), một bảo vật quốc gia.

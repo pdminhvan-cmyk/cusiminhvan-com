@@ -11,6 +11,8 @@ faq:
   - { q: "Tư tưởng thiền phái Tỳ Ni Đa Lưu Chi là gì?", a: "Thiền phái chịu ảnh hưởng của tư tưởng Tín Tâm Minh (Tăng Xán), Bát Nhã và Mật giáo, nhấn mạnh tâm ấn của chư Phật là tâm không thêm không bớt, không đến không đi. Nhiều thiền sư trong dòng giỏi cả văn học, y học, sấm ký." }
   - { q: "Các thiền sư nổi tiếng trong dòng Tỳ Ni Đa Lưu Chi là ai?", a: "Tiêu biểu có Pháp Hiền (người truyền thừa trực tiếp), Định Không, La Quý An, Pháp Thuận, Vạn Hạnh, Từ Đạo Hạnh. Thiền phái kéo dài khoảng 19 thế hệ, đến thế kỷ 13." }
 draft: false
+heroImage: "/images/posts/ty-ni-da-luu-chi-hero-v1.webp"
+heroAlt: "Tỳ Ni Đa Lưu Chi là ai? Dòng thiền đầu tiên ở Việt Nam - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tỳ Ni Đa Lưu Chi** (Vinītaruci, ?-594) là thiền sư gốc Nam Ấn, theo *Thiền Uyển Tập Anh* đến Giao Châu năm **580**, trụ ở **chùa Pháp Vân** (chùa Dâu, Bắc Ninh) và khai sáng **thiền phái đầu tiên ở Việt Nam**. Thiền phái kéo dài khoảng 19 thế hệ, có những nhân vật lớn như Pháp Thuận, Vạn Hạnh, Từ Đạo Hạnh. Một số học giả hiện đại đặt nghi vấn về tính lịch sử của chi tiết truyền thừa.

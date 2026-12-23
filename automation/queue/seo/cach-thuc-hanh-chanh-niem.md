@@ -12,6 +12,8 @@ faq:
   - { q: "Chánh niệm khác thiền thế nào?", a: "Thiền là thời gian dành riêng để luyện tâm, thường ngồi yên. Chánh niệm là phẩm chất tỉnh biết được luyện trong thiền và đem vào mọi hoạt động. Thiền giống phòng tập, chánh niệm là sức khỏe dùng trong đời sống." }
   - { q: "Bao lâu thì thấy hiệu quả?", a: "Nhiều người nhận thấy mình bình tĩnh hơn đôi chút sau vài tuần tập đều. Tuy vậy mỗi người khác nhau; nên tập vì quá trình, không đặt kỳ vọng thành tích." }
 draft: false
+heroImage: "/images/posts/cach-thuc-hanh-chanh-niem-hero-v1.webp"
+heroAlt: "Cách thực hành chánh niệm hằng ngày cho người mới - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Thực hành chánh niệm** là luyện thói quen **biết rõ điều đang xảy ra** trong thân và tâm, không phán xét. Người mới bắt đầu bằng **5–10 phút thở chánh niệm** mỗi ngày, rồi đem sự tỉnh biết vào **ăn, đi, làm việc, dùng điện thoại**. Bài này có các bước cụ thể, lịch tập 4 tuần và lỗi thường gặp. Chánh niệm hỗ trợ sức khỏe tinh thần nhưng **không thay thế điều trị** khi có bệnh.

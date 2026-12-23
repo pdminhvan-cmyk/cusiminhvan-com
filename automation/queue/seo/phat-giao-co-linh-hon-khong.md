@@ -11,6 +11,8 @@ faq:
   - { q: "Theo Phật giáo con người do ai tạo ra?", a: "Phật giáo không tin một đấng tạo hóa tạo ra con người. Con người hình thành do nhân duyên: cha mẹ, điều kiện sinh học, và theo truyền thống là dòng tâm thức từ trước. Đó là giáo lý duyên khởi." }
   - { q: "Nếu không có linh hồn thì cúng giỗ có ý nghĩa gì?", a: "Cúng giỗ là thể hiện lòng biết ơn, nối kết gia đình và nhắc nhở sống tốt. Việc cúng dù hiểu theo truyền thống hay theo nghĩa tưởng niệm, giá trị chính nằm ở tâm hiếu kính của người sống, không phải lễ vật." }
 draft: false
+heroImage: "/images/posts/phat-giao-co-linh-hon-khong-hero-v1.webp"
+heroAlt: "Theo Phật giáo có linh hồn không? Chết rồi đi về đâu - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Phật giáo dạy **vô ngã**: không có một **linh hồn bất biến** trú trong thân rồi chuyển sang thân khác. Con người là dòng **năm uẩn** biến đổi liên tục. Nhưng Phật giáo cũng không cho rằng chết là hết: **dòng tâm thức tiếp nối theo nghiệp**, như ngọn lửa truyền từ cây nến này sang cây nến khác. Đây là niềm tin tôn giáo, **chưa được khoa học xác nhận**, và Phật giáo khuyên tập trung sống tốt ngay hiện tại.

@@ -11,6 +11,8 @@ faq:
   - { q: "Phật tại tâm có nghĩa là không cần giữ giới, đi chùa?", a: "Không. Đây là cách hiểu lạm dụng. Muốn tâm thành Phật cần tu tập giới, định, tuệ cụ thể; nói Phật tại tâm mà tâm vẫn tham sân si là tự lừa mình." }
   - { q: "Tự mình cứu lấy mình có phải không cần thầy, bạn?", a: "Không. Phật nói bạn lành là toàn bộ đời sống phạm hạnh. Tự cứu nghĩa là tự thực hành, không ai làm thay; thầy và bạn chỉ đường, đỡ ta khi ngã." }
 draft: false
+heroImage: "/images/posts/phat-tai-tam-hero-v1.webp"
+heroAlt: "'Phật tại tâm' nghĩa là gì? Hiểu đúng, tránh lạm dụng - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **"Phật tại tâm"** nghĩa là giác ngộ nằm ở sự **chuyển hoá tâm mình**, không ở thần linh bên ngoài; ý này gần Thiền tông và [Phật tánh](/tra-cuu/phat-tanh/). Còn **"tự thắp đuốc lên mà đi"** dựa trên lời Phật trong kinh Đại Bát Niết-bàn: **tự làm hòn đảo, lấy Pháp làm nơi nương tựa**. Cả hai **không** có nghĩa là bỏ giới, bỏ tu, hay "tâm tốt là đủ". Tự cứu mình là **tự thực hành**.

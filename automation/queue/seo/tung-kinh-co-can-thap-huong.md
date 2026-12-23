@@ -10,6 +10,8 @@ faq:
   - { q: "Tụng kinh buổi trưa có được không?", a: "Được. Không có giờ cấm tụng kinh. Chùa thường tụng sáng sớm và chiều tối vì tâm dễ lắng, nhưng người tại gia chọn giờ nào mình tỉnh táo, ít bị gián đoạn thì tụng giờ đó." }
   - { q: "Không có bàn thờ Phật có tụng kinh được không?", a: "Được. Có thể ngồi nơi sạch sẽ, yên tĩnh, đặt cuốn kinh lên bàn cao hơn chỗ ngồi để tỏ lòng kính trọng. Điều quan trọng là hiểu và thực hành lời kinh, không phải đồ thờ." }
 draft: false
+heroImage: "/images/posts/tung-kinh-co-can-thap-huong-hero-v1.webp"
+heroAlt: "Tụng kinh tại nhà có cần thắp hương không? Giờ nào tụng được - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tụng kinh tại nhà không bắt buộc thắp hương**, cũng không bắt buộc có bàn thờ. Hương chỉ là phương tiện biểu trưng cho giới đức và giúp tạo không khí trang nghiêm. **Giờ nào cũng tụng được**, kể cả buổi trưa, miễn là mình tỉnh táo và không làm phiền người khác. Cốt lõi của tụng kinh là hiểu lời Phật dạy và đem ra thực hành.

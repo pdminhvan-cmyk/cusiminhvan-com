@@ -11,6 +11,8 @@ faq:
   - { q: "Phật A Súc Bệ có phải Bất Động Minh Vương không?", a: "Không. A Súc Bệ là một vị Phật hình tướng hiền hòa. Bất Động Minh Vương (Acala) là một vị Minh Vương hình tướng phẫn nộ trong Mật tông. Hai tên đều có nghĩa bất động nên hay bị nhầm." }
   - { q: "Kinh nào nói về Phật A Súc Bệ?", a: "Kinh A Súc Phật Quốc (Akṣobhya-vyūha) là kinh chính, có bản Hán dịch từ thế kỷ II. Ngài cũng xuất hiện trong kinh Duy Ma Cật, kinh Pháp Hoa và hệ thống Ngũ Phương Phật của Mật tông." }
 draft: false
+heroImage: "/images/posts/phat-a-suc-be-hero-v1.webp"
+heroAlt: "Phật A Súc Bệ là ai? Cõi Diệu Hỷ và hạnh nguyện không giận - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Phật A Súc Bệ (Akṣobhya, "Bất Động") là vị Phật Đại thừa ở cõi **Diệu Hỷ** phương Đông. Khi còn là tỳ-kheo, Ngài phát nguyện **không bao giờ khởi tâm sân hận** với bất kỳ ai, và giữ vững không lay chuyển, nên có tên Bất Động. Trong Mật tông, Ngài là một trong **Ngũ Phương Phật**, tượng trưng trí tuệ như gương soi. Ngài khác Bất Động Minh Vương và Phật Dược Sư.

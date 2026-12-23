@@ -10,6 +10,8 @@ faq:
   - { q: "Tứ niệm xứ có phải là thiền Vipassana không?", a: "Tứ niệm xứ là nền tảng kinh điển của các phương pháp thiền Vipassana hiện đại. Tuy vậy, kinh mô tả nó như con đường đầy đủ, kết hợp cả định và tuệ." }
   - { q: "Người bận rộn có thực hành Tứ niệm xứ được không?", a: "Được. Kinh dạy chánh niệm cả khi đi, đứng, nằm, ngồi, ăn uống, làm việc. Có thể bắt đầu bằng việc chú ý hơi thở vài phút và ghi nhận cảm giác, cảm xúc trong ngày." }
 draft: false
+heroImage: "/images/posts/tu-niem-xu-la-gi-hero-v1.webp"
+heroAlt: "Tứ niệm xứ là gì? Bốn lĩnh vực quán niệm - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tứ niệm xứ** (*satipaṭṭhāna*) là bốn lĩnh vực mà người tu đặt [chánh niệm](/tra-cuu/chanh-niem/) vào để quan sát: **thân, thọ (cảm giác), tâm, pháp**. Kinh Niệm Xứ (MN 10) gọi đây là "con đường độc nhất" đưa đến thanh tịnh và Niết-bàn. Thực hành Tứ niệm xứ là tập nhìn thấy rõ những gì đang diễn ra trong thân và tâm, đúng như nó là, không phán xét, để từ đó bớt bị chúng điều khiển.

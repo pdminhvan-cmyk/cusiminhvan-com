@@ -11,6 +11,8 @@ faq:
   - { q: "Tứ thánh quả và tứ thiền khác nhau thế nào?", a: "Tứ thiền là bốn tầng định, đo độ lắng sâu của tâm. Tứ thánh quả là bốn mức đoạn trừ phiền não nhờ tuệ. Có thể đạt thiền sâu mà chưa chứng quả; thiền là công cụ hỗ trợ, còn quả là sự thay đổi tận gốc." }
   - { q: "Đại thừa có nói về tứ thánh quả không?", a: "Có. Đại thừa ghi nhận bốn quả như những thành tựu của hàng Thanh văn, đồng thời đề cao con đường Bồ-tát hướng đến Phật quả. Kinh Kim Cang cũng nhắc đến bốn quả với tinh thần không chấp vào danh xưng chứng đắc." }
 draft: false
+heroImage: "/images/posts/tu-thanh-qua-hero-v1.webp"
+heroAlt: "Tứ thánh quả là gì? Tu-đà-hoàn đến A-la-hán - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tứ thánh quả** là bốn bậc giác ngộ: **Tu-đà-hoàn** (vào dòng), **Tư-đà-hàm** (một lần trở lại), **A-na-hàm** (không trở lại) và **A-la-hán** (hoàn toàn giải thoát). Điều quyết định mỗi bậc không phải thần thông hay danh hiệu, mà là **những trói buộc tâm (kiết sử) đã dứt**: từ ba kiết sử ban đầu như chấp có cái tôi cố định, đến tham ái, sân hận, kiêu mạn và vô minh.

@@ -11,6 +11,8 @@ faq:
   - { q: "Vì sao gọi Trần Nhân Tông là Phật hoàng?", a: "Vì ngài là vua đã xuất gia và được tôn kính như một bậc giác ngộ trong truyền thống Phật giáo Việt Nam. Danh hiệu tu của ngài là Điều Ngự Giác Hoàng hay Hương Vân Đại Đầu Đà." }
   - { q: "Cư trần lạc đạo nghĩa là gì?", a: "Là tên bài phú của Trần Nhân Tông, nghĩa là sống giữa đời bụi mà vẫn vui với đạo. Ý chính: không cần trốn đời mới tu được; tâm trong sạch, sống tùy duyên thì giữa chợ cũng là chốn tu." }
 draft: false
+heroImage: "/images/posts/tran-nhan-tong-la-ai-hero-v1.webp"
+heroAlt: "Trần Nhân Tông là ai? Vua Phật hoàng và Thiền phái Trúc Lâm - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Phật hoàng Trần Nhân Tông** (1258–1308) là vị vua lãnh đạo Đại Việt hai lần **đánh thắng quân Nguyên**, rồi nhường ngôi, **xuất gia ở Yên Tử** và sáng lập **Thiền phái Trúc Lâm**, dòng thiền mang bản sắc Việt. Ngài được tôn là Phật hoàng. Tinh thần của ngài gói trong câu "cư trần lạc đạo": sống giữa đời mà vẫn an vui với đạo, tu tập không tách rời trách nhiệm với đất nước và con người.

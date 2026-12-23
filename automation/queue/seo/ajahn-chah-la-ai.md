@@ -11,6 +11,8 @@ faq:
   - { q: "Những đệ tử nổi tiếng của Ajahn Chah là ai?", a: "Có thể kể Ajahn Sumedho (người Mỹ, lập các tu viện ở Anh), Ajahn Brahm (người Anh, trụ trì Bodhinyana ở Úc), Ajahn Pasanno, Ajahn Amaro. Nhà tâm lý học Jack Kornfield cũng từng tu học với ngài." }
   - { q: "Lời dạy nổi tiếng nhất của Ajahn Chah là gì?", a: "Một hình ảnh được nhắc nhiều là chiếc ly đã vỡ: biết chiếc ly sẽ vỡ nên trân trọng từng lúc dùng nó, và khi nó vỡ thì không quá đau khổ. Đây là cách dạy vô thường bằng đồ vật hằng ngày." }
 draft: false
+heroImage: "/images/posts/ajahn-chah-la-ai-hero-v1.webp"
+heroAlt: "Thiền sư Ajahn Chah là ai? Truyền thống tu rừng Thái Lan - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Ajahn Chah** (1918–1992) là thiền sư nổi tiếng nhất của **truyền thống tu rừng Thái Lan**. Ngài sống giản dị, giữ giới nghiêm, dạy bằng ngôn ngữ mộc mạc và những ví dụ đời thường như **chiếc ly đã vỡ**. Ngài lập Wat Nong Pah Pong và Wat Pah Nanachat, nơi đào tạo nhiều tăng sĩ phương Tây như Ajahn Sumedho, Ajahn Brahm, giúp Phật giáo Theravāda lan ra châu Âu, Úc, Mỹ.

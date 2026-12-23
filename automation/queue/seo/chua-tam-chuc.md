@@ -11,6 +11,8 @@ faq:
   - { q: "Chùa Tam Chúc thờ ai?", a: "Điện chính thờ Đức Phật theo truyền thống Bắc tông Việt Nam, có các điện Tam Thế, Pháp Chủ và Quán Âm. Việc thờ phụng nhằm tưởng nhớ và học theo đức hạnh, không phải để xin ban phát." }
   - { q: "\"Vắng như chùa Bà Đanh\" nghĩa là gì?", a: "Là thành ngữ chỉ nơi rất vắng vẻ. Chùa Bà Đanh ở gần Tam Chúc, nằm ở vùng bãi sông Đáy xưa ít người qua lại nên thành câu nói dân gian." }
 draft: false
+heroImage: "/images/posts/chua-tam-chuc-hero-v1.webp"
+heroAlt: "Chùa Tam Chúc: quần thể mới và chuyện 'chùa lớn nhất thế giới' - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Chùa Tam Chúc** nằm ở vùng núi đá vôi và hồ nước thuộc tỉnh Hà Nam cũ (nay sáp nhập vào Ninh Bình). Quần thể hiện nay là công trình mới, khởi công khoảng giữa thập niên 2010, từng là nơi tổ chức Đại lễ Vesak Liên Hợp Quốc 2019. Danh xưng "lớn nhất thế giới" là cách nói quảng bá. Gần đó có chùa Bà Đanh gắn với thành ngữ "vắng như chùa Bà Đanh".

@@ -10,6 +10,8 @@ faq:
   - { q: "Pháp danh của nam và nữ có khác nhau không?", a: "Nhiều chùa dùng chung chữ đầu theo dòng kệ truyền thừa (như Tâm, Nguyên, Quảng, Nhuận), chữ thứ hai được chọn theo ý nghĩa; cho nữ có khi chọn chữ mềm mại như Diệu, Liên, Hạnh. Đây là thói quen, không phải quy định bắt buộc." }
   - { q: "Pháp danh khác pháp hiệu thế nào?", a: "Pháp danh đặt khi quy y hoặc thọ giới lần đầu. Pháp hiệu (hay pháp tự, đạo hiệu) thường được thầy đặt thêm khi người tu thọ giới cao hơn, nhất là người xuất gia, như các thiền sư có cả pháp danh và hiệu." }
 draft: false
+heroImage: "/images/posts/phap-danh-la-gi-hero-v1.webp"
+heroAlt: "Pháp danh là gì? Ai đặt, ý nghĩa và cách dùng - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Pháp danh** là **tên trong đạo** do vị thầy truyền giới (bổn sư) đặt khi một người **quy y Tam Bảo** hoặc xuất gia. Pháp danh thường gồm hai chữ Hán Việt: chữ đầu theo **dòng kệ truyền thừa** của chùa, chữ sau mang **ý nghĩa** nhắc nhở người tu, như Tâm Từ, Nhuận Hòa, Diệu Hạnh. Pháp danh không phải bùa may mắn, mà là lời nhắc về con đường mình đã chọn.

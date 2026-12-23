@@ -10,6 +10,8 @@ faq:
   - { q: "Pháp giới duyên khởi là gì?", a: "Là giáo lý cho rằng mọi hiện tượng trong vũ trụ đều làm duyên cho nhau, cái này có mặt trong cái kia, không gì tồn tại độc lập. Hoa Nghiêm diễn tả bằng các câu như một là tất cả, tất cả là một." }
   - { q: "Lưới Đế Thích là gì?", a: "Là ẩn dụ trong Hoa Nghiêm: tấm lưới của trời Đế Thích có viên ngọc ở mỗi mắt lưới, mỗi viên phản chiếu tất cả các viên khác, và trong mỗi hình phản chiếu lại chứa mọi viên ngọc khác, vô tận. Hình ảnh diễn tả sự tương quan của vạn vật." }
 draft: false
+heroImage: "/images/posts/hoa-nghiem-tong-hero-v1.webp"
+heroAlt: "Hoa Nghiêm tông là gì? Pháp giới duyên khởi cho người mới - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Hoa Nghiêm tông** là tông phái Trung Hoa dựa trên **kinh Hoa Nghiêm**, được **Pháp Tạng** hệ thống hóa thời Đường. Giáo lý trung tâm là **pháp giới duyên khởi**: mọi sự vật **làm duyên cho nhau**, **"một là tất cả, tất cả là một"**, như **lưới ngọc Đế Thích** mỗi viên phản chiếu mọi viên. Đây là cách nhìn sâu sắc về **sự tương tức**, gần với tư duy sinh thái và hệ thống hiện đại.

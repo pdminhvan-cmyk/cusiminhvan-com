@@ -10,6 +10,8 @@ faq:
   - { q: "Quy y rồi có bỏ được không?", a: "Quy y là lời nguyện tự nguyện. Nếu một người thấy mình không còn tin theo, họ có quyền không tiếp tục. Không cần thủ tục đặc biệt; điều nên làm là trung thực với lòng mình và giữ thái độ tôn trọng." }
   - { q: "Phật tử có được tham dự lễ của tôn giáo khác không?", a: "Được, với tư cách khách mời tôn trọng, như dự đám cưới, đám tang, lễ hội của bạn bè, người thân. Tham dự để chia sẻ niềm vui, nỗi buồn không có nghĩa là thay đổi niềm tin của mình." }
 draft: false
+heroImage: "/images/posts/quy-y-roi-theo-dao-khac-hero-v1.webp"
+heroAlt: "Quy y rồi có theo đạo khác được không? Góc nhìn Phật giáo - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Đạo Phật tôn trọng **tự do niềm tin**: quy y là tự nguyện, nên người đã quy y nếu không còn tin theo có thể không tiếp tục, và **không có sự trừng phạt nào** dành cho việc đổi đạo. Tuy nhiên, đồng thời giữ hai niềm tin mâu thuẫn về giáo lý cốt lõi thì khó nhất quán. Điều quan trọng là trung thực với chính mình, tôn trọng người khác và sống thiện lành.

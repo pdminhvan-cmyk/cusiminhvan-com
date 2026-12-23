@@ -11,6 +11,8 @@ faq:
   - { q: "Kinh Pali nói gì về thức?", a: "Kinh Pali dạy thức (viññāṇa) là một trong năm uẩn, sinh khởi do duyên, vô thường. Kinh Đại Kinh Đoạn Tận Ái (MN 38) phê phán quan điểm cho rằng chính thức này lưu chuyển không đổi (tóm ý)." }
   - { q: "Người mới nên hiểu tánh biết thế nào?", a: "Nên hiểu như một chỉ dẫn thực hành: quay về nhận biết đơn thuần những gì đang xảy ra, không phán xét, không bám víu. Gác lại tranh luận siêu hình cho đến khi có nền tảng vững." }
 draft: false
+heroImage: "/images/posts/tanh-biet-la-gi-hero-v1.webp"
+heroAlt: "Tánh biết là gì? 'Tánh biết không sinh không diệt' hiểu sao - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tánh biết** là cách nói của Thiền tông và các dòng [Như Lai tạng](/tra-cuu/nhu-lai-tang/), chỉ khả năng nhận biết trong sáng vốn có. Câu "tánh biết không sinh không diệt" diễn đạt ý [Phật tánh](/tra-cuu/phat-tanh/) không bị ô nhiễm. Kinh Pali lại dạy thức là duyên sinh, vô thường. **Mức chắc chắn**: đây là vấn đề nhiều cách hiểu; nên đọc như chỉ dẫn thực hành, không phải khẳng định có linh hồn bất tử.

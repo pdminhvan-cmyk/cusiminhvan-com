@@ -11,6 +11,8 @@ faq:
   - { q: "Chùa Trấn Quốc thờ ai?", a: "Chùa thờ Phật theo truyền thống Bắc tông, có tượng Phật Thích Ca nhập Niết-bàn được xem là đẹp. Khuôn viên có nhà thờ Tổ và nhiều tháp mộ của các vị sư." }
   - { q: "Chùa Trấn Quốc có phải phủ Tây Hồ không?", a: "Không. Phủ Tây Hồ là nơi thờ Mẫu Liễu Hạnh theo tín ngưỡng thờ Mẫu, ở một bán đảo khác của Hồ Tây. Chùa Trấn Quốc là chùa Phật giáo." }
 draft: false
+heroImage: "/images/posts/chua-tran-quoc-hero-v1.webp"
+heroAlt: "Chùa Trấn Quốc: ngôi chùa cổ nhất Thăng Long bên Hồ Tây - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Chùa Trấn Quốc** nằm trên bán đảo nhỏ ở phía đông Hồ Tây, Hà Nội, được xem là ngôi chùa cổ nhất Thăng Long. Tiền thân là chùa **Khai Quốc** thời Lý Nam Đế (thế kỷ 6) bên sông Hồng, được dời vào hồ thời Lê và đổi tên Trấn Quốc ("giữ yên đất nước"). Chùa nổi bật với bảo tháp nhiều tầng và cây bồ đề chiết từ Bồ Đề Đạo Tràng.

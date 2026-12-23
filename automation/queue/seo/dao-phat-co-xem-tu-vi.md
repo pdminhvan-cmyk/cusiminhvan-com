@@ -11,6 +11,8 @@ faq:
   - { q: "Phật tử đeo evil eye (mắt quỷ) được không?", a: "Evil eye là bùa trừ tà của văn hóa Địa Trung Hải, Trung Đông. Đeo như trang sức không phạm giới, nhưng tin rằng nó che chở mình thì không phù hợp tinh thần nương tựa Tam Bảo và nhân quả." }
   - { q: "Xăm hình thánh giá hay hình Phật có sao không?", a: "Phật giáo không cấm xăm. Với hình Phật, nên cân nhắc vị trí trang nghiêm, tránh xăm ở vùng thấp trên cơ thể để giữ sự tôn kính, và tôn trọng biểu tượng tôn giáo khác." }
 draft: false
+heroImage: "/images/posts/dao-phat-co-xem-tu-vi-hero-v1.webp"
+heroAlt: "Đạo Phật có xem tử vi, bói toán không? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Đức Phật **không dạy xem tử vi, bói toán**. Kinh Phạm Võng xếp xem tướng, chiêm tinh, đoán điềm, chọn ngày… vào **"tà mạng"** mà tu sĩ phải tránh. Với người tại gia, xem tử vi **không phạm năm giới**, nhưng **tin vào số mệnh cố định** thì trái với giáo lý **nghiệp**: tương lai do hành động hiện tại tạo nên. Xem cho vui thì được; để tử vi quyết định đời mình thì nên tránh.

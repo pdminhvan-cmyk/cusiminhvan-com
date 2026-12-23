@@ -11,6 +11,8 @@ faq:
   - { q: "Vì sao phẩm này quan trọng?", a: "Truyền thống Thiên Thai xem đây là phẩm trung tâm của nửa sau kinh Pháp Hoa (phần Bản môn), vì nó tiết lộ bản chất vĩnh cửu của Phật. Phẩm cũng là nền tảng cho thuyết Tam thân và được tụng rất phổ biến." }
   - { q: "Phẩm Như Lai Thọ Lượng có mâu thuẫn với lịch sử Đức Phật không?", a: "Không mâu thuẫn nếu hiểu đúng thể loại. Lịch sử ghi nhận Đức Thích Ca là con người sống 80 năm. Phẩm này nói ở tầng triết học: chân lý giác ngộ (Pháp thân) không sinh không diệt. Đây là hai cấp độ diễn đạt khác nhau." }
 draft: false
+heroImage: "/images/posts/pham-nhu-lai-tho-luong-hero-v1.webp"
+heroAlt: "Phẩm Như Lai Thọ Lượng: Phật có thật sự nhập diệt? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Phẩm **Như Lai Thọ Lượng** (phẩm 16 kinh Pháp Hoa) tiết lộ Đức Phật **đã thành Phật từ vô lượng kiếp**, tuổi thọ không thể đo; việc Ngài sinh, thành đạo, nhập Niết-bàn ở Ấn Độ là **phương tiện** giáo hóa. Phẩm có **ví dụ người cha thầy thuốc** giả chết để các con chịu uống thuốc. Ý nghĩa: chân lý giác ngộ **không sinh diệt**, và sự vắng mặt của bậc thầy khiến ta tự tinh tấn.

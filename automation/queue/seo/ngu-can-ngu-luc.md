@@ -11,6 +11,8 @@ faq:
   - { q: "Vì sao phải cân bằng ngũ căn?", a: "Tín nhiều mà thiếu tuệ dễ thành mê tín; tuệ nhiều mà thiếu tín dễ thành hoài nghi, lý luận suông. Tấn nhiều mà thiếu định dễ bồn chồn; định nhiều mà thiếu tấn dễ uể oải. Niệm là yếu tố giữ cân bằng cho tất cả." }
   - { q: "Ngũ căn ngũ lực thất bồ đề phần nghĩa là gì?", a: "Đây là cách gọi nối các nhóm trong 37 phẩm trợ đạo: ngũ căn, ngũ lực và thất bồ đề phần, tức bảy giác chi. Các nhóm này nối tiếp nhau trên con đường đi đến giác ngộ." }
 draft: false
+heroImage: "/images/posts/ngu-can-ngu-luc-hero-v1.webp"
+heroAlt: "Ngũ căn ngũ lực là gì? Tín, tấn, niệm, định, tuệ - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Ngũ căn ngũ lực** là năm phẩm chất **tín, tấn, niệm, định, tuệ**. Khi còn đang lớn lên, chúng là **căn**, những khả năng dẫn dắt tâm; khi đã vững vàng, không bị nghi ngờ, lười biếng, xao lãng, tán loạn hay vô minh lay chuyển, chúng thành **lực**. Bí quyết là **cân bằng**: tín đi với tuệ, tấn đi với định, còn niệm giữ thăng bằng cho tất cả.

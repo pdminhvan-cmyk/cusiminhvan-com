@@ -11,6 +11,8 @@ faq:
   - { q: "Người tại gia có cần lấy giới làm thầy?", a: "Có. Giới của người tại gia là năm giới, có thể thêm tám giới vào ngày Bát quan trai. Giữ giới giúp sống an toàn, đáng tin và có nền tảng cho thiền định, trí tuệ." }
   - { q: "Giới luật có làm mất tự do không?", a: "Kinh xem giới là điều kiện của tự do: người giữ giới không hối hận, không sợ hãi, tâm an nên dễ định. Giới như lan can cầu, giúp đi vững chứ không giam ta." }
 draft: false
+heroImage: "/images/posts/lay-gioi-luat-lam-thay-hero-v1.webp"
+heroAlt: "'Lấy giới luật làm thầy': di huấn của Đức Phật - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Trước khi nhập diệt, Đức Phật dạy tôn giả [A-nan](/tra-cuu/ananda/): sau khi Ta mất, **Pháp và Luật** Ta đã dạy sẽ là **Đạo sư** của các con (kinh Đại Bát Niết-bàn, Trường Bộ 16). Kinh Di Giáo (Hán tạng) nói rõ hơn: **tôn kính giới luật** như ánh sáng giữa đêm tối. Ý nghĩa: không cần người kế vị; mỗi người lấy **[chánh pháp](/tra-cuu/chanh-phap/)** và **giới** làm chuẩn để tự tu. Giới là **nền của tự do**, không phải xiềng xích.

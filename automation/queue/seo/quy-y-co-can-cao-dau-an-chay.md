@@ -11,6 +11,8 @@ faq:
   - { q: "Quy y có bắt buộc ăn chay không?", a: "Không bắt buộc ăn chay trường. Phật tử tại gia giữ giới không sát sinh nghĩa là không tự tay giết hại. Nhiều người phát nguyện ăn chay vài ngày mỗi tháng như một cách nuôi lòng từ, tùy khả năng." }
   - { q: "Lễ quy y diễn ra bao lâu?", a: "Thường khoảng 1 đến 2 tiếng, gồm sám hối, thọ tam quy, nghe giảng ngũ giới, nhận pháp danh và lời khuyên của vị thầy truyền giới." }
 draft: false
+heroImage: "/images/posts/quy-y-co-can-cao-dau-an-chay-hero-v1.webp"
+heroAlt: "Quy y có cần cạo đầu, ăn chay không? Giải đáp cho người mới - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Quy y Tam bảo** là **chính thức trở thành Phật tử tại gia**: nhận Phật, Pháp, Tăng làm chỗ nương tựa và định hướng sống. Quy y **không phải đi tu**, **không cần cạo đầu**, **không bắt buộc ăn chay trường**. Sau lễ quy y, người Phật tử cố gắng giữ **năm giới** theo khả năng và có thể nhận một **pháp danh**. Lễ thường kéo dài 1–2 tiếng tại chùa, ai thật lòng muốn học Phật đều có thể tham dự.

@@ -11,6 +11,8 @@ faq:
   - { q: "Người mới học thiền có nên tự tham công án?", a: "Truyền thống nhấn mạnh công án cần được hướng dẫn bởi vị thầy có kinh nghiệm. Người mới có thể đọc công án như những câu chuyện gợi suy ngẫm, kết hợp thực hành chánh niệm cơ bản." }
   - { q: "Thiền Việt Nam có dùng công án không?", a: "Có. Thiền phái Trúc Lâm và nhiều thiền sư Việt Nam dùng công án, ví dụ trong sách Khóa Hư Lục và Thánh Đăng Lục; ngày nay Thiền tông Việt Nam kết hợp nhiều phương pháp." }
 draft: false
+heroImage: "/images/posts/cong-an-thien-la-gi-hero-v1.webp"
+heroAlt: "Công án thiền là gì? Hiểu đúng những câu hỏi 'vô lý' - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Công án** (Hán: 公案, Nhật: *kōan*) là những câu hỏi, mẩu đối thoại hoặc tình huống nghịch lý giữa thiền sư và học trò, được Thiền tông dùng làm đề tài thiền tập. Công án trông "vô lý" vì nó cố ý chặn lối suy nghĩ khái niệm quen thuộc, để người tu thấy tâm mình một cách trực tiếp. Công án không phải câu đố mẹo, cũng không phải lời huyền bí.

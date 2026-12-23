@@ -11,6 +11,8 @@ faq:
   - { q: "Làng Mai có phải một tông phái riêng không?", a: "Làng Mai thuộc dòng thiền Lâm Tế (nhánh Liễu Quán) của Phật giáo Việt Nam, có thêm Dòng tu Tiếp Hiện do Thiền sư Nhất Hạnh lập năm 1966. Cách trình bày mới mẻ nhưng nền tảng vẫn là giáo lý niệm xứ, hơi thở và giới luật truyền thống." }
   - { q: "Người không theo đạo Phật có tập theo Làng Mai được không?", a: "Được. Phần lớn bài tập như thở có ý thức, ăn trong chánh niệm, lắng nghe sâu là kỹ năng tâm lý, không đòi hỏi niềm tin tôn giáo. Nhiều người theo đạo khác hoặc không tôn giáo vẫn tham dự khóa tu." }
 draft: false
+heroImage: "/images/posts/lang-mai-la-gi-hero-v1.webp"
+heroAlt: "Làng Mai là gì? Pháp môn chánh niệm của Thiền sư Nhất Hạnh - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Làng Mai** là cộng đồng tu học do Thiền sư **Thích Nhất Hạnh** lập năm 1982 tại Pháp, nổi tiếng với pháp môn **chánh niệm** áp dụng vào đời sống: thở có ý thức, thiền hành, ăn chánh niệm, chuông chánh niệm, pháp đàm và lắng nghe sâu. Nền tảng là giáo lý niệm xứ, được diễn đạt bằng ngôn ngữ giản dị để ai cũng thực tập được, kể cả người không theo đạo.

@@ -11,6 +11,8 @@ faq:
   - { q: "Hoa Nghiêm Tam Thánh khác Ta Bà Tam Thánh thế nào?", a: "Hoa Nghiêm Tam Thánh gồm Phật Tỳ Lô Giá Na (Pháp thân Phật) với Văn Thù và Phổ Hiền, theo Kinh Hoa Nghiêm. Ta Bà Tam Thánh đặt Phật Thích Ca, vị Phật lịch sử của cõi này, ở giữa." }
   - { q: "Thờ Tam Thánh tại nhà có cần đúng vị trí không?", a: "Không có hình phạt nào nếu đặt khác. Thông lệ là Phật ở giữa, hai Bồ-tát hai bên, tượng sạch sẽ, ở nơi trang nghiêm. Quan trọng hơn là hiểu ý nghĩa mỗi vị để học theo." }
 draft: false
+heroImage: "/images/posts/tam-thanh-ta-ba-tay-phuong-hoa-nghiem-hero-v1.webp"
+heroAlt: "Ta Bà Tam Thánh, Tây Phương Tam Thánh, Hoa Nghiêm Tam Thánh là ai? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tam Thánh** là bộ ba gồm một vị Phật ở giữa và hai vị Bồ-tát hai bên. **Ta Bà Tam Thánh**: Phật Thích Ca, **Văn Thù**, **Phổ Hiền** (có nơi bày khác). **Tây Phương Tam Thánh**: Phật A Di Đà, **Quán Thế Âm**, **Đại Thế Chí**. **Hoa Nghiêm Tam Thánh**: Phật Tỳ Lô Giá Na, Văn Thù, Phổ Hiền. Mỗi bộ là một cách nói hình ảnh về sự kết hợp giữa trí tuệ, từ bi và hành động.

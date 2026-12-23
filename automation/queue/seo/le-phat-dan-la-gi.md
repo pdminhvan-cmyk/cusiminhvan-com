@@ -11,6 +11,8 @@ faq:
   - { q: "Tắm Phật có ý nghĩa gì?", a: "Nghi thức tắm Phật dựa trên truyền thuyết chín rồng phun nước tắm cho thái tử khi đản sinh. Ý nghĩa là gột rửa tâm mình: khi rưới nước lên tượng Phật sơ sinh, người tham dự nhắc mình làm sạch tham, sân, si." }
   - { q: "Ngày Phật Đản nên làm gì?", a: "Đi chùa dự lễ, tắm Phật, ăn chay, làm từ thiện, đọc lại cuộc đời Đức Phật. Ý nghĩa nhất là thực hành một lời dạy cụ thể trong ngày." }
 draft: false
+heroImage: "/images/posts/le-phat-dan-la-gi-hero-v1.webp"
+heroAlt: "Lễ Phật Đản là gì? Ý nghĩa và ngày Phật Đản 2027 - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Lễ Phật Đản** kỷ niệm ngày Đức Phật Thích Ca đản sinh tại vườn Lâm-tỳ-ni hơn 2.600 năm trước. Ở Việt Nam, đại lễ diễn ra vào **rằm tháng Tư âm lịch** — năm 2027 là **thứ Năm, 20/5/2027**. Nghi thức đặc trưng là **tắm Phật**, rước Phật, thả hoa đăng. Ý nghĩa sâu nhất: kỷ niệm sự ra đời của một con người đã chứng minh rằng con người có thể tự giác ngộ.

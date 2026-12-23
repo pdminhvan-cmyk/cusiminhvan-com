@@ -11,6 +11,8 @@ faq:
   - { q: "Tại sao tượng Phật nhắm mắt hay nhìn xuống?", a: "Mắt khép hờ nhìn xuống diễn tả trạng thái thiền định: hướng vào trong, an tĩnh, không bị ngoại cảnh lôi kéo, nhưng vẫn tỉnh táo chứ không ngủ. Đó là quy ước nghệ thuật, không phải tượng đang 'nhắm' hay 'mở' theo nghĩa thần bí." }
   - { q: "Có cần che mắt tượng Phật không?", a: "Kinh điển không có quy định che mắt tượng. Tục che mặt tượng khi vận chuyển hay trước lễ an vị là phong tục ở một số nơi, mang tính nghi lễ, không phải để tránh điều xui." }
 draft: false
+heroImage: "/images/posts/tuong-phat-toc-xoan-tai-dai-hero-v1.webp"
+heroAlt: "Vì sao tượng Phật có tóc xoăn, tai dài, mắt nhìn xuống? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Các đặc điểm trên tượng Phật như **tóc xoăn ốc**, **nhục kế** (u trên đỉnh đầu), **tai dài**, **mắt khép hờ nhìn xuống**, **hào quang** là **ngôn ngữ biểu tượng** của nghệ thuật Phật giáo, dựa trên mô tả **ba mươi hai tướng tốt** trong kinh và phát triển từ các trường phái Gandhara, Mathura. Chúng nói về trí tuệ, sự từ bỏ, thiền định, lòng lắng nghe, không phải phép màu hay mê tín.

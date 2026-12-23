@@ -11,6 +11,8 @@ faq:
   - { q: "Phật giáo Tây Tạng thờ ai?", a: "Ngoài Phật Thích Ca, Phật giáo Tây Tạng tôn kính nhiều chư Phật, Bồ-tát như Quán Thế Âm (Chenrezig), Văn Thù, Tara (Độ Mẫu), và các vị tổ như Liên Hoa Sinh (Padmasambhava), Tsongkhapa. Các hình tượng phẫn nộ là biểu tượng sức mạnh chuyển hóa phiền não." }
   - { q: "Tu sĩ Tây Tạng có ăn chay không?", a: "Đa số không ăn chay trường, vì khí hậu cao nguyên khắc nghiệt, khó trồng rau. Tuy vậy, ngày càng nhiều tu viện khuyến khích ăn chay; Đạt Lai Lạt Ma thứ 14 và nhiều Lạt Ma đã vận động giảm ăn thịt." }
 draft: false
+heroImage: "/images/posts/phat-giao-tay-tang-hero-v1.webp"
+heroAlt: "Phật giáo Tây Tạng là gì? Thờ ai, khác Phật giáo Việt ra sao - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Phật giáo Tây Tạng** là truyền thống phát triển ở cao nguyên Tây Tạng từ thế kỷ 7–8, kết hợp **triết học Đại thừa** với **Mật pháp**, nên thường được gọi là **Kim Cang thừa**. Có bốn dòng chính: **Nyingma, Kagyu, Sakya, Gelug**. Đặc trưng: vai trò lớn của **Lạt Ma** (thầy), tranh **mandala**, **thần chú** như Om Mani Padme Hum, cờ cầu nguyện, và truyền thống **tulku** (tái sinh).

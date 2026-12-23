@@ -12,6 +12,8 @@ faq:
   - { q: "Câu 'Chánh pháp chỉ còn 500 năm' có nghĩa gì?", a: "Kinh luật ghi lời tiên đoán này gắn với việc nữ giới xuất gia. Nhiều học giả xem đây là đoạn có thể được thêm vào về sau; trên thực tế Phật pháp đã tồn tại hơn 2.500 năm. Nên đọc là một văn bản cần phân tích bối cảnh, không phải phán quyết về phụ nữ." }
   - { q: "Phật giáo Việt Nam hiện nay có Ni giới không?", a: "Có. Phật giáo Bắc tông Việt Nam duy trì Ni đoàn liên tục với nhiều ni viện, Ni trưởng và các nữ tu sĩ hoạt động giáo dục, từ thiện. Hệ phái Khất sĩ cũng có Ni giới riêng." }
 draft: false
+heroImage: "/images/posts/ni-doan-phat-cho-nu-xuat-gia-hero-v1.webp"
+heroAlt: "Vì sao Đức Phật cho nữ giới xuất gia? Ni đoàn ra đời thế nào - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Đức Phật **không cấm** nữ giới xuất gia. Theo Kinh Gotamī (Tăng Chi Bộ 8.51) và Luật tạng (Cullavagga X), Ngài ba lần từ chối bà **Mahāpajāpatī Gotamī**, rồi chấp nhận sau khi Tôn giả **A Nan** hỏi và Ngài xác nhận phụ nữ **có thể chứng A-la-hán**. Ni đoàn ra đời kèm **tám kính pháp**, một chủ đề đến nay còn nhiều cách hiểu khác nhau. Bài trình bày sự kiện, các cách hiểu và mức chắc chắn của từng ý.

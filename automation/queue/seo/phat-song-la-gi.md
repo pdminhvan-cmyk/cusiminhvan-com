@@ -11,6 +11,8 @@ faq:
   - { q: "Phật giáo Việt Nam có 'Phật sống' không?", a: "Truyền thống Bắc tông và Nam tông Việt Nam không có chế định tulku. Người tự xưng là Phật sống, Phật tái thế ở Việt Nam là điều cần rất cảnh giác." }
   - { q: "Có ai hiện nay đã thành Phật không?", a: "Theo kinh điển, trong một thời kỳ chỉ có một vị Phật Chánh Đẳng Giác; thời chúng ta là Đức Phật Thích Ca. Vị Phật kế tiếp là Di Lặc, ở tương lai rất xa." }
 draft: false
+heroImage: "/images/posts/phat-song-la-gi-hero-v1.webp"
+heroAlt: "Phật sống là gì? Hiểu đúng về tulku và lời đồn 'Phật sống' - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** "Phật sống" thường là cách gọi các **tulku** (Tây Tạng) hay "hoạt Phật" (Hán): người được tin là **tái sinh của một vị thầy** đã mất. Đây là **danh xưng tôn kính**, không có nghĩa người ấy là Phật toàn giác. Ở Việt Nam, không có truyền thống tulku; ai **tự xưng** là "Phật sống", "Phật tái thế" để thu tiền, thu tín đồ thì cần rất cảnh giác.

@@ -11,6 +11,8 @@ faq:
   - { q: "Ví dụ về chánh niệm trong đời sống?", a: "Ăn mà biết mình đang ăn, nếm được vị; nghe người khác nói mà không chuẩn bị câu trả lời trong đầu; nhận ra cơn giận khi nó vừa khởi lên trước khi nói lời nặng." }
   - { q: "Mindfulness phương Tây có giống chánh niệm Phật giáo không?", a: "Mindfulness hiện đại lấy cảm hứng từ chánh niệm Phật giáo nhưng thường tách khỏi bối cảnh đạo đức và mục tiêu giải thoát. Chánh niệm trong Phật giáo luôn đi cùng chánh kiến và giới hạnh." }
 draft: false
+heroImage: "/images/posts/chanh-niem-la-gi-hero-v1.webp"
+heroAlt: "Chánh niệm là gì? Ví dụ thực tập trong đời sống - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Chánh niệm** (Pāḷi *sammā-sati*) là sự **nhớ biết rõ ràng** những gì đang diễn ra trong thân và tâm ngay lúc này — không quên lãng, không phán xét vội, không bị cuốn đi. Đây là chi thứ bảy của Bát Chánh Đạo và là nền tảng của thiền tập Phật giáo. Chánh niệm có thể thực tập trong mọi việc: ăn, đi, nghe, làm việc, và đặc biệt hữu ích khi cảm xúc mạnh khởi lên.

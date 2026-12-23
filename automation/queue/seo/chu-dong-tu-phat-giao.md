@@ -12,6 +12,8 @@ faq:
   - { q: "Đại Việt sử ký toàn thư có nhắc đến chuyện Đồng Tử học đạo Phật không?", a: "Không. Toàn thư chỉ nhắc Chử Đồng Tử qua một lời 'tục truyền' ở đoạn chép về Triệu Quang Phục đóng quân ở đầm Dạ Trạch (thế kỷ VI): thần nhân trong đầm là Chử Đồng Tử cưỡi rồng trao móng rồng cho vua. Không có chi tiết nhà sư hay đạo Phật." }
   - { q: "Vì sao Chử Đồng Tử được thờ ở nhiều nơi?", a: "Ông được tôn là một trong Tứ bất tử của tín ngưỡng dân gian Việt Nam. Việc thờ cúng phản ánh lòng tôn kính văn hóa đối với nhân vật truyền thuyết, khác với giáo lý Phật giáo." }
 draft: false
+heroImage: "/images/posts/chu-dong-tu-phat-giao-hero-v1.webp"
+heroAlt: "Chử Đồng Tử và Phật giáo: truyền thuyết và sử liệu - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Chử Đồng Tử** là nhân vật truyền thuyết thời Hùng Vương, chồng công chúa Tiên Dung. Truyện *Nhất dạ trạch* trong *Lĩnh Nam chích quái* kể ông được nhà sư Phật Quang truyền pháp — đây là cứ liệu chính cho giả thuyết Phật giáo có mặt ở Việt Nam trước Công nguyên. Tuy nhiên chính sử không nhắc chi tiết này và chưa có bằng chứng khảo cổ, nên đây là truyền thuyết có giá trị văn hóa, chưa phải sự kiện được chứng minh.

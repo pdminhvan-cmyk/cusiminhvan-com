@@ -11,6 +11,8 @@ faq:
   - { q: "Đông Viên Lộc Mẫu giảng đường là gì?", a: "Là tu viện hai tầng do bà xây ở phía đông thành Xá Vệ, gọi là Pubbārāma. Đức Phật đã an cư ở đây nhiều mùa mưa và giảng nhiều bài kinh quan trọng." }
   - { q: "Tám điều cúng dường của bà Tỳ Xá Khư là gì?", a: "Bà xin được cúng dường suốt đời: áo tắm mưa cho chư Tăng, thức ăn cho tăng khách, cho tăng đi xa, cho tăng bệnh, cho người chăm tăng bệnh, thuốc cho tăng bệnh, cháo buổi sáng, và áo tắm cho chư Ni. Đây là những nhu cầu thực tế bà quan sát được." }
 draft: false
+heroImage: "/images/posts/ty-xa-khu-la-ai-hero-v1.webp"
+heroAlt: "Bà Tỳ Xá Khư là ai? Nữ cư sĩ hộ pháp lớn nhất thời Phật - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Bà Tỳ Xá Khư** (Visākhā), còn gọi **Lộc Mẫu**, là **nữ cư sĩ hộ pháp lớn nhất** thời Đức Phật. Bà thông minh, giàu có, có tầm ảnh hưởng, xây tu viện **Đông Viên** ở Xá Vệ và xin được cúng dường **tám thứ thiết thực** cho Tăng đoàn suốt đời. Câu chuyện của bà cho thấy một người phụ nữ tại gia vẫn có thể sống đạo trọn vẹn, có trí tuệ và có tiếng nói trong cộng đồng.

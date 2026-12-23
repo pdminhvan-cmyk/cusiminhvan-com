@@ -12,6 +12,8 @@ faq:
   - { q: "Làm sao để bớt nóng giận nhanh?", a: "Dừng lại, thở chậm vài hơi, gọi tên cảm xúc, rời khỏi tình huống nếu cần, và chỉ nói khi đã bình tĩnh. Về lâu dài, thực tập tâm từ, ngủ đủ, giảm căng thẳng giúp cơn giận ít bùng phát." }
   - { q: "Khi nào nóng giận cần tìm hỗ trợ chuyên môn?", a: "Khi cơn giận thường xuyên mất kiểm soát, dẫn đến bạo lực, làm tổn thương người thân hoặc ảnh hưởng công việc, nên tìm chuyên gia tâm lý. Tu tập và trị liệu có thể bổ sung cho nhau." }
 draft: false
+heroImage: "/images/posts/phat-day-ve-nong-gian-hero-v1.webp"
+heroAlt: "Phật dạy về nóng giận và sân hận: dập lửa trong tâm - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Sân hận** là một trong ba độc tham, sân, si. Đức Phật dạy giận người trước hết là đốt chính mình, và **hận thù chỉ dứt bằng không hận thù**. Người giỏi không phải người không bao giờ giận, mà là người **chận được cơn giận như dừng cỗ xe đang lăn**. Các phương pháp chính: nhận diện, dừng lại, thở, nhìn sâu nguyên nhân và nuôi **tâm từ**.

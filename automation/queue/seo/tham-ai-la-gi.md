@@ -11,6 +11,8 @@ faq:
   - { q: "Tham ái và tình yêu thương khác nhau thế nào?", a: "Tham ái đặt cái tôi vào trung tâm: muốn chiếm giữ, muốn người kia làm mình vui. Yêu thương lành mạnh, gần với tâm từ, mong người kia được hạnh phúc, kể cả khi điều đó không có lợi cho mình. Phật giáo không bảo ngừng yêu thương mà bảo bớt chiếm hữu." }
   - { q: "Vô minh và tham ái liên quan thế nào?", a: "Vô minh là không thấy rõ sự thật, tham ái là khát khao bám víu. Vì không thấy mọi thứ vô thường nên ta bám víu; vì bám víu nên càng khó thấy rõ. Trong mười hai nhân duyên, vô minh đứng đầu, ái là mắt xích thứ tám." }
 draft: false
+heroImage: "/images/posts/tham-ai-la-gi-hero-v1.webp"
+heroAlt: "Tham ái là gì? Vì sao tham ái là gốc của khổ - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tham ái** (taṇhā, "cơn khát") là sự **khao khát, bám víu** không ngừng. Đức Phật dạy đây là **nguyên nhân của khổ** (Tập đế). Có ba loại: **dục ái** (khát thú vui giác quan), **hữu ái** (khát được tồn tại, được là ai đó), **phi hữu ái** (khát được biến mất, trốn chạy). Tham ái khác yêu thương lành mạnh ở chỗ nó **chiếm hữu**. Buông tham ái bắt đầu từ việc thấy rõ nó trong từng cảm thọ.

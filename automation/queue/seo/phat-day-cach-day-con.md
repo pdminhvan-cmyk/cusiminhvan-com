@@ -11,6 +11,8 @@ faq:
   - { q: "Dạy trẻ nhỏ về Phật pháp thế nào?", a: "Bắt đầu bằng hành vi cụ thể: không làm đau con vật, nói thật, chia sẻ, xin lỗi khi sai. Kể chuyện tiền thân, tập thở 3 phút. Tránh dọa trẻ bằng địa ngục hay ma quỷ." }
   - { q: "Cha mẹ có nên đánh con không?", a: "Tinh thần không làm hại và từ bi của Phật giáo không ủng hộ bạo lực. Kỷ luật nên dựa trên giải thích, giới hạn rõ ràng và hậu quả hợp lý, không dựa trên đòn roi." }
 draft: false
+heroImage: "/images/posts/phat-day-cach-day-con-hero-v1.webp"
+heroAlt: "Phật dạy cách dạy con: ba loại con và nuôi dạy bằng gương - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Kinh Phật nói về **ba loại con** (Itivuttaka 74): con **hơn**, **bằng** và **kém** cha mẹ, xét theo đạo đức chứ không theo tiền bạc. Theo kinh Thiện Sinh, cha mẹ có bổn phận ngăn con làm ác, khuyến khích làm thiện, cho con học nghề (tóm ý). Cách dạy hiệu quả nhất là **làm gương**, giải thích nhân quả bằng chuyện đời thường, và nuôi dưỡng lòng từ. Không dùng nỗi sợ hay đòn roi để dạy đạo.

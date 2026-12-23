@@ -11,6 +11,8 @@ faq:
   - { q: "Tháp Phước Duyên có mấy tầng?", a: "Tháp Phước Duyên có bảy tầng, cao khoảng 21 mét, xây dưới thời vua Thiệu Trị vào năm 1844. Mỗi tầng từng thờ một vị Phật." }
   - { q: "Chùa Thiên Mụ có linh thiêng không?", a: "Người dân Huế quý ngôi chùa vì lịch sử và vẻ đẹp tĩnh lặng. Theo Phật giáo, điều đáng quý không nằm ở sự 'linh' theo kiểu ban phát, mà ở việc chùa nhắc người ta sống thiện, an tĩnh." }
 draft: false
+heroImage: "/images/posts/chua-thien-mu-hero-v1.webp"
+heroAlt: "Chùa Thiên Mụ: lịch sử, tháp Phước Duyên và ý nghĩa với xứ Huế - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Chùa Thiên Mụ** nằm trên đồi Hà Khê bên bờ bắc sông Hương, Huế, được chúa Nguyễn Hoàng cho dựng năm 1601. Tên chùa gắn với truyền thuyết bà lão áo đỏ báo điềm. Biểu tượng nổi bật là **tháp Phước Duyên** bảy tầng xây năm 1844. Chùa còn giữ chuông lớn và bia đá thời chúa Nguyễn Phúc Chu, là một biểu tượng văn hóa và Phật giáo của Huế.

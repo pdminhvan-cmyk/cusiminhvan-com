@@ -11,6 +11,8 @@ faq:
   - { q: "Chùa Bút Tháp thờ ai?", a: "Chùa thờ Phật, Bồ Tát Quán Thế Âm và thờ các vị thiền sư từng trụ trì, đặc biệt là thiền sư Chuyết Công, người có công xây dựng chùa vào thế kỷ 17." }
   - { q: "Chùa Bút Tháp ở đâu?", a: "Chùa ở thôn Bút Tháp, xã Đình Tổ, huyện Thuận Thành cũ, tỉnh Bắc Ninh, bên bờ đê sông Đuống." }
 draft: false
+heroImage: "/images/posts/chua-but-thap-hero-v1.webp"
+heroAlt: "Chùa Bút Tháp: tượng Quán Âm nghìn mắt nghìn tay và kiến trúc cổ - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Chùa Bút Tháp** (Ninh Phúc tự) ở Thuận Thành, Bắc Ninh là một kiệt tác kiến trúc và điêu khắc Phật giáo thế kỷ 17. Chùa nổi tiếng với **tượng Quán Âm nghìn mắt nghìn tay** tạc năm 1656 (bảo vật quốc gia), **tháp Báo Nghiêm** bằng đá hình cây bút và cầu đá chạm trổ tinh xảo. Hình tượng nghìn tay nghìn mắt biểu trưng cho lòng từ bi thấy khắp và cứu giúp khắp.

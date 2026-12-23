@@ -10,6 +10,8 @@ faq:
   - { q: "Mạt pháp có phải là ngày tận thế không?", a: "Không. Mạt pháp nói về sự suy giảm của việc tu học, không phải thế giới bị hủy diệt. Đạo Phật không dạy về một ngày tận thế do thần linh phán xét." }
   - { q: "Chúng ta có đang ở thời mạt pháp không?", a: "Theo cách tính truyền thống Đông Á, nhiều người cho rằng thời mạt pháp đã bắt đầu. Tuy nhiên, kinh Pali nhấn mạnh chánh pháp còn hay mất tùy vào việc người tu có kính trọng và thực hành đúng hay không, không tùy vào con số năm tháng." }
 draft: false
+heroImage: "/images/posts/thoi-mat-phap-la-gi-hero-v1.webp"
+heroAlt: "Thời mạt pháp là gì? Kinh Phật nói gì, hiểu sao cho đúng - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Thời mạt pháp** là giai đoạn cuối của giáo pháp, khi kinh sách còn nhưng người tu đúng và chứng ngộ hiếm hoi. Cách chia ba thời **chánh pháp, tượng pháp, mạt pháp** phổ biến trong Phật giáo Đông Á. Kinh Pali thì nói chánh pháp suy tàn không do thiên tai, mà do chính người tu thiếu kính trọng và lơ là thực hành. Mạt pháp không phải tận thế, mà là lời cảnh tỉnh.

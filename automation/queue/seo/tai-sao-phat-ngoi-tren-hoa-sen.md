@@ -11,6 +11,8 @@ faq:
   - { q: "Cục u trên đỉnh đầu tượng Phật là gì?", a: "Gọi là nhục kế (uṣṇīṣa), một trong 32 tướng tốt, tượng trưng cho trí tuệ viên mãn. Một số nhà nghiên cứu cho rằng ban đầu đây có thể là búi tóc, về sau được hiểu như phần nhô lên của đỉnh đầu." }
   - { q: "Có phải tóc Phật là những con ốc che nắng?", a: "Đây là truyền thuyết dân gian ở một số nước Đông Nam Á, kể rằng 108 con ốc bò lên che nắng cho Phật khi Ngài thiền định. Câu chuyện không có trong kinh điển, nhưng mang ý nghĩa đẹp về lòng biết ơn và sự hy sinh." }
 draft: false
+heroImage: "/images/posts/tai-sao-phat-ngoi-tren-hoa-sen-hero-v1.webp"
+heroAlt: "Tại sao Phật ngồi trên hoa sen? Tóc xoắn của tượng Phật nghĩa là gì - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Tượng Phật ngồi trên **hoa sen** vì sen mọc từ bùn mà không nhiễm bùn, biểu tượng cho **người giác ngộ sống giữa đời mà không bị đời làm ô nhiễm**, hình ảnh được chính kinh điển dùng. **Tóc xoắn ốc** và **nhục kế** trên đỉnh đầu thuộc 32 tướng tốt mô tả trong kinh, được nghệ thuật Ấn Độ cổ định hình. Chuyện tóc Phật là những con ốc che nắng là truyền thuyết dân gian, không có trong kinh.

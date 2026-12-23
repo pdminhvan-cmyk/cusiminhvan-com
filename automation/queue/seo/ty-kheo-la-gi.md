@@ -10,6 +10,8 @@ faq:
   - { q: "Tỳ kheo giữ bao nhiêu giới?", a: "Theo Luật Tứ Phần phổ biến ở Bắc tông Việt Nam, Tỳ kheo giữ 250 giới, Tỳ kheo ni giữ 348 giới. Theo Luật Pāḷi của Nam tông, Tỳ kheo giữ 227 giới." }
   - { q: "Tỳ kheo khác Sa di thế nào?", a: "Sa di là người mới xuất gia, giữ 10 giới, đang tập sự. Tỳ kheo là người đủ 20 tuổi, đã thọ giới cụ túc (giới đầy đủ) trước Tăng đoàn, là thành viên chính thức của Tăng." }
 draft: false
+heroImage: "/images/posts/ty-kheo-la-gi-hero-v1.webp"
+heroAlt: "Tỳ kheo là gì? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tỳ kheo** (Pāḷi *bhikkhu*) là người nam xuất gia đã thọ **giới cụ túc** — bộ giới đầy đủ của người tu — và trở thành thành viên chính thức của Tăng đoàn. Nghĩa gốc của chữ là "người khất thực", sống đơn giản nhờ sự hỗ trợ của cộng đồng. Người nữ tương ứng là **Tỳ kheo ni**. Theo Luật Tứ Phần, Tỳ kheo giữ 250 giới, Tỳ kheo ni 348 giới. Đời sống Tỳ kheo hướng đến giải thoát.

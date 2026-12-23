@@ -10,6 +10,8 @@ faq:
   - { q: "Luân hồi có thật không?", a: "Đây là niềm tin nền tảng của truyền thống Phật giáo nhưng không thể kiểm chứng bằng khoa học hiện nay. Đức Phật khuyên sống thiện để an ổn ngay đời này, dù có đời sau hay không." }
   - { q: "Làm sao thoát khỏi luân hồi?", a: "Theo Phật giáo, luân hồi được duy trì bởi vô minh và ái dục. Khi trí tuệ thấy rõ và ái dục chấm dứt, vòng luân hồi dừng lại — đó là Niết-bàn. Con đường là Bát chánh đạo." }
 draft: false
+heroImage: "/images/posts/luan-hoi-la-gi-hero-v1.webp"
+heroAlt: "Luân hồi là gì theo Phật giáo? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Luân hồi** (*saṃsāra*, "trôi lăn") là vòng sinh tử tiếp nối không có điểm khởi đầu xác định, được duy trì bởi **vô minh** và **ái dục**. Khác với quan niệm linh hồn đầu thai, Phật giáo nói tái sinh mà **không có một cái tôi bất biến** đi qua các đời — chỉ có dòng tâm thức và nghiệp lực tiếp nối. Ngoài niềm tin nhiều đời, có thể quan sát "luân hồi" ngay trong tâm qua những vòng tham, giận lặp lại.

@@ -11,6 +11,8 @@ faq:
   - { q: "Tinh tấn khác chăm chỉ thông thường thế nào?", a: "Chăm chỉ có thể hướng vào bất cứ mục tiêu nào, kể cả điều gây hại. Chánh tinh tấn chỉ hướng vào việc làm cho tâm lành mạnh hơn, và luôn đi cùng chánh niệm, chánh kiến." }
   - { q: "Tinh tấn quá mức có sao không?", a: "Có. Đức Phật dạy tinh tấn quá căng dẫn đến bồn chồn, quá chùng dẫn đến lười biếng, như dây đàn phải vừa mới cho âm thanh hay. Kiệt sức không phải là tinh tấn đúng." }
 draft: false
+heroImage: "/images/posts/chanh-tinh-tan-la-gi-hero-v1.webp"
+heroAlt: "Chánh tinh tấn là gì? Siêng năng đúng cách theo Phật - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Chánh tinh tấn** là chi phần thứ sáu của Bát Chánh Đạo: siêng năng **đúng hướng và đúng mức** để làm tâm lành mạnh hơn. Nội dung cụ thể là **bốn chánh cần**: ngăn điều ác chưa sinh, dứt điều ác đã sinh, làm sinh điều thiện chưa có, nuôi lớn điều thiện đã có. Đức Phật ví tinh tấn đúng như **dây đàn không căng quá, không chùng quá**, khác hẳn kiểu cố gắng đến kiệt sức.

@@ -11,6 +11,8 @@ faq:
   - { q: "Phật giáo Nguyên thủy có nói Phật tánh không?", a: "Kinh Pāḷi không dùng thuật ngữ Phật tánh, nhưng có ý tưởng gần gũi: tâm vốn sáng chói, bị cấu uế từ bên ngoài làm ô nhiễm (AN 1.49–52)." }
   - { q: "Con chó có Phật tánh không?", a: "Đây là công án nổi tiếng của Thiền sư Triệu Châu. Ngài đáp 'Không' (Vô), không phải để phủ nhận giáo lý, mà để cắt đứt lối suy nghĩ khái niệm của người hỏi. Công án nhằm khơi dậy sự tự thấy." }
 draft: false
+heroImage: "/images/posts/phat-tanh-la-gi-hero-v1.webp"
+heroAlt: "Phật tánh là gì? Ai cũng có Phật tánh nghĩa là sao? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Phật tánh** là khả năng giác ngộ vốn có trong mọi chúng sinh, theo giáo lý Đại thừa — "tất cả chúng sinh đều có Phật tánh". Nói ai cũng có Phật tánh không phải nói ai cũng đã là Phật, mà là ai cũng **có thể** giác ngộ, như hạt giống có thể thành cây. Phật tánh không phải linh hồn hay một thực thể bí ẩn; nó chỉ khả năng trong sáng, hiểu biết và từ bi mà tu tập sẽ làm hiển lộ.

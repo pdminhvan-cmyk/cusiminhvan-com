@@ -10,6 +10,8 @@ faq:
   - { q: "Lục hòa ca là gì?", a: "Lục hòa ca là bài kệ ngắn tóm tắt sáu pháp hòa, thường được hát hoặc tụng trong các khóa tu, sinh hoạt gia đình Phật tử và tăng thân Làng Mai, có khi lặp ba lần để nhắc nhở cả nhóm." }
   - { q: "Người tại gia áp dụng Lục hòa thế nào?", a: "Có thể hiểu sáu pháp thành: cư xử tử tế, nói năng ôn hòa, cởi mở lòng mình, cùng tôn trọng nguyên tắc chung, lắng nghe để hiểu nhau và chia sẻ quyền lợi công bằng. Đây là kỹ năng hữu ích cho gia đình, lớp học, công ty." }
 draft: false
+heroImage: "/images/posts/luc-hoa-la-gi-hero-v1.webp"
+heroAlt: "Lục hòa là gì? Sáu nguyên tắc sống chung hòa hợp - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Lục hòa** (Lục hòa kính) là **sáu nguyên tắc sống chung** Đức Phật dạy cho Tăng đoàn: **thân hòa** cùng ở, **khẩu hòa** không tranh cãi, **ý hòa** cùng vui, **giới hòa** cùng tu, **kiến hòa** cùng hiểu, **lợi hòa** cùng chia. Kinh Pali gọi là "sáu pháp đáng nhớ", dạy khi chư tăng ở Kosambī bất hòa. Ngày nay Lục hòa là bộ kỹ năng quý cho gia đình, nhóm bạn và nơi làm việc.

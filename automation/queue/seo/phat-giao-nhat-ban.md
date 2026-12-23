@@ -10,6 +10,8 @@ faq:
   - { q: "Vì sao tăng sĩ Nhật Bản lấy vợ?", a: "Từ thời Tịnh Độ Chân tông (thế kỷ 13), Thân Loan đã lập gia đình. Năm 1872, chính phủ Minh Trị bỏ lệnh cấm tăng sĩ kết hôn, ăn thịt. Từ đó phần lớn tăng sĩ Nhật có gia đình, nhiều chùa được cha truyền con nối. Đây là đặc thù lịch sử, không phải chuẩn mực chung của Phật giáo." }
   - { q: "Thiền Nhật Bản khác Thiền Việt Nam thế nào?", a: "Cùng gốc Thiền tông Trung Hoa. Nhật Bản chú trọng tọa thiền nghiêm cẩn, công án (Lâm Tế) hoặc chỉ quản đả tọa (Tào Động), và gắn Thiền với nghệ thuật. Thiền Việt Nam thường dung hợp với Tịnh Độ, giáo lý và đời sống làng xã." }
 draft: false
+heroImage: "/images/posts/phat-giao-nhat-ban-hero-v1.webp"
+heroAlt: "Phật giáo Nhật Bản: các tông phái và nét đặc sắc - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Phật giáo Nhật Bản** du nhập từ bán đảo Triều Tiên khoảng **thế kỷ 6**, được Thái tử **Thánh Đức** bảo trợ, rồi phát triển thành nhiều tông đặc sắc: **Thiên Thai, Chân Ngôn, Tịnh Độ, Tịnh Độ Chân tông, Thiền Lâm Tế, Tào Động, Nhật Liên**. Nét riêng: Thiền gắn với **trà đạo, vườn đá, thư pháp**; nhiều **tăng sĩ có gia đình** từ thời Minh Trị; chùa gắn với **tang lễ, nghĩa trang** của các dòng họ.

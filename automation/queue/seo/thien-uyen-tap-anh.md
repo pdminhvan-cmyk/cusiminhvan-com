@@ -11,6 +11,8 @@ faq:
   - { q: "Có bản dịch tiếng Việt không?", a: "Có, nổi tiếng là bản dịch và nghiên cứu của Lê Mạnh Thát, cùng bản dịch của Ngô Đức Thọ và Nguyễn Thúy Nga (Viện Văn học)." }
   - { q: "Thiền uyển tập anh khác Thiền uyển truyền đăng lục thế nào?", a: "Đó là các tên gọi khác nhau trong lịch sử văn bản; nhiều nhà nghiên cứu cho rằng 'Thiền uyển tập anh ngữ lục' là tên đầy đủ, còn các sách như 'Kế đăng lục' là tác phẩm về sau, chép tiếp các dòng thiền." }
 draft: false
+heroImage: "/images/posts/thien-uyen-tap-anh-hero-v1.webp"
+heroAlt: "Thiền uyển tập anh: bộ sử thiền quan trọng của Việt Nam - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** *Thiền uyển tập anh* (tên đầy đủ *Thiền uyển tập anh ngữ lục*, "tinh hoa vườn thiền") là bộ sách chữ Hán ghi **tiểu sử, lời dạy và kệ** của khoảng 68 thiền sư Việt Nam, chủ yếu thời **Lý – đầu Trần**, theo **ba dòng thiền**: Tỳ-ni-đa-lưu-chi, Vô Ngôn Thông, Thảo Đường. Không rõ tác giả, biên soạn khoảng thế kỷ 14. Nguồn tư liệu quý, nhưng có nhiều yếu tố truyền thuyết.

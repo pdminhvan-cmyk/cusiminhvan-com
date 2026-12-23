@@ -11,6 +11,8 @@ faq:
   - { q: "Phật Thích Ca là ai?", a: "Đức Phật Thích Ca Mâu Ni (Śākyamuni, bậc hiền triết dòng Thích Ca) là Thái tử Siddhattha Gotama, sinh ở Lumbini, thành đạo ở Bodh Gaya, giảng dạy khoảng 45 năm và nhập Niết-bàn ở Kusinārā năm 80 tuổi. Ngài là người sáng lập đạo Phật trong lịch sử." }
   - { q: "Như Lai trong Tây Du Ký có đúng với kinh Phật không?", a: "Không hoàn toàn. Tây Du Ký là tiểu thuyết thần ma thời Minh, pha trộn Phật giáo, Đạo giáo và văn hóa dân gian. Hình ảnh Như Lai úp bàn tay nhốt Tôn Ngộ Không là sáng tác văn học, không có trong kinh." }
 draft: false
+heroImage: "/images/posts/phat-thich-ca-va-phat-to-nhu-lai-hero-v1.webp"
+heroAlt: "Phật Thích Ca và 'Phật Tổ Như Lai' có phải là một? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** "Phật Tổ Như Lai" trong dân gian và **Tây Du Ký** chính là chỉ **Đức Phật Thích Ca**, người sáng lập đạo Phật. Nhưng **[Như Lai](/tra-cuu/nhu-lai/)** (Tathāgata) là **danh hiệu chung** của mọi vị Phật, nghĩa là "người đến và đi trong chân như". Vì vậy A Di Đà, Dược Sư cũng là Như Lai. Hình ảnh Như Lai trong Tây Du là sáng tác văn học, không phải kinh điển.

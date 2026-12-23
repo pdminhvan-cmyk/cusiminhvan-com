@@ -11,6 +11,8 @@ faq:
   - { q: "Câu cá giải trí có phạm giới không?", a: "Câu cá để giết hoặc để vui đều làm hại sinh mạng, trái với giới không sát sinh. Người Phật tử nên tránh, nhất là câu cá giải trí, vì không có lý do mưu sinh." }
   - { q: "Làm nhân viên quán bia có phạm không?", a: "Kinh nói về buôn bán chất say. Người làm thuê có mức độ khác người chủ buôn. Nên hiểu tinh thần: hạn chế góp phần gây hại, tìm hướng chuyển đổi khi có điều kiện." }
 draft: false
+heroImage: "/images/posts/nam-nghe-phat-tu-khong-nen-lam-hero-v1.webp"
+heroAlt: "5 nghề người Phật tử không nên làm: hiểu đúng về chánh mạng - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Kinh Tăng Chi (AN 5.177) dạy người cư sĩ **không buôn bán năm thứ**: **vũ khí, con người, thịt (thú vật để giết), chất say, chất độc**. Đây là phần cụ thể của [chánh mạng](/tra-cuu/chanh-mang/): sống bằng nghề không gây hại. Các nghề sát sinh như giết mổ, đánh bắt cũng đi ngược giới thứ nhất. Phật giáo khuyến khích **chuyển hóa dần**, không phán xét, không dọa nạt người đang mưu sinh.

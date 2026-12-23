@@ -12,6 +12,8 @@ faq:
   - { q: "Lạy sám hối có xóa được tội không?", a: "Không theo nghĩa xóa sạch hậu quả. Lạy sám hối giúp ta nhận lỗi, khiêm hạ và quyết tâm sửa đổi. Sự chuyển hóa thật sự đến từ thay đổi hành động sau đó, kể cả xin lỗi và bù đắp người bị tổn thương." }
   - { q: "Có cần lạy trước bàn thờ không?", a: "Không bắt buộc. Có thể lạy trước tượng, ảnh Phật hoặc chỉ hướng về một nơi trang nghiêm. Điều cốt lõi là tâm cung kính và tỉnh thức, không phải vật thờ." }
 draft: false
+heroImage: "/images/posts/cach-lay-phat-108-lay-hero-v1.webp"
+heroAlt: "Lạy Phật 108 lạy: cách lạy, ý nghĩa và lưu ý sức khỏe - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Lạy Phật là thực hành **khiêm hạ và tỉnh thức** bằng thân: mỗi lạy, năm vóc chạm đất, buông bớt cái tôi. **108 lạy** là quy ước tượng trưng cho 108 phiền não, không phải con số linh thiêng; người mới có thể bắt đầu với 3, 7, 21 lạy. Bài hướng dẫn cách lạy từng bước, giữ hơi thở, lạy sám hối, và **lưu ý sức khỏe** cho người đau khớp gối, cột sống, huyết áp.

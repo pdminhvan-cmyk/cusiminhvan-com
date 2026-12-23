@@ -11,6 +11,8 @@ faq:
   - { q: "Phật dạy chia thu nhập thế nào?", a: "Kinh Thi-ca-la-việt (tóm ý) khuyên chia tài sản làm bốn phần: một phần dùng cho sinh hoạt, hai phần dùng cho công việc làm ăn, một phần để dành phòng khi khó khăn. Đây là lời khuyên thực tế cho người thời đó, có thể điều chỉnh theo hoàn cảnh." }
   - { q: "Biết đủ có phải là không cố gắng?", a: "Không. Biết đủ (tri túc) là không tham cầu quá mức, hài lòng với những gì chính đáng mình có, nhưng vẫn siêng năng làm việc. Người biết đủ thường làm việc với tâm an, ít căng thẳng hơn." }
 draft: false
+heroImage: "/images/posts/phat-day-ve-giau-ngheo-hero-v1.webp"
+heroAlt: "Phật dạy về giàu nghèo: làm giàu chân chính và biết đủ - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Đức Phật **không chê giàu, không khen nghèo**. Với người tại gia, Phật dạy **làm giàu bằng nghề chân chính**, **chi tiêu hợp lý**, **để dành**, **chia sẻ** và **biết đủ**. Của cải tốt hay xấu tùy **cách làm ra và cách dùng**. Phật cũng thấy **nghèo đói là khổ** và là nguyên nhân của tội ác, nên không dùng nghiệp để **phán xét người nghèo**. Thước đo cao nhất là **tâm tự do**, không phải số tài sản.

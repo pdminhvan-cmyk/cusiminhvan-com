@@ -11,6 +11,8 @@ faq:
   - { q: "Nên thiền trước hay sau khi ăn sáng?", a: "Nên thiền trước khi ăn sáng hoặc ít nhất 30 phút sau khi ăn, vì bụng no dễ buồn ngủ. Có thể rửa mặt, uống một cốc nước ấm trước khi ngồi." }
   - { q: "Thiền buổi sáng có cần nhạc không?", a: "Không bắt buộc. Nhạc thiền nhẹ có thể giúp người mới thư giãn, nhưng thiền chánh niệm truyền thống thường ngồi trong im lặng để tâm quan sát trực tiếp. Có thể dùng chuông hẹn giờ để không phải nhìn đồng hồ." }
 draft: false
+heroImage: "/images/posts/ngoi-thien-buoi-sang-hero-v1.webp"
+heroAlt: "Ngồi thiền buổi sáng 10 phút: cách tập và lợi ích - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Mười phút ngồi thiền buổi sáng là cách đơn giản để bắt đầu ngày với tâm **tỉnh táo và bình tĩnh**. Bài hướng dẫn từng bước: chuẩn bị, ngồi, theo dõi [hơi thở](/tra-cuu/niem-hoi-tho/), quét thân, gửi tâm từ, đặt ý định cho ngày. Lợi ích được ghi nhận trong nghiên cứu về chánh niệm là giảm căng thẳng, tăng khả năng chú ý, nhưng **không phải phép màu** và không thay thế điều trị. Bí quyết là **đều đặn**, không phải dài.

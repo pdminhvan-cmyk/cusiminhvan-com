@@ -11,6 +11,8 @@ faq:
   - { q: "Bát kính pháp là gì?", a: "Là tám điều kiện tôn kính chư Tăng mà kinh luật ghi rằng Đức Phật đặt ra khi chấp nhận nữ giới xuất gia. Ngày nay nhiều học giả và tu sĩ thảo luận về bối cảnh xã hội và lịch sử biên tập của các điều này; đây là chủ đề còn tranh luận." }
   - { q: "Tôn giả ni Ma Ha Ba Xà Ba Đề có chứng quả không?", a: "Theo kinh điển, bà chứng A-la-hán và được Đức Phật tán thán là bậc trưởng lão ni, đệ nhất về thâm niên (lâu năm) trong hàng Tỳ-kheo-ni." }
 draft: false
+heroImage: "/images/posts/ma-ha-ba-xa-ba-de-hero-v1.webp"
+heroAlt: "Ma Ha Ba Xà Ba Đề là ai? Vị Tỳ-kheo-ni đầu tiên - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Ma Ha Ba Xà Ba Đề** (Mahāpajāpatī Gotamī) là dì ruột kiêm mẹ nuôi của Đức Phật. Sau khi vua Tịnh Phạn qua đời, bà cùng nhiều phụ nữ dòng Thích Ca cạo tóc, đi chân trần xin xuất gia, và trở thành **vị Tỳ-kheo-ni đầu tiên** trong lịch sử. Câu chuyện của bà mở ra con đường tu học cho nữ giới, đồng thời đặt ra những câu hỏi về bình đẳng giới vẫn được bàn luận đến hôm nay.

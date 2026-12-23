@@ -11,6 +11,8 @@ faq:
   - { q: "Vô lậu nghĩa là gì?", a: "Vô lậu là không còn lậu hoặc. Trí tuệ vô lậu là trí tuệ không còn bị tham, sân, si làm méo mó. Phước hữu lậu là phước còn trong vòng sinh tử; công đức vô lậu là sự chuyển hóa tâm hướng đến giải thoát." }
   - { q: "Kinh nói về lậu hoặc là kinh nào?", a: "Nổi tiếng nhất là Kinh Tất Cả Các Lậu Hoặc (Sabbāsava Sutta, Trung Bộ số 2), trình bày bảy phương pháp đoạn trừ lậu hoặc." }
 draft: false
+heroImage: "/images/posts/lau-hoac-la-gi-hero-v1.webp"
+heroAlt: "Lậu hoặc là gì? 'Đoạn tận lậu hoặc' nghĩa là gì - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Lậu hoặc** (Pāli *āsava*) là những dòng ô nhiễm "rỉ chảy" từ tâm ra ngoài qua sáu giác quan, giống chỗ rò làm thuyền thấm nước. Kinh kể ba hoặc bốn loại: **dục lậu, hữu lậu, (kiến lậu), vô minh lậu**. Kinh Tất Cả Các Lậu Hoặc dạy **bảy cách đoạn trừ**: bằng tri kiến, phòng hộ, thọ dụng, kham nhẫn, tránh né, trừ diệt và tu tập. "Đoạn tận lậu hoặc" là quả A-la-hán.

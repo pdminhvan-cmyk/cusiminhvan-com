@@ -11,6 +11,8 @@ faq:
   - { q: "Làm sao tạo phước đức cho con?", a: "Cha mẹ sống tử tế, giữ chữ tín, dạy con biết chia sẻ, biết ơn và tôn trọng người khác. Đó là phước đức con thừa hưởng thật sự, quý hơn mọi nghi lễ cầu phước." }
   - { q: "Cúng dường thật nhiều tiền có phải tạo nhiều phước nhất?", a: "Không hẳn. Kinh dạy giá trị của bố thí phụ thuộc vào tâm người cho, cách cho và người nhận, không chỉ số tiền. Một bát cơm cho người đói với tâm trong sạch có thể quý hơn món tiền lớn cho đi vì danh tiếng." }
 draft: false
+heroImage: "/images/posts/cach-tao-phuoc-duc-hero-v1.webp"
+heroAlt: "Cách tạo phước đức mỗi ngày: 10 việc phước theo kinh điển - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Phật giáo nêu **mười việc tạo phước** (thập phước nghiệp sự): bố thí, giữ giới, tu tâm, cung kính, phục vụ, chia phước, tùy hỷ, nghe pháp, nói pháp, sửa cái thấy cho đúng. Phần lớn **không tốn tiền**, làm được mỗi ngày. **Đức** là phẩm chất bên trong, **phước** là quả lành theo sau. Tạo phước không phải đổi chác với thần linh mà là sống tốt; quả lành đến theo nhân duyên tự nhiên.

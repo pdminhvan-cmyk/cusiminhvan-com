@@ -11,6 +11,8 @@ faq:
   - { q: "Phóng sinh có giúp giải hạn, tăng tuổi thọ không?", a: "Phật giáo không dạy phóng sinh để giải hạn. Truyền thống tin rằng tâm từ bi đưa đến quả tốt, nhưng phóng sinh vì mục đích đổi chác là đi ngược tinh thần từ bi." }
   - { q: "Có cách phóng sinh nào thay thế không?", a: "Có: ăn chay, giảm ăn thịt; ủng hộ các tổ chức cứu hộ động vật; bảo vệ môi trường sống; không mua sản phẩm từ động vật hoang dã; chăm sóc thú bị bỏ rơi." }
 draft: false
+heroImage: "/images/posts/phong-sinh-hero-v1.webp"
+heroAlt: "Phóng sinh là gì? Phóng sinh đúng cách theo Phật giáo - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Phóng sinh** là trả tự do và bảo vệ sự sống của các loài, một cách thực hành chủ động của giới [không sát sanh](/tra-cuu/bat-sat-sanh/) và lòng từ bi. Tuy vậy, kiểu "mua chim cá để thả" hiện nay thường gây hại: kích thích săn bắt, phá hoại hệ sinh thái. **Phóng sinh đúng cách** là phóng sinh có trí tuệ — cứu những sinh vật thật sự gặp nạn, bảo vệ môi trường sống, và trước hết là bớt giết hại.

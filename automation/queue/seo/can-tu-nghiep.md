@@ -11,6 +11,8 @@ faq:
   - { q: "Người tốt cả đời mà lúc chết hoảng sợ thì sao?", a: "Truyền thống cho rằng điều đó có thể ảnh hưởng tái sinh kế tiếp, nhưng các thiện nghiệp đã làm không mất đi và sẽ cho quả về sau. Chú giải cũng nói người có thói quen thiện vững chắc thường dễ nhớ đến điều thiện lúc lâm chung. Không nên lấy điều này để gây sợ hãi cho người bệnh." }
   - { q: "Gia đình có thể làm gì cho người sắp mất?", a: "Giữ không khí yên tĩnh, ấm áp; nói lời yêu thương, nhắc kỷ niệm đẹp và việc thiện người ấy đã làm; tụng kinh, niệm Phật nhẹ nhàng nếu người ấy có niềm tin; phối hợp với bác sĩ để giảm đau. Tránh khóc lóc, tranh cãi, bàn chuyện tài sản bên giường bệnh." }
 draft: false
+heroImage: "/images/posts/can-tu-nghiep-hero-v1.webp"
+heroAlt: "Cận tử nghiệp là gì? Bốn loại nghiệp cho quả theo Vi Diệu Pháp - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Cận tử nghiệp** (āsanna kamma) là nghiệp hay trạng thái tâm **nổi lên lúc gần chết**. [Vi Diệu Pháp](/tra-cuu/vi-dieu-phap/) xếp bốn loại [nghiệp](/tra-cuu/nghiep/) theo thứ tự ưu tiên cho quả tái sinh: **cực trọng nghiệp, cận tử nghiệp, thường nghiệp, tích lũy nghiệp**. Đây là giáo lý để **sống tốt mỗi ngày** và **chăm sóc người sắp mất bằng sự bình an**, không phải để gây sợ hãi. Thói quen thiện hằng ngày là sự chuẩn bị tốt nhất.

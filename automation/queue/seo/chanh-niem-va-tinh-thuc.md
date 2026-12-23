@@ -11,6 +11,8 @@ faq:
   - { q: "Chánh niệm và chánh định trong Bát chánh đạo khác gì?", a: "Chánh niệm là chi thứ bảy, chánh định là chi thứ tám của Bát chánh đạo. Chánh niệm là sự quan sát tỉnh táo; chánh định là sự tập trung lành mạnh, không bị phân tán. Cả hai thuộc nhóm định học." }
   - { q: "Làm sao biết mình đang tỉnh thức?", a: "Khi bạn nhận ra mình vừa bị cuốn đi, ví dụ đang lướt điện thoại vô thức hay đang nổi nóng, khoảnh khắc nhận ra đó chính là tỉnh thức. Không cần cảm giác đặc biệt nào." }
 draft: false
+heroImage: "/images/posts/chanh-niem-va-tinh-thuc-hero-v1.webp"
+heroAlt: "Chánh niệm và tỉnh thức khác nhau thế nào? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Chánh niệm** (sati) là **nhớ quay về** hiện tại và biết rõ điều đang diễn ra. **Tỉnh thức**, hay **tỉnh giác** (sampajañña), là **hiểu rõ** mình đang làm gì, vì sao và có phù hợp không. Kinh thường ghép thành "chánh niệm tỉnh giác". **Thiền định** là tâm tập trung vững vào một đối tượng. Ba phẩm chất này khác nhau nhưng nâng đỡ nhau, đều có thể luyện trong đời thường.

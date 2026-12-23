@@ -11,6 +11,8 @@ faq:
   - { q: "Hầu đồng có phải là nghi lễ Phật giáo không?", a: "Không. Hầu đồng (lên đồng) là nghi lễ của Đạo Mẫu, trong đó ông đồng, bà đồng hóa thân các vị thánh qua trang phục, âm nhạc, múa. Thực hành Tín ngưỡng thờ Mẫu Tam phủ của người Việt được UNESCO ghi danh là Di sản văn hóa phi vật thể đại diện của nhân loại năm 2016." }
   - { q: "Đạo Phật và đạo Cao Đài khác nhau thế nào?", a: "Đạo Cao Đài là tôn giáo nội sinh ra đời ở Nam Bộ năm 1926, tổng hợp nhiều truyền thống (Phật, Lão, Nho, Kitô giáo), thờ Đức Cao Đài (Thượng đế). Đức Phật Thích Ca được tôn kính trong Cao Đài nhưng giáo lý và tổ chức khác hẳn Phật giáo." }
 draft: false
+heroImage: "/images/posts/dao-phat-va-dao-mau-hero-v1.webp"
+heroAlt: "Đạo Phật và Đạo Mẫu khác nhau thế nào? Vì sao chùa có điện Mẫu - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Đạo Phật** là tôn giáo gốc Ấn Độ, hướng tới **giải thoát khổ đau** qua tu tập. **Đạo Mẫu** là **tín ngưỡng bản địa** Việt Nam thờ Thánh Mẫu và các vị thánh Tứ phủ, chú trọng **bình an, sức khỏe** đời này. Nhiều chùa miền Bắc có **điện Mẫu** do quá trình **dung hợp văn hóa** lâu đời. **Hầu đồng** là nghi lễ của Đạo Mẫu, được UNESCO ghi danh năm 2016, không phải nghi lễ Phật giáo.

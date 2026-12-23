@@ -11,6 +11,8 @@ faq:
   - { q: "Vessantara có phải là kiếp áp chót của Đức Phật?", a: "Theo truyền thống Theravāda, đây là kiếp làm người cuối cùng trước khi Bồ-tát sinh lên cõi trời Đâu-suất rồi giáng sinh làm thái tử Tất-đạt-đa." }
   - { q: "Có nên học theo Vessantara không?", a: "Nên học tinh thần buông bỏ tham luyến, không học theo việc cho đi người thân. Phật giáo hiện nay nhấn mạnh trách nhiệm với gia đình, như kinh Thiện Sinh dạy." }
 draft: false
+heroImage: "/images/posts/tien-than-vessantara-hero-v1.webp"
+heroAlt: "Tiền thân Vessantara: chuyện bố thí lớn nhất và cách hiểu ngày nay - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tiền thân Vessantara** (Jātaka 547) là chuyện dài nhất và nổi tiếng nhất trong tập Jātaka, kể thái tử Vessantara bố thí mọi thứ, kể cả vợ con, để hoàn thành [ba-la-mật](/tra-cuu/ba-la-mat/) bố thí. Truyện rất được yêu thích ở Đông Nam Á nhưng cũng gây tranh luận. Cách hiểu hợp lý: đây là **văn học biểu tượng** về buông bỏ tham ái, **không** phải lời khuyên cho đi người thân.

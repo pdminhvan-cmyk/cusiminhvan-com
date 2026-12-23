@@ -11,6 +11,8 @@ faq:
   - { q: "Ngoại tình có quả báo không?", a: "Theo Phật giáo, ngoại tình phạm giới tà dâm, gây khổ cho nhiều người. Hệ quả dễ thấy là mất lòng tin, gia đình đổ vỡ, tâm bất an. Không cần hình dung quả báo như hình phạt kỳ quái." }
   - { q: "Có thể thay đổi quả báo không?", a: "Có thể. Nghiệp không phải định mệnh. Hành động lành hôm nay làm thay đổi điều kiện, giống như thêm nước vào muối thì vị mặn nhạt đi, theo ví dụ trong Kinh Tăng Chi." }
 draft: false
+heroImage: "/images/posts/qua-bao-la-gi-hero-v1.webp"
+heroAlt: "Quả báo là gì? Hiểu nhân quả không thành dọa dẫm - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Quả báo** là kết quả của [nghiệp](/tra-cuu/nghiep/), tức hành động có chủ ý qua thân, lời nói và ý nghĩ. Phật giáo dạy hành động lành mang lại an vui, hành động ác mang lại khổ đau, nhưng đây không phải hệ thống thưởng phạt của một vị thần. Quả báo vận hành phức tạp, không máy móc, và có thể thay đổi bằng hành động mới. Dùng quả báo để hù dọa là đi ngược tinh thần Phật giáo.

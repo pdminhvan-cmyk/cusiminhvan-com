@@ -11,6 +11,8 @@ faq:
   - { q: "Tụng sám hối có xóa được tội không?", a: "Theo tinh thần Phật giáo, không có câu tụng nào tự động xóa hệ quả của việc đã làm. Sám hối giúp nhận lỗi, phát nguyện không tái phạm và thay đổi hành vi, từ đó chuyển hướng dòng nghiệp về sau." }
   - { q: "Câu chuyện Hy Thị hóa mãng xà có thật không?", a: "Đó là truyền thuyết gắn với sự ra đời của bộ sám, không có trong sử chính. Nên hiểu như một ẩn dụ: tâm sân hận, ghen tuông nuôi lâu ngày khiến con người tự biến mình thành điều đáng sợ." }
 draft: false
+heroImage: "/images/posts/kinh-tu-bi-sam-hoi-hero-v2.webp"
+heroAlt: "Kinh Từ Bi Sám Hối (Lương Hoàng Sám) là gì? Nguồn gốc và cách tụng - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Kinh Từ Bi Sám Hối**, tên đầy đủ *Từ Bi Đạo Tràng Sám Pháp*, quen gọi **Lương Hoàng Sám**, là bộ sám pháp mười quyển do chư tăng Trung Hoa soạn dưới thời Lương Vũ Đế (đầu thế kỷ 6). Nội dung gồm lễ danh hiệu chư Phật, nhận diện các loại lỗi lầm của thân, khẩu, ý và phát nguyện sửa đổi. Tụng sám đúng cách là một cuộc tự soi xét sâu, không phải nghi lễ để mua sự tha tội.

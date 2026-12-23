@@ -10,6 +10,8 @@ faq:
   - { q: "Hoàng hậu Ma Da mất khi nào?", a: "Theo kinh Hy hữu vị tằng hữu pháp (Trung Bộ, kinh số 123), mẹ của Bồ-tát mất bảy ngày sau khi sinh và tái sinh lên cõi trời Đâu Suất. Sau đó, em gái bà là Mahāpajāpatī Gotamī nuôi dưỡng Thái tử." }
   - { q: "Vì sao mẹ Đức Phật mất sớm?", a: "Kinh trình bày đây là một điều thường lệ khi Bồ-tát đản sinh, không nói đến nguyên nhân bệnh lý. Nhìn theo y học, thời cổ đại tỉ lệ sản phụ tử vong sau sinh rất cao do nhiễm trùng, băng huyết, nhất là khi sinh trên đường về nhà mẹ đẻ như bà." }
 draft: false
+heroImage: "/images/posts/hoang-hau-ma-da-hero-v1.webp"
+heroAlt: "Hoàng hậu Ma Da là ai? Vì sao mẹ Đức Phật mất sớm - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Hoàng hậu Ma Da** (Mahāmāyā) là mẹ của Đức Phật, vợ vua Tịnh Phạn, sinh Thái tử tại vườn Lâm Tì Ni trên đường về quê. Kinh Trung Bộ ghi bà mất **bảy ngày sau khi sinh** và tái sinh lên cõi trời Đâu Suất. Em gái bà, bà Mahāpajāpatī, nuôi Thái tử khôn lớn. Theo góc nhìn y học, sản phụ thời cổ mất sau sinh là điều không hiếm.

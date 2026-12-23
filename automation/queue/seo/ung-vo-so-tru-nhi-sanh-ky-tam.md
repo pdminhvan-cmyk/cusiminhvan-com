@@ -11,6 +11,8 @@ faq:
   - { q: "Vô sở trụ có phải là sống thờ ơ, không quan tâm gì?", a: "Không. Vô sở trụ là không bám dính, chứ không phải không làm. Kinh Kim Cang dạy Bồ-tát vẫn bố thí, vẫn độ chúng sinh, chỉ là không chấp vào việc mình làm, không mong đền đáp." }
   - { q: "Chữ Hán của câu này là gì?", a: "Câu này là 應無所住而生其心, đọc Hán Việt: ưng vô sở trụ nhi sanh (sinh) kỳ tâm. Ưng là nên, vô sở trụ là không chỗ trụ, nhi là mà, sanh là sinh khởi, kỳ tâm là tâm ấy." }
 draft: false
+heroImage: "/images/posts/ung-vo-so-tru-nhi-sanh-ky-tam-hero-v1.webp"
+heroAlt: "'Ưng vô sở trụ nhi sanh kỳ tâm' nghĩa là gì? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** "**Ưng vô sở trụ nhi sanh kỳ tâm**" là câu trong **Kinh Kim Cang**, nghĩa là **"nên không trụ vào đâu mà sinh tâm ấy"**: để tâm sáng suốt, thanh tịnh khởi lên mà **không bám dính** vào hình sắc, âm thanh, ý niệm. Theo Pháp Bảo Đàn Kinh, **Lục Tổ Huệ Năng** đại ngộ khi nghe câu này. Vô sở trụ không phải là thờ ơ, mà là **làm hết lòng nhưng không chấp**.

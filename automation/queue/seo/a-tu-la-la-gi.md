@@ -11,6 +11,8 @@ faq:
   - { q: "Vì sao A-tu-la đánh nhau với trời Đế Thích?", a: "Kinh Tương Ưng kể A-tu-la nhiều lần giao chiến với chư thiên cõi Ba Mươi Ba. Câu chuyện mang tính biểu tượng: cuộc chiến giữa tâm ganh tị và tâm thiện, và bài học về nhẫn nhục của Đế Thích." }
   - { q: "Làm sao không rơi vào 'tâm A-tu-la'?", a: "Nhận ra lúc mình đang so sánh, ganh tị, muốn thắng bằng mọi giá; tập tùy hỷ (vui với thành công của người khác) và nhẫn nhục. Đây là cách chuyển hóa thực tế." }
 draft: false
+heroImage: "/images/posts/a-tu-la-la-gi-hero-v1.webp"
+heroAlt: "A-tu-la là gì? Cõi A-tu-la và tâm hiếu chiến - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **A-tu-la** (Asura) là một trong sáu nẻo luân hồi ([lục đạo](/tra-cuu/luc-dao/)), được kinh mô tả có phước và sức mạnh nhưng hay ganh tị, nóng giận, thích gây chiến với chư thiên. Truyền thống tin đây là một cõi tái sinh; nhiều thầy giảng thêm nghĩa tâm lý: "tâm A-tu-la" là trạng thái ganh đua, hiếu thắng, không chịu thua ai. Hiểu theo nghĩa này, ai cũng có thể nhận ra và chuyển hóa nó.

@@ -11,6 +11,8 @@ faq:
   - { q: "Có cần tụng bằng tiếng Pali không?", a: "Không bắt buộc. Tụng Pali giúp kết nối với truyền thống và giữ nhịp, nhưng điều cốt lõi là hiểu nghĩa và khởi được tâm mong người khác an vui. Tụng tiếng Việt hoàn toàn đúng pháp." }
   - { q: "Kinh rải tâm từ có liên quan đến lễ Tự tứ không?", a: "Không. Tự tứ (Pavāraṇā) là lễ cuối mùa an cư, khi chư tăng thỉnh nhau chỉ lỗi. Kinh rải tâm từ là bài kinh về lòng từ, có thể tụng bất cứ lúc nào." }
 draft: false
+heroImage: "/images/posts/kinh-rai-tam-tu-pali-hero-v1.webp"
+heroAlt: "Kinh rải tâm từ Pali (Metta Sutta): lời kinh, ý nghĩa và cách thực hành - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** "Kinh rải tâm từ" trong truyền thống Pali chính là **Kinh Lòng Từ** (Karaṇīyametta Sutta), có trong Tiểu Tụng và Kinh Tập. Kinh gồm hai phần: phẩm chất cần có của người muốn sống an tịnh, và lời ước nguyện "mong mọi loài được an lạc" lan ra không giới hạn. Rải tâm từ là **luyện tâm thiện chí**, không phải bùa hộ thân hay cách cầu may; lợi ích của nó nằm ở chỗ chính mình bớt sân, sống nhẹ hơn.

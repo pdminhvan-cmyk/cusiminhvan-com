@@ -10,6 +10,8 @@ faq:
   - { q: "Sa-môn khác Tỳ-kheo thế nào?", a: "Sa-môn là danh xưng rộng, chỉ người xuất gia tu tập nói chung, kể cả các phái khác thời đó. Tỳ-kheo là danh xưng riêng của tăng sĩ Phật giáo đã thọ cụ túc giới." }
   - { q: "Đầu trọc có phải là Sa-môn không?", a: "Kinh Pháp Cú 264 nói rõ: cạo đầu mà phóng túng, nói dối thì không phải Sa-môn. Sa-môn được định nghĩa bằng việc lắng dịu các điều ác, không bằng hình thức." }
 draft: false
+heroImage: "/images/posts/sa-mon-la-gi-hero-v1.webp"
+heroAlt: "Sa-môn là gì? Ý nghĩa chữ Sa-môn trong đạo Phật - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Sa-môn** (Phạn *śramaṇa*, Pali *samaṇa*) là người rời bỏ đời sống gia đình để chuyên tâm tu tập. Thời Đức Phật, đây là tên gọi chung cho các nhà tu khổ hạnh, du sĩ đi tìm chân lý ngoài truyền thống tế lễ Bà-la-môn; chính Đức Phật cũng được gọi là "Sa-môn Gotama". Kinh Pháp Cú định nghĩa Sa-môn chân chính không phải bằng cái đầu cạo trọc, mà bằng việc **làm lắng dịu mọi điều ác**.

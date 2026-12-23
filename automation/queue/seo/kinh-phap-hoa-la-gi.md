@@ -11,6 +11,8 @@ faq:
   - { q: "Tụng Kinh Pháp Hoa có được phù hộ không?", a: "Kinh khuyến khích thọ trì, đọc tụng, giảng giải. Hiểu đúng, lợi ích của việc tụng là thấm nhuần ý kinh và nuôi niềm tin vào khả năng giác ngộ của mình, không phải đổi lấy sự che chở thần bí." }
   - { q: "Phẩm Phổ Môn thuộc kinh nào?", a: "Phẩm Phổ Môn là phẩm 25 của Kinh Pháp Hoa, nói về hạnh nguyện của Bồ Tát Quán Thế Âm, thường được tụng riêng ở các chùa Việt Nam." }
 draft: false
+heroImage: "/images/posts/kinh-phap-hoa-la-gi-hero-v1.webp"
+heroAlt: "Kinh Pháp Hoa là gì? Tóm tắt 28 phẩm và ý nghĩa - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Kinh Pháp Hoa** (Diệu Pháp Liên Hoa kinh, Saddharmapuṇḍarīka) là một trong những kinh Đại thừa quan trọng nhất ở Trung Hoa, Nhật Bản, Hàn Quốc và Việt Nam. Bản phổ biến do ngài Cưu-ma-la-thập dịch, gồm **28 phẩm**. Thông điệp trung tâm là **Nhất thừa**: mọi phương tiện tu tập đều hướng về giác ngộ, và ai cũng có khả năng thành Phật. Hình ảnh hoa sen mọc từ bùn là biểu tượng cho điều đó.

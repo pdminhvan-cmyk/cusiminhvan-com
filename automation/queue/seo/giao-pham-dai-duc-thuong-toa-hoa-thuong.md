@@ -11,6 +11,8 @@ faq:
   - { q: "Thượng tọa bộ có phải là các vị Thượng tọa không?", a: "Không. Thượng tọa bộ (Theravāda) là tên một truyền thống Phật giáo, tức Phật giáo Nam tông ở Sri Lanka, Thái Lan, Myanmar, Campuchia, Lào và cộng đồng Khmer Nam Bộ. Hai khái niệm chỉ trùng chữ." }
   - { q: "Ni giới có giáo phẩm tương ứng không?", a: "Có. Bên Ni thường có các bậc Sư cô, Ni sư và Ni trưởng, tương ứng với Đại đức, Thượng tọa và Hòa thượng bên Tăng." }
 draft: false
+heroImage: "/images/posts/giao-pham-dai-duc-thuong-toa-hoa-thuong-hero-v1.webp"
+heroAlt: "Đại đức, Thượng tọa, Hòa thượng khác nhau thế nào? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Đại đức, Thượng tọa, Hòa thượng** là ba bậc giáo phẩm của Tăng sĩ trong Giáo hội Phật giáo Việt Nam, xếp theo tuổi đời, tuổi đạo (hạ lạp) và sự tấn phong của Giáo hội. Đây là danh hiệu thể hiện thâm niên tu học, không phải chức vụ quản lý. Bên Ni có Sư cô, Ni sư, Ni trưởng. Đừng nhầm "Thượng tọa" với "Thượng tọa bộ" là tên truyền thống Nam tông.

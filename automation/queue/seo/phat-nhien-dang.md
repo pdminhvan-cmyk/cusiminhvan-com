@@ -11,6 +11,8 @@ faq:
   - { q: "Nhiên Đăng Cổ Phật có thật không?", a: "Phật Nhiên Đăng thuộc truyền thống kinh điển về các vị Phật quá khứ, không có bằng chứng lịch sử. Nên hiểu câu chuyện theo ý nghĩa giáo lý: phát nguyện lớn và sự kiên trì qua thời gian dài." }
   - { q: "Ngày vía Phật Nhiên Đăng là ngày nào?", a: "Một số chùa Bắc tông tưởng niệm Phật Nhiên Đăng vào ngày 22 tháng 8 âm lịch. Ngày này thuộc truyền thống Trung Hoa, không có trong kinh điển, và mỗi nơi có thể khác nhau." }
 draft: false
+heroImage: "/images/posts/phat-nhien-dang-hero-v1.webp"
+heroAlt: "Phật Nhiên Đăng là ai? Chuyện thọ ký cho Thiện Huệ - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Phật Nhiên Đăng (Dīpaṅkara, "người thắp đèn") là một **vị Phật quá khứ** rất xa. Kinh kể đạo sĩ Sumedha (Thiện Huệ) trải tóc trên bùn cho Ngài bước qua và phát nguyện thành Phật; Phật Nhiên Đăng **thọ ký** rằng người ấy sẽ thành Phật Thích Ca. Câu chuyện nói về **phát nguyện** và **kiên trì**, không phải ân sủng. "Nhiên Đăng Cổ Phật" trong Phong Thần, Tây Du là nhân vật tiểu thuyết, khác với kinh điển.

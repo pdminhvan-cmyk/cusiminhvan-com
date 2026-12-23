@@ -11,6 +11,8 @@ faq:
   - { q: "Người tại gia có tu Bồ-tát đạo được không?", a: "Được. Kinh Duy Ma Cật, Kinh Thắng Man đều có hình ảnh cư sĩ hành Bồ-tát đạo. Đại thừa xem gia đình, công việc, xã hội chính là nơi thực hành." }
   - { q: "Bồ-tát đạo có phải là hy sinh hết bản thân?", a: "Không theo nghĩa bỏ mặc sức khỏe hay tự làm khổ mình. Bồ-tát đạo đòi hỏi trí tuệ: chăm sóc bản thân để có sức giúp người lâu dài. Giúp người đến kiệt sức không phải là mục tiêu." }
 draft: false
+heroImage: "/images/posts/bo-tat-dao-la-gi-hero-v1.webp"
+heroAlt: "Bồ-tát đạo là gì? Hành Bồ-tát đạo giữa đời thường - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Bồ-tát đạo** là con đường của người **phát tâm bồ-đề**: nguyện giác ngộ để giúp mọi chúng sinh, không chỉ cho riêng mình. Con đường này gồm **sáu ba-la-mật** (bố thí, trì giới, nhẫn nhục, tinh tấn, thiền định, trí tuệ) và **bốn nhiếp pháp** để gần gũi, giúp người. Bồ-tát đạo không đòi hỏi phép lạ; nó bắt đầu từ những việc tử tế, sáng suốt mỗi ngày, cả người tại gia lẫn xuất gia đều thực hành được.

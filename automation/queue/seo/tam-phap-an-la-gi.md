@@ -10,6 +10,8 @@ faq:
   - { q: "Vì sao gọi là 'pháp ấn'?", a: "'Ấn' là con dấu xác nhận. Một giáo lý mang đủ ba dấu ấn này được xem là đúng tinh thần Phật pháp; giáo lý nào trái với chúng thì không phải lời Phật dạy chân chính." }
   - { q: "Vô thường có phải là bi quan không?", a: "Không. Vô thường chỉ là sự thật mọi thứ đều thay đổi. Chính nhờ vô thường mà người xấu có thể thành tốt, bệnh có thể khỏi, khổ có thể chấm dứt." }
 draft: false
+heroImage: "/images/posts/tam-phap-an-la-gi-hero-v1.webp"
+heroAlt: "Tam pháp ấn là gì? Vô thường, khổ, vô ngã - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** [Tam pháp ấn](/tra-cuu/tam-phap-an/) là ba "dấu ấn" xác nhận một giáo lý có đúng tinh thần Phật pháp hay không. Nam tông liệt kê **vô thường, khổ, vô ngã** (Tam tướng); Bắc tông thường nói **vô thường, vô ngã, Niết-bàn tịch tĩnh**. Ba điều này mô tả bản chất của mọi hiện tượng: luôn thay đổi, không thể làm ta thoả mãn trọn vẹn nếu bám víu, và không có một cái "tôi" cố định đứng sau.

@@ -11,6 +11,8 @@ faq:
   - { q: "Sáu phép trong Kinh An Ban Thủ Ý là gì?", a: "Gồm: sổ tức (đếm hơi thở), tương tùy (theo dõi hơi thở), chỉ (dừng lắng), quán (quán chiếu), hoàn (chuyển hóa, quay về), tịnh (thanh tịnh). Đây là lộ trình từ tập trung đến sáng suốt." }
   - { q: "Đại An Ban Thủ Ý khác gì Kinh Nhập Tức Xuất Tức Niệm?", a: "Đại An Ban Thủ Ý Kinh (T602) là bản Hán dịch xen lẫn chú giải. Kinh Nhập Tức Xuất Tức Niệm (MN 118) là kinh Pāli với 16 phép quán hơi thở. Hai bản cùng chủ đề nhưng khác truyền thống và cấu trúc." }
 draft: false
+heroImage: "/images/posts/kinh-an-ban-thu-y-hero-v1.webp"
+heroAlt: "Kinh An Ban Thủ Ý là gì? Pháp thở chánh niệm đến Việt Nam từ thế kỷ 3 - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Kinh An Ban Thủ Ý** (Đại An Ban Thủ Ý Kinh) là bản kinh Hán dịch sớm nhất về **thiền quán hơi thở**, do An Thế Cao dịch thế kỷ 2. Tên kinh nghĩa là "giữ ý trên hơi thở vào ra". Kinh trình bày **sáu phép**: đếm, theo, dừng, quán, chuyển, tịnh. Thiền sư **Khương Tăng Hội** ở Giao Chỉ đã chú giải kinh này vào thế kỷ 3, nên đây là dấu mốc quan trọng của thiền học Việt Nam.

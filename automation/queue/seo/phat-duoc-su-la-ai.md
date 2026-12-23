@@ -10,6 +10,8 @@ faq:
   - { q: "Niệm Phật Dược Sư có chữa được bệnh không?", a: "Không nên hiểu niệm Phật Dược Sư thay cho thuốc hay bác sĩ. Việc niệm giúp tâm bình tĩnh, bớt sợ hãi, nhờ đó người bệnh hợp tác điều trị tốt hơn. Bệnh thân vẫn cần chữa bằng y học." }
   - { q: "Phật Dược Sư là nam hay nữ?", a: "Theo giáo lý, Phật đã vượt ngoài phân biệt nam nữ. Tượng Phật Dược Sư thường tạc theo tướng nam như các tượng Phật khác, đó là quy ước nghệ thuật chứ không phải điều cốt lõi." }
 draft: false
+heroImage: "/images/posts/phat-duoc-su-la-ai-hero-v1.webp"
+heroAlt: "Phật Dược Sư là ai? Bảy vị Phật Dược Sư và ý nghĩa - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Phật Dược Sư** (Bhaiṣajyaguru) là vị Phật trong kinh Đại thừa, được tôn là "vị thầy thuốc" chữa bệnh khổ cho chúng sinh, giáo chủ cõi **Tịnh Lưu Ly** phương Đông với **mười hai đại nguyện**. Có bản kinh nói đến **bảy vị Phật Dược Sư**. Đây là hình tượng tôn giáo, không có tư liệu lịch sử như Đức Phật Thích Ca; ý nghĩa thật là lời nhắc chữa "bệnh" tham, sân, si.

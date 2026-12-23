@@ -11,6 +11,8 @@ faq:
   - { q: "Phước đức và nhân duyên ở đây là gì?", a: "Phước đức là những việc lành như bố thí, giữ giới; nhân duyên là các điều kiện hội đủ như gặp Phật pháp, gặp thầy bạn tốt. Cả ba hợp lại thành nền tảng cho việc tu tập." }
   - { q: "Người tu ít có hy vọng gì không?", a: "Có. Câu kinh không nhằm làm nản lòng mà nhắc chuyên tâm. Mỗi việc thiện nhỏ là hạt giống; kiên trì vun đắp thì thiện căn lớn dần." }
 draft: false
+heroImage: "/images/posts/thien-can-phuoc-duc-nhan-duyen-hero-v1.webp"
+heroAlt: "'Thiện căn, phước đức, nhân duyên': nghĩa câu kinh A Di Đà - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Kinh A Di Đà có câu, đại ý: **không thể dùng chút ít thiện căn, phước đức, nhân duyên** mà được sinh về cõi Cực Lạc. **Thiện căn** là gốc lành (không tham, không sân, không si); **phước đức** là việc lành đã làm; **nhân duyên** là điều kiện hội đủ. Ngay sau câu ấy, kinh khuyên **chấp trì danh hiệu** với tâm không tán loạn. Các tổ giải thích: niệm Phật chuyên nhất chính là **nhiều thiện căn phước đức**.

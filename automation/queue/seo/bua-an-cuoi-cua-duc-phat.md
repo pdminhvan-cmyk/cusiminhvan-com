@@ -10,6 +10,8 @@ faq:
   - { q: "Đức Phật có biết món ăn ấy có hại không?", a: "Kinh kể Ngài dặn ông Thuần Đà chỉ dâng món ấy cho Ngài, phần còn lại đem chôn, vì không ai khác tiêu hóa được. Chi tiết này cho thấy Ngài nhận ra món ăn không bình thường, nhưng vẫn thọ nhận để không phụ tấm lòng người dâng." }
   - { q: "Ông Thuần Đà có mắc tội vì làm Phật nhập diệt không?", a: "Không. Chính Đức Phật dặn ngài A-nan an ủi Thuần Đà: có hai bữa ăn có công đức ngang nhau, là bữa ăn trước khi Như Lai thành đạo và bữa ăn trước khi Như Lai nhập Niết-bàn. Thuần Đà dâng cúng với tâm trong sạch, không có ý hại." }
 draft: false
+heroImage: "/images/posts/bua-an-cuoi-cua-duc-phat-hero-v1.webp"
+heroAlt: "Vì sao Đức Phật biết món ăn có hại mà vẫn thọ nhận? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Bữa ăn cuối của Đức Phật do người thợ rèn **Thuần Đà** (Cunda) dâng, món ăn gọi là **sūkaramaddava**, chưa rõ là thịt, nấm hay củ. Kinh kể Ngài dặn chỉ dâng cho Ngài, phần còn lại đem chôn. Sau bữa ăn, Ngài bị bệnh nặng rồi nhập Niết-bàn. Ngài thọ nhận vì lòng thương người dâng, và dặn không ai được trách Thuần Đà.

@@ -11,6 +11,8 @@ faq:
   - { q: "Vì sao chuỗi hạt có 108 hạt?", a: "Truyền thống giải thích mỗi hạt tượng trưng một phiền não; lần chuỗi là nhắc mình chuyển hóa từng phiền não. Con số 108 cũng được xem là số thiêng trong văn hóa Ấn Độ từ trước Phật giáo. Chuỗi hạt là dụng cụ giữ chánh niệm, không có tác dụng thần bí." }
   - { q: "Kiến tư phiền não là gì?", a: "Đây là cách phân loại của Thiên Thai tông: kiến hoặc là phiền não do hiểu sai (như chấp có cái tôi thường hằng), tư hoặc là phiền não do thói quen cảm xúc (tham, sân). Kiến hoặc có thể đoạn nhanh khi thấy đúng, tư hoặc cần thời gian dài tu tập." }
 draft: false
+heroImage: "/images/posts/108-phien-nao-hero-v1.webp"
+heroAlt: "108 phiền não là gì? Cách đếm và ý nghĩa con số 108 - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** "**108 phiền não**" là cách nói tổng quát về **mọi trạng thái tâm gây khổ**. Có nhiều cách đếm; phổ biến nhất: **6 căn × 3 loại cảm thọ × 2 thái độ × 3 thời = 108**. Con số này là **quy ước để học và nhớ**, không phải danh sách thần bí. Về giáo lý, Duy Thức nêu **6 phiền não căn bản** và **20 tùy phiền não**. Chuỗi hạt, chuông chùa 108 tiếng là lời nhắc chuyển hóa từng phiền não.

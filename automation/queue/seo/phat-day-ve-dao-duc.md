@@ -11,6 +11,8 @@ faq:
   - { q: "Vì sao giới được gọi là nền móng?", a: "Vì kinh dạy giới là nền của định và tuệ. Khi không làm hại người, tâm không hối hận, dễ an định; tâm định thì trí tuệ sáng." }
   - { q: "Lỡ phạm giới thì làm sao?", a: "Thừa nhận lỗi, sám hối, sửa chữa nếu có thể và quyết tâm không tái phạm. Phật giáo không dạy tự trừng phạt, mà dạy học từ lỗi lầm." }
 draft: false
+heroImage: "/images/posts/phat-day-ve-dao-duc-hero-v1.webp"
+heroAlt: "Phật dạy về đạo đức: năm giới như nền móng sống tử tế - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Lời Phật dạy về **đạo đức làm người** gói trong ba việc: không làm ác, làm các điều thiện, giữ tâm trong sạch. Với người tại gia, nền móng cụ thể là [năm giới](/tra-cuu/ngu-gioi/). Giới không phải lệnh cấm từ bên ngoài mà là lời tự hứa dựa trên hiểu biết nhân quả và lòng thương. Giữ giới giúp tâm không hối hận, an ổn, từ đó định và tuệ mới phát triển.

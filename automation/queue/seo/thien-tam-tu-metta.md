@@ -11,6 +11,8 @@ faq:
   - { q: "Kinh Từ Tâm (Metta Sutta) là kinh gì?", a: "Là bài kinh ngắn trong Tiểu Bộ (Kinh Tập và Tiểu Tụng), mô tả phẩm chất người tu tâm từ và hình ảnh người mẹ che chở đứa con duy nhất. Nhiều chùa Nam tông tụng kinh này hằng ngày." }
   - { q: "Không thể gửi tâm từ cho người mình ghét thì sao?", a: "Rất bình thường. Hãy quay về gửi tâm từ cho chính mình và người dễ thương trước. Với người khó, có thể bắt đầu bằng câu nhẹ hơn như 'mong người ấy bớt khổ'. Tâm từ là kỹ năng cần luyện dần." }
 draft: false
+heroImage: "/images/posts/thien-tam-tu-metta-hero-v1.webp"
+heroAlt: "Thiền tâm từ (Metta) là gì? Cách rải tâm từ từng bước - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Thiền tâm từ** (Pāli *mettā bhāvanā*) là thực tập nuôi dưỡng thiện ý: chân thành mong mình và mọi người được an vui. Cách làm phổ biến là lặp lại các câu chúc lành và **mở rộng dần**: bản thân → người thân yêu → người trung tính → người khó ưa → tất cả chúng sanh. Nguồn gốc là Kinh Từ Tâm với hình ảnh người mẹ che chở con một. Lợi ích rõ nhất là tâm người tập dịu lại.

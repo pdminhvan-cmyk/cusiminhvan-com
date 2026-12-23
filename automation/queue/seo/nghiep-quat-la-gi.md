@@ -11,6 +11,8 @@ faq:
   - { q: "Nghiệp quật không chừa một ai đúng không?", a: "Theo Phật giáo, không ai đứng ngoài luật nhân quả, kể cả bậc thánh vẫn chịu quả của nghiệp cũ trên thân. Nhưng nghiệp không phải sự trừng phạt của ai, và có thể chuyển hóa nhờ hành động thiện." }
   - { q: "Hả hê khi người khác bị 'nghiệp quật' có sao không?", a: "Vui trên nỗi khổ người khác là tâm bất thiện, trái với tâm bi và hỷ. Có thể ghi nhận bài học nhân quả mà không chế giễu." }
 draft: false
+heroImage: "/images/posts/nghiep-quat-la-gi-hero-v1.webp"
+heroAlt: "'Nghiệp quật' là gì? Hiểu đúng nhân quả, tránh hả hê - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** "Nghiệp quật" là **tiếng lóng mạng xã hội**, chỉ cảnh ai đó vừa làm điều xấu thì gặp ngay hậu quả. Phật giáo xác nhận **nhân quả có thật**, nhưng phức tạp hơn nhiều: quả có thể đến **ngay, sau, hay rất lâu**, và có thể **nhẹ đi** nhờ thiện nghiệp. Điều quan trọng nhất: thấy người khác gặp quả xấu thì **rút bài học cho mình**, không hả hê. Hả hê chính là gieo thêm hạt bất thiện.

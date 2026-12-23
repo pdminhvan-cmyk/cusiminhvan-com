@@ -11,6 +11,8 @@ faq:
   - { q: "Cúng thí thực có ý nghĩa gì?", a: "Thí thực là bố thí thức ăn cho chúng sinh đói khổ, trong truyền thống là các loài ngạ quỷ. Ý nghĩa thực tế là nuôi dưỡng lòng từ, sự chia sẻ, và chuyển hóa tâm keo kiệt nơi chính người cúng." }
   - { q: "Phật Bảo Thắng và Phật Đa Bảo có phải một không?", a: "Trong nhiều bản nghi Hán Việt, Đa Bảo Như Lai và Bảo Thắng Như Lai được dùng gần nhau hoặc thay cho nhau, do khác biệt bản dịch. Phật Đa Bảo trong kinh Pháp Hoa (phẩm Hiện Bảo Tháp) là vị Phật quá khứ ngồi trong tháp báu. Mức chắc chắn về sự đồng nhất là trung bình." }
 draft: false
+heroImage: "/images/posts/phat-bao-thang-nhu-lai-hero-v1.webp"
+heroAlt: "Phật Bảo Thắng Như Lai là ai? Danh hiệu trong nghi thí thực - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Bảo Thắng Như Lai** là một trong các danh hiệu Như Lai được xưng trong nghi thức **thí thực** (Mông Sơn, Du Già Diệm Khẩu) của Phật giáo Bắc tông. Truyền thống tin xưng danh Ngài giúp chúng sinh đói khổ **bỏ nghiệp keo kiệt, đủ phước đức**. Hiểu theo nghĩa thực hành, nghi thức là cách nuôi dưỡng **lòng từ và sự chia sẻ**, chuyển hóa tâm keo kiệt nơi chính người cúng, không phải nghi lễ "cúng cô hồn" để tránh xui.

@@ -10,6 +10,8 @@ faq:
   - { q: "Chuyện trải vàng mua vườn Kỳ-đà có thật không?", a: "Đây là câu chuyện truyền thống trong Luật tạng và chú giải, cũng được khắc trên phù điêu cổ ở Bharhut. Chi tiết trải vàng có thể mang tính kể chuyện; điều chắc chắn hơn là tinh xá Kỳ Viên ở Xá-vệ là nơi Đức Phật lưu trú nhiều nhất." }
   - { q: "Đức Phật dạy Cấp Cô Độc về tiền bạc thế nào?", a: "Kinh Tăng Chi ghi nhiều lời dạy cho ông về kiếm tiền chân chính, dùng tiền để nuôi gia đình, giúp người, không nợ nần và sống không hối hận. Phần này chưa có trong thư viện của trang, nên chỉ tóm ý." }
 draft: false
+heroImage: "/images/posts/cap-co-doc-la-ai-hero-v1.webp"
+heroAlt: "Cấp Cô Độc là ai? Người cư sĩ hộ pháp lớn nhất thời Phật - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Cấp Cô Độc** (Pāḷi *Anāthapiṇḍika*, tên thật Sudatta) là thương gia giàu có ở Xá-vệ, nổi tiếng vì lòng hào phóng với người nghèo và vì đã mua vườn của thái tử Kỳ-đà để dâng làm tinh xá Kỳ Viên. Ông là hình mẫu của người cư sĩ vừa thành công trong đời, vừa sống đạo đức và rộng lượng. Bài kinh Đức Phật cho người giảng lúc ông lâm chung là một trong những bài sâu sắc nhất về buông xả.

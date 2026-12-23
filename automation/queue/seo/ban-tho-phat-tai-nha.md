@@ -11,6 +11,8 @@ faq:
   - { q: "Thờ Phật chung với gia tiên được không?", a: "Được. Thông lệ là Phật ở vị trí cao nhất hoặc chính giữa phía trên, gia tiên ở thấp hơn hoặc bên cạnh, thể hiện thứ bậc: Phật là thầy, tổ tiên là người thân." }
   - { q: "Nhà chật có dùng bàn thờ treo tường được không?", a: "Được. Bàn thờ treo tường hay một kệ nhỏ đều ổn, miễn chắc chắn, sạch sẽ và cao hơn tầm mắt khi đứng." }
 draft: false
+heroImage: "/images/posts/ban-tho-phat-tai-nha-hero-v1.webp"
+heroAlt: "Bàn thờ Phật tại nhà: cách lập, đặt hướng, thờ chung gia tiên - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Lập **bàn thờ Phật tại nhà** không cần cầu kỳ: một tượng hoặc ảnh Phật, bình hoa, chén nước và ngọn đèn là đủ. Đặt ở nơi cao ráo, sạch sẽ, yên tĩnh; kinh Phật **không quy định hướng** hay ngày giờ. Thờ chung với gia tiên được, Phật ở vị trí cao hơn. Bàn thờ là nơi nhắc nhở mình sống tỉnh thức mỗi ngày, không phải nơi đổi lễ vật lấy may mắn.

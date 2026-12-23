@@ -11,6 +11,8 @@ faq:
   - { q: "Hồi hướng cho oan gia trái chủ thế nào?", a: "Sau khi tụng kinh, niệm Phật hay làm việc thiện, khởi tâm chân thành: nguyện đem công đức này gửi đến những ai con từng làm tổn thương, mong họ an lành, mong oán kết được hóa giải. Lời ngắn mà thật lòng là đủ." }
   - { q: "Có cần làm lễ giải oan gia tốn kém không?", a: "Không cần. Phật giáo dạy hóa giải oán kết bằng tâm từ, sám hối và hành động sửa sai. Nên cảnh giác với những nơi đòi chi phí lớn, hứa hẹn 'cắt' oan gia nhanh." }
 draft: false
+heroImage: "/images/posts/oan-gia-trai-chu-la-gi-hero-v1.webp"
+heroAlt: "Oan gia trái chủ là gì? Hiểu đúng về hồi hướng, sám hối - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Oan gia** là người có oán kết với ta, **trái chủ** là người ta còn mắc nợ, theo niềm tin có thể từ **đời này hoặc đời trước**. Hiểu đúng, đây là **mối quan hệ nghiệp chưa hóa giải**, không phải ma quỷ bám theo. Cách hóa giải theo Phật giáo: **sám hối**, **tâm từ**, **hồi hướng**, và với người đang sống thì **xin lỗi, đền bù**. Không cần lễ giải oan tốn kém.

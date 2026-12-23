@@ -12,6 +12,8 @@ faq:
   - { q: "Người mới nên gõ mõ nhanh hay chậm?", a: "Nên gõ đều, vừa phải, theo nhịp đọc tự nhiên của mình. Không cần nhanh; tụng chậm rõ chữ giúp hiểu và nhớ lời kinh hơn." }
   - { q: "Đặt mõ và chuông ở đâu?", a: "Thường đặt chuông bên phải, mõ bên trái người tụng (hoặc ngược lại tùy thói quen, tùy chùa), trên khăn hoặc gối đệm, trước bàn thờ Phật." }
 draft: false
+heroImage: "/images/posts/mo-va-chuong-trong-chua-hero-v1.webp"
+heroAlt: "Mõ và chuông trong chùa: ý nghĩa và cách gõ khi tụng kinh - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Mõ** giữ nhịp cho việc tụng kinh; **chuông** báo hiệu mở đầu, chuyển đoạn, kết thúc và giúp tâm lắng lại. Mõ thường có hình cá, được giải thích là nhắc người tu luôn tỉnh thức như cá không nhắm mắt. Tụng kinh tại nhà **không bắt buộc** có mõ chuông. Khi dùng, hãy gõ đều, nhẹ, theo nhịp tự nhiên và dùng tiếng chuông như lời mời trở về [chánh niệm](/tra-cuu/chanh-niem/).

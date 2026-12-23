@@ -11,6 +11,8 @@ faq:
   - { q: "Itivuttaka sắp xếp thế nào?", a: "Theo số pháp, từ nhóm Một đến nhóm Bốn, giống cách sắp của Tăng Chi Bộ. Ví dụ nhóm Một nói về một pháp cần đoạn trừ như tham, sân, si." }
   - { q: "Itivuttaka khác Phật Tự Thuyết thế nào?", a: "Phật Tự Thuyết có chuyện kể và lời cảm hứng; Phật Thuyết Như Vậy không kể bối cảnh, chỉ ghi lời dạy ngắn gọn, mang tính giáo huấn." }
 draft: false
+heroImage: "/images/posts/kinh-phat-thuyet-nhu-vay-hero-v1.webp"
+heroAlt: "Kinh Phật Thuyết Như Vậy (Itivuttaka) là gì? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Kinh Phật Thuyết Như Vậy** (Itivuttaka) là tập kinh thuộc Tiểu Bộ, gồm 112 bài ngắn, mỗi bài mở đầu bằng "Điều này đã được Thế Tôn nói…". Truyền thống kể bà Khujjuttarā, một nữ cư sĩ, đã ghi nhớ và truyền lại. Kinh sắp theo số pháp, bàn về [tham, sân, si](/tra-cuu/tam-doc/), bố thí, lòng từ, giới. Ngắn gọn, dễ dùng làm bài đọc hằng ngày.

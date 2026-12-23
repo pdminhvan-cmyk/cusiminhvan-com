@@ -11,6 +11,8 @@ faq:
   - { q: "Vì sao trong chùa lại có điện thờ Mẫu, thờ Thánh?", a: "Đây là hiện tượng tiền Phật hậu Thánh của chùa miền Bắc: phía trước thờ Phật, phía sau hoặc bên cạnh thờ Mẫu, Thánh theo tín ngưỡng dân gian. Nó phản ánh sự dung hợp văn hóa, không phải giáo lý Phật giáo." }
   - { q: "Đi chùa và đi đền nên ứng xử khác nhau thế nào?", a: "Ở chùa, tinh thần là kính Phật, học theo lời dạy, không cần lễ vật mặn hay cầu xin tài lộc. Ở đền, đình, người dân thường dâng lễ theo phong tục địa phương; nên tìm hiểu quy định từng nơi và giữ sự trang nghiêm." }
 draft: false
+heroImage: "/images/posts/chua-den-dinh-khac-nhau-hero-v1.webp"
+heroAlt: "Chùa, đền, đình khác nhau thế nào? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Chùa** là nơi thờ Phật và tu học của tăng ni; **đền** thờ thần, thánh hoặc anh hùng dân tộc; **đình** là ngôi nhà chung của làng, thờ **Thành hoàng** và là nơi hội họp. Ngoài ra còn **miếu** (đền nhỏ), **phủ** (thờ Mẫu), **quán** (Đạo giáo). Phân biệt dựa trên bốn câu hỏi: thờ ai, ai trông coi, dùng để làm gì và kiến trúc ra sao.

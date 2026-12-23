@@ -11,6 +11,8 @@ faq:
   - { q: "Chùa Giác Lâm được công nhận di tích khi nào?", a: "Chùa được công nhận là di tích lịch sử - nghệ thuật cấp quốc gia năm 1988." }
   - { q: "Chùa Giác Lâm có xin xăm không?", a: "Xin xăm là tục dân gian, không phải pháp tu Phật giáo. Đến chùa, cách tốt nhất là lễ Phật, nghe pháp và tự chiêm nghiệm." }
 draft: false
+heroImage: "/images/posts/chua-giac-lam-hero-v1.webp"
+heroAlt: "Chùa Giác Lâm: ngôi chùa cổ nhất Sài Gòn - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Chùa Giác Lâm** ở quận Tân Bình (TP.HCM) được dựng năm **1744**, là một trong những ngôi chùa cổ nhất Sài Gòn - Gia Định. Chùa giữ được kiến trúc gỗ truyền thống Nam Bộ với 98 cột gỗ quý, hơn một trăm pho tượng gỗ, nhiều câu đối, hoành phi cổ. Bảo tháp bảy tầng xây cuối thế kỷ 20 là điểm nhìn nổi bật. Chùa từng là trung tâm đào tạo Tăng tài của Phật giáo Nam Bộ.

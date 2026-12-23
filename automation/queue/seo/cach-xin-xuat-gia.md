@@ -12,6 +12,8 @@ faq:
   - { q: "Căn số xuất gia có nghĩa là gì?", a: "Đây là cách nói dân gian, thường từ tử vi, bát tự, cho rằng ai đó 'có số đi tu'. Kinh điển Phật giáo không dùng tử vi để quyết định xuất gia; điều quan trọng là ý chí, động cơ và nhân duyên thực tế." }
   - { q: "Xuất gia rồi có hoàn tục được không?", a: "Có. Trong truyền thống Phật giáo, người xuất gia có thể xả giới hoàn tục nếu thấy không còn phù hợp; đó không phải tội. Ở nhiều nước Nam tông, nam giới còn xuất gia ngắn hạn rồi hoàn tục theo phong tục." }
 draft: false
+heroImage: "/images/posts/cach-xin-xuat-gia-hero-v1.webp"
+heroAlt: "Muốn xuất gia phải làm sao? Điều kiện và các bước - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Muốn [xuất gia](/tra-cuu/xuat-gia/), bạn cần: **động cơ rõ ràng**, **sức khỏe** thể chất và tinh thần, **không vướng nợ nần, pháp lý**, **sự đồng ý của gia đình**, và **một vị thầy** nhận dạy. Các bước thường là: tìm hiểu, tập sự ở chùa, lễ thế phát thọ giới [sa-di](/tra-cuu/sa-di/), rồi sau nhiều năm mới [thọ giới](/tra-cuu/tho-gioi/) tỳ-kheo. Đây là quyết định lớn; nên đi chậm, nói chuyện kỹ với gia đình và thầy hướng dẫn.

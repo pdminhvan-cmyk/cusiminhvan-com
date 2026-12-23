@@ -10,6 +10,8 @@ faq:
   - { q: "Người ăn chay có hiến máu được không?", a: "Được, nếu đạt các tiêu chuẩn sức khỏe như cân nặng, huyết áp và nồng độ huyết sắc tố theo quy định của cơ sở hiến máu. Người ăn chay nên chú ý bổ sung sắt và vitamin C để không thiếu máu. Hiến máu cứu người là việc bố thí rất có ý nghĩa." }
   - { q: "Ăn chay có cần uống vitamin B12 không?", a: "Người ăn chay thuần thường cần bổ sung B12 vì vitamin này gần như chỉ có tự nhiên trong thực phẩm động vật. Nên hỏi ý kiến bác sĩ hoặc chuyên gia dinh dưỡng để xét nghiệm và chọn liều phù hợp." }
 draft: false
+heroImage: "/images/posts/an-chay-tap-gym-hero-v1.webp"
+heroAlt: "Ăn chay có tập gym được không? Có hiến máu được không - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Ăn chay vẫn tập gym và hiến máu được**, miễn là ăn đủ năng lượng, đạm, sắt và vitamin B12. Đạm thực vật từ đậu nành, các loại đậu, hạt, ngũ cốc nguyên hạt có thể đáp ứng nhu cầu tăng cơ nếu ăn đa dạng. Đạo Phật dạy trung đạo: chăm sóc thân khỏe mạnh để tu tập, không hành hạ thân, cũng không chạy theo hình thể.

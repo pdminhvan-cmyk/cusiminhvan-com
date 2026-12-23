@@ -11,6 +11,8 @@ faq:
   - { q: "Đi qua cổng tam quan có cần kiêng cửa giữa không?", a: "Nhiều chùa có thói quen để cửa giữa cho chư tăng hoặc dịp lễ lớn, khách thường đi cửa bên. Đây là phép lịch sự theo truyền thống từng nơi, không phải điều cấm kỵ mang tính thần bí; cứ làm theo hướng dẫn của chùa." }
   - { q: "Cổng tam quan có ở đình làng không?", a: "Có. Nhiều đình, đền, văn miếu Việt cũng dùng kiểu cổng ba lối. Khi đó chữ tam quan thiên về nghĩa kiến trúc, còn ý nghĩa ba cửa giải thoát là cách hiểu riêng của nhà chùa." }
 draft: false
+heroImage: "/images/posts/cong-tam-quan-chua-hero-v1.webp"
+heroAlt: "Cổng tam quan chùa là gì? Ý nghĩa ba cửa giải thoát - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tam quan** là cổng chính của chùa Việt, thường gồm ba lối đi. Về kiến trúc, đó là ranh giới giữa đời thường và không gian tu tập. Về ý nghĩa, nhà chùa thường giải thích ba cửa là **ba cửa giải thoát**: **Không, Vô tướng, Vô tác**. Đi qua tam quan không phải nghi lễ thần bí, mà là lời nhắc: buông bớt bận rộn bên ngoài trước khi bước vào chùa.

@@ -11,6 +11,8 @@ faq:
   - { q: "Bài học chính của truyện là gì?", a: "Hiếu thảo không phụ thuộc giàu sang: dù được ăn ngon, ở sang trong cung, con voi vẫn nhớ trách nhiệm nuôi mẹ. Và lòng hiếu có thể làm cảm động người có quyền lực." }
   - { q: "Phật giáo dạy báo hiếu thế nào?", a: "Phụng dưỡng cha mẹ về vật chất, làm tròn bổn phận, và cao nhất là giúp cha mẹ có niềm tin, giữ giới, bố thí, có trí tuệ. Báo hiếu cũng là sống tốt để cha mẹ yên lòng." }
 draft: false
+heroImage: "/images/posts/tien-than-voi-hieu-nghia-hero-v1.webp"
+heroAlt: "Chuyện tiền thân con voi hiếu nghĩa: bài học báo hiếu cha mẹ - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Chuyện tiền thân con voi hiếu nghĩa** (Mātuposaka Jātaka, số 455) kể Bồ-tát là voi trắng nuôi mẹ già mù. Bị bắt về cung vua, voi nhịn ăn vì thương mẹ không ai chăm. Vua cảm động thả voi về rừng. Truyện là bài học đẹp về [hiếu đạo](/tra-cuu/hieu-dao/): trách nhiệm với cha mẹ quan trọng hơn sung sướng riêng. Đây là truyện ngụ ngôn, ý nghĩa nằm ở tấm lòng.

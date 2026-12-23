@@ -10,6 +10,8 @@ faq:
   - { q: "Làm lễ Hằng Thuận có tốn kém không?", a: "Thường không tốn kém. Nhiều chùa không thu phí, đôi bạn chỉ cần chuẩn bị hoa, đèn, trái cây cúng Phật và tùy tâm cúng dường. Một số chùa tổ chức lễ Hằng Thuận tập thể cho nhiều đôi cùng lúc." }
   - { q: "Lễ Hằng Thuận có thay thế đăng ký kết hôn không?", a: "Không. Lễ Hằng Thuận là nghi lễ tôn giáo. Muốn hôn nhân được pháp luật công nhận, đôi bạn vẫn phải đăng ký kết hôn tại cơ quan nhà nước. Nhiều chùa yêu cầu có giấy đăng ký kết hôn trước khi làm lễ." }
 draft: false
+heroImage: "/images/posts/le-hang-thuan-hero-v1.webp"
+heroAlt: "Lễ Hằng Thuận là gì? Lễ cưới tại chùa và ý nghĩa - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Lễ Hằng Thuận** là **lễ cưới theo nghi thức Phật giáo**, làm tại chùa trước Tam Bảo với chư tăng chứng minh. "Hằng thuận" nghĩa là **luôn thuận hòa**: vợ chồng thuận thảo với nhau và cùng thuận theo chánh pháp. Lễ gồm dâng hương, quy y hoặc nhắc lại Ngũ giới, thầy giảng về đạo vợ chồng, trao nhẫn và phát nguyện. Lễ không thay thế đăng ký kết hôn.

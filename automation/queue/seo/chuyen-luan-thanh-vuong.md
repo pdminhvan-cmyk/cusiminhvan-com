@@ -11,6 +11,8 @@ faq:
   - { q: "Bảy báu của Chuyển luân vương là gì?", a: "Bánh xe báu, voi báu, ngựa báu, ngọc báu, nữ báu, cư sĩ báu (người giữ kho), tướng quân báu. Nhiều nhà chú giải hiểu chúng như biểu tượng cho các phẩm chất và nguồn lực của một nhà nước tốt." }
   - { q: "Vì sao Đức Phật được so với Chuyển luân vương?", a: "Kinh nói thái tử Tất-đạt-đa có 32 tướng tốt, nếu ở đời sẽ thành Chuyển luân vương, nếu xuất gia sẽ thành Phật. Ngài chọn xuất gia và 'chuyển bánh xe pháp' thay vì bánh xe quyền lực." }
 draft: false
+heroImage: "/images/posts/chuyen-luan-thanh-vuong-hero-v1.webp"
+heroAlt: "Chuyển luân thánh vương là gì? Hình mẫu vị vua chính pháp - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Chuyển luân thánh vương** (cakkavatti) là hình mẫu vị vua lý tưởng trong kinh Phật: cai trị bằng chính pháp, không dùng vũ lực, chăm lo người nghèo. Kinh kể Thái tử Tất-đạt-đa có [32 tướng tốt](/tra-cuu/dai-nhan-tuong/): ở đời sẽ thành Chuyển luân vương, xuất gia sẽ thành Phật. Ngài chọn "chuyển bánh xe pháp". Đây chủ yếu là hình mẫu đạo đức chính trị, mức chắc chắn lịch sử thấp.

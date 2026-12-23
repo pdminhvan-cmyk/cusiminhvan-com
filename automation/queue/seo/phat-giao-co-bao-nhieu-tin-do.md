@@ -11,6 +11,8 @@ faq:
   - { q: "Phật giáo ở Việt Nam chiếm bao nhiêu phần trăm?", a: "Tùy nguồn. Tổng điều tra dân số 2019 ghi khoảng 4,6 triệu người tự khai theo Phật giáo (khoảng 5% dân số), trong khi các báo cáo của cơ quan quản lý tôn giáo nêu con số khoảng 14–15 triệu tín đồ. Nhiều người Việt chịu ảnh hưởng Phật giáo nhưng không khai là tín đồ." }
   - { q: "Nước nào có tỷ lệ Phật tử cao nhất?", a: "Campuchia, Thái Lan, Myanmar, Bhutan, Sri Lanka, Lào có tỷ lệ Phật tử cao, thường từ 65% đến trên 90% dân số. Trung Quốc có số Phật tử đông nhất về con số tuyệt đối." }
 draft: false
+heroImage: "/images/posts/phat-giao-co-bao-nhieu-tin-do-hero-v1.webp"
+heroAlt: "Phật giáo có bao nhiêu tín đồ? Số liệu thế giới và Việt Nam - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Theo Pew Research Center, thế giới có khoảng **324 triệu** người tự nhận là Phật tử (năm 2020, khoảng **4%** dân số), thường xếp **thứ tư** sau Kitô giáo, Hồi giáo, Ấn Độ giáo. Ở Việt Nam, số liệu dao động từ **khoảng 5%** (tổng điều tra 2019) đến **14–15 triệu** người (báo cáo quản lý tôn giáo). Khác biệt đến từ **cách đếm**: Phật giáo ở Á Đông thường pha trộn với tín ngưỡng dân gian, rất khó tách bạch.

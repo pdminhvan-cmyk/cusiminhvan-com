@@ -10,6 +10,8 @@ faq:
   - { q: "Văn tuệ, tư tuệ, tu tuệ là gì?", a: "Là ba cấp độ trí tuệ: văn tuệ do nghe, đọc mà có; tư tuệ do suy xét, phân tích kỹ; tu tuệ do thực hành, thiền quán, tự mình chứng nghiệm. Ba cấp nối tiếp nhau, cấp sau sâu hơn cấp trước." }
   - { q: "Trí tuệ khác thông minh thế nào?", a: "Thông minh là năng lực xử lý thông tin, có thể dùng cho việc tốt hay xấu. Trí tuệ trong đạo Phật luôn đi cùng đạo đức và làm giảm khổ đau cho mình và người. Một người rất thông minh vẫn có thể thiếu trí tuệ nếu bị tham sân chi phối." }
 draft: false
+heroImage: "/images/posts/tri-tue-trong-phat-giao-hero-v1.webp"
+heroAlt: "Trí tuệ trong Phật giáo: văn, tư, tu tuệ - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Trí tuệ** trong Phật giáo (paññā, Bát Nhã) là **thấy rõ thực tại** như nó là: vô thường, khổ, vô ngã, duyên khởi. Nó khác trí thông minh vì luôn gắn với đạo đức và làm giảm khổ đau. Trí tuệ phát triển qua **ba cấp**: **văn tuệ** (nghe, đọc), **tư tuệ** (suy xét), **tu tuệ** (thực hành, chứng nghiệm). Trong **tam học**, tuệ đứng sau giới và định, là đích của con đường tu tập.

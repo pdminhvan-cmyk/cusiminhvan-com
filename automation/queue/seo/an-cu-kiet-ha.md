@@ -11,6 +11,8 @@ faq:
   - { q: "Người tại gia làm gì trong mùa an cư?", a: "Có thể cúng dường, hộ trì chư Tăng, tham gia các khoá tu ngắn ngày, đặt cho mình một 'mùa an cư cá nhân': giữ thêm giới, đọc kinh, ngồi thiền đều đặn trong ba tháng." }
   - { q: "Tự tứ là gì?", a: "Là nghi thức cuối mùa an cư: mỗi vị Tăng thỉnh đại chúng chỉ ra lỗi lầm của mình mà mình chưa thấy. Đó là một hình thức góp ý tập thể trong tinh thần khiêm tốn." }
 draft: false
+heroImage: "/images/posts/an-cu-kiet-ha-hero-v1.webp"
+heroAlt: "An cư kiết hạ là gì? Ý nghĩa và mùa an cư 2027 - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **An cư kiết hạ** là ba tháng mùa mưa chư Tăng Ni **ở yên một trú xứ** để tập trung tu học, không du hành. Truyền thống có từ thời Đức Phật, vừa để tránh giẫm đạp sinh vật và hoa màu mùa mưa, vừa để cộng đồng tu tập sâu hơn. Ở Việt Nam, mùa an cư 2027 của Bắc tông bắt đầu **16/4 âm lịch (21/05/2027)** và kết thúc bằng lễ Tự tứ vào **rằm tháng Bảy (16/08/2027)**.

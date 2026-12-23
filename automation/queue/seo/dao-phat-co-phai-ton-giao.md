@@ -10,6 +10,8 @@ faq:
   - { q: "Đạo Phật có phải là triết học không?", a: "Phật giáo có hệ thống triết học sâu sắc về nhận thức, tâm lý, đạo đức. Nhưng mục đích không phải lý thuyết suông mà là chấm dứt khổ đau qua thực hành, nên nhiều người gọi là con đường hay lối sống." }
   - { q: "Theo đạo Phật phải làm gì?", a: "Cơ bản là quy y Tam bảo, giữ năm giới theo khả năng, học hiểu giáo lý như Tứ diệu đế, nhân quả, và tập thiền hoặc niệm Phật. Không bắt buộc đi tu, ăn chay trường hay từ bỏ gia đình." }
 draft: false
+heroImage: "/images/posts/dao-phat-co-phai-ton-giao-hero-v1.webp"
+heroAlt: "Đạo Phật có phải là tôn giáo? Triết học, lối sống hay cả hai - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Đạo Phật có phải tôn giáo?** Câu trả lời phụ thuộc định nghĩa. Phật giáo **có đủ yếu tố của một tôn giáo**: giáo chủ, kinh điển, tăng đoàn, nghi lễ, niềm tin. Nhưng Phật giáo **không thờ thần sáng tạo**, không đòi tin mù quáng, mà **khuyến khích tự kiểm chứng** qua thực hành. Vì vậy nhiều người mô tả Phật giáo là **tôn giáo, triết học và lối sống cùng lúc**, tùy cách mỗi người tiếp cận.

@@ -11,6 +11,8 @@ faq:
   - { q: "Tụng kinh tại nhà có cần bàn thờ Phật, có cần gõ mõ không?", a: "Không bắt buộc. Có bàn thờ giúp tạo không gian trang nghiêm, nhưng bạn có thể tụng ở một góc yên tĩnh. Mõ và chuông giúp giữ nhịp, không có cũng được; điều cốt lõi là tâm chú ý vào lời kinh." }
   - { q: "Tụng kinh có tác dụng gì?", a: "Tụng kinh giúp tâm tập trung, ghi nhớ lời dạy, nuôi dưỡng thiện tâm và tạo thói quen tu tập đều đặn. Tụng kinh không phải để đổi lấy tài lộc hay may mắn; giá trị nằm ở việc hiểu và sống theo lời kinh." }
 draft: false
+heroImage: "/images/posts/phat-tu-tai-gia-nen-tung-kinh-gi-hero-v1.webp"
+heroAlt: "Phật tử tại gia nên tụng kinh gì? Gợi ý theo nhu cầu - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Phật tử tại gia **không bắt buộc** tụng một kinh cố định nào. Người mới nên chọn **kinh ngắn, dễ hiểu** như **Bát Nhã Tâm Kinh, Kinh Từ Bi, Kinh Hạnh Phúc, Pháp Cú**. Khi đã quen, có thể chọn kinh theo nhu cầu: an tâm (Phổ Môn, Từ Bi), sám hối (Hồng Danh), hiếu đạo (Vu Lan), Tịnh độ (A Di Đà). Điều quan trọng nhất là **hiểu nghĩa** và **sống theo** lời kinh.

@@ -11,6 +11,8 @@ faq:
   - { q: "Vì sao gọi Trần Nhân Tông là Phật hoàng?", a: "Trần Nhân Tông là vua Đại Việt, sau khi nhường ngôi đã xuất gia, sáng lập Thiền phái Trúc Lâm. Hậu thế tôn kính gọi ngài là Phật hoàng, nghĩa là vị vua tu hành đạt đạo, một danh xưng tôn vinh chứ không phải ngài tự xưng là Phật." }
   - { q: "Tại sao có Phật giáo?", a: "Phật giáo ra đời khi thái tử Tất-đạt-đa, sau nhiều năm tìm kiếm, giác ngộ dưới cội bồ-đề và bắt đầu chia sẻ con đường thoát khổ cho người khác, khoảng thế kỷ 5–6 trước Công nguyên ở Ấn Độ." }
 draft: false
+heroImage: "/images/posts/vi-sao-goi-la-phat-but-hero-v1.webp"
+heroAlt: "Vì sao gọi là Phật? Phật và Bụt khác nhau thế nào - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Phật** là cách đọc Hán Việt của **Buddha**, nghĩa là **"người đã thức tỉnh"**, bậc giác ngộ. **Bụt** là cách gọi cổ xưa hơn của người Việt, cùng gốc Buddha, nhiều học giả cho là phiên âm trực tiếp từ rất sớm. Về sau "Bụt" trong cổ tích mang nghĩa ông tiên hiền, còn "Phật" dùng trong kinh sách. Phật không phải thần linh mà là **danh hiệu** của người đã giác ngộ.

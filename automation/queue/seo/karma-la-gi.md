@@ -11,6 +11,8 @@ faq:
   - { q: "Karma có phải là số phận không?", a: "Không. Đức Phật bác bỏ quan điểm cho rằng mọi cảm thọ hiện tại đều do nghiệp quá khứ. Nghiệp là một yếu tố trong nhiều nhân duyên, và quan trọng nhất là hành động hiện tại, thứ ta có thể chọn." }
   - { q: "Good karma là gì?", a: "Good karma (thiện nghiệp) là hành động xuất phát từ không tham, không sân, không si, tức rộng lượng, thương yêu và hiểu biết. Theo Phật giáo, việc tốt có giá trị trước hết vì nó làm tâm mình và người khác an lạc, không phải để tích điểm." }
 draft: false
+heroImage: "/images/posts/karma-la-gi-hero-v1.webp"
+heroAlt: "Karma là gì? 'Instant karma' và nghiệp theo Phật giáo - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Karma** (Pali: kamma) nghĩa là **hành động**; Đức Phật định nghĩa nghiệp chính là **ý định**. Hành động có chủ ý qua thân, lời, ý để lại dấu ấn và dẫn đến kết quả. Khác với cách dùng trên mạng như "instant karma" (quả báo tức thì) hay số phận định sẵn, nghiệp trong Phật giáo **không máy móc, không định mệnh**: điều quan trọng nhất là lựa chọn của ta **ngay bây giờ**.

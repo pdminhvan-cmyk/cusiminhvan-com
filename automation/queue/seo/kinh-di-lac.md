@@ -11,6 +11,8 @@ faq:
   - { q: "Phật Di Lặc có phải ông Phật bụng bự cười không?", a: "Hình tượng Phật bụng to cười hở miệng bắt nguồn từ Hòa thượng Bố Đại ở Trung Hoa thế kỷ 10, được dân gian xem là hóa thân Di Lặc. Trong kinh điển, Di Lặc được mô tả như một vị Bồ Tát trang nghiêm." }
   - { q: "Kinh Pāḷi có nói về Di Lặc không?", a: "Có. Kinh Chuyển Luân Thánh Vương Sư Tử Hống (DN 26) nhắc đến Đức Phật Metteyya sẽ ra đời trong tương lai xa, khi con người sống thiện lành trở lại." }
 draft: false
+heroImage: "/images/posts/kinh-di-lac-hero-v1.webp"
+heroAlt: "Kinh Di Lặc và Di Lặc chơn kinh: phân biệt cho đúng - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Kinh Di Lặc** là nhóm kinh Phật giáo nói về Bồ Tát [Di Lặc](/tra-cuu/di-lac/) — vị Phật tương lai, hiện ở cung trời Đâu Suất, sẽ ra đời khi thế gian hội đủ duyên lành. **Di Lặc chơn kinh** là tên một văn bản tụng niệm khác, không tìm thấy trong các bộ Tam tạng Phật giáo đã biết. Phân biệt rõ hai văn bản giúp tôn trọng cả hai mà không nhầm lẫn giáo lý.

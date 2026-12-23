@@ -11,6 +11,8 @@ faq:
   - { q: "Kinh có bảo không được lập kế hoạch tương lai không?", a: "Không. Kinh khuyên không 'ước vọng', tức không để tâm bị kéo đi bởi mơ tưởng và lo âu. Lập kế hoạch tỉnh táo là việc làm trong hiện tại, hoàn toàn phù hợp." }
   - { q: "Kinh Nhất Dạ Hiền Giả có bản Pali không?", a: "Có. Bản Pali là Majjhima Nikaya 131; ba kinh kế tiếp (MN 132–134) cũng giảng lại bài kệ này qua các vị A-nan, Ca-chiên-diên và Lomasakangiya." }
 draft: false
+heroImage: "/images/posts/kinh-nhat-da-hien-gia-la-gi-hero-v1.webp"
+heroAlt: "Kinh Nhất Dạ Hiền Giả: sống trọn vẹn ngay hôm nay - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Kinh Nhất Dạ Hiền Giả** (Bhaddekaratta, Trung Bộ 131) xoay quanh một bài kệ ngắn: đừng truy tìm quá khứ, đừng ước vọng tương lai; quá khứ đã qua, tương lai chưa đến, hãy sáng suốt quán sát pháp đang có mặt ngay đây (tóm ý). Đây là một trong những bản kinh nền tảng nhất về [chánh niệm](/tra-cuu/chanh-niem/), rất gần với nhu cầu sống bớt lo âu của người trẻ hôm nay.

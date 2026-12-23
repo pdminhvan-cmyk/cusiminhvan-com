@@ -10,6 +10,8 @@ faq:
   - { q: "Người mất vào giờ xấu, ngày xấu có ảnh hưởng con cháu không?", a: "Đây là quan niệm dân gian về trùng tang, giờ xấu, không có trong kinh Phật. Phật giáo dạy mỗi người chịu nghiệp của chính mình; con cháu nên lo tang lễ chu đáo, làm việc lành hồi hướng, không cần sợ hãi hay tốn tiền giải hạn." }
   - { q: "Theo Phật giáo, nhà có người mất nên làm gì?", a: "Nên giữ không khí yên tĩnh, tránh sát sinh để cúng tế, tụng kinh niệm Phật, làm việc thiện như bố thí và hồi hướng cho người mất, đồng thời chăm sóc sức khỏe và cảm xúc của người còn sống." }
 draft: false
+heroImage: "/images/posts/nha-co-nguoi-mat-kieng-gi-hero-v1.webp"
+heroAlt: "Nhà có người mất kiêng gì? Phân biệt lời Phật dạy và tục lệ - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Phần lớn điều **"nhà có người mất kiêng"** như không cưới, không cắt tóc, sợ giờ xấu là **tục lệ dân gian**, không phải giới luật Phật giáo. Phật giáo chỉ khuyên vài điều cốt lõi: **không sát sinh** để cúng tế, giữ tâm yên tĩnh, **làm việc lành hồi hướng**, và chăm sóc người còn sống. Tục lệ có thể giữ vì tình cảm, nhưng không nên sợ hãi tai họa hay tốn kém vô ích.

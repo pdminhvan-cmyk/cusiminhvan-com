@@ -10,6 +10,8 @@ faq:
   - { q: "Nói thật mà làm người khác buồn có phạm chánh ngữ không?", a: "Theo kinh Vương tử Vô Úy, Đức Phật có khi nói lời thật, có ích dù người nghe không thích, nhưng chọn đúng thời điểm. Điều cần tránh là nói thật với ác ý hoặc không đúng lúc." }
   - { q: "Chánh ngữ có áp dụng cho bình luận trên mạng không?", a: "Có. Viết, nhắn tin, chia sẻ thông tin đều là lời nói theo nghĩa rộng. Lan truyền tin chưa kiểm chứng hay bình luận công kích đều đi ngược chánh ngữ." }
 draft: false
+heroImage: "/images/posts/chanh-ngu-la-gi-hero-v1.webp"
+heroAlt: "Chánh ngữ là gì? Nói lời đúng trong thời mạng xã hội - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Chánh ngữ** (Pāḷi *sammā vācā*) là chi thứ ba của Bát Chánh Đạo: lời nói chân chánh. Kinh điển định nghĩa bằng bốn điều tránh — nói dối, nói chia rẽ, nói thô ác, nói phù phiếm — và bốn điều nên làm tương ứng. Trong thời mạng xã hội, chánh ngữ còn bao gồm cả những gì ta gõ, bình luận và chia sẻ, vì mỗi lời đều có tác động thật lên người khác và lên chính mình.

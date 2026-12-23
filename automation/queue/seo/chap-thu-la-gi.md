@@ -11,6 +11,8 @@ faq:
   - { q: "Vì sao chấp thủ năm uẩn là khổ?", a: "Năm uẩn (sắc, thọ, tưởng, hành, thức) đều vô thường. Khi ta coi chúng là 'tôi', 'của tôi' và nắm chặt, mỗi lần chúng thay đổi ta đều thấy mất mát, đau khổ. Đức Phật tóm Khổ đế bằng câu: tóm lại, năm thủ uẩn là khổ." }
   - { q: "Không chấp thủ có nghĩa là không có gì, không quan tâm gì?", a: "Không. Không chấp thủ là vẫn sử dụng, vẫn yêu thương, vẫn có quan điểm, nhưng không đồng hóa mình với chúng và sẵn sàng buông khi cần. Giống cầm vật bằng bàn tay mở thay vì nắm chặt." }
 draft: false
+heroImage: "/images/posts/chap-thu-la-gi-hero-v1.webp"
+heroAlt: "Chấp thủ là gì? Năm thủ uẩn và vì sao chấp thủ là khổ - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Chấp thủ** (upādāna) là sự **nắm chặt**, bước đậm đặc hơn của tham ái. Có **bốn loại thủ**: dục thủ, kiến thủ, giới cấm thủ, ngã luận thủ. Đức Phật tóm Khổ đế: **"năm thủ uẩn là khổ"**, vì ta nắm lấy thân, cảm giác, nhận thức, ý chí, ý thức vốn vô thường và gọi là "tôi". Buông chấp thủ không phải là bỏ hết, mà là **cầm bằng bàn tay mở**.

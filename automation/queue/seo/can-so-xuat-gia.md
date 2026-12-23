@@ -11,6 +11,8 @@ faq:
   - { q: "Có căn số xuất gia mà không đi tu có sao không?", a: "Không có gì xảy ra do 'trái số'. Phật giáo không dạy về số mệnh định sẵn. Những khó khăn trong đời đến từ nhiều nhân duyên; giải quyết chúng bằng hiểu biết và hành động đúng, không phải bằng đi tu để 'trả căn'." }
   - { q: "Trong Phật giáo, chữ 'căn' có nghĩa gì?", a: "Trong kinh, 'căn cơ' chỉ khả năng, khuynh hướng tâm linh của mỗi người, ví dụ người thiên về đức tin, người thiên về trí tuệ. Căn cơ được nuôi dưỡng và thay đổi qua tu tập, không phải số phận ghi sẵn trong ngày sinh." }
 draft: false
+heroImage: "/images/posts/can-so-xuat-gia-hero-v1.webp"
+heroAlt: "Căn số xuất gia là gì? Có phải số phải đi tu? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** "**Căn số xuất gia**" là cách nói **dân gian**, thường từ tử vi, bát tự, cho rằng ai đó sinh ra **"có số đi tu"**. Khái niệm này **không có trong kinh Phật**. Đức Phật xếp xem tướng, đoán số vào những nghề người tu nên tránh. Điều thực sự quyết định việc [xuất gia](/tra-cuu/xuat-gia/) là **ý nguyện, động cơ và hoàn cảnh** thực tế. Không đi tu cũng không "bị trái số"; có khó khăn thì giải quyết bằng hiểu biết và hành động.

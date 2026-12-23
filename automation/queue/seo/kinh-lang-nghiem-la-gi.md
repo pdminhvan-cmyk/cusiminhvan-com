@@ -11,6 +11,8 @@ faq:
   - { q: "Kinh Lăng Nghiêm tiếng Việt có bản nào?", a: "Bản dịch và chú giải của cư sĩ Tâm Minh Lê Đình Thám là bản quen thuộc nhất. Ngoài ra có các bản giảng của nhiều vị thầy. Nên chọn bản có chú thích để hiểu các thuật ngữ khó." }
   - { q: "50 ấm ma trong Kinh Lăng Nghiêm là gì?", a: "Là 50 trạng thái lệch lạc có thể xuất hiện khi tu thiền, chia theo năm uẩn. Hiểu theo nghĩa thực hành, đây là những ảo giác, cảm xúc bất thường, kiêu mạn tâm linh mà người tu dễ mắc, không phải ma quỷ bên ngoài." }
 draft: false
+heroImage: "/images/posts/kinh-lang-nghiem-la-gi-hero-v1.webp"
+heroAlt: "Kinh Lăng Nghiêm là gì? Nội dung chính và cách đọc - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Kinh Lăng Nghiêm** (Thủ Lăng Nghiêm) là bộ kinh Đại thừa 10 quyển, rất được Thiền tông và Tịnh độ tông Đông Á coi trọng. Kinh bắt đầu bằng câu chuyện A Nan suýt phạm giới, rồi đi sâu vào câu hỏi **tâm ở đâu**, trình bày **25 pháp viên thông** (nổi bật là pháp nghe của Quán Thế Âm) và **50 ấm ma**, tức các cạm bẫy tâm lý khi tu thiền. Nguồn gốc kinh còn được học giới tranh luận.

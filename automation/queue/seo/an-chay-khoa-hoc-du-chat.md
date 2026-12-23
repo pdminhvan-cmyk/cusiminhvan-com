@@ -11,6 +11,8 @@ faq:
   - { q: "Ăn chay có giảm cân không?", a: "Không chắc chắn. Ăn chay nhiều rau, đậu, ngũ cốc nguyên hạt thường giúp kiểm soát cân nặng, nhưng ăn chay nhiều đồ chiên, bột tinh chế, đồ ngọt và đồ chay giả mặn chế biến sẵn vẫn có thể tăng cân." }
   - { q: "Phật có bắt Phật tử phải ăn chay không?", a: "Không có quy định chung. Truyền thống Bắc tông khuyến khích ăn chay vì lòng từ; Nam tông không bắt buộc. Tinh thần chung là trung đạo: nuôi thân khỏe để tu tập, giảm làm hại chúng sinh, không cực đoan." }
 draft: false
+heroImage: "/images/posts/an-chay-khoa-hoc-du-chat-hero-v1.webp"
+heroAlt: "Ăn chay khoa học, đủ chất: góc nhìn Phật giáo và dinh dưỡng - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Ăn chay **có thể** lành mạnh và đủ chất nếu được **lên kế hoạch**: đủ đạm từ đậu, đậu phụ, hạt; chú ý **vitamin B12** (thường phải bổ sung), sắt, kẽm, canxi, vitamin D, omega-3. Tinh thần Phật giáo là **trung đạo**: ăn chay vì lòng từ và để thân khỏe tu tập, không ép mình đến kiệt sức. Trẻ em, phụ nữ mang thai, người có bệnh mạn tính nên hỏi bác sĩ hoặc chuyên gia dinh dưỡng trước khi đổi chế độ ăn.

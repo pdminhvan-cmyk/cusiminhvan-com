@@ -10,6 +10,8 @@ faq:
   - { q: "Tịnh xá khác chùa thế nào?", a: "Tịnh xá là tên gọi nơi tu tập, xuất phát từ các tinh xá thời Đức Phật như Kỳ Viên, Trúc Lâm. Ở Việt Nam, tên tịnh xá thường gắn với một hệ phái có lối sống khất thực, kiến trúc và nghi thức riêng. Về bản chất, đó vẫn là nơi thờ Phật và tu học." }
   - { q: "Người tại gia có đến thiền viện được không?", a: "Được. Nhiều thiền viện mở cửa cho Phật tử và khách tham quan vào giờ quy định, có nơi tổ chức khóa tu thiền cho người tại gia. Khi đến, nên giữ im lặng, ăn mặc kín đáo và tuân theo nội quy của nơi đó." }
 draft: false
+heroImage: "/images/posts/thien-vien-khac-chua-hero-v1.webp"
+heroAlt: "Thiền viện có phải chùa không? Phân biệt chùa, thiền viện, tịnh xá - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Thiền viện là một dạng chùa**, nhưng chuyên về tu thiền: thời khóa ngồi thiền, làm việc, học tập chặt chẽ, ít nghi lễ cúng bái. "Chùa" là tên gọi chung cho nơi thờ Phật và tu học; tịnh xá, tu viện, niệm Phật đường là những tên gọi khác nhau theo chức năng hay truyền thống. Khác nhau ở cách tu, còn mục đích chung vẫn là học và thực hành lời Phật.

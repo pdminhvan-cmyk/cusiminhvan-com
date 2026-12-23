@@ -11,6 +11,8 @@ faq:
   - { q: "Tỳ-kheo-ni giữ bao nhiêu giới?", a: "Theo Luật Tứ Phần mà Phật giáo Bắc tông Việt Nam dùng, tỳ-kheo-ni giữ 348 giới; theo luật Pāli là 311 giới. Số giới nhiều hơn tăng chủ yếu do các quy định bảo vệ an toàn và sinh hoạt riêng của ni giới." }
   - { q: "Sa môn và tỳ-kheo có phải là một?", a: "Sa môn là từ rộng chỉ người xuất gia tu hành nói chung, thời Đức Phật gồm cả du sĩ ngoài đạo. Tỳ-kheo là người xuất gia đã thọ giới cụ túc trong tăng đoàn Phật giáo. Mọi tỳ-kheo đều là sa môn, nhưng không phải sa môn nào cũng là tỳ-kheo." }
 draft: false
+heroImage: "/images/posts/ty-kheo-sa-di-dai-duc-khac-nhau-hero-v1.webp"
+heroAlt: "Tỳ-kheo, Sa-di, Đại đức khác nhau thế nào? Các bậc tu sĩ - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Người xuất gia Phật giáo chia theo **bậc giới**: **sa-di / sa-di-ni** (10 giới), **thức-xoa-ma-na** (nữ học giới 2 năm), **tỳ-kheo** (khoảng 227–250 giới) và **tỳ-kheo-ni** (311–348 giới). **Đại đức, Thượng tọa, Hòa thượng** (bên ni: Sư cô, Ni sư, Ni trưởng) là **giáo phẩm**, dựa vào tuổi đạo và đóng góp. **Sa môn** là từ chung chỉ người tu xuất gia.

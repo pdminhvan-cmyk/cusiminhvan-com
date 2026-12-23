@@ -11,6 +11,8 @@ faq:
   - { q: "Tùy duyên bất biến là gì?", a: "Là câu nói trong truyền thống Đại thừa: hành xử linh hoạt theo hoàn cảnh (tùy duyên) nhưng giữ vững nguyên tắc và tâm sáng suốt (bất biến). Giống cây tre uốn theo gió mà gốc không bật lên." }
   - { q: "Duyên khởi khác gì thuyết nhân quả thông thường?", a: "Nhân quả thông thường hay nghĩ một nhân sinh một quả. Duyên khởi nhấn mạnh mạng lưới nhiều điều kiện cùng lúc, và áp dụng cho cả tâm lý lẫn khổ đau, không chỉ sự vật bên ngoài." }
 draft: false
+heroImage: "/images/posts/duyen-khoi-la-gi-hero-v1.webp"
+heroAlt: "Duyên khởi là gì? Tùy duyên hiểu thế nào cho đúng - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Duyên khởi** (Pali *paṭicca-samuppāda*) là nguyên lý: mọi hiện tượng sinh ra **nhờ điều kiện**, tồn tại **dựa vào điều kiện** và mất đi **khi điều kiện tan**. Đây là cốt lõi của giáo pháp, giải thích cả khổ đau lẫn con đường thoát khổ. Từ đó có thái độ **tùy duyên**: làm hết phần mình, bình thản với phần không thuộc về mình — khác hẳn buông xuôi hay phó mặc số phận.

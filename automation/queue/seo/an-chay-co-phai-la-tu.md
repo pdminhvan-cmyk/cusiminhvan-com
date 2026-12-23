@@ -11,6 +11,8 @@ faq:
   - { q: "Có nên ăn chay 49 ngày khi người thân mất?", a: "Đây là phong tục phổ biến ở Việt Nam để tưởng nhớ và làm việc lành hồi hướng. Ý nghĩa thật là nuôi dưỡng lòng từ, giữ tâm thanh tịnh trong thời gian tang. Không bắt buộc; quan trọng là tấm lòng và sức khỏe của người còn sống." }
   - { q: "Mùng 1, rằm ăn chay để làm gì?", a: "Truyền thống chọn các ngày trai (mùng 1, rằm, có nơi thêm các ngày khác) để người tại gia tạm sống thanh tịnh hơn, giảm sát sinh, nhắc mình giữ giới. Đây là thói quen tu tập định kỳ, không phải để cầu may hay đổi lấy phước." }
 draft: false
+heroImage: "/images/posts/an-chay-co-phai-la-tu-hero-v1.webp"
+heroAlt: "Ăn chay có phải là tu không? Tu là chuyển tâm - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Ăn chay **hỗ trợ** việc tu vì nuôi dưỡng lòng từ, giảm sát hại, nhưng **tu là chuyển hóa tâm** qua giới, định, tuệ. Người ăn chay mà vẫn nóng giận, gian dối thì chưa tu đúng nghĩa; người chưa ăn chay được vẫn có thể tu tốt. Ăn chay mùng 1, rằm, 49 ngày là **truyền thống tốt đẹp** để nhắc mình sống thanh tịnh, **không phải** để cầu may hay đổi phước. Hãy theo [trung đạo](/tra-cuu/trung-dao/), phù hợp sức khỏe.

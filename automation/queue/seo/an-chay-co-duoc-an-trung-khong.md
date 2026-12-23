@@ -11,6 +11,8 @@ faq:
   - { q: "Người xuất gia có ăn trứng không?", a: "Tùy truyền thống. Chư tăng Bắc tông Việt Nam thường không ăn trứng. Chư tăng Nam tông nhận thức ăn khất thực, có thể có trứng nếu thí chủ dâng." }
   - { q: "Ăn chay ngày rằm có nên ăn trứng không?", a: "Nếu ăn chay theo phong tục Bắc tông thì nên kiêng trứng cho trọn. Nếu ăn chay vì lý do sức khỏe hoặc từ bi theo nghĩa rộng, có thể tự quyết định dựa trên hiểu biết, không cần mặc cảm." }
 draft: false
+heroImage: "/images/posts/an-chay-co-duoc-an-trung-khong-hero-v1.webp"
+heroAlt: "Ăn chay có được ăn trứng không? Giải đáp theo giới luật Phật giáo - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Ăn chay có được ăn trứng không** tùy theo truyền thống bạn theo. Phật giáo Bắc tông Việt Nam thường **kiêng trứng** khi ăn chay; Nam tông không đặt ra giới ăn chay bắt buộc. Về nguyên tắc **không sát sanh**, trứng công nghiệp không thụ tinh không chứa sự sống đang phát triển. Quan trọng là hiểu lý do mình chọn, giữ sự nhất quán, và không phán xét người chọn khác.

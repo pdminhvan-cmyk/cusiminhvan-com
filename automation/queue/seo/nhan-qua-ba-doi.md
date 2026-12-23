@@ -10,6 +10,8 @@ faq:
   - { q: "Nhân quả ba đời nghĩa là gì?", a: "Là quan niệm nghiệp có thể cho quả trong đời này, đời kế tiếp hoặc những đời sau. Kinh luận Phật giáo có phân loại nghiệp theo thời gian cho quả như vậy." }
   - { q: "Nghèo khổ đời này có phải do kiếp trước làm ác?", a: "Không nên suy diễn như vậy. Kinh Phật dạy hoàn cảnh do nhiều nhân duyên: xã hội, sức khoẻ, môi trường, nỗ lực hiện tại, không chỉ nghiệp quá khứ. Dùng 'kiếp trước' để phán xét người khổ là đi ngược lòng từ bi." }
 draft: false
+heroImage: "/images/posts/nhan-qua-ba-doi-hero-v1.webp"
+heroAlt: "Nhân quả ba đời là gì? Kinh Nhân Quả Ba Đời và cách hiểu theo kinh điển - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Nhân quả ba đời** là quan niệm hành động có thể cho quả **ngay đời này, đời kế tiếp, hoặc các đời sau**. Ý niệm này có cơ sở trong kinh luận Phật giáo. Còn văn bản **"Kinh Nhân Quả Ba Đời"** lưu hành phổ biến thì không có trong Tam tạng chính thống theo những gì chúng tôi tra được, nên đọc như lời khuyên đạo đức, không dùng để phán xét ai.

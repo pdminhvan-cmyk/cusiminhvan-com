@@ -10,6 +10,8 @@ faq:
   - { q: "Từ bi có phải là dễ dãi, chiều theo mọi người?", a: "Không. Từ bi có trí tuệ đôi khi là nói 'không', là đặt giới hạn, là để người khác tự chịu trách nhiệm. Chiều chuộng mọi yêu cầu có thể gây hại cho cả hai bên." }
   - { q: "Từ bi với chính mình có ích kỷ không?", a: "Không. Kinh Lòng Từ hướng đến 'mọi chúng sinh', trong đó có chính mình. Người biết đối xử tử tế với bản thân sẽ có năng lượng bền vững để thương người khác." }
 draft: false
+heroImage: "/images/posts/tu-bi-la-gi-hero-v1.webp"
+heroAlt: "Từ bi là gì trong đạo Phật? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Từ bi** là hai phẩm chất song hành: **từ** — mong cho người khác được an vui; **bi** — mong người khác thoát khổ và sẵn lòng giúp đỡ. Đây là trái tim đạo đức của Phật giáo. Nhưng [từ bi](/tra-cuu/tu-bi/) trong đạo Phật không phải sự dễ dãi hay cảm xúc nhất thời: nó luôn đi cùng **trí tuệ**, biết giúp đúng cách, biết đặt giới hạn, và bắt đầu từ chính cách ta đối xử với bản thân.

@@ -11,6 +11,8 @@ faq:
   - { q: "Nhân quả trong đạo Phật có phải là số mệnh không?", a: "Không. Số mệnh cho rằng mọi thứ đã định sẵn. Nhân quả nói hành động hôm nay góp phần định hình tương lai, và luôn có thể gieo nhân mới. Quả cũng phụ thuộc nhiều điều kiện, không phải một đổi một máy móc." }
   - { q: "Có cách nào xóa được quả xấu không?", a: "Đạo Phật không có nghi lễ nào xoá quả như xoá một món nợ. Điều có thể làm là ngừng gieo nhân xấu, gieo thêm nhiều nhân tốt, và tu tâm để khi quả xấu đến thì đón nhận với trí tuệ, không gieo thêm khổ." }
 draft: false
+heroImage: "/images/posts/loi-phat-day-ve-nhan-qua-hero-v1.webp"
+heroAlt: "Lời Phật dạy về nhân quả: những câu kinh nên nhớ - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Lời Phật dạy về nhân quả xoay quanh một ý: **hành động có chủ ý (nghiệp) sẽ đem lại kết quả tương xứng**, và **tâm là nơi khởi đầu** của mọi hành động. Kinh Pháp Cú có nhiều câu đáng nhớ: ý dẫn đầu các pháp; ác chưa chín thì chưa thấy quả; không ai làm thanh tịnh thay ai. Nhân quả không phải số mệnh, cũng không phải sự trừng phạt của thần linh, mà là quy luật để tự chịu trách nhiệm.

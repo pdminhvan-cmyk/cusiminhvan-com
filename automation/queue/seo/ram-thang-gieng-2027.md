@@ -11,6 +11,8 @@ faq:
   - { q: "Rằm tháng Giêng nên ăn chay không?", a: "Nên, nếu điều kiện cho phép: ăn chay ngày rằm là thực tập lòng từ và tiết chế, gắn với truyền thống ngày trai giới (uposatha) có từ thời Đức Phật." }
   - { q: "Phật giáo Nam tông kỷ niệm gì vào rằm tháng Giêng?", a: "Lễ Māgha Pūjā, tưởng niệm 1.250 vị A-la-hán tự tập hợp về đảnh lễ Đức Phật, nhân đó Ngài giảng bài Giáo giới Pātimokkha tóm lược lời dạy của chư Phật. Ngày cụ thể tùy lịch từng nước." }
 draft: false
+heroImage: "/images/posts/ram-thang-gieng-2027-hero-v1.webp"
+heroAlt: "Rằm tháng Giêng 2027 là ngày mấy dương lịch? Ý nghĩa theo Phật giáo - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Rằm tháng Giêng năm Đinh Mùi là **thứ Bảy, 20/02/2027**. Với người Việt đây là Tết Nguyên Tiêu; với Phật giáo, đây là **ngày trăng tròn đầu tiên trong năm**, gắn với truyền thống **trai giới (uposatha)** — ngày giữ giới, nghe pháp, làm phước. Nam tông còn kỷ niệm lễ Māgha Pūjā. Ý nghĩa của ngày rằm là **làm mới tâm**, không phải dịp "cầu cho cả năm".

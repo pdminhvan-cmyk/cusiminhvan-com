@@ -10,6 +10,8 @@ faq:
   - { q: "Thiền tông có bỏ kinh điển không?", a: "Câu bất lập văn tự không có nghĩa là bỏ kinh. Các thiền sư vẫn học kinh Kim Cang, Lăng Già, Bát Nhã. Ý câu ấy là chữ nghĩa chỉ là ngón tay chỉ trăng, đừng nhầm ngón tay là mặt trăng." }
   - { q: "Thiền tông Việt Nam có những dòng nào?", a: "Sử sách truyền thống kể các dòng Tì-ni-đa-lưu-chi, Vô Ngôn Thông, Thảo Đường; đến đời Trần có Thiền phái Trúc Lâm do vua Trần Nhân Tông khai sáng; sau này có Lâm Tế, Tào Động và dòng Liễu Quán ở Đàng Trong." }
 draft: false
+heroImage: "/images/posts/thien-tong-la-gi-hero-v1.webp"
+heroAlt: "Thiền tông là gì? Nguồn gốc, tinh thần và Thiền tông Việt Nam - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Thiền tông** là một tông phái Phật giáo Đại thừa hình thành ở Trung Hoa, sau truyền sang Việt Nam, Triều Tiên, Nhật Bản. Tinh thần cốt lõi: **trực tiếp nhìn vào tâm mình** để thấy bản tính giác ngộ, thay vì chỉ nghiên cứu chữ nghĩa. Thiền tông nổi tiếng với lối dạy ngắn gọn, công án, và sự gắn thiền vào mọi việc thường ngày như ăn cơm, quét sân. Ở Việt Nam, đỉnh cao là Thiền phái Trúc Lâm thời Trần.

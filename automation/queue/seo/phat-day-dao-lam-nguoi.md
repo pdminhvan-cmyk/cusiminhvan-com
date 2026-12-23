@@ -11,6 +11,8 @@ faq:
   - { q: "Làm việc thiện theo lời Phật dạy cần lưu ý gì?", a: "Làm thiện với tâm trong sáng, không để khoe, không để đổi lấy lợi ích. Làm đúng người, đúng lúc, đúng cách, có trí tuệ để việc thiện thực sự giúp được người nhận." }
   - { q: "Đạo làm người theo Phật giáo có khác đạo Nho?", a: "Có nhiều điểm gặp nhau như hiếu thảo, trung thực, nhân ái. Khác ở chỗ Phật giáo đặt nền trên hiểu biết về khổ và nhân quả của tâm, và mở rộng lòng thương đến mọi loài, không chỉ các quan hệ xã hội." }
 draft: false
+heroImage: "/images/posts/phat-day-dao-lam-nguoi-hero-v1.webp"
+heroAlt: "Phật dạy đạo làm người: sống tử tế theo năm giới và Kinh Thiện Sinh - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Phật dạy đạo làm người qua ba lớp: **năm giới** (không giết hại, không trộm cắp, không tà dâm, không nói dối, không dùng chất gây say), **mười điều thiện** qua thân, lời, ý, và **bổn phận sáu phương** trong Kinh Thiện Sinh. Kèm theo là đạo đức nghề nghiệp: **làm ăn chân chính**, chi tiêu cân đối. Đây không phải luật cấm từ trên ban xuống mà là cách sống để mình và người cùng an vui.

@@ -11,6 +11,8 @@ faq:
   - { q: "Điều kiện để thọ Bồ-tát giới là gì?", a: "Thường cần đã quy y Tam Bảo, giữ năm giới một thời gian, có tâm bồ-đề và được thầy hướng dẫn. Các chùa thường tổ chức thọ Bồ-tát giới tại gia trong các giới đàn hoặc khóa tu." }
   - { q: "Lỡ phạm Bồ-tát giới thì sao?", a: "Truyền thống có pháp sám hối: nhận lỗi, bày tỏ trước Tam Bảo hoặc thầy, phát nguyện sửa đổi. Giới là để luyện tập, không phải để tự hành hạ. Điều quan trọng là thành thật nhận lỗi và không lặp lại." }
 draft: false
+heroImage: "/images/posts/tho-bo-tat-gioi-hero-v1.webp"
+heroAlt: "Bồ-tát giới là gì? Thọ Bồ-tát giới tại gia như thế nào - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** [Bồ-tát giới](/tra-cuu/bo-tat-gioi/) là giới luật cho người **phát tâm bồ-đề**, nguyện tu theo hạnh Bồ-tát. Khác năm giới ở chỗ không chỉ **ngăn làm ác** mà còn **chủ động làm lành, giúp người**. Bản tại gia phổ biến theo **Kinh Ưu-bà-tắc Giới** gồm **6 giới trọng, 28 giới khinh**; bản **Phạm Võng** có 10 giới trọng, 48 giới khinh. Người thọ cần đã quy y, giữ năm giới, có thầy hướng dẫn. Giới là để luyện tập, không phải gông cùm.

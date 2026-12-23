@@ -12,6 +12,8 @@ faq:
   - { q: "Những nhân vật nào gắn với Luy Lâu?", a: "Thường được nhắc đến: Mâu Tử (tác giả Lý hoặc luận), Khương Tăng Hội (sinh ở Giao Chỉ, sau sang Đông Ngô truyền đạo), Ma-ha-kỳ-vực, Chi Cương Lương. Mức độ chi tiết tiểu sử của họ khác nhau tùy nguồn." }
   - { q: "Tứ Pháp ở chùa Dâu có phải thần linh?", a: "Pháp Vân, Pháp Vũ, Pháp Lôi, Pháp Điện là tín ngưỡng thờ mây, mưa, sấm, chớp của cư dân nông nghiệp được Phật giáo hóa. Đó là dấu vết văn hóa của sự hòa quyện Phật giáo với tín ngưỡng bản địa." }
 draft: false
+heroImage: "/images/posts/luy-lau-trung-tam-phat-giao-hero-v1.webp"
+heroAlt: "Luy Lâu: trung tâm Phật giáo cổ nhất Việt Nam - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Luy Lâu** là trị sở quận Giao Chỉ thời Hán, nay ở Thuận Thành, Bắc Ninh, và được các nhà sử học Phật giáo mô tả là một trung tâm Phật giáo phồn thịnh vào nửa sau thế kỷ II. Nằm trên tuyến giao thương giữa Ấn Độ và Trung Hoa, Luy Lâu đón các nhà sư và thương nhân đến từ phương Nam. Chùa Dâu với tục thờ Tứ Pháp là dấu tích sống của thời kỳ này.

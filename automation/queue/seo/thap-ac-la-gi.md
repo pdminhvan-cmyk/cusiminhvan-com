@@ -11,6 +11,8 @@ faq:
   - { q: "Kinh Thập Thiện là kinh gì?", a: "Là Kinh Thập Thiện Nghiệp Đạo (Hán tạng T600), Đức Phật giảng cho Long vương Ta-kiệt-la về mười nghiệp lành và lợi ích của chúng. Kinh ví mười nghiệp lành như mặt đất, nền tảng cho mọi thiện pháp." }
   - { q: "Đã lỡ làm điều ác thì sao?", a: "Phật giáo không dạy tuyệt vọng hay tự trừng phạt. Hãy nhận lỗi, sửa chữa, bù đắp nếu có thể và làm nhiều việc lành hơn. Nghiệp là dòng chảy có thể đổi hướng, không phải bản án cố định." }
 draft: false
+heroImage: "/images/posts/thap-ac-la-gi-hero-v1.webp"
+heroAlt: "Thập ác là gì? Mười nghiệp bất thiện theo Phật giáo - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Thập ác** là mười hành động bất thiện qua ba cửa: **thân** (sát sinh, trộm cắp, tà dâm), **khẩu** (nói dối, nói hai lưỡi, nói thô ác, nói thêu dệt) và **ý** (tham lam, sân hận, tà kiến). Ngược lại là **thập thiện**, nền tảng đạo đức của người Phật tử. Nhân quả của thập ác nên hiểu như quy luật của tâm và hành động: gieo gì thì thói quen, quan hệ và đời sống nghiêng về hướng ấy.

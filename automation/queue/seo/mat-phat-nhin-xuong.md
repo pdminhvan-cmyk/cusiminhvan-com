@@ -11,6 +11,8 @@ faq:
   - { q: "Tượng Phật mở mắt to có sai không?", a: "Không sai. Mỗi truyền thống và thời kỳ có phong cách riêng. Một số tượng mở mắt nhìn thẳng để diễn tả sự tỉnh thức, che chở. Ý nghĩa nằm ở điều tượng gợi nhắc, không ở hình dáng cố định." }
   - { q: "Nhìn xuống có phải là buồn bã hay xa lánh đời?", a: "Không. Đó là sự bình lặng, không bị cuốn theo cảnh vật. Gương mặt tượng thường kèm nụ cười nhẹ, cho thấy an lạc chứ không u buồn." }
 draft: false
+heroImage: "/images/posts/mat-phat-nhin-xuong-hero-v1.webp"
+heroAlt: "Tại sao mắt Phật luôn nhìn xuống? Ý nghĩa dáng tượng - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Mắt tượng Phật thường **khép hờ, nhìn xuống** để diễn tả trạng thái thiền định, nội quán và hạnh [hộ trì các căn](/tra-cuu/ho-tri-cac-can/): không để mắt chạy theo cảnh bên ngoài. Ánh mắt ấy cũng gợi sự khiêm hạ và lòng từ hướng về chúng sinh. Kinh không mô tả tượng, nhưng mô tả cách người tu giữ mắt; nghệ nhân dựa vào đó để tạc. Đây là biểu tượng, không phải quy tắc bắt buộc.

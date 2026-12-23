@@ -11,6 +11,8 @@ faq:
   - { q: "Phật Thích Ca có ăn chay không?", a: "Kinh Pali cho thấy Đức Phật và tăng đoàn khất thực, nhận thức ăn người ta cúng dường, kể cả thịt cá khi không thấy, không nghe, không nghi con vật bị giết riêng cho mình. Truyền thống Đại thừa sau này đề cao ăn chay vì lòng từ." }
   - { q: "Phật Thích Ca mất như thế nào?", a: "Theo kinh Đại Bát Niết-bàn, Đức Phật nhập Niết-bàn năm 80 tuổi tại Kusinārā, sau khi bệnh nặng do dùng bữa ăn của người thợ rèn Cunda. Ngài nằm nghiêng bên phải giữa hai cây sāla và để lại lời dạy cuối cùng: hãy tinh tấn." }
 draft: false
+heroImage: "/images/posts/phat-thich-ca-co-vo-con-khong-hero-v1.webp"
+heroAlt: "Phật Thích Ca có vợ con không? Hỏi đáp đời thường về Đức Phật - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Đức Phật Thích Ca là **người thật**, sống ở Bắc Ấn khoảng thế kỷ V–IV TCN. Trước khi xuất gia, Ngài **có vợ** là Da Du Đà La và **con trai** La Hầu La; về sau cả hai cũng xuất gia. Ngài khất thực nhận gì ăn nấy, không bắt buộc ăn chay. Ngài nhập Niết-bàn năm **80 tuổi** tại Kusinārā. Bài trả lời ngắn những câu hỏi đời thường về Đức Phật, ghi rõ mức chắc chắn.

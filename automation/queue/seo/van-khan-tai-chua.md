@@ -11,6 +11,8 @@ faq:
   - { q: "Có nên khấn xin lộc làm ăn tại chùa không?", a: "Phật giáo không dạy xin lộc như trao đổi. Bạn có thể nguyện làm ăn chân chính, chăm chỉ, giữ chữ tín; đó là nhân của sự thịnh vượng bền vững theo lời Phật dạy cho người tại gia." }
   - { q: "Lễ chùa ngày rằm, mùng 1 nên nguyện gì?", a: "Có thể nguyện giữ năm giới trong tháng, sám hối lỗi lầm, làm một việc thiện cụ thể, và hồi hướng cho gia đình, mọi người đều được an lành." }
 draft: false
+heroImage: "/images/posts/van-khan-tai-chua-hero-v1.webp"
+heroAlt: "Văn khấn tại chùa: có cần không? Nên nguyện thế nào cho đúng - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Văn khấn tại chùa** là các bài khấn được biên soạn trong dân gian, **không phải kinh Phật**. Đi chùa không bắt buộc đọc văn khấn. Theo tinh thần Phật giáo, lễ Phật là để tỏ lòng kính, nhớ lời dạy và **phát nguyện** sửa mình, không phải xin xỏ. Một lời nguyện ngắn, chân thành, cụ thể có giá trị hơn bài khấn dài đọc thuộc lòng.

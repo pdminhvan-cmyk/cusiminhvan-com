@@ -11,6 +11,8 @@ faq:
   - { q: "Người mới có tham gia Phật thất được không?", a: "Được, nhiều chùa tổ chức Phật thất một ngày hoặc ba ngày cho người mới. Nên hỏi ban tổ chức về nội quy, sức khỏe và chuẩn bị đồ dùng trước." }
   - { q: "Phật thất có bảo đảm vãng sanh không?", a: "Không nên hiểu như một bảo đảm. Truyền thống Tịnh độ tin vào nguyện lực A Di Đà, nhưng ý nghĩa thực hành của Phật thất là luyện tâm chuyên nhất, giảm tán loạn, nuôi niềm tin và lòng từ." }
 draft: false
+heroImage: "/images/posts/khoa-tu-phat-that-hero-v1.webp"
+heroAlt: "Khóa tu Phật thất là gì? Bảy ngày niệm Phật - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Phật thất** là khóa tu bảy ngày chuyên tâm [niệm Phật](/tra-cuu/niem-phat/), lấy cảm hứng từ Kinh A Di Đà: người niệm danh hiệu Phật từ một đến bảy ngày, đạt nhất tâm không loạn (tóm ý). "Đả Phật thất" là dồn sức tu trong bảy ngày. Ý nghĩa thực tế: luyện tâm chuyên nhất, giảm tán loạn, sống đơn giản theo nhóm. Người mới có thể bắt đầu với khóa một hoặc ba ngày.

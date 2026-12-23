@@ -10,6 +10,8 @@ faq:
   - { q: "Trung đạo có phải là ba phải, lưng chừng không?", a: "Không. Trung đạo không phải chia đôi hai cực đoan hay né tránh lập trường. Đó là con đường đúng mức, giống dây đàn không quá căng cũng không quá chùng thì mới ra tiếng hay." }
   - { q: "Trung đạo trong triết học Phật giáo là gì?", a: "Ở tầng triết học, trung đạo là tránh hai cực đoan quan điểm: cho rằng mọi thứ tồn tại vĩnh cửu và cho rằng không có gì cả. Đức Phật dạy theo duyên khởi; Long Thọ phát triển thành Trung quán." }
 draft: false
+heroImage: "/images/posts/trung-dao-la-gi-hero-v1.webp"
+heroAlt: "Trung đạo là gì? Con đường giữa trong đạo Phật - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Trung đạo** là con đường giữa mà Đức Phật tìm ra sau khi đã trải qua cả hai cực: đời sống hưởng thụ của thái tử và sáu năm khổ hạnh ép xác. Về thực hành, trung đạo là **Bát chánh đạo** — sống đúng mức để tâm sáng suốt. Về nhận thức, trung đạo là **không chấp có, không chấp không**, nhìn mọi thứ theo duyên khởi. Trung đạo không phải ba phải, mà là sự cân bằng tỉnh táo.

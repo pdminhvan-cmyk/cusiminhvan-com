@@ -11,6 +11,8 @@ faq:
   - { q: "Ăn chay một ngày có tiêu nghiệp không?", a: "Không nên hiểu như vậy. Ăn chay không xóa nghiệp cũ; nó là một hành động lành hiện tại, nuôi lòng từ và giảm việc gây hại. Giá trị nằm ở sự thay đổi tâm và hành vi." }
   - { q: "Ăn chay ngày nào: rằm, mùng 1 hay thêm ngày khác?", a: "Kinh Dhammika nhắc ngày 8, 14, 15 của mỗi nửa tháng. Người Việt phổ biến 2 ngày (rằm, mùng 1), 4 ngày (thêm 14, 30) hoặc 10 ngày. Chọn mức mình giữ được đều đặn." }
 draft: false
+heroImage: "/images/posts/an-chay-ngay-ram-mung-1-hero-v1.webp"
+heroAlt: "Ăn chay ngày rằm, mùng 1 có ý nghĩa gì? Bát quan trai và ngày trai giới - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Ăn chay ngày rằm, mùng 1 bắt nguồn từ truyền thống **ngày trai giới (uposatha)** có từ thời Đức Phật: vào những ngày trăng tròn, trăng non, người cư sĩ giữ thêm giới, sống đơn giản như người xuất gia trong một ngày. Ý nghĩa của nó là **nuôi lòng từ, tập tiết chế và làm mới tâm**, không phải để tiêu nghiệp hay cầu may. Kinh Dhammika ghi rõ tám giới của ngày này.

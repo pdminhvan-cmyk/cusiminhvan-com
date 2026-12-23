@@ -10,6 +10,8 @@ faq:
   - { q: "Kinh hai mũi tên là gì?", a: "Kinh Sallatha (Tương Ưng Bộ 36.6) dạy rằng khi gặp cảm thọ đau, người thường bị trúng hai mũi tên: cái đau thân và sự lo âu, than vãn trong tâm. Người tu tập vẫn trúng mũi tên đầu, nhưng không tự bắn thêm mũi tên thứ hai." }
   - { q: "Kinh mũi tên vàng là gì?", a: "Không có bài kinh tên mũi tên vàng trong kinh điển Pali. Có thể là tên một bài giảng, sách hoặc truyện đời sau. Nên đối chiếu nguồn trước khi tin là lời Phật." }
 draft: false
+heroImage: "/images/posts/kinh-mui-ten-doc-hero-v1.webp"
+heroAlt: "Ví dụ mũi tên độc và kinh hai mũi tên: Phật dạy gì - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Kinh điển dùng hình ảnh **mũi tên** trong ba bài nổi tiếng. **Ví dụ mũi tên độc** (Trung Bộ 63): đừng sa vào câu hỏi siêu hình, hãy **nhổ mũi tên khổ đau** trước. **Kinh hai mũi tên** (Tương Ưng Bộ): đau thân là mũi tên thứ nhất, **lo âu than vãn là mũi tên thứ hai** do ta tự bắn. **Kinh Mũi Tên** (Kinh Tập): hãy **nhổ mũi tên sầu muộn** khi người thân qua đời. Bài này tóm ý, không trích nguyên văn.

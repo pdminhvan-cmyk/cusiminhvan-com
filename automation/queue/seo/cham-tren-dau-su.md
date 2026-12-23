@@ -11,6 +11,8 @@ faq:
   - { q: "Thiêu hương có bắt buộc không?", a: "Không. Luật tạng gốc từ thời Đức Phật không quy định thiêu hương. Đây là tập quán hình thành về sau ở Trung Hoa và các nước chịu ảnh hưởng; nhiều truyền thống, kể cả Nam tông, không thực hành." }
   - { q: "Nhiều chấm hơn có phải tu cao hơn không?", a: "Không. Số chấm chỉ phản ánh tập quán nơi thọ giới, không đo được đạo hạnh. Theo lời Phật dạy, giá trị người tu nằm ở giới hạnh, sự tỉnh thức và lòng từ bi." }
 draft: false
+heroImage: "/images/posts/cham-tren-dau-su-hero-v1.webp"
+heroAlt: "Sư thầy có mấy chấm trên đầu? Thiêu hương là gì - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Những chấm tròn trên đầu một số sư thầy là vết **thiêu hương**: đốt viên hương nhỏ trên đỉnh đầu khi thọ giới, một tập quán của Phật giáo Bắc tông. Số chấm **không thống nhất** (thường 3, 6, 9, 12) và **không bắt buộc**; Luật tạng gốc không quy định việc này, nhiều vị xuất gia không có chấm nào. Số chấm không phải thước đo đạo hạnh, chỉ là biểu tượng của lời nguyện giữ giới.

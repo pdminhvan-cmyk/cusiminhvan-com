@@ -11,6 +11,8 @@ faq:
   - { q: "Kinh Ưu-bà-tắc giới dạy những giới gì?", a: "Dạy năm giới căn bản, tám giới Bát quan trai, và sáu giới trọng, hai mươi tám giới khinh của Bồ-tát tại gia. Kinh cũng dạy bố thí, kiếm sống chân chính, hiếu kính cha mẹ." }
   - { q: "Kinh này có liên hệ với kinh Thi-ca-la-việt không?", a: "Có. Người hỏi là Thiện Sinh (Sigāla), cùng tên với nhân vật kinh Thi-ca-la-việt (Trường Bộ 31). Kinh Ưu-bà-tắc giới phát triển các lời dạy đạo đức tại gia theo tinh thần Đại thừa." }
 draft: false
+heroImage: "/images/posts/kinh-uu-ba-tac-gioi-hero-v1.webp"
+heroAlt: "Kinh Ưu-bà-tắc giới: giới luật cho người tại gia - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Kinh Ưu-bà-tắc giới** là kinh Đại thừa **7 quyển, 28 phẩm**, do ngài **Đàm-vô-sấm** dịch sang Hán văn khoảng năm 426. Kinh là cuộc vấn đáp giữa Phật và trưởng giả **Thiện Sinh** về cách **người tại gia tu hạnh Bồ-tát**: phát tâm bồ-đề, giữ giới, bố thí, kiếm sống chân chính, hiếu kính. Đây là nguồn của **sáu giới trọng, hai mươi tám giới khinh** của Bồ-tát tại gia.

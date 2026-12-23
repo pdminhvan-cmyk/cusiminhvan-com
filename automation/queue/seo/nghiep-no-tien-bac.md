@@ -11,6 +11,8 @@ faq:
   - { q: "Kiếp này mắc nợ có phải do kiếp trước nợ người ta?", a: "Không nên quy hết cho kiếp trước. Nợ nần thường có nguyên nhân rõ ràng hiện tại: chi tiêu, rủi ro, lãi suất. Phật dạy nghiệp phức tạp, đừng suy đoán máy móc." }
   - { q: "Phật dạy gì về hạnh phúc của người tại gia?", a: "Kinh Tăng Chi Bộ nêu bốn niềm vui: có tài sản chính đáng, dùng tài sản đúng cách, không mắc nợ, và sống không có lỗi lầm. Trong đó niềm vui không lỗi lầm được xem là cao nhất." }
 draft: false
+heroImage: "/images/posts/nghiep-no-tien-bac-hero-v1.webp"
+heroAlt: "Nợ tiền không trả có phải tạo nghiệp? Phật dạy về vay mượn - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Cố ý mượn tiền không trả** dù có khả năng là tạo **nghiệp bất thiện**: gần với lấy của không cho và nói dối. Còn **thật sự khó khăn** mà vẫn trung thực, xin giãn nợ, trả dần thì tâm ý thiện. Phật dạy **không mắc nợ** là một niềm vui của người tại gia và khuyên kiếm sống bằng [chánh mạng](/tra-cuu/chanh-mang/). Nợ nần đè nặng tinh thần thì nên tìm **tư vấn tài chính, pháp lý**.

@@ -11,6 +11,8 @@ faq:
   - { q: "Vi Diệu Pháp do Đức Phật thuyết hay do đời sau soạn?", a: "Truyền thống Theravāda tin Đức Phật thuyết Vi Diệu Pháp ở cõi trời Đao-lợi rồi truyền lại cho Tôn giả Xá-lợi-phất. Giới nghiên cứu phần lớn cho rằng tạng này được hệ thống hóa dần trong vài thế kỷ sau Phật nhập diệt, dựa trên các phân tích có sẵn trong kinh." }
   - { q: "Học Vi Diệu Pháp hành thiền có chữa được bệnh không?", a: "Không nên hiểu như vậy. Vi Diệu Pháp giúp hiểu rõ cách tâm vận hành, hỗ trợ thiền quán. Tâm an có thể giúp sống lành mạnh hơn, nhưng đây không phải phương pháp chữa bệnh và không thay thế điều trị y khoa." }
 draft: false
+heroImage: "/images/posts/vi-dieu-phap-la-gi-hero-v1.webp"
+heroAlt: "Vi Diệu Pháp (A-tì-đàm) là gì? Nhập môn cho người mới - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Vi Diệu Pháp** (A-tì-đàm, Pāli *Abhidhamma*) là tạng thứ ba trong Tam tạng kinh điển, bên cạnh Kinh tạng và Luật tạng. Nếu kinh là lời dạy theo hoàn cảnh, thì Vi Diệu Pháp là bản **phân tích có hệ thống** về tâm, tâm sở, sắc pháp và Niết-bàn. Có thể ví nó như "giáo trình tâm lý học" của Phật giáo cổ, khô khan nhưng rất chính xác.

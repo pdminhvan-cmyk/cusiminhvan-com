@@ -11,6 +11,8 @@ faq:
   - { q: "Nghe kinh trước khi ngủ có tốt không?", a: "Nghe một bài giảng nhẹ nhàng hay tụng kinh chậm có thể giúp tâm lắng, dễ ngủ hơn với một số người. Không có quy định cấm; chỉ nên chọn âm lượng nhỏ, hẹn giờ tắt, và không mong nghe trong lúc ngủ mà 'nhập tâm' giáo lý." }
   - { q: "Người mới nên nghe kinh gì?", a: "Nên bắt đầu với các bài giảng giải nghĩa bằng tiếng Việt về những bài kinh ngắn, thực tế: Kinh Pháp Cú, Kinh Thiện Sinh, Kinh Từ Bi, Kinh Hạnh Phúc, Bát-nhã Tâm Kinh có giải thích. Nghe bài giảng giải thường dễ hiểu hơn nghe tụng âm Hán." }
 draft: false
+heroImage: "/images/posts/nghe-kinh-phat-dung-cach-hero-v1.webp"
+heroAlt: "Nghe kinh Phật thế nào cho đúng? Nghe khi làm việc, trước khi ngủ - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Nghe kinh đúng là nghe **có chú tâm**, cố **hiểu ý**, rồi **suy ngẫm** và **áp dụng**: truyền thống gọi là ba tuệ **văn, tư, tu**. Vừa làm việc nhẹ vừa nghe được; trước khi ngủ nghe nhẹ nhàng cũng được, nhưng nên có lúc nghe riêng để hiểu sâu. Người mới nên chọn **bài giảng giải bằng tiếng Việt** về kinh ngắn, thực tế. Nghe kinh không phải là bật máy để "trừ tà" hay "lấy phước".

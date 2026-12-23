@@ -10,6 +10,8 @@ faq:
   - { q: "Bài kinh 7 loại vợ có coi thường phụ nữ không?", a: "Cần đọc đúng hoàn cảnh: Đức Phật nói với cô Sujātā, con dâu ông Cấp Cô Độc, người đang cư xử ngạo mạn trong gia đình. Ngài dùng cách hỏi để cô tự nhìn lại. Ở kinh Thi-ca-la-việt, Đức Phật cũng dạy người chồng năm bổn phận với vợ, cho thấy trách nhiệm là hai chiều." }
   - { q: "Người vợ như người giúp việc có phải là cam chịu không?", a: "Không nên hiểu là cam chịu bạo lực. Trong bối cảnh bài kinh, đó là đức nhẫn nại, không nóng giận. Đạo Phật không dạy ai chịu đựng sự ngược đãi; khi bị bạo hành, hãy tìm đến người thân, bác sĩ hoặc cơ sở y tế gần nhất và bảo vệ an toàn cho mình." }
 draft: false
+heroImage: "/images/posts/bay-loai-vo-trong-kinh-phat-hero-v1.webp"
+heroAlt: "Đức Phật dạy về 7 loại vợ: đọc kinh thế nào cho đúng - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Bài kinh **7 loại vợ** (kinh Tăng Chi, AN 7.63) ghi lại lời Đức Phật dạy cô Sujātā, con dâu ông Cấp Cô Độc, khi cô cư xử ngạo mạn với gia đình chồng. Ngài nêu bảy kiểu người vợ: như kẻ sát nhân, kẻ trộm, bà chủ, mẹ, em gái, bạn, người giúp việc. Đọc đúng, đây là bài học về thái độ trong gia đình, và nên đặt cạnh lời Phật dạy về bổn phận của người chồng.

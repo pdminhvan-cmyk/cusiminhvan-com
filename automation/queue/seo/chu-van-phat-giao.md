@@ -10,6 +10,8 @@ faq:
   - { q: "Chữ Vạn Phật giáo và chữ thập ngoặc của phát xít khác nhau thế nào?", a: "Chữ Vạn Phật giáo là biểu tượng tôn giáo hàng nghìn năm, thường đặt phẳng, phổ biến nhất là chiều 卍. Chữ thập ngoặc (Hakenkreuz) của Đức Quốc xã được xoay nghiêng 45 độ, thường màu đen trên nền tròn trắng, đỏ, gắn với tội ác diệt chủng. Hai biểu tượng có hình gần giống nhưng ý nghĩa hoàn toàn khác." }
   - { q: "Chữ Vạn xoay chiều nào mới đúng?", a: "Phật giáo dùng cả hai chiều 卍 và 卐 tùy truyền thống và thời kỳ. Ở Trung Hoa, Việt Nam, Nhật Bản, chiều 卍 phổ biến hơn. Không có chiều nào 'linh' hơn; quan trọng là bối cảnh và ý nghĩa." }
 draft: false
+heroImage: "/images/posts/chu-van-phat-giao-hero-v1.webp"
+heroAlt: "Chữ Vạn trong Phật giáo có ý nghĩa gì? Khác chữ thập ngoặc Quốc xã - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Chữ Vạn** (卍, gốc Phạn **svastika**) là biểu tượng cổ xưa nghĩa là **cát tường, điều lành**, có ở Ấn Độ giáo, Phật giáo, Kỳ-na giáo từ hàng nghìn năm trước. Trong Phật giáo, chữ Vạn tượng trưng cho **công đức viên mãn** của Đức Phật, thường in trên ngực tượng Phật. Nó **khác hoàn toàn về ý nghĩa** với chữ thập ngoặc của Đức Quốc xã, dù hình dáng gần giống.

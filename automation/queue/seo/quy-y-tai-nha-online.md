@@ -11,6 +11,8 @@ faq:
   - { q: "Quy y có cần pháp danh không?", a: "Pháp danh là truyền thống của Phật giáo Bắc tông khi quy y với thầy, nhắc nhở người nhận về con đường tu tập. Tự quy y tại nhà thì không có pháp danh, điều đó không làm giảm giá trị của sự phát tâm." }
   - { q: "Quy y rồi có phải ăn chay, cạo đầu không?", a: "Không. Phật tử tại gia không cạo đầu, không bắt buộc ăn chay trường. Quy y là nương tựa Tam Bảo và cố gắng giữ năm giới theo khả năng." }
 draft: false
+heroImage: "/images/posts/quy-y-tai-nha-online-hero-v1.webp"
+heroAlt: "Quy y tại nhà, quy y online có được không? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Quy y** là quyết định nương tựa Phật, Pháp, Tăng, về bản chất là một **cam kết nội tâm**. Vì vậy bạn có thể tự phát nguyện quy y tại nhà. Tuy vậy, truyền thống khuyến khích nhận **Tam quy, Năm giới từ một vị thầy** để có người hướng dẫn và cộng đồng. **Quy y online** đã phổ biến từ thời dịch bệnh; hãy chọn nơi uy tín, không thu phí bất thường, không hứa điều thần bí.

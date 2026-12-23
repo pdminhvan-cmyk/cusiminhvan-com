@@ -11,6 +11,8 @@ faq:
   - { q: "Đốt kinh có bị tội không?", a: "Tội hay không nằm ở tâm. Đốt vì khinh miệt Pháp là bất kính; hóa kinh nát với tâm cung kính để không bị vứt bừa là hành động trang nghiêm. Kinh điển không quy định tội cho việc này." }
   - { q: "Tượng, ảnh Phật hư hỏng xử lý thế nào?", a: "Có thể mang đến chùa nhờ thu nhận. Ảnh giấy có thể hóa như kinh cũ. Tượng sứ, đá vỡ có thể gói sạch và chôn ở nơi sạch sẽ hoặc gửi chùa." }
 draft: false
+heroImage: "/images/posts/xu-ly-kinh-sach-cu-hero-v1.webp"
+heroAlt: "Kinh sách cũ, rách xử lý thế nào? Có nên đốt kinh Phật? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Kinh sách cũ còn đọc được thì **tặng lại** chùa, thư viện, người cần. Kinh **rách nát** không dùng được có thể **gửi chùa** hoặc **hóa (đốt)** tại nhà với tâm cung kính, rồi chôn tro ở nơi sạch. Kinh điển **không quy định tội** cho việc hóa kinh; điều nên tránh là **vứt bừa** vào thùng rác hay dùng gói đồ. Giá trị của kinh nằm ở **lời dạy được thực hành**, không ở tờ giấy.

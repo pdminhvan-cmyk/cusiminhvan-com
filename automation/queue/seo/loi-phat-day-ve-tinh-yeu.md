@@ -11,6 +11,8 @@ faq:
   - { q: "Phật dạy về sắc dục thế nào?", a: "Kinh điển xem dục lạc là ngọt ít đắng nhiều nếu chạy theo không giới hạn. Với cư sĩ, giới không tà dâm giữ cho đời sống tình dục gắn với cam kết, chung thủy và tôn trọng." }
   - { q: "Buông bỏ trong tình yêu là gì?", a: "Không phải hết thương, mà là thôi đòi hỏi người kia phải theo ý mình, chấp nhận sự thay đổi, và để người ra đi nếu cần. Buông bỏ là thả lỏng bàn tay nắm, không phải bỏ rơi." }
 draft: false
+heroImage: "/images/posts/loi-phat-day-ve-tinh-yeu-hero-v1.webp"
+heroAlt: "Phật dạy về tình yêu và buông bỏ trong tình yêu - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Đạo Phật **không cấm yêu**. Người tại gia có thể yêu, cưới, xây dựng gia đình. Điều Đức Phật chỉ ra là gốc của khổ trong tình yêu: **ái luyến bám víu** — muốn sở hữu, sợ mất, đòi người kia không thay đổi. Lời Phật dạy giúp chuyển tình yêu từ chiếm hữu sang **từ, bi, hỷ, xả**. Buông bỏ là thả lỏng nắm tay, không phải hết thương.

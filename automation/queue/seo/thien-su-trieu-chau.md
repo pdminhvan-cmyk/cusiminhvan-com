@@ -11,6 +11,8 @@ faq:
   - { q: "Triệu Châu Ngữ Lục là gì?", a: "Là tập ghi lại lời dạy và các cuộc vấn đáp của Triệu Châu, do đệ tử biên tập. Có bản dịch tiếng Việt và tiếng Anh, thường được dùng trong các thiền đường." }
   - { q: "Triệu Châu sống 120 tuổi có thật không?", a: "Đây là con số truyền thống ghi lại, khó kiểm chứng. Học giả thường chấp nhận Ngài sống rất thọ, nhưng mức chắc chắn về con số chính xác thấp." }
 draft: false
+heroImage: "/images/posts/thien-su-trieu-chau-hero-v1.webp"
+heroAlt: "Thiền sư Triệu Châu là ai? Công án 'con chó có Phật tánh không' - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Triệu Châu Tùng Thẩm** (778–897) là một trong những thiền sư lớn nhất đời Đường, học trò của Nam Tuyền. Ngài nổi tiếng với **công án chữ "Vô"**: khi được hỏi "con chó có Phật tánh không?", Ngài đáp "Không". Lời dạy của Ngài rất đời thường, như "đi uống trà" hay "rửa bát đi", nhằm đưa người học trở về với giây phút hiện tại thay vì mắc kẹt trong khái niệm.

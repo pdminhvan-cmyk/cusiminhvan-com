@@ -11,6 +11,8 @@ faq:
   - { q: "Người tại gia có thể đạt Tứ thiền không?", a: "Kinh điển có ghi nhận cư sĩ chứng thiền, nhưng đó là thành tựu đòi hỏi giới hạnh, đời sống đơn giản và thời gian thực hành lớn. Với người bận rộn, mục tiêu thực tế hơn là định tâm đủ để sống tỉnh thức hằng ngày." }
   - { q: "Đạt Tứ thiền có thần thông không?", a: "Kinh điển theo thế giới quan thời đó có nói định sâu là nền cho các năng lực đặc biệt, nhưng Đức Phật cấm phô diễn và không xem đó là mục tiêu. Người tu không nên tập thiền vì mong thần thông." }
 draft: false
+heroImage: "/images/posts/tu-thien-la-gi-hero-v1.webp"
+heroAlt: "Tứ thiền là gì? Bốn tầng thiền định trong đạo Phật - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tứ thiền** là bốn tầng thiền định (Pali *jhāna*) được mô tả nhiều lần trong kinh Pali. Đi từ **Sơ thiền** (còn tầm, tứ, có hỷ lạc do ly dục) đến **Nhị thiền** (tâm nhất định, hỷ lạc do định), **Tam thiền** (ly hỷ, trú xả, có lạc) và **Tứ thiền** (xả niệm thanh tịnh, không khổ không lạc). Tứ thiền chính là **chánh định** trong Bát chánh đạo: nền móng cho trí tuệ, không phải đích đến.

@@ -11,6 +11,8 @@ faq:
   - { q: "Phát âm Om Mani Padme Hum thế nào cho đúng?", a: "Theo tiếng Phạn đọc gần như Ôm Ma-ni Pát-mê Hùm; người Tây Tạng đọc Ôm Ma-ni Pê-mê Hung; người Việt quen đọc Án Ma Ni Bát Di Hồng. Các cách đều được chấp nhận, quan trọng là đọc rõ, chậm và chú tâm." }
   - { q: "Người không theo Mật tông có trì chú này được không?", a: "Được. Lục tự minh chú phổ biến trong nhiều truyền thống Đại thừa và người tại gia có thể trì niệm. Điều cần là hiểu ý nghĩa và giữ tâm chân thành, không cần nghi lễ phức tạp." }
 draft: false
+heroImage: "/images/posts/om-mani-padme-hum-hero-v1.webp"
+heroAlt: "Om Mani Padme Hum nghĩa là gì? Lục tự đại minh chú - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Om Mani Padme Hum** (Án Ma Ni Bát Di Hồng) là **Lục tự đại minh chú**, câu chú sáu âm gắn với Bồ-tát Quán Thế Âm, phổ biến nhất ở Phật giáo Tây Tạng. "Mani" là ngọc báu, "padme" là trong hoa sen, thường hiểu là viên ngọc từ bi, trí tuệ nằm giữa đời sống. Trì chú là cách giữ tâm tập trung và nuôi lòng thương, không phải bùa cầu may.

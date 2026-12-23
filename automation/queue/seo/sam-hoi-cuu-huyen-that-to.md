@@ -11,6 +11,8 @@ faq:
   - { q: "Tụng kinh sám hối có hóa giải được oan gia không?", a: "Tụng kinh giúp tâm mình mềm lại, bớt oán hận, đó là điều kiện để hóa giải. Nhưng hóa giải thật sự cần hành động: xin lỗi, sửa sai, đối xử tử tế với người mình có xung đột." }
   - { q: "Sám hối thay cho tổ tiên được không?", a: "Sám hối là việc của chính mỗi người. Con cháu có thể làm việc lành, tụng kinh hồi hướng để tưởng nhớ và báo hiếu; đó là truyền thống đẹp, còn ảnh hưởng đến tổ tiên là niềm tin, không thể bảo đảm." }
 draft: false
+heroImage: "/images/posts/sam-hoi-cuu-huyen-that-to-hero-v1.webp"
+heroAlt: "Sám hối cửu huyền thất tổ, oan gia trái chủ: hiểu thế nào cho đúng - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Cửu huyền thất tổ** là cách gọi chung tổ tiên nhiều đời; **oan gia trái chủ** là những người ta từng gây oán hay mắc nợ, theo quan niệm truyền thống về nghiệp. Tụng kinh sám hối cho hai đối tượng này là phong tục phổ biến ở chùa Việt. Hiểu đúng tinh thần Phật giáo, đó là cách nuôi dưỡng lòng biết ơn tổ tiên và chuyển hóa oán kết trong chính mình, không phải nghi lễ "giải hạn" để tránh xui rủi.

@@ -11,6 +11,8 @@ faq:
   - { q: "Mười đại đệ tử của Phật là ai?", a: "Theo truyền thống Bắc tông: Xá-lợi-phất, Mục-kiền-liên, Ma-ha Ca-diếp, A-na-luật, Tu-bồ-đề, Phú-lâu-na, Ca-chiên-diên, Ưu-ba-li, La-hầu-la, A-nan. Mỗi vị nổi bật một đức tính." }
   - { q: "Phật có đệ tử nữ không?", a: "Có. Bà Ma-ha Ba-xà-ba-đề là vị Tỳ-kheo-ni đầu tiên. Kinh Tăng Chi nêu nhiều Ni sư và nữ cư sĩ xuất sắc, như Khema, Uppalavanna, Visakha." }
 draft: false
+heroImage: "/images/posts/phat-thich-ca-co-bao-nhieu-de-tu-hero-v1.webp"
+heroAlt: "Đức Phật có bao nhiêu đệ tử? Tăng đoàn thời Phật - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Không có số liệu thống kê chính xác về số đệ tử của Đức Phật. Kinh thường nhắc **1.250 vị tỳ-kheo**, là nhóm xuất gia theo Phật thời đầu, không phải tổng số. [Tăng già](/tra-cuu/tang-gia/) gồm Tăng, Ni; ngoài ra có rất nhiều cư sĩ nam nữ. Truyền thống tôn vinh **mười đại đệ tử**, đứng đầu là [Xá-lợi-phất](/tra-cuu/sariputta/). Các con số trong kinh nên hiểu là ước lượng truyền thống.

@@ -10,6 +10,8 @@ faq:
   - { q: "Tượng Tam Thế thường đặt ở đâu?", a: "Bộ Tam Thế thường đặt ở hàng cao nhất, phía sau cùng trên thượng điện chùa Bắc Bộ. Ba pho tượng giống nhau hoặc gần giống nhau, ngồi kiết già, khác nhau ở thủ ấn." }
   - { q: "Di Đà tam tôn là gì?", a: "Di Đà tam tôn gồm Phật A Di Đà ở giữa, Bồ-tát Quán Thế Âm bên trái và Bồ-tát Đại Thế Chí bên phải (theo hướng nhìn của tượng). Còn gọi là Tây phương Tam thánh." }
 draft: false
+heroImage: "/images/posts/tuong-tam-the-phat-hero-v1.webp"
+heroAlt: "Tượng Tam Thế Phật là gì? Cách bài trí tượng trong chùa Việt - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tam Thế Phật** là ba pho tượng tượng trưng cho chư Phật **quá khứ, hiện tại, vị lai**, thường đặt ở hàng cao nhất trong chính điện chùa Việt. Cách hiểu phổ biến: **A Di Đà** (hoặc Ca Diếp) – quá khứ, **Thích Ca** – hiện tại, **Di Lặc** – vị lai. Bên dưới là **Di Đà tam tôn**, **Thích Ca niêm hoa**, **Di Lặc** và **Cửu Long**. Thông điệp: giác ngộ không thuộc riêng một thời, ai cũng có khả năng đi trên con đường ấy.

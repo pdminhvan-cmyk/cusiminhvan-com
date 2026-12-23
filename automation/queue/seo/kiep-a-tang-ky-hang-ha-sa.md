@@ -11,6 +11,8 @@ faq:
   - { q: "Hằng hà sa nghĩa là gì?", a: "Là 'số cát sông Hằng'. Sông Hằng ở Ấn Độ có bãi cát mịn rất rộng; kinh dùng hình ảnh này để chỉ một số lượng nhiều không đếm xuể." }
   - { q: "Các con số này có khớp với tuổi vũ trụ theo khoa học không?", a: "Không nên ghép. Kinh dùng con số lớn để nói về sự bao la và vô thủy của luân hồi, không phải tính toán thiên văn. So sánh với khoa học chỉ để giúp hình dung, không để chứng minh." }
 draft: false
+heroImage: "/images/posts/kiep-a-tang-ky-hang-ha-sa-hero-v1.webp"
+heroAlt: "Kiếp, A-tăng-kỳ, Hằng hà sa: những con số lớn trong kinh Phật - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **[Kiếp](/tra-cuu/kiep/)** là đơn vị thời gian rất dài; kinh tả bằng ví dụ núi đá trăm năm phủi một lần mà mòn hết vẫn chưa hết một kiếp (tóm ý). **[A-tăng-kỳ](/tra-cuu/a-tang-ky/)** là "không thể đếm". **[Hằng hà sa](/tra-cuu/hang-ha-sa/)** là "số cát sông Hằng". Đây là ngôn ngữ biểu tượng chỉ sự bao la của thời gian, không gian; không nên ghép với số liệu vũ trụ học hiện đại.

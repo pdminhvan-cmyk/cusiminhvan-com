@@ -11,6 +11,8 @@ faq:
   - { q: "Rằm tháng Bảy nên cúng gì?", a: "Theo tinh thần nhà Phật, chỉ cần mâm cỗ chay hoặc đơn giản trên bàn thờ gia tiên, hoa quả, nhang đèn; quan trọng hơn là làm việc thiện, thăm hỏi cha mẹ. Mâm cúng thí thực ngoài trời là tục dân gian, nên làm vừa phải, không đốt vàng mã tốn kém." }
   - { q: "Tháng Bảy có phải tháng cô hồn xui xẻo?", a: "Quan niệm tháng cô hồn nên kiêng mua nhà, cưới hỏi là tín ngưỡng dân gian, không có trong kinh Phật. Phật giáo xem tháng Bảy là mùa hiếu hạnh và làm phước; may rủi tùy vào hành động của mình chứ không tùy vào ngày tháng." }
 draft: false
+heroImage: "/images/posts/ram-thang-bay-xa-toi-vong-nhan-hero-v1.webp"
+heroAlt: "Rằm tháng Bảy là tết gì? Vu Lan và xá tội vong nhân khác nhau ra sao - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Rằm tháng Bảy** (15/7 âm lịch) là ngày trùng của **ba dịp**: lễ **Vu Lan báo hiếu** của Phật giáo; ngày **Tự tứ** khi chư tăng kết thúc ba tháng an cư; và tết **Trung nguyên** với tục **cúng xá tội vong nhân** (cúng cô hồn) của tín ngưỡng dân gian. Phật giáo xem đây là mùa báo hiếu và làm việc thiện, không phải tháng xui xẻo đáng sợ.

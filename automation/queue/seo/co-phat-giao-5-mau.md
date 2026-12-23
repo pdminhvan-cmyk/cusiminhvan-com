@@ -10,6 +10,8 @@ faq:
   - { q: "Năm màu cờ Phật giáo là gì?", a: "Xanh dương, vàng, đỏ, trắng và cam. Dải thứ sáu ở cuối là năm màu ghép lại, tượng trưng cho hào quang tổng hợp. Thứ tự và tên gọi màu có thể khác chút ít giữa các nước." }
   - { q: "Cờ Phật giáo có mang lại may mắn không?", a: "Không. Cờ là biểu tượng nhận diện và nhắc nhở giá trị, giống như cờ của một tổ chức. Treo cờ dịp Phật Đản là bày tỏ niềm tôn kính, không phải bùa hộ mệnh." }
 draft: false
+heroImage: "/images/posts/co-phat-giao-5-mau-hero-v1.webp"
+heroAlt: "Cờ Phật giáo có 5 màu: nguồn gốc và ý nghĩa từng màu - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Cờ Phật giáo** ra đời năm **1885 tại Sri Lanka**, năm 1950 được chọn làm cờ chung cho Phật tử thế giới. Năm màu **xanh, vàng, đỏ, trắng, cam** dựa trên truyền thống kể rằng hào quang sáu màu tỏa ra từ Đức Phật sau khi thành đạo. Mỗi màu gắn với một đức tính: từ bi, trung đạo, tinh tấn, thanh tịnh, trí tuệ. Đây là **biểu tượng nhắc nhở**, không phải vật đem lại may mắn.

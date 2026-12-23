@@ -11,6 +11,8 @@ faq:
   - { q: "Tên gọi khác của A-lại-da thức là gì?", a: "Tàng thức (thức chứa), Dị thục thức (thức chín muồi khác thời), Nhất thiết chủng thức (thức chứa mọi hạt giống), A-đà-na thức (thức chấp trì), và khi thanh tịnh gọi là Bạch tịnh thức hay A-ma-la thức." }
   - { q: "Mạt-na thức khác A-lại-da thức thế nào?", a: "Mạt-na thức (thứ bảy) luôn bám vào A-lại-da và lầm tưởng đó là cái tôi. A-lại-da là kho chứa, Mạt-na là cái thấy sai lầm rằng có một ta thường hằng." }
 draft: false
+heroImage: "/images/posts/a-lai-da-thuc-la-gi-hero-v1.webp"
+heroAlt: "A-lại-da thức là gì? Có phải là linh hồn không - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **A-lại-da thức** (ālaya-vijñāna, "tàng thức") là thức thứ tám trong Duy thức học, được ví như kho chứa mọi hạt giống (chủng tử) của kinh nghiệm và hành động. Nó **không phải linh hồn**, vì luôn biến đổi như dòng thác. Mạt-na thức (thức thứ bảy) bám vào A-lại-da và lầm cho đó là "cái tôi". Đây là cách Phật giáo giải thích ký ức, thói quen và sự tiếp nối của nghiệp mà không cần một linh hồn bất biến.

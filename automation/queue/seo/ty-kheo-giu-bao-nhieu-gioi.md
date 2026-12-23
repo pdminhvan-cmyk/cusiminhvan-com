@@ -11,6 +11,8 @@ faq:
   - { q: "Xuất gia giữ bao nhiêu giới?", a: "Tùy giai đoạn: sa-di, sa-di-ni giữ 10 giới; thức-xoa-ma-na tập thêm 6 pháp; khi thọ cụ túc giới mới giữ trọn giới tỳ-kheo hoặc tỳ-kheo-ni." }
   - { q: "Giới bổn là gì?", a: "Giới bổn (Pātimokkha, Ba-la-đề-mộc-xoa) là bản tóm tắt các điều giới, được tụng trong lễ bố-tát mỗi nửa tháng để chư tăng tự xét mình." }
 draft: false
+heroImage: "/images/posts/ty-kheo-giu-bao-nhieu-gioi-hero-v1.webp"
+heroAlt: "Tỳ-kheo giữ bao nhiêu giới? 227, 250, 348 giới khác nhau ra sao - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Số giới của [tỳ-kheo](/tra-cuu/ty-kheo/) tùy bộ luật: **227 giới** theo Luật Pali (Nam tông), **250 giới** theo Tứ Phần Luật (Bắc tông Việt Nam, Trung Hoa). [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/) giữ **311** hoặc **348 giới**. Sa-di giữ **10 giới**. Các con số khác nhau nhưng cùng khung tám nhóm giới, cùng tinh thần: sống giản dị, hòa hợp và được xã hội tin cậy. Số giới không phải để khoe, mà để **giữ tâm**.

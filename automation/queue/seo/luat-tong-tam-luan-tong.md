@@ -10,6 +10,8 @@ faq:
   - { q: "Tam Luận tông là gì?", a: "Là tông phái dựa trên ba bộ luận: Trung Luận, Thập Nhị Môn Luận của Long Thọ và Bách Luận của Đề-bà, do Cưu-ma-la-thập dịch. Tông chủ trương tánh Không và trung đạo, được Cát Tạng (549–623) hoàn thiện." }
   - { q: "Hai tông này còn tồn tại không?", a: "Tam Luận tông không còn là một dòng độc lập, nhưng tư tưởng tánh Không thấm vào Thiền, Thiên Thai, Hoa Nghiêm. Luật tông vẫn ảnh hưởng mạnh: giới luật Tứ Phần là nền tảng thọ giới của tăng ni Bắc tông ở Trung Hoa, Việt Nam, Hàn Quốc." }
 draft: false
+heroImage: "/images/posts/luat-tong-tam-luan-tong-hero-v1.webp"
+heroAlt: "Luật tông và Tam Luận tông là gì? Hai tông ít người biết - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Luật tông** là tông phái Trung Hoa **chuyên về giới luật**, dựa trên **Tứ Phần Luật**, do **Đạo Tuyên** hệ thống hóa, nay vẫn là nền tảng thọ giới của tăng ni Bắc tông. **Tam Luận tông** dựa trên **ba bộ luận** của **Long Thọ và Đề-bà** về **tánh Không và trung đạo**, do **Cát Tạng** hoàn thiện. Hai tông ít được nhắc tên nhưng **ảnh hưởng thầm lặng** đến gần như mọi truyền thống Bắc tông.

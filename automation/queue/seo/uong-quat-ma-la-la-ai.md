@@ -11,6 +11,8 @@ faq:
   - { q: "Ương Quật Ma La có phải chịu quả báo không?", a: "Kinh kể sau khi xuất gia, anh đi khất thực bị người dân ném đá, chảy máu. Đức Phật dạy anh hãy nhẫn chịu, vì đó là hệ quả của những việc đã làm. Chuyển hóa không xóa hết hậu quả, nhưng thay đổi cách đối diện." }
   - { q: "Kinh Ương Quật Ma La ở đâu?", a: "Trong Trung Bộ, kinh số 86 (MN 86, Kinh Angulimāla). Ngoài ra có bản Hán trong Tạp A Hàm và Tăng Nhất A Hàm, cùng một kinh Đại thừa riêng mang tên Ương Quật Ma La." }
 draft: false
+heroImage: "/images/posts/uong-quat-ma-la-la-ai-hero-v1.webp"
+heroAlt: "Ương Quật Ma La là ai? Từ kẻ sát nhân đến bậc thánh - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Ương Quật Ma La** (Aṅgulimāla) là kẻ cướp khét tiếng thời Đức Phật, đã giết nhiều người và đeo **vòng kết bằng ngón tay** nạn nhân. Khi gặp Đức Phật, anh dừng lại, xuất gia và cuối cùng **chứng A-la-hán**. Câu chuyện trong Trung Bộ 86 là minh chứng mạnh mẽ rằng **con người có thể thay đổi**, nhưng cũng nhắc rằng chuyển hóa không xóa bỏ trách nhiệm với những gì đã làm.

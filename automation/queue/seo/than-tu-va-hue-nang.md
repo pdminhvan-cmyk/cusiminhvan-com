@@ -11,6 +11,8 @@ faq:
   - { q: "Đốn ngộ và tiệm ngộ khác nhau thế nào?", a: "Tiệm ngộ nhấn mạnh tu tập dần dần, như lau gương từng ngày. Đốn ngộ nhấn mạnh tâm vốn sáng, chỉ cần thấy ra ngay. Thực tế nhiều thiền sư nói đốn ngộ rồi vẫn phải tiệm tu, hai cách không loại trừ nhau." }
   - { q: "Câu chuyện hai bài kệ có thật không?", a: "Nhiều học giả cho rằng câu chuyện được hình thành sau, khi phái của Thần Hội tranh luận với Bắc tông vào thế kỷ 8. Bản Đôn Hoàng của Pháp Bảo Đàn cũng khác bản phổ biến. Mức chắc chắn lịch sử thấp, nhưng giá trị giáo lý vẫn lớn." }
 draft: false
+heroImage: "/images/posts/than-tu-va-hue-nang-hero-v1.webp"
+heroAlt: "Thần Tú và Huệ Năng: hai bài kệ, Thiền đốn ngộ và tiệm ngộ - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Thần Tú** và **Huệ Năng** là hai đệ tử nổi tiếng của Ngũ tổ Hoằng Nhẫn, thường được xem là đại diện cho hai hướng Thiền: **Bắc tông tiệm ngộ** (tu dần dần) và **Nam tông đốn ngộ** (thấy tánh tức thì). Câu chuyện **hai bài kệ** về gương sáng và cây Bồ-đề trong Kinh Pháp Bảo Đàn rất nổi tiếng, nhưng giới nghiên cứu cho rằng nó mang dấu ấn tranh luận giữa các phái về sau.

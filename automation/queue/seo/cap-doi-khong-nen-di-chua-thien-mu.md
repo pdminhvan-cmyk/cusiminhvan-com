@@ -11,6 +11,8 @@ faq:
   - { q: "Vợ chồng đi chùa Thiên Mụ có sao không?", a: "Không sao. Nhiều cặp vợ chồng đến chùa lễ Phật, cầu an lành cho gia đình. Hạnh phúc hôn nhân phụ thuộc vào cách hai người đối xử với nhau, không phụ thuộc vào địa điểm tham quan." }
   - { q: "Đạo Phật nói gì về điềm báo, kiêng kỵ?", a: "Đức Phật xếp việc đoán điềm, xem tướng vào loại tà mạng đối với người xuất gia và khuyên người tu dựa vào nhân quả, không dựa vào điềm lành dữ." }
 draft: false
+heroImage: "/images/posts/cap-doi-khong-nen-di-chua-thien-mu-hero-v1.webp"
+heroAlt: "Vì sao đồn yêu nhau không nên đi chùa Thiên Mụ? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Lời đồn **"yêu nhau đi chùa Thiên Mụ sẽ chia tay"** là **chuyện truyền miệng**, không có sử liệu hay giáo lý nào xác nhận. Nhiều cặp vẫn đến chùa và gắn bó bền lâu. Cảm giác "lời đồn ứng nghiệm" thường do **thiên kiến xác nhận**: ta nhớ chuyện trùng hợp, quên chuyện không trùng. Đạo Phật dạy tình cảm bền hay không là do **cách sống với nhau**, không do địa điểm.

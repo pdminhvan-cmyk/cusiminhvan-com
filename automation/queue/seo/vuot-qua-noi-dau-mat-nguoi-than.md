@@ -11,6 +11,8 @@ faq:
   - { q: "Buồn bao lâu sau khi mất người thân là bình thường?", a: "Không có thời hạn chung. Nhiều người buồn nhiều tháng, có khi lâu hơn, nỗi nhớ đến rồi đi theo từng đợt. Nếu sau thời gian dài bạn vẫn không thể sinh hoạt bình thường, mất ngủ kéo dài hoặc có ý nghĩ tự hại, hãy tìm chuyên gia tâm lý." }
   - { q: "Khóc khi người thân mất có trái với đạo Phật không?", a: "Không. Khóc là phản ứng tự nhiên của tình thương. Ngay cả tôn giả A-nan, thị giả thân cận của Phật, cũng khóc khi Đức Phật sắp nhập Niết-bàn. Điều Phật dạy là đừng để sầu khổ nhấn chìm mình." }
 draft: false
+heroImage: "/images/posts/vuot-qua-noi-dau-mat-nguoi-than-hero-v1.webp"
+heroAlt: "Vượt qua nỗi đau mất người thân theo lời Phật dạy - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Mất người thân là một trong những nỗi khổ lớn nhất, kinh gọi là **ái biệt ly khổ**. Đức Phật không bảo ta đừng buồn, mà giúp ta thấy [vô thường](/tra-cuu/vo-thuong/) là quy luật chung qua câu chuyện bà **Kisā Gotamī** và hình ảnh **mũi tên sầu muộn**. Người ở lại có thể chuyển thương nhớ thành **việc thiện và hồi hướng**, chăm sóc nỗi đau từng chút, và tìm **hỗ trợ chuyên môn** khi cần.

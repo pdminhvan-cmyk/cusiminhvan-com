@@ -11,6 +11,8 @@ faq:
   - { q: "Pháp tu của Thiền viện Trúc Lâm là gì?", a: "Pháp tu chính được tóm gọn là 'biết vọng không theo': khi niệm tưởng khởi lên thì biết rõ, không chạy theo, để tâm dần lặng và nhận ra tánh biết sẵn có. Ngoài ra còn kết hợp đọc tụng, giới luật và sinh hoạt tập thể." }
   - { q: "Hòa thượng Thích Thanh Từ hiện nay còn sống không?", a: "Thông tin về sức khỏe và tình trạng hiện tại của Hòa thượng nên theo thông báo chính thức của các Thiền viện Trúc Lâm. Bài viết này chỉ trình bày tiểu sử và đóng góp đã được ghi nhận rộng rãi." }
 draft: false
+heroImage: "/images/posts/hoa-thuong-thich-thanh-tu-hero-v1.webp"
+heroAlt: "Hòa thượng Thích Thanh Từ là ai? Người phục hưng Thiền Trúc Lâm - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Hòa thượng Thích Thanh Từ** (sinh năm 1924) là thiền sư Việt Nam được biết đến như người **phục hưng Thiền phái Trúc Lâm** do vua **Trần Nhân Tông** khai sáng. Ngài lập hệ thống thiền viện từ **Thường Chiếu** (Đồng Nai), **Trúc Lâm Đà Lạt** đến **Trúc Lâm Yên Tử**, giảng giải nhiều kinh và ngữ lục thiền. Pháp tu trọng tâm thường được tóm gọn là **"biết vọng không theo"**.

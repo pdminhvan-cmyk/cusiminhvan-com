@@ -11,6 +11,8 @@ faq:
   - { q: "Pháp sư Tam tạng là gì?", a: "Là danh hiệu dành cho vị tăng tinh thông cả ba tạng Kinh, Luật, Luận, ví dụ Ngài Huyền Trang thường được gọi là Đường Tam Tạng." }
   - { q: "Người mới nên đọc phần nào của Tam tạng?", a: "Nên bắt đầu từ Kinh tạng, chẳng hạn Kinh Pháp Cú và Kinh Trung Bộ. Luật tạng hữu ích để hiểu đời sống tăng đoàn; Luận tạng thì khó hơn, nên đọc sau khi đã có nền tảng." }
 draft: false
+heroImage: "/images/posts/tam-tang-kinh-dien-la-gi-hero-v1.webp"
+heroAlt: "Tam tạng kinh điển là gì? Kinh, Luật, Luận của Phật giáo - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tam tạng** (Phạn *Tripiṭaka*, Pali *Tipiṭaka*, nghĩa đen "ba cái giỏ") là ba kho kinh điển của Phật giáo: **Kinh tạng** — các bài giảng; **Luật tạng** — giới luật tăng đoàn; **Luận tạng** — phần phân tích, hệ thống hoá giáo lý. Lời Phật ban đầu được truyền miệng qua các kỳ kết tập, sau mới ghi thành văn bản. Ngày nay có ba hệ chính: Tam tạng Pali, Hán tạng và Tạng tạng (Tây Tạng).

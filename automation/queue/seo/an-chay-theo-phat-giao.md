@@ -11,6 +11,8 @@ faq:
   - { q: "Ăn chay có lợi ích gì theo Phật giáo?", a: "Lợi ích chính là nuôi lòng từ bi, giảm góp phần vào việc giết hại, rèn tiết chế. Ngoài ra, chế độ ăn thực vật cân đối có lợi cho sức khoẻ và môi trường theo nhiều nghiên cứu, nhưng cần đủ đạm và vitamin B12." }
   - { q: "Ăn chay có giúp tiêu nghiệp không?", a: "Không nên hiểu ăn chay như nghi thức xoá nghiệp. Ăn chay là hành động thiện vì giảm khổ cho chúng sinh và nuôi tâm từ; giá trị của nó nằm ở đó, không ở việc đổi lấy phước." }
 draft: false
+heroImage: "/images/posts/an-chay-theo-phat-giao-hero-v1.webp"
+heroAlt: "Ăn chay theo Phật giáo: ăn chay trường, lợi ích, Phật có bắt ăn chay? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Trong kinh tạng Pali, **Đức Phật không bắt buộc ăn chay**: tăng sĩ khất thực nhận gì ăn nấy, chỉ không dùng thịt khi thấy, nghe hoặc nghi con vật bị giết vì mình. Kinh điển **Đại thừa** thì khuyến khích mạnh mẽ và giới Bồ-tát cấm ăn thịt; vì vậy Phật giáo Bắc tông Việt Nam, Trung Hoa theo truyền thống ăn chay. Dù theo truyền thống nào, ăn chay là cách thực hành **lòng từ bi**, không phải nghi lễ đổi lấy phước.

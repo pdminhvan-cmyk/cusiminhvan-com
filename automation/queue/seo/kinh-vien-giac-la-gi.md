@@ -10,6 +10,8 @@ faq:
   - { q: "Kinh Viên Giác có nguồn gốc từ Ấn Độ không?", a: "Kinh được cho là do Phật-đà-đa-la dịch ở Trung Hoa cuối thế kỷ VII, nhưng không còn bản tiếng Phạn. Nhiều học giả cho rằng kinh được biên soạn tại Trung Hoa; đây là vấn đề còn tranh luận." }
   - { q: "Hoa đốm trong hư không nghĩa là gì?", a: "Là ẩn dụ của kinh: người mắt bệnh thấy hoa đốm giữa trời, dù hư không vốn không có hoa. Vô minh cũng vậy — ta nhận lầm những gì không bền vững là cái tôi cố định." }
 draft: false
+heroImage: "/images/posts/kinh-vien-giac-la-gi-hero-v1.webp"
+heroAlt: "Kinh Viên Giác là gì? Nội dung 12 chương và ý nghĩa - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Kinh Viên Giác** (Đại Phương Quảng Viên Giác Tu-đa-la Liễu Nghĩa Kinh) là một kinh Đại thừa gồm 12 chương, mỗi chương là cuộc hỏi đáp giữa Đức Phật và một vị Bồ-tát về **tánh giác tròn đầy** (viên giác) vốn có trong mọi người và cách tu để nhận ra nó. Kinh nổi tiếng với những ẩn dụ như "hoa đốm trong hư không", "lấy huyễn tu huyễn" và được Thiền tông Trung Hoa, Việt Nam rất trân trọng.

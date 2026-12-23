@@ -11,6 +11,8 @@ faq:
   - { q: "Tỳ Lô Giá Na và Thích Ca có quan hệ gì?", a: "Theo thuyết Tam thân, Tỳ Lô Giá Na là Pháp thân, Lô Xá Na là Báo thân, Thích Ca Mâu Ni là Hóa thân. Ba thân là ba cách nói về một bản chất giác ngộ, không phải ba vị Phật khác nhau tranh vị trí." }
   - { q: "Có nên niệm danh hiệu Tỳ Lô Giá Na không?", a: "Có thể, nếu theo truyền thống có thực hành này. Điều quan trọng là hiểu niệm danh hiệu để nhớ đến trí tuệ chiếu khắp và giữ tâm sáng suốt, không phải cầu xin để được ban phát." }
 draft: false
+heroImage: "/images/posts/phat-ty-lo-gia-na-hero-v1.webp"
+heroAlt: "Phật Tỳ Lô Giá Na (Đại Nhật Như Lai) là ai? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Tỳ Lô Giá Na (Vairocana), còn gọi **Đại Nhật Như Lai**, là vị Phật tượng trưng cho **Pháp thân**: chân lý giác ngộ chiếu khắp như mặt trời. Ngài là trung tâm của kinh **Hoa Nghiêm** và của **Mật tông**, nổi tiếng với tượng Đại Phật ở chùa Tōdai-ji (Nara). Ngài **không phải** nhân vật lịch sử; theo thuyết [Tam thân](/tra-cuu/tam-than-phat/), Thích Ca là Hóa thân, Tỳ Lô Giá Na là Pháp thân của cùng một sự giác ngộ.

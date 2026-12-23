@@ -11,6 +11,8 @@ faq:
   - { q: "Có bài kệ của Angulimāla không?", a: "Có. Trong Trưởng Lão Tăng Kệ có các bài kệ được gán cho Angulimāla, người từng giết nhiều người rồi xuất gia và chuyển hóa. Nội dung nói về việc người từng lầm lạc vẫn có thể sống thiện." }
   - { q: "Có nên đọc hai tập kệ này khi mới học Phật?", a: "Nên đọc chọn lọc. Thơ ngắn, giàu cảm xúc, dễ đi vào lòng. Bạn có thể bắt đầu với các bài của Kisāgotamī, Paṭācārā, rồi tìm hiểu thêm bối cảnh qua chú giải." }
 draft: false
+heroImage: "/images/posts/truong-lao-tang-ke-hero-v1.webp"
+heroAlt: "Trưởng Lão Tăng Kệ và Trưởng Lão Ni Kệ: thơ của người giác ngộ - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Trưởng Lão Tăng Kệ** (Theragāthā) và **Trưởng Lão Ni Kệ** (Therīgāthā) là hai tập thơ thuộc Tiểu Bộ trong [Tam Tạng](/tra-cuu/tam-tang/) Pāli. Mỗi bài kệ được truyền là lời của một vị Tăng hoặc Ni đã giác ngộ, kể lại đời mình, nỗi khổ từng trải và niềm an lạc khi tâm được giải thoát. Đây là thơ của người thật, rất gần với người đọc hôm nay.

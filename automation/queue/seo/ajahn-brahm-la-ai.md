@@ -11,6 +11,8 @@ faq:
   - { q: "Ajahn Brahmali là ai?", a: "Ajahn Brahmali là một tỳ-kheo người Na Uy tu tại tu viện Bodhinyana, cùng giảng dạy với Ajahn Brahm. Ông được biết đến qua các bài giảng về kinh điển sơ kỳ và đồng tác giả một nghiên cứu về tính xác thực của các bản kinh Phật giáo sớm." }
   - { q: "Vì sao Ajahn Brahm bị loại khỏi hệ phái Wat Pah Pong?", a: "Năm 2009, tu viện của ông tổ chức lễ thọ giới tỳ-kheo-ni Theravāda. Hội đồng tăng già hệ phái Wat Pah Pong ở Thái Lan không chấp nhận việc này và tuyên bố tu viện Bodhinyana không còn thuộc hệ phái. Đây là vấn đề còn tranh luận trong Phật giáo Theravāda." }
 draft: false
+heroImage: "/images/posts/ajahn-brahm-la-ai-hero-v1.webp"
+heroAlt: "Ajahn Brahm là ai? Vị thầy của những câu chuyện thiền - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Ajahn Brahm** (tên thật Peter Betts, sinh 1951 tại London) là tỳ-kheo Theravāda người Anh, từng học vật lý lý thuyết ở Đại học Cambridge rồi xuất gia ở Thái Lan dưới sự hướng dẫn của **Ajahn Chah**. Ông là trụ trì tu viện Bodhinyana ở Tây Úc, nổi tiếng với cách giảng **hài hước, gần gũi** qua cuốn *Mở cửa trái tim*. Bài viết tóm lược tiểu sử, lời dạy chính và nhìn khách quan về tranh luận năm 2009.

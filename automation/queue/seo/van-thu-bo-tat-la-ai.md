@@ -11,6 +11,8 @@ faq:
   - { q: "Tâm chú Văn Thù là gì?", a: "Là câu Om A Ra Pa Ca Na Dhih, phổ biến trong Phật giáo Tây Tạng. Trì chú là phương pháp tập trung tâm và nhớ đến trí tuệ, không phải phép thuật làm thông minh tức thì." }
   - { q: "Văn Thù và Phổ Hiền khác nhau thế nào?", a: "Văn Thù tượng trưng trí tuệ, Phổ Hiền tượng trưng hạnh nguyện. Hai vị đứng hai bên Phật Thích Ca, nhắc rằng hiểu biết và thực hành phải đi đôi." }
 draft: false
+heroImage: "/images/posts/van-thu-bo-tat-la-ai-hero-v1.webp"
+heroAlt: "Văn Thù Bồ Tát là ai? Biểu tượng trí tuệ, cưỡi sư tử xanh - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Văn Thù Sư Lợi** (Mañjuśrī, "Diệu Cát Tường") là vị Bồ-tát tượng trưng cho **trí tuệ** trong Phật giáo Đại thừa. Ngài thường được tạc cưỡi sư tử xanh, tay phải cầm kiếm báu cắt đứt vô minh, tay trái cầm kinh Bát-nhã. Văn Thù cùng Phổ Hiền đứng hai bên Đức Phật Thích Ca, biểu trưng cho trí tuệ và hành động phải luôn đi cùng nhau.

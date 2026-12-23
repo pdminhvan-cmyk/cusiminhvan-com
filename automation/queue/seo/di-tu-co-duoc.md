@@ -11,6 +11,8 @@ faq:
   - { q: "Đi tu có được hút thuốc không?", a: "Luật tạng thời Phật không nói tới thuốc lá vì chưa có. Tuy nhiên đa số Giáo hội và tự viện hiện nay khuyến cáo hoặc cấm tu sĩ hút thuốc vì hại sức khỏe, gây nghiện và làm mất oai nghi." }
   - { q: "Đi tu có được miễn nghĩa vụ quân sự không?", a: "Quy định về hoãn, miễn nghĩa vụ quân sự do pháp luật hiện hành điều chỉnh và có thể thay đổi. Cần tra cứu văn bản pháp luật mới nhất hoặc hỏi cơ quan có thẩm quyền, không nên dựa vào lời truyền miệng." }
 draft: false
+heroImage: "/images/posts/di-tu-co-duoc-hero-v1.webp"
+heroAlt: "Đi tu có được lấy vợ, uống rượu, đi làm không? Giới luật nói gì - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Người **đi tu** (xuất gia, thọ giới Sa-di hay Tỳ-kheo) **không lấy vợ, không quan hệ tình dục, không uống rượu bia**, không giữ tiền cho riêng mình theo luật gốc, không làm nghề buôn bán kiếm lời. Việc ăn chay hay ăn mặn khác nhau giữa Bắc tông và Nam tông. Thuốc lá không có trong luật cổ nhưng nhiều tự viện cấm. Ai muốn sống đời gia đình có thể **xả giới, hoàn tục** một cách đàng hoàng.

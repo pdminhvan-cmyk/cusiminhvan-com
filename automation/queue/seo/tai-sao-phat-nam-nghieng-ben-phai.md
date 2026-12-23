@@ -11,6 +11,8 @@ faq:
   - { q: "Nằm nghiêng bên phải có tốt cho sức khỏe không?", a: "Có một số ý kiến y khoa cho rằng nằm nghiêng phải có thể giảm áp lực lên tim, nhưng người bị trào ngược dạ dày thường được khuyên nằm nghiêng trái. Kinh điển không nói về lợi ích sức khỏe; nên theo lời khuyên của bác sĩ." }
   - { q: "Đặt tượng Phật nằm trong nhà có kiêng kỵ gì không?", a: "Kinh điển không có quy định. Các kiêng kỵ về hướng đặt tượng nằm phần lớn là phong thủy dân gian. Điều cốt yếu là đặt nơi sạch sẽ, trang nghiêm, và nhìn tượng để nhớ lời dạy." }
 draft: false
+heroImage: "/images/posts/tai-sao-phat-nam-nghieng-ben-phai-hero-v1.webp"
+heroAlt: "Tại sao tượng Phật nằm nghiêng bên phải? Ý nghĩa tư thế nhập Niết-bàn - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Tượng Phật nằm luôn nghiêng bên phải vì kinh điển ghi Đức Phật nằm theo **tư thế sư tử** (sīhaseyyā): nghiêng phải, chân trái chồng lên chân phải, tâm giữ chánh niệm. Ngài nằm như thế khi nghỉ ngơi và trong giờ phút **nhập Niết-bàn** tại Kusinārā. Ý nghĩa của tượng không nằm ở phép màu, mà ở lời nhắc: sống tỉnh thức và đón nhận cái chết với tâm an nhiên.

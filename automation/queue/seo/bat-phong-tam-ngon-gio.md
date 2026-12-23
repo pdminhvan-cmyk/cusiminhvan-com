@@ -10,6 +10,8 @@ faq:
   - { q: "Bát phong xuy bất động nghĩa là gì?", a: "Nghĩa là tám ngọn gió thổi mà tâm không lay động. Câu này nổi tiếng qua giai thoại Tô Đông Pha và thiền sư Phật Ấn, thường được dùng để nhắc rằng nói thì dễ, giữ được tâm vững thật sự mới khó." }
   - { q: "Không bị bát phong lay động có phải là vô cảm không?", a: "Không. Người tu vẫn biết vui buồn, nhưng không để cảm xúc ấy kéo đi, không đánh mất mình vì lời khen hay sụp đổ vì lời chê. Đó là tâm xả, quân bình, không phải lạnh lùng." }
 draft: false
+heroImage: "/images/posts/bat-phong-tam-ngon-gio-hero-v1.webp"
+heroAlt: "Bát phong là gì? Tám ngọn gió đời và 'bát phong xuy bất động' - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Bát phong** (tám ngọn gió) là **tám pháp thế gian** mà ai sống trên đời cũng gặp: **được – mất, tiếng tốt – tiếng xấu, khen – chê, vui – khổ**. Chúng như gió, đến rồi đi, không do ta hoàn toàn kiểm soát. Câu **"bát phong xuy bất động"** nghĩa là gió thổi mà tâm không lay, tức **giữ được sự quân bình** trước thăng trầm. Đó không phải vô cảm, mà là **tâm xả** biết rõ mọi thứ vô thường.

@@ -11,6 +11,8 @@ faq:
   - { q: "Con cái sẽ theo đạo nào?", a: "Không có câu trả lời chung. Nhiều gia đình cho con tìm hiểu cả hai truyền thống và tự chọn khi lớn. Điều cần là cha mẹ thống nhất trước, tránh tranh giành niềm tin của con." }
   - { q: "Phật tử có được dự lễ ở nhà thờ không?", a: "Được, với tư cách tôn trọng người thân. Phật giáo đề cao sự tôn trọng các tôn giáo khác; tham dự không làm mất quy y của bạn." }
 draft: false
+heroImage: "/images/posts/phat-tu-ket-hon-khac-ton-giao-hero-v1.webp"
+heroAlt: "Phật tử yêu, kết hôn với người khác tôn giáo được không? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Phật giáo **không cấm** Phật tử yêu hay kết hôn với người theo đạo Chúa hoặc tôn giáo khác. Điều Phật giáo quan tâm là **đạo đức trong quan hệ**: chung thủy, trung thực, tôn trọng, không ép buộc. Khó khăn thường đến từ **gia đình hai bên** và **quy định của tôn giáo kia**, nên cần trao đổi sớm về lễ cưới, con cái, cúng giỗ. Bài này nhạy cảm: chúng tôi trình bày quan điểm Phật giáo và tôn trọng mọi tôn giáo.

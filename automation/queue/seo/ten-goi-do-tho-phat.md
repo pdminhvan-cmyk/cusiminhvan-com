@@ -11,6 +11,8 @@ faq:
   - { q: "Bàn thờ Phật ở nhà cần những gì?", a: "Chỉ cần một tượng hoặc ảnh Phật, đèn, lư hương, bình hoa và ly nước sạch. Đơn giản, sạch sẽ quan trọng hơn đầy đủ đồ đắt tiền." }
   - { q: "Có bắt buộc phải có đủ đồ thờ không?", a: "Không. Đồ thờ là phương tiện nhắc nhớ. Theo tinh thần kinh, cúng dường cao nhất là thực hành lời Phật dạy (pháp cúng dường)." }
 draft: false
+heroImage: "/images/posts/ten-goi-do-tho-phat-hero-v1.webp"
+heroAlt: "Bàn thờ Phật gọi là gì? Tên gọi đồ thờ trong chùa - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Bàn thờ Phật trong chùa thường gọi là **Phật điện, chánh điện, Phật đài**; ở nhà gọi là **bàn thờ Phật, Phật đường, Phật án**. Đồ thờ gồm tượng, đèn, hương, hoa, nước, quả, chuông mõ, mỗi món mang ý nghĩa biểu tượng. **Thất bảo** là bảy thứ quý kinh dùng để tả sự trang nghiêm. Tất cả là phương tiện nhắc nhớ [Tam Bảo](/tra-cuu/tam-bao/), không phải vật có phép thiêng.

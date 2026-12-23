@@ -11,6 +11,8 @@ faq:
   - { q: "Phật dạy gì để đối trị lòng đố kỵ?", a: "Pháp đối trị chính là tâm hỷ (muditā), vui với niềm vui của người khác, còn gọi là tùy hỷ. Bên cạnh đó là quán vô thường, biết đủ, và nhìn rõ đố kỵ làm khổ chính mình trước tiên." }
   - { q: "Cảm thấy đố kỵ có phải là người xấu?", a: "Không. Đố kỵ là một trạng thái tâm phổ biến, ai cũng có lúc gặp. Điều quan trọng là nhận ra nó, không nuôi dưỡng và không để nó biến thành lời nói, hành động làm hại người khác." }
 draft: false
+heroImage: "/images/posts/do-ky-ghen-ti-hero-v1.webp"
+heroAlt: "Đố kỵ, ghen tị là gì? Phật dạy tâm tùy hỷ để chuyển hóa - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Đố kỵ** là cảm giác khó chịu khi thấy người khác thành công, hạnh phúc. Phật giáo gọi là **tật đố** (issā), một trạng thái tâm bất thiện gần với sân. Pháp đối trị là **tâm hỷ** (muditā), tức **tùy hỷ**: vui với niềm vui của người khác. Đố kỵ làm khổ người mang nó trước tiên; nhận diện và chuyển hóa nó giúp lòng nhẹ hơn và quan hệ tốt hơn.

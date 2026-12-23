@@ -11,6 +11,8 @@ faq:
   - { q: "Đốt vàng mã có phải là Phật giáo không?", a: "Không. Đốt vàng mã là tục lệ dân gian có nguồn gốc từ tín ngưỡng Trung Hoa, không có trong kinh điển Phật giáo. Giáo hội Phật giáo Việt Nam nhiều lần khuyến khích hạn chế đốt vàng mã tại chùa." }
   - { q: "Niềm tin trong Phật giáo khác mê tín ở điểm nào?", a: "Niềm tin trong Phật giáo có cơ sở, có thể kiểm nghiệm và dẫn đến hành động lành. Mê tín là tin vào điều không có cơ sở, thường đi kèm sợ hãi, cầu xin, đổi chác và khiến ta bỏ quên trách nhiệm với hành động của mình." }
 draft: false
+heroImage: "/images/posts/phat-giao-co-me-tin-khong-hero-v1.webp"
+heroAlt: "Phật giáo có mê tín không? Phân biệt niềm tin và mê tín - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Giáo lý Phật giáo không mê tín.** Đức Phật dạy trong Kinh Kālāma: đừng tin chỉ vì truyền thống, kinh sách hay uy tín người nói; hãy tự kiểm nghiệm điều gì đem lại lợi ích và an lạc. Nhưng nhiều **tập tục dân gian** như đốt vàng mã, xem ngày, xin xăm đã hòa vào sinh hoạt chùa chiền. Phân biệt rõ giúp ta giữ được niềm tin có hiểu biết mà không rơi vào sợ hãi, cầu xin, đổi chác.

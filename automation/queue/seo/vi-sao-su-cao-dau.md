@@ -11,6 +11,8 @@ faq:
   - { q: "Tại sao nhà sư mang họ Thích?", a: "Từ thời ngài Đạo An (Trung Hoa, thế kỷ 4), người xuất gia Bắc tông lấy chữ Thích (từ Thích Ca) làm họ chung, thể hiện mọi người tu đều là con Phật, bỏ dòng họ thế gian. Truyền thống này được Phật giáo Việt Nam tiếp nối." }
   - { q: "Tại sao có nhà sư không mọc tóc?", a: "Không có chuyện người tu tự nhiên không mọc tóc. Tóc vẫn mọc bình thường; nhà sư trông như không có tóc vì cạo thường xuyên." }
 draft: false
+heroImage: "/images/posts/vi-sao-su-cao-dau-hero-v1.webp"
+heroAlt: "Vì sao nhà sư cạo đầu? Ý nghĩa xuống tóc - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Nhà sư **cạo đầu** (xuống tóc, thế phát) là dấu hiệu rời bỏ đời sống thế tục, **buông bỏ sự chăm chút vẻ ngoài**, kiêu mạn và ràng buộc. Truyền thống bắt nguồn từ việc Thái tử Tất-đạt-đa tự cắt tóc khi xuất gia. Theo luật, tóc không để dài quá hai tháng. Lễ **thế phát** là bước đầu của đời sống [xuất gia](/tra-cuu/xuat-gia/). Việc mang họ Thích thể hiện mọi người tu đều là con Phật.

@@ -11,6 +11,8 @@ faq:
   - { q: "Phật dạy gì về duyên gặp gỡ?", a: "Phật dạy các pháp do duyên sinh: gặp ai, thân với ai phụ thuộc nhiều điều kiện, trong đó có hành động và lựa chọn của ta hiện tại. Kinh khuyên gần bạn lành, tránh bạn ác." }
   - { q: "Làm sao biết một câu có phải lời Phật?", a: "Tìm nguồn kinh cụ thể: tên kinh, bộ kinh, số kinh. Câu đẹp quá, giống văn ngôn tình, không ghi nguồn thì nên nghi ngờ." }
 draft: false
+heroImage: "/images/posts/kiep-truoc-ngoai-dau-500-lan-hero-v1.webp"
+heroAlt: "'Kiếp trước 500 lần ngoái đầu': có phải lời Phật dạy? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Câu "**kiếp trước 500 lần ngoái đầu nhìn lại mới đổi được một lần lướt qua kiếp này**" **không có trong kinh Phật**; nó lan truyền từ văn chương mạng tiếng Trung. Ý tưởng **gặp gỡ có nhân duyên** thì gần Phật giáo, nhưng con số và cách quy đổi là **văn chương, không phải giáo lý**. Câu "kiếp trước ta tổn thương người" cũng **không có nguyên văn**. Hãy kiểm nguồn trước khi chia sẻ.

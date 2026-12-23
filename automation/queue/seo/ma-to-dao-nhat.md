@@ -11,6 +11,8 @@ faq:
   - { q: "Câu chuyện mài ngói làm gương là gì?", a: "Khi Mã Tổ ngồi thiền miệt mài để thành Phật, thầy Hoài Nhượng lấy viên ngói mài trước mặt. Ngài hỏi mài làm gì, thầy nói mài làm gương. Ngài hỏi mài ngói sao thành gương, thầy hỏi lại ngồi thiền sao thành Phật. Ý nói đừng chấp vào hình thức ngồi." }
   - { q: "Mã Tổ ảnh hưởng đến Thiền Việt Nam thế nào?", a: "Dòng Thiền Vô Ngôn Thông ở Việt Nam được truyền từ Bách Trượng Hoài Hải, đệ tử Mã Tổ. Vì vậy Thiền Việt có mối liên hệ trực tiếp với tông phong của Ngài." }
 draft: false
+heroImage: "/images/posts/ma-to-dao-nhat-hero-v1.webp"
+heroAlt: "Mã Tổ Đạo Nhất là ai? 'Tâm bình thường là đạo' - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Mã Tổ Đạo Nhất** (709–788) là một trong những thiền sư có ảnh hưởng lớn nhất lịch sử Thiền Trung Hoa, thầy của **hơn 130 vị đạo sư** theo truyền thống. Ngài nổi tiếng với hai câu **"tức tâm tức Phật"** và **"tâm bình thường là đạo"**, cùng lối dạy bất ngờ như quát, đánh, vặn mũi học trò. Thiền Việt Nam qua dòng Vô Ngôn Thông cũng bắt nguồn từ hệ phái của Ngài.

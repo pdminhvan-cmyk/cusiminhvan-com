@@ -11,6 +11,8 @@ faq:
   - { q: "Tại sao tụng kinh 49 ngày?", a: "Theo quan niệm Bắc tông, 49 ngày là giai đoạn 'trung ấm' trước khi tái sinh. Về mặt tâm lý và văn hóa, 49 ngày cũng là thời gian để gia đình cùng nhau tưởng nhớ, nguôi ngoai nỗi đau mất mát." }
   - { q: "Không mời thầy, gia đình tự tụng được không?", a: "Được. Điều quan trọng là lòng thành và sự hiểu biết của người tụng. Tự tụng còn giúp con cháu gần nhau, cùng nhớ về người đã mất." }
 draft: false
+heroImage: "/images/posts/cach-tung-kinh-cau-sieu-tai-nha-hero-v1.webp"
+heroAlt: "Cách tụng kinh cầu siêu tại nhà cho người đã mất - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tụng kinh cầu siêu tại nhà** là cách gia đình tưởng nhớ người đã mất bằng việc tụng kinh A Di Đà hoặc Địa Tạng, niệm Phật và hồi hướng. Chữ "siêu" nghĩa là vượt lên: truyền thống tin rằng thiện ý và việc lành của người sống có thể trợ duyên cho người đã khuất. Ở tầng chắc chắn quan sát được, nghi lễ giúp người sống **làm lành nỗi đau**, nhớ ơn, và tự nhắc mình sống tốt hơn.

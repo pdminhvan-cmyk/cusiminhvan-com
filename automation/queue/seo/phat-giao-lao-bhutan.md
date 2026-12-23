@@ -10,6 +10,8 @@ faq:
   - { q: "Phật giáo Bhutan khác Phật giáo Việt Nam thế nào?", a: "Bhutan theo Kim Cương thừa (Mật tông) truyền thống Tây Tạng, chủ yếu dòng Drukpa Kagyu, với các nghi lễ, mạn-đà-la, mặt nạ Tsechu. Phật giáo Việt Nam chủ yếu là Bắc tông Thiền – Tịnh độ, kèm Nam tông và Khất sĩ." }
   - { q: "Bhutan có phải quốc gia Phật giáo không?", a: "Phật giáo Kim Cương thừa có vị trí đặc biệt trong hiến pháp Bhutan như di sản tinh thần của đất nước, khoảng ba phần tư dân số theo Phật giáo. Phần còn lại chủ yếu theo Ấn Độ giáo." }
 draft: false
+heroImage: "/images/posts/phat-giao-lao-bhutan-hero-v1.webp"
+heroAlt: "Phật giáo Lào và Bhutan: hai quốc gia Phật giáo ít được biết - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Lào** và **Bhutan** là hai quốc gia nhỏ nơi Phật giáo thấm sâu vào đời sống. **Lào** theo **Nam tông** (Theravāda), nổi bật với tháp **That Luang** và cảnh **khất thực** mỗi sáng ở Luang Prabang. **Bhutan** theo **Kim Cương thừa** truyền thống Tây Tạng, gắn với **Đức Liên Hoa Sinh** và triết lý **Tổng hạnh phúc quốc gia**. Hai nơi cho thấy hai gương mặt rất khác nhau của đạo Phật.

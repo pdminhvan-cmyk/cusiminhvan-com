@@ -11,6 +11,8 @@ faq:
   - { q: "Huyền Trang có ý nghĩa gì với Bát Nhã Tâm Kinh?", a: "Bản Bát Nhã Tâm Kinh phổ biến nhất ở Đông Á, kể cả Việt Nam, là bản Hán dịch do Huyền Trang (T251). Nhờ vậy bài kinh ngắn này được tụng hằng ngày ở các chùa." }
   - { q: "Huyền Trang dịch bao nhiêu bộ kinh?", a: "Theo truyền thống, Ngài cùng dịch trường dịch được 75 bộ, khoảng 1.335 quyển, trong đó có bộ Đại Bát Nhã 600 quyển và nhiều luận Duy thức." }
 draft: false
+heroImage: "/images/posts/huyen-trang-la-ai-hero-v1.webp"
+heroAlt: "Ngài Huyền Trang là ai? Đường Tăng thật ngoài Tây Du Ký - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Huyền Trang** (602–664) là cao tăng đời Đường đã **một mình vượt sa mạc, núi tuyết sang Ấn Độ** tìm kinh, học tại đại học **Nalanda**, rồi trở về với hơn 600 bộ kinh luận. Ngài dịch 75 bộ, trong đó có **Bát Nhã Tâm Kinh** bản phổ biến nhất, và viết **Đại Đường Tây Vực Ký**, tư liệu quý về Ấn Độ cổ. Đường Tăng trong Tây Du Ký chỉ là nhân vật tiểu thuyết lấy cảm hứng từ Ngài.

@@ -10,6 +10,8 @@ faq:
   - { q: "Vì sao Đức Phật chọn ngồi dưới gốc cây?", a: "Thời ấy, các nhà tu khổ hạnh Ấn Độ thường sống và thiền trong rừng, dưới gốc cây. Kinh Trung Bộ kể Bồ-tát thấy vùng Uruvelā có rừng mát, sông trong, làng khất thực gần, là nơi thích hợp để tinh tấn. Gốc cây cho bóng mát, yên tĩnh, đơn giản." }
   - { q: "Trồng cây bồ đề trong nhà có mang lại may mắn không?", a: "Cây bồ đề là biểu tượng nhắc nhớ sự giác ngộ, không có sức mạnh đem lại may mắn. Cây có rễ lớn, dễ làm hỏng móng nhà, nên nếu trồng cần chọn chỗ rộng. Giá trị thật là điều cây nhắc ta: sự tỉnh thức đến từ nỗ lực tu tập." }
 draft: false
+heroImage: "/images/posts/vi-sao-phat-thanh-dao-duoi-cay-bo-de-hero-v1.webp"
+heroAlt: "Vì sao Đức Phật ngồi thiền dưới cây bồ đề để thành đạo? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Đức Phật ngồi dưới **cây bồ đề** vì thời ấy các nhà tu Ấn Độ quen thiền trong rừng, dưới gốc cây; vùng Uruvelā có rừng mát, sông trong, gần làng khất thực. Cây vốn tên là assattha (Ficus religiosa), chỉ được gọi là "bồ đề", nghĩa là giác ngộ, sau khi Ngài thành đạo. Cây được tôn kính như biểu tượng nhắc nhở sự tỉnh thức, không phải vật linh thiêng ban phúc.

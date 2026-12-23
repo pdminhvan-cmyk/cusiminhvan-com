@@ -11,6 +11,8 @@ faq:
   - { q: "Ai dịch Kinh Tiểu Bộ sang tiếng Việt?", a: "Hòa thượng Thích Minh Châu dịch nhiều tập Tiểu Bộ. Sau này nhóm của Tỳ khưu Indacanda dịch trọn bộ Tam Tạng song ngữ, bao gồm Tiểu Bộ." }
   - { q: "Người mới nên đọc tập nào trước?", a: "Nên bắt đầu với Kinh Pháp Cú (ngắn, dễ nhớ), rồi Kinh Tập và Phật Tự Thuyết. Các tập như Vô Ngại Giải Đạo, Nghĩa Thích mang tính chú giải, phù hợp khi đã có nền tảng." }
 draft: false
+heroImage: "/images/posts/kinh-tieu-bo-hero-v1.webp"
+heroAlt: "Kinh Tiểu Bộ là gì? Pháp Cú, Kinh Tập, Bổn Sanh trong một tạng - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Kinh Tiểu Bộ** (Khuddaka Nikāya) là bộ thứ năm của Tạng Kinh Pāli, tập hợp **15–18 tác phẩm** đa dạng: từ những câu kệ ngắn như **Pháp Cú**, **Kinh Tập**, đến truyện tiền thân **Bổn Sanh**, thơ của các vị thánh tăng, thánh ni. "Tiểu" là vì từng phần ngắn, nhưng đây lại là bộ dày nhất. Đây là cửa ngõ dễ đi vào nhất cho người mới đọc kinh.

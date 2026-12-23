@@ -10,6 +10,8 @@ faq:
   - { q: "Phật giáo Won là gì?", a: "Won Buddhism (Viên Phật giáo) là một tôn giáo mới do Sotaesan thành lập năm 1916 ở Hàn Quốc, lấy hình tròn (Il-Won) làm biểu tượng chân lý, đề cao Phật giáo trong đời sống thường ngày. Đây là phong trào độc lập, không thuộc tông Tào Khê." }
   - { q: "Templestay là gì?", a: "Là chương trình ở lại chùa một đến vài ngày dành cho người tại gia và du khách, gồm tọa thiền, lễ lạy, ăn bát theo nghi thức (baru gongyang), trò chuyện với sư. Chương trình được nhiều chùa Hàn Quốc tổ chức từ năm 2002." }
 draft: false
+heroImage: "/images/posts/phat-giao-han-quoc-hero-v1.webp"
+heroAlt: "Phật giáo Hàn Quốc: Thiền Tào Khê và đời sống chùa - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Phật giáo Hàn Quốc** du nhập bán đảo Triều Tiên từ **thế kỷ 4**, từng là quốc giáo thời **Tân La và Cao Ly**, bị đàn áp thời **Triều Tiên (Joseon)** rồi phục hưng ở thời hiện đại. Tông lớn nhất là **Tào Khê** với thiền **thoại đầu**, nổi bật với **an cư kiết hạ nghiêm khắc** và chương trình **templestay**. Phật giáo Hàn mang tinh thần **dung hợp Thiền và Giáo**, đồng thời rất năng động trong xã hội hiện đại.

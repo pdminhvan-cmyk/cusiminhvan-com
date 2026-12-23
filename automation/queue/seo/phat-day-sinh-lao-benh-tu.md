@@ -11,6 +11,8 @@ faq:
   - { q: "Đối diện sinh lão bệnh tử thế nào cho bớt sợ?", a: "Quán năm điều nên thường quán, sống chánh niệm, chăm sóc sức khỏe hợp lý, chuẩn bị thực tế cho tuổi già và nói chuyện cởi mở với người thân. Nếu lo âu về cái chết quá mức, nên tìm hỗ trợ chuyên môn." }
   - { q: "Đạo Phật có bi quan không khi nói đời là khổ?", a: "Không. Tứ diệu đế có cả con đường diệt khổ. Phật giáo giống người thầy thuốc: chẩn đúng bệnh để chữa, không phải để than." }
 draft: false
+heroImage: "/images/posts/phat-day-sinh-lao-benh-tu-hero-v1.webp"
+heroAlt: "Phật dạy về sinh lão bệnh tử: đối diện thay vì né tránh - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Sinh, lão, bệnh, tử** là bốn sự thật mọi người đều trải qua; Đức Phật xếp vào **[khổ đế](/tra-cuu/kho/)** để ta **nhìn thẳng thay vì né tránh**. "Thân xác chỉ là tạm" nghĩa là thân **vô thường**, không phải đáng ghét. Phật dạy năm điều nên thường quán và con đường **sống chánh niệm, tử tế**. Lo âu về cái chết quá mức là vấn đề tâm lý thật, nên tìm hỗ trợ chuyên môn.

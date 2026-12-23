@@ -11,6 +11,8 @@ faq:
   - { q: "Phật giáo Hòa Hảo có phải là đạo Phật không?", a: "Hòa Hảo tự nhận là theo đạo Phật và kế thừa Bửu Sơn Kỳ Hương, nhưng về mặt tổ chức là một tôn giáo độc lập, không thuộc Giáo hội Phật giáo Việt Nam. Có thể xem là một hình thức Phật giáo cư sĩ mang đặc sắc Nam Bộ." }
   - { q: "Giáo lý Tứ Ân của Hòa Hảo là gì?", a: "Tứ Ân là bốn ơn cần đền đáp: ơn tổ tiên cha mẹ, ơn đất nước, ơn Tam Bảo, ơn đồng bào và nhân loại. Tứ Ân có nguồn từ kinh Đại thừa và được Bửu Sơn Kỳ Hương phổ biến." }
 draft: false
+heroImage: "/images/posts/phat-giao-hoa-hao-hero-v1.webp"
+heroAlt: "Phật giáo Hòa Hảo là gì? Khác Phật giáo truyền thống thế nào - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Phật giáo Hòa Hảo** là một tôn giáo nội sinh của Việt Nam do ông **Huỳnh Phú Sổ** khai lập năm **1939** tại làng Hòa Hảo, An Giang. Đạo lấy giáo lý nhà Phật làm nền, nhấn mạnh **tu tại gia**, **Học Phật – Tu Nhân**, thực hành **Tứ Ân**. Tín đồ thờ **trần dâu** thay cho tượng, cúng hoa và nước sạch. Về tổ chức, Hòa Hảo là tôn giáo độc lập, không thuộc Giáo hội Phật giáo Việt Nam.

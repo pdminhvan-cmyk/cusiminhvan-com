@@ -11,6 +11,8 @@ faq:
   - { q: "Đạo Phật đóng góp gì cho dân tộc Việt?", a: "Góp phần vào giáo dục (chùa là nơi học chữ), văn học (thơ thiền Lý Trần), kiến trúc (chùa Một Cột, tháp Phổ Minh), đạo đức xã hội và tinh thần đoàn kết, nhân ái." }
   - { q: "Phật giáo Việt Nam khác gì Phật giáo Trung Quốc?", a: "Phật giáo Việt chịu ảnh hưởng Đại thừa Trung Hoa nhưng sớm có yếu tố Ấn Độ qua đường biển, có Thiền phái Trúc Lâm riêng, và hòa quyện mạnh với tín ngưỡng dân gian. Miền Nam còn có Phật giáo Nam tông Khmer." }
 draft: false
+heroImage: "/images/posts/phat-giao-viet-nam-vi-sao-gan-bo-hero-v1.webp"
+heroAlt: "Vì sao Phật giáo gắn bó với người Việt? Từ Luy Lâu đến Trúc Lâm - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Phật giáo đã có mặt ở Việt Nam gần **2.000 năm**, từ trung tâm **Luy Lâu** (Bắc Ninh) thế kỷ 2, qua các thiền sư thời Lý, đến **Thiền phái Trúc Lâm** thời Trần do người Việt sáng lập. Phật giáo gắn bó với người Việt vì **phù hợp văn hóa làng xã**, **dung hợp tín ngưỡng bản địa**, **đồng hành với lịch sử giữ nước**, và vì những giá trị từ bi, hiếu đạo gần gũi với đời sống gia đình.

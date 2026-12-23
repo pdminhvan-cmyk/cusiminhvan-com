@@ -11,6 +11,8 @@ faq:
   - { q: "Người tại gia tham gia lễ Kathina thế nào?", a: "Có thể góp vải, y, vật dụng cần thiết cho chư tăng, tham gia rước y, nghe pháp và cùng chùa sinh hoạt. Đây là dịp thực tập bố thí và tri ân người tu, không phải để cầu tài lộc." }
   - { q: "Lễ dâng y Kathina của người Khmer có gì đặc biệt?", a: "Người Khmer Nam Bộ tổ chức rất trang trọng, có rước y quanh chánh điện, dàn nhạc ngũ âm, múa truyền thống, cả phum sóc cùng góp sức. Lễ là dịp đoàn kết cộng đồng quan trọng sau mùa vụ." }
 draft: false
+heroImage: "/images/posts/le-dang-y-kathina-hero-v1.webp"
+heroAlt: "Lễ dâng y Kathina là gì? Nguồn gốc, thời gian, ý nghĩa - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Lễ dâng y Kathina** là lễ **cúng dường y (vải may áo) cho chư tăng** sau **ba tháng an cư mùa mưa**, tổ chức trong khoảng **từ 16 tháng 9 đến rằm tháng 10 âm lịch**. Lễ có nguồn gốc từ thời Đức Phật, đặc biệt phổ biến ở **Phật giáo Nam tông** và **người Khmer Nam Bộ**. Ý nghĩa: **tri ân người tu**, thực tập **bố thí**, nuôi **tinh thần hòa hợp** giữa tăng và cư sĩ.

@@ -11,6 +11,8 @@ faq:
   - { q: "Phật tử tại gia ăn thịt chó có phạm giới không?", a: "Năm giới cấm sát sinh chứ không liệt kê loại thịt. Tuy nhiên tự tay giết hoặc sai người giết chó là phạm giới sát. Ngoài ra, việc buôn bán thịt chó thường gắn với bắt trộm, hành hạ, nên người Phật tử được khuyên tránh xa." }
   - { q: "Ăn thịt chó có bị xui không?", a: "Không có cơ sở cho niềm tin ăn thịt chó gây xui hay giải xui. Đạo Phật nhìn chuyện này từ lòng từ và nhân quả của việc giết hại, không phải từ điềm lành dữ." }
 draft: false
+heroImage: "/images/posts/dao-phat-an-thit-cho-hero-v1.webp"
+heroAlt: "Tại sao đạo Phật không ăn thịt chó? Giới luật và lòng từ - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Luật tạng cấm tỳ-kheo dùng **mười loại thịt**, trong đó có **thịt chó**, với lý do người đời ghê sợ, chê trách. Với Phật tử tại gia, năm giới không liệt kê loại thịt, nhưng **giới không sát sinh** và **lòng từ** khiến việc giết, ăn thịt chó bị xem là đi ngược đạo lý, nhất là khi chó là bạn đồng hành trung thành của con người. Đây là vấn đề đạo đức, **không phải chuyện xui hay hên**.

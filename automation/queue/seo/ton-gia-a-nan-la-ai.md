@@ -11,6 +11,8 @@ faq:
   - { q: "A-nan chứng quả A-la-hán khi nào?", a: "Truyền thống kể rằng ông chứng quả ngay trước lần kết tập thứ nhất, sau khi Đức Phật nhập Niết-bàn, nhờ nỗ lực thiền tập suốt một đêm." }
   - { q: "Vì sao A-nan được nhắc đến trong việc thành lập ni đoàn?", a: "Kinh Luật kể ông đã thưa thỉnh Đức Phật cho phép bà Ma-ha-ba-xà-ba-đề và các phụ nữ xuất gia. Chi tiết lịch sử của sự kiện này vẫn được học giả bàn luận." }
 draft: false
+heroImage: "/images/posts/ton-gia-a-nan-la-ai-hero-v1.webp"
+heroAlt: "Tôn giả A-nan là ai? Thị giả và người ghi nhớ lời Phật - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tôn giả A-nan** (Pāḷi *Ānanda*, "niềm hoan hỷ") là em họ và thị giả gần 25 năm của Đức Phật, được tôn là "đa văn đệ nhất" vì nghe và nhớ nhiều lời dạy nhất. Truyền thống kể ông đã tụng lại kinh tạng ở lần kết tập thứ nhất, nên hầu hết kinh mở đầu bằng câu "Tôi nghe như vầy". A-nan là hình ảnh của lòng tận tụy, trí nhớ và sự gần gũi rất con người.

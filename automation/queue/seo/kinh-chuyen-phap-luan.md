@@ -11,6 +11,8 @@ faq:
   - { q: "Năm vị đầu tiên nghe kinh là ai?", a: "Là năm vị tu khổ hạnh từng tu chung với Bồ-tát Tất-đạt-đa, đứng đầu là Kiều-trần-như (Koṇḍañña). Theo kinh, Kiều-trần-như là người đầu tiên thấy Pháp ngay khi nghe bài giảng này." }
   - { q: "Người tại gia đọc kinh này để làm gì?", a: "Để nắm khung sườn của toàn bộ đạo Phật: tránh hai cực đoan, nhìn rõ khổ và nguyên nhân của khổ, biết khổ có thể chấm dứt và biết con đường tám chi phần để thực hành hằng ngày." }
 draft: false
+heroImage: "/images/posts/kinh-chuyen-phap-luan-hero-v1.webp"
+heroAlt: "Kinh Chuyển Pháp Luân là gì? Bài pháp đầu tiên của Đức Phật - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Kinh Chuyển Pháp Luân** là bài giảng đầu tiên của Đức Phật sau khi giác ngộ, nói cho năm vị tu sĩ tại vườn Lộc Uyển gần Ba-la-nại. Kinh nêu **trung đạo** (tránh hưởng thụ dục lạc và tránh tự hành xác), rồi trình bày **Tứ diệu đế** và **Bát chánh đạo**. Có thể xem đây là "bản tóm tắt" của toàn bộ giáo pháp: chẩn đoán vấn đề, tìm nguyên nhân, xác nhận có lối ra và chỉ cách đi.

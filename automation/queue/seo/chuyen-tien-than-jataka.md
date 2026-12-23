@@ -11,6 +11,8 @@ faq:
   - { q: "Tiền thân của Đức Phật Thích Ca là ai?", a: "Trong các chuyện, Bồ Tát (Đức Phật kiếp trước) có khi là vua, thương nhân, người nghèo, có khi là con nai, con khỉ, con thỏ, con voi. Kiếp gần nhất trước khi đản sinh là Thái tử Vessantara, rồi sinh lên cõi trời Đâu Suất." }
   - { q: "Trẻ em có nên đọc chuyện tiền thân không?", a: "Có, nhiều chuyện rất phù hợp để dạy trẻ lòng tốt, trung thực, biết ơn. Một vài chuyện có tình tiết hy sinh khắc nghiệt nên người lớn cần giải thích ý nghĩa biểu tượng." }
 draft: false
+heroImage: "/images/posts/chuyen-tien-than-jataka-hero-v1.webp"
+heroAlt: "Chuyện tiền thân (Jātaka) là gì? 547 kiếp trước của Đức Phật - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Chuyện tiền thân (Jātaka)** là tập hợp 547 câu chuyện kể về các kiếp trước của Đức Phật khi Ngài còn là Bồ Tát, nằm trong Tiểu Bộ kinh Pali. Mỗi chuyện minh họa một đức tính như bố thí, nhẫn nhục, trí tuệ, thuộc mười [ba-la-mật](/tra-cuu/ba-la-mat/). Nhiều chuyện có gốc từ truyện dân gian Ấn Độ. Nên đọc như truyện giáo dục đạo đức, hiểu ý nghĩa biểu tượng thay vì tranh cãi thật hay không.

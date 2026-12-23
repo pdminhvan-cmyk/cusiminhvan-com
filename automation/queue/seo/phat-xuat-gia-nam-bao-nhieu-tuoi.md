@@ -11,6 +11,8 @@ faq:
   - { q: "Vì sao Thái tử Tất-đạt-đa đi tu?", a: "Theo truyền thống, Ngài thấy bốn cảnh: người già, người bệnh, người chết và một vị tu sĩ, từ đó nhận ra mọi người đều phải chịu già, bệnh, chết, và quyết tâm tìm con đường thoát khổ." }
   - { q: "Ngày Phật xuất gia là ngày nào?", a: "Phật giáo Bắc tông kỷ niệm vào mùng 8 tháng 2 âm lịch. Nam tông kỷ niệm vào rằm tháng 6 âm lịch (trăng tròn tháng Āsāḷha)." }
 draft: false
+heroImage: "/images/posts/phat-xuat-gia-nam-bao-nhieu-tuoi-hero-v1.webp"
+heroAlt: "Đức Phật xuất gia năm bao nhiêu tuổi? Đêm rời hoàng cung - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Theo kinh, Thái tử **Tất-đạt-đa xuất gia năm 29 tuổi**, tu tập khoảng **6 năm** và **thành đạo năm 35 tuổi**, rồi giảng pháp **45 năm**, nhập Niết-bàn năm **80 tuổi**. Lý do xuất gia, theo truyền thống, là sau khi thấy **bốn cảnh**: già, bệnh, chết và một vị tu sĩ thanh thản. Bắc tông kỷ niệm ngày xuất gia vào **mùng 8 tháng 2 âm lịch**.

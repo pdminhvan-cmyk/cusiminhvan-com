@@ -11,6 +11,8 @@ faq:
   - { q: "Thờ Mẫu trong chùa có đúng giáo lý Phật giáo không?", a: "Thờ Mẫu là tín ngưỡng dân gian bản địa (Đạo Mẫu), không thuộc giáo lý Phật giáo. Việc điện Mẫu có mặt trong chùa là kết quả của quá trình dung hợp văn hóa lâu đời. Người học Phật nên tôn trọng tín ngưỡng ấy nhưng phân biệt rõ với lời Phật dạy." }
   - { q: "Đến chùa có cần lễ Đức Ông trước không?", a: "Nhiều nơi có thói quen chào ban Đức Ông trước vì ngài là vị giữ chùa, như phép lịch sự chào chủ nhà. Đây là tập quán văn hóa, không phải quy định giáo lý, và không có điều cấm kỵ nào nếu bạn không làm." }
 draft: false
+heroImage: "/images/posts/tien-phat-hau-thanh-hero-v1.webp"
+heroAlt: "Tiền Phật hậu Thánh là gì? Vì sao chùa Việt thờ Đức Ông, Thánh Mẫu - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tiền Phật hậu Thánh** là kiểu chùa Việt có **điện Phật phía trước** và **điện thờ Thánh phía sau** hoặc bên cạnh: Đức Thánh Trần, Thánh Mẫu, thần linh làng. Trong chùa còn có ban **Đức Ông**, thường được hiểu là trưởng giả **Cấp Cô Độc**, vị hộ trì chùa. Đây là dấu ấn của sự **dung hợp văn hóa**, cần tôn trọng nhưng phân biệt với giáo lý Phật giáo.

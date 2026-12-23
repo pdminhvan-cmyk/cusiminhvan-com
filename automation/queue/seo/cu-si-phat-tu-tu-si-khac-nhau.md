@@ -11,6 +11,8 @@ faq:
   - { q: "Quy y khác xuất gia thế nào?", a: "Quy y là nương tựa Phật, Pháp, Tăng và thường thọ năm giới; người quy y vẫn sống bình thường tại gia. Xuất gia là rời đời sống gia đình để vào tăng đoàn, cạo tóc, thọ giới sa-di rồi tỳ-kheo, sống theo giới luật nhà chùa." }
   - { q: "Cư sĩ có thể giác ngộ không?", a: "Kinh điển ghi nhận nhiều cư sĩ chứng quả thánh như ông Cấp Cô Độc, bà Tỳ Xá Khư. Đời sống xuất gia thuận lợi hơn cho tu tập chuyên sâu, nhưng con đường không đóng lại với người tại gia." }
 draft: false
+heroImage: "/images/posts/cu-si-phat-tu-tu-si-khac-nhau-hero-v1.webp"
+heroAlt: "Cư sĩ, Phật tử, tu sĩ khác nhau thế nào? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Phật tử** là từ chung chỉ người theo đạo Phật. **Cư sĩ** là Phật tử **tại gia**: có gia đình, công việc, thường đã [quy y Tam Bảo](/tra-cuu/tam-quy-y/) và giữ năm giới. **Tu sĩ** là người **xuất gia**: sa-di, tỳ-kheo, sa-di-ni, tỳ-kheo-ni, sống trong tăng đoàn theo giới luật. Quy y không bắt buộc xuất gia. Cả hai con đường đều có giá trị và bổ sung cho nhau.

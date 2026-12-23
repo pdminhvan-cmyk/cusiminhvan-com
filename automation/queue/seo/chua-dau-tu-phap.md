@@ -11,6 +11,8 @@ faq:
   - { q: "Tứ Pháp gồm những vị nào?", a: "Gồm Pháp Vân (mây) thờ ở chùa Dâu, Pháp Vũ (mưa) ở chùa Đậu, Pháp Lôi (sấm) ở chùa Tướng và Pháp Điện (chớp) ở chùa Dàn, đều quanh vùng Thuận Thành." }
   - { q: "Đi chùa Dâu cầu gì?", a: "Xưa người nông dân cầu mưa thuận gió hòa. Ngày nay có thể đến chùa để tìm hiểu lịch sử Phật giáo Việt và nguyện sống thuận hòa với thiên nhiên, với mọi người." }
 draft: false
+heroImage: "/images/posts/chua-dau-tu-phap-hero-v1.webp"
+heroAlt: "Chùa Dâu và Tứ Pháp: trung tâm Phật giáo đầu tiên của Việt Nam - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Chùa Dâu** (Pháp Vân tự, Diên Ứng tự) ở Thuận Thành, Bắc Ninh nằm ở vùng **Luy Lâu**, trung tâm Phật giáo sớm nhất của Việt Nam từ khoảng thế kỷ 2-3. Chùa gắn với tích **Man Nương** và hệ thống **Tứ Pháp** (Mây, Mưa, Sấm, Chớp): sự gặp gỡ giữa Phật giáo và tín ngưỡng nông nghiệp bản địa. Tháp Hòa Phong thời Trần là dấu tích kiến trúc nổi bật.

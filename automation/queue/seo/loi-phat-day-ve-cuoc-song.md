@@ -11,6 +11,8 @@ faq:
   - { q: "Phật dạy gì về vô thường?", a: "Pháp Cú 277: 'Tất cả hành vô thường / Với Tuệ, quán thấy vậy / Đau khổ được nhàm chán'. Thấy rõ mọi thứ đều thay đổi giúp ta bớt bám víu, từ đó bớt khổ." }
   - { q: "Câu 'Chú Đại Bi lời Phật dạy' có đúng không?", a: "Chú Đại Bi là thần chú thuộc truyền thống Mật giáo Bắc tông, không phải một câu lời dạy về cách sống. Xem bài riêng về Chú Đại Bi để hiểu nguồn gốc và ý nghĩa." }
 draft: false
+heroImage: "/images/posts/loi-phat-day-ve-cuoc-song-hero-v1.webp"
+heroAlt: "Lời Phật dạy về cuộc sống: những câu kinh có nguồn rõ ràng - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Trên mạng có rất nhiều câu được gắn nhãn "lời Phật dạy" nhưng không rõ nguồn. Bài này chọn những lời dạy về cuộc sống **có trong kinh điển**, chủ yếu từ **Kinh Pháp Cú** và **Kinh Trung Bộ** (bản Việt HT. Thích Minh Châu), mỗi câu ghi rõ số hiệu và kèm lời giải thích ngắn: về tâm, về giận dữ, về vô thường, về biết đủ, về tự lực và về cách sống tử tế.

@@ -10,6 +10,8 @@ faq:
   - { q: "Phật giáo Myanmar có gì đặc biệt?", a: "Myanmar rất mạnh về Vi Diệu Pháp (Abhidhamma), tổ chức Đại hội kết tập lần thứ 6 (1954–1956), và là cái nôi của phong trào thiền minh sát hiện đại với các thiền sư Ledi, Mahasi, U Ba Khin." }
   - { q: "Du học Phật giáo ở Sri Lanka, Myanmar thế nào?", a: "Từ thế kỷ 20, nhiều tăng ni Việt Nam đã du học Phật học tại Sri Lanka và Myanmar, góp phần đưa kinh điển Pali, Vi Diệu Pháp và thiền minh sát về Việt Nam." }
 draft: false
+heroImage: "/images/posts/phat-giao-sri-lanka-myanmar-hero-v1.webp"
+heroAlt: "Phật giáo Sri Lanka và Myanmar: cái nôi Theravāda - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Sri Lanka** và **Myanmar** là hai trung tâm lớn của **Phật giáo Theravāda**. Sri Lanka nhận Phật giáo từ **thế kỷ 3 TCN** qua ngài **Mahinda**, là nơi **Tam tạng Pali được ghi thành văn** lần đầu. Myanmar nổi tiếng với **Vi Diệu Pháp**, **Đại hội kết tập lần 6** và phong trào **thiền minh sát** hiện đại. Cả hai nước có ảnh hưởng lớn tới **Phật giáo Nam tông Việt Nam** và thế giới.

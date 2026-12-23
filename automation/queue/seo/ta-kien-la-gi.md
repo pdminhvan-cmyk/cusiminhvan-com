@@ -10,6 +10,8 @@ faq:
   - { q: "Mê tín có phải là tà kiến không?", a: "Kinh xếp việc tin rằng nghi lễ, kiêng cữ tự nó đem lại thanh tịnh (giới cấm thủ) vào nhóm kiến chấp cần đoạn trừ. Mê tín như tin bùa chú, đổi chác với thần linh thay cho việc sửa mình là đi ngược chánh kiến." }
   - { q: "Làm sao biết mình có tà kiến?", a: "Một dấu hiệu là quan điểm khiến mình dễ làm hại người khác, hoặc khiến mình không còn thấy cần sửa đổi bản thân. Một dấu hiệu khác là bám chặt quan điểm đến mức không chịu nghe bất kỳ lý lẽ nào." }
 draft: false
+heroImage: "/images/posts/ta-kien-la-gi-hero-v1.webp"
+heroAlt: "Tà kiến là gì? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tà kiến** (*micchādiṭṭhi*) là **cái thấy sai lệch** — trước hết là phủ nhận nhân quả đạo đức ("làm thiện hay ác cũng chẳng sao"), rồi đến những quan điểm cực đoan về cái tôi và thế giới. Tà kiến nguy hiểm vì nó dẫn dắt mọi suy nghĩ, lời nói, hành động khác. Đối lại là **chánh kiến**, chi đầu tiên của Bát chánh đạo. Nhận diện tà kiến là để tự soi mình, không phải để chỉ trích người.

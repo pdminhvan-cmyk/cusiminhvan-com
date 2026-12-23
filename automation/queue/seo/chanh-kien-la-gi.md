@@ -10,6 +10,8 @@ faq:
   - { q: "Chánh kiến có phải là tin theo đạo Phật không?", a: "Không đơn giản như vậy. Chánh kiến bắt đầu bằng hiểu biết qua học hỏi, nhưng phải được kiểm chứng bằng suy xét và kinh nghiệm. Kinh điển còn dạy không bám chấp ngay cả vào quan điểm đúng." }
   - { q: "Làm sao để có chánh kiến?", a: "Theo kinh điển có hai điều kiện chính: nghe pháp từ người hiểu biết và tự mình suy xét đúng đắn (như lý tác ý). Sau đó là thực hành để hiểu biết trở thành cái thấy trực tiếp." }
 draft: false
+heroImage: "/images/posts/chanh-kien-la-gi-hero-v1.webp"
+heroAlt: "Chánh kiến là gì? Cái thấy đúng mở đầu Bát chánh đạo - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Chánh kiến** là cái thấy đúng, chi đầu tiên của Bát chánh đạo. Ở tầng căn bản, đó là hiểu **thiện và bất thiện**, hiểu **hành động có hệ quả**. Ở tầng sâu, đó là thấy rõ **Tứ diệu đế**, vô thường, vô ngã. Chánh kiến không phải thuộc lòng giáo lý hay tin mù quáng, mà là hiểu biết được kiểm chứng, giống như la bàn định hướng cho mọi bước đi tiếp theo trên con đường.

@@ -11,6 +11,8 @@ faq:
   - { q: "Phật dạy người tu tại gia những gì?", a: "Kinh Thi-ca-la-việt, kinh Dīghajāṇu và nhiều kinh khác dạy: kiếm sống chân chính, tiết kiệm, có bạn lành, sống cân bằng; giữ niềm tin, giới, bố thí, trí tuệ." }
   - { q: "Không ăn chay trường có phải Phật tử thuần thành?", a: "Có thể. Ăn chay là hạnh tốt trong Phật giáo Bắc truyền, nhưng không phải điều kiện bắt buộc của năm giới. Giữ giới, sống tử tế mới là cốt lõi." }
 draft: false
+heroImage: "/images/posts/phat-tu-thuan-thanh-hero-v1.webp"
+heroAlt: "Người Phật tử thuần thành nên làm gì mỗi ngày? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Phật tử thuần thành** là người đã **[quy y Tam bảo](/tra-cuu/tam-quy-y/)**, giữ **[năm giới](/tra-cuu/ngu-gioi/)**, học và thực hành lời Phật đều đặn – không đo bằng số lần đi chùa hay số tiền cúng. Mỗi ngày có thể: **vài phút thiền hoặc tụng kinh**, **giữ giới trong công việc**, **một việc tử tế**, **đọc một đoạn kinh**, **tối tự xét lại**. Kinh dạy người tại gia sống **cân bằng**, kiếm sống chân chính.

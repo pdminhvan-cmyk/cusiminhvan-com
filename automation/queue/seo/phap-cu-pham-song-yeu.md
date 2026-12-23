@@ -10,6 +10,8 @@ faq:
   - { q: "Câu 'tâm dẫn đầu các pháp' nghĩa là gì?", a: "Nghĩa là mọi trạng thái và hành động đều khởi từ tâm. Nói hay làm với tâm ô nhiễm thì khổ theo sau như bánh xe theo chân con vật kéo; với tâm trong sạch thì an vui theo sau như bóng không rời hình." }
   - { q: "Tích truyện Pháp Cú là gì?", a: "Tích truyện là các câu chuyện do chú giải đời sau (Dhammapada-aṭṭhakathā) kể lại, giải thích hoàn cảnh Đức Phật nói từng câu kệ. Chúng có giá trị giáo dục, nhưng nhiều chi tiết mang tính truyền thuyết, không phải lời kinh gốc." }
 draft: false
+heroImage: "/images/posts/phap-cu-pham-song-yeu-hero-v1.webp"
+heroAlt: "Kinh Pháp Cú phẩm Song Yếu: tâm dẫn đầu các pháp - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Phẩm Song Yếu** (Yamaka-vagga) là **phẩm đầu tiên của kinh Pháp Cú**, gồm **20 câu kệ** (Dhp 1–20) sắp thành **từng cặp đối nhau**. Thông điệp cốt lõi: **tâm dẫn đầu mọi hành động**; **hận thù chỉ chấm dứt bằng không hận thù**; biết phân biệt chân giả; và **học nhiều mà không thực hành** thì chẳng khác người chăn bò thuê. Đây là cửa ngõ dễ hiểu nhất để bắt đầu đọc Pháp Cú.

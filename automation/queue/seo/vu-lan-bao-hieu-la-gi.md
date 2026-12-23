@@ -11,6 +11,8 @@ faq:
   - { q: "Bông hồng cài áo có ý nghĩa gì?", a: "Nghi thức do Thiền sư Thích Nhất Hạnh khởi xướng từ bài viết năm 1962: hoa hồng đỏ cho người còn mẹ, hoa trắng cho người đã mất mẹ. Đó là lời nhắc biết trân quý cha mẹ khi còn có thể." }
   - { q: "Cúng cô hồn có phải là Vu Lan không?", a: "Không. Cúng cô hồn là tục dân gian chịu ảnh hưởng Đạo giáo và tín ngưỡng bản địa. Vu Lan trong Phật giáo đặt trọng tâm vào lòng hiếu, cúng dường chư Tăng và chuyển hoá chính mình." }
 draft: false
+heroImage: "/images/posts/vu-lan-bao-hieu-la-gi-hero-v1.webp"
+heroAlt: "Vu Lan báo hiếu là gì? Rằm tháng Bảy theo Phật giáo - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Vu Lan báo hiếu** là lễ Phật giáo vào rằm tháng Bảy âm lịch, nhắc người con nhớ ơn cha mẹ và đền đáp bằng việc làm cụ thể. Lễ gắn với tích ngài Mục Kiền Liên cứu mẹ và ngày Tự tứ cuối mùa an cư. Vu Lan 2027 rơi vào **16/08/2027**. Ý nghĩa cốt lõi không phải cúng kiếng cho nhiều, mà là sống tử tế với cha mẹ khi còn có thể và chuyển hoá chính mình.

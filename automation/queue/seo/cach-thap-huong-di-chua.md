@@ -11,6 +11,8 @@ faq:
   - { q: "Có cần thắp hương ở nhà trước khi đi chùa không?", a: "Không bắt buộc. Đây là phong tục dân gian của một số gia đình để báo với tổ tiên. Nếu nhà bạn có nếp này, có thể giữ như một cách tưởng nhớ; nếu không, cũng không có gì sai." }
   - { q: "Mơ thấy đi chùa thắp hương là điềm gì?", a: "Phật giáo không dạy đoán điềm qua giấc mơ. Khoa học xem giấc mơ phản ánh suy nghĩ, ký ức và cảm xúc. Nếu mơ thấy đi chùa, có thể bạn đang mong tìm sự bình yên, hãy dành thời gian tĩnh lặng thật." }
 draft: false
+heroImage: "/images/posts/cach-thap-huong-di-chua-hero-v1.webp"
+heroAlt: "Đi chùa thắp hương thế nào cho đúng? Ý nghĩa nén nhang - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Thắp hương ở chùa là **biểu tượng của lòng kính ngưỡng** và lời nhắc **sống thơm như hương**: giới, định, tuệ. Cách đúng: thắp **một hoặc ba nén**, cắm ở **lư hương chung ngoài sân** theo hướng dẫn của chùa, chắp tay **phát nguyện** sống tốt thay vì cầu xin tài lộc. **Không cần đốt nhiều**, không chen lấn, không đặt tiền lẻ lên tượng. Điều chư Phật "nhận" không phải khói nhang mà là **tâm thành và sự thay đổi** của chính ta.

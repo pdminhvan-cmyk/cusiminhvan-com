@@ -10,6 +10,8 @@ faq:
   - { q: "Bố thí ba-la-mật là gì?", a: "Là bố thí đạt đến mức 'vượt qua bờ bên kia': cho mà không bám vào ý niệm người cho, người nhận và vật cho, không mong đền đáp. Đây là hạnh đầu tiên trong sáu ba-la-mật của Bồ tát." }
   - { q: "Bố thí có phải để được giàu có đời sau?", a: "Kinh có nói bố thí dẫn đến quả tốt, nhưng mục đích chính là làm mỏng lòng tham và nuôi tâm rộng lượng. Cho đi để đổi lấy lợi ích về sau vẫn còn là tính toán của lòng tham." }
 draft: false
+heroImage: "/images/posts/bo-thi-la-gi-hero-v1.webp"
+heroAlt: "Bố thí là gì? Các loại bố thí và bố thí ba-la-mật - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Bố thí** (Pāḷi *dāna*) là cho đi với tâm rộng lượng — tiền bạc, công sức, hiểu biết hay sự an tâm. Phật giáo chia làm ba loại: **tài thí, pháp thí, vô úy thí**. Ở mức cao nhất, **bố thí ba-la-mật** là cho mà không bám vào ý niệm "tôi cho, người ấy nhận, vật này quý", không mong đền đáp. Bố thí là phương pháp trực tiếp nhất để làm mỏng lòng tham, chứ không phải cách đầu tư lấy phước.

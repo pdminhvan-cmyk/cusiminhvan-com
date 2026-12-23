@@ -11,6 +11,8 @@ faq:
   - { q: "Người mất rồi có nhớ mình ở kiếp sau không?", a: "Thông thường thì không. Khi tái sinh, ký ức đời trước không mang theo theo cách thông thường. Điều nối tiếp là dòng nghiệp và những khuynh hướng tâm, không phải một linh hồn mang trọn ký ức." }
   - { q: "Mất người thân quá đau buồn thì nên làm gì?", a: "Cho phép mình buồn, chia sẻ với người thân, làm việc thiện để tưởng nhớ. Nếu nỗi buồn kéo dài ảnh hưởng ăn ngủ, hãy tìm đến người thân, bác sĩ hoặc cơ sở y tế gần nhất." }
 draft: false
+heroImage: "/images/posts/kiep-sau-co-gap-lai-hero-v1.webp"
+heroAlt: "Kiếp sau có gặp lại nhau không? Phật dạy qua chuyện vợ chồng Nakula - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Theo Phật giáo, kiếp sau **có thể gặp lại** người thương nhưng **không ai bảo đảm**, vì mỗi người tái sinh theo nghiệp riêng. Trong kinh Tăng Chi (AN 4.55), khi vợ chồng Nakula mong được gặp lại nhau đời sau, Đức Phật dạy: nếu hai người cùng có **niềm tin, giới hạnh, bố thí và trí tuệ** tương đồng thì sẽ gặp nhau. Điều chắc chắn nhất ta làm được là thương nhau trọn vẹn ngay đời này.

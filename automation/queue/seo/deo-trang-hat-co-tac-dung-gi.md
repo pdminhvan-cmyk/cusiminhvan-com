@@ -11,6 +11,8 @@ faq:
   - { q: "Đứt tràng hạt có phải điềm xấu không?", a: "Không. Dây bị mòn thì đứt, đó là chuyện bình thường của vật dụng. Bạn chỉ cần xâu lại hoặc thay dây mới. Lo lắng về điềm báo không có cơ sở trong kinh Phật." }
   - { q: "Vì sao tràng hạt có 108 hạt?", a: "Có nhiều cách giải thích, phổ biến nhất là tượng trưng cho 108 phiền não. Đây là cách hiểu biểu tượng theo truyền thống, các tông phái có khác nhau." }
 draft: false
+heroImage: "/images/posts/deo-trang-hat-co-tac-dung-gi-hero-v1.webp"
+heroAlt: "Đeo tràng hạt có tác dụng gì? Đứt tràng hạt có phải điềm xấu - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tràng hạt** là chuỗi hạt dùng để đếm khi niệm Phật, trì chú, lạy Phật, giúp tâm tập trung. Đeo tràng hạt có thể nhắc mình nhớ [Tam Bảo](/tra-cuu/tam-bao/) và giữ chánh niệm, nhưng **không phải bùa hộ mệnh**, không tự đem lại may mắn. Đứt tràng hạt chỉ là dây mòn, không phải điềm xấu. Giá trị nằm ở cách ta dùng nó để tu tâm.

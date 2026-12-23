@@ -10,6 +10,8 @@ faq:
   - { q: "Thất giác chi thuộc nhóm giáo lý nào?", a: "Thuộc ba mươi bảy phẩm trợ đạo, cùng với Tứ niệm xứ, Tứ chánh cần, Tứ như ý túc, Ngũ căn, Ngũ lực và Bát chánh đạo." }
   - { q: "Làm sao áp dụng thất giác chi khi tâm uể oải hay bồn chồn?", a: "Theo kinh điển, khi tâm uể oải nên tăng trạch pháp, tinh tấn, hỷ; khi tâm bồn chồn nên tăng khinh an, định, xả. Niệm thì lúc nào cũng cần, như muối nêm trong mọi món." }
 draft: false
+heroImage: "/images/posts/that-giac-chi-la-gi-hero-v1.webp"
+heroAlt: "Thất giác chi là gì? Bảy yếu tố đưa đến giác ngộ - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Thất giác chi** là bảy yếu tố đưa đến giác ngộ: **niệm, trạch pháp, tinh tấn, hỷ, khinh an, định, xả**. Chúng không phải bảy bài tập riêng rẽ, mà là bảy phẩm chất tâm nối tiếp nhau: có chánh niệm thì biết quan sát, quan sát thì có năng lượng, năng lượng sinh niềm vui, niềm vui đưa đến an tịnh, an tịnh thành định, định chín muồi thành tâm quân bình.

@@ -11,6 +11,8 @@ faq:
   - { q: "Ta bà ha là gì?", a: "Ta bà ha (svāhā) là từ kết thúc nhiều câu thần chú, thường dịch là 'thành tựu', 'kính dâng' hay 'xin được như vậy'. Nó khác hoàn toàn với chữ Ta-bà (Sahā) chỉ thế giới, chỉ giống nhau khi phiên âm." }
   - { q: "Vì sao gọi Ta-bà là cõi tạm?", a: "Vì mọi thứ ở đây đều vô thường: thân thể, của cải, danh vọng đều thay đổi và mất đi. Cách nói 'Ta-bà là quán trọ' nhắc ta đừng bám víu, nhưng không có nghĩa là xem nhẹ cuộc sống hiện tại." }
 draft: false
+heroImage: "/images/posts/coi-ta-ba-la-gi-hero-v1.webp"
+heroAlt: "Cõi Ta-bà là gì? 'Ta-bà tam thánh' gồm những ai - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Ta-bà** là phiên âm chữ Phạn **Sahā**, nghĩa là **"kham nhẫn"**: thế giới phải chịu đựng nhiều khổ, cũng là nơi tập nhẫn nại. Cõi Ta-bà là thế giới chúng ta đang sống, do **Đức Phật Thích Ca** giáo hóa. **Ta-bà tam thánh** gồm **Phật Thích Ca, Bồ-tát Văn Thù và Phổ Hiền**. Chữ "ta bà ha" trong thần chú là **svāhā**, nghĩa khác hẳn.

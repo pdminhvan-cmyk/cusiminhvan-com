@@ -10,6 +10,8 @@ faq:
   - { q: "Ba la mật nghĩa là gì?", a: "Ba-la-mật (pāramitā) nghĩa là 'đến bờ bên kia' hay sự hoàn thiện. Nhẫn nhục ba la mật là sự kham nhẫn được tu tập đến mức trọn vẹn, đi cùng trí tuệ." }
   - { q: "Có mấy loại nhẫn?", a: "Truyền thống Đại thừa thường nói ba loại: nhẫn trước sự xúc phạm của người khác, nhẫn trước khó khăn khổ cực, và nhẫn khi tiếp nhận chân lý sâu xa (pháp nhẫn)." }
 draft: false
+heroImage: "/images/posts/nhan-nhuc-ba-la-mat-la-gi-hero-v1.webp"
+heroAlt: "Nhẫn nhục ba la mật là gì? Nhẫn không phải cam chịu - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Nhẫn nhục ba la mật** (Phạn *kṣānti-pāramitā*) là hạnh thứ ba trong sáu ba-la-mật của Bồ-tát: sự kham nhẫn vững chãi trước lời xúc phạm, nghịch cảnh và cả những chân lý khó chấp nhận, mà tâm không sinh oán hận. Nhẫn trong đạo Phật không phải cam chịu hay nhịn nhục bất công, mà là **làm chủ cơn sân** để hành động sáng suốt hơn.

@@ -11,6 +11,8 @@ faq:
   - { q: "Phật dạy gì về tình anh em?", a: "Đức Phật không có một bài kinh riêng về anh em ruột, nhưng các nguyên tắc như bốn hạng bạn lành, lục hòa và Tứ Nhiếp Pháp (bố thí, ái ngữ, lợi hành, đồng sự) áp dụng trực tiếp: cùng chịu khổ vui, thương tưởng, khuyên điều lợi, giúp đỡ nhau." }
   - { q: "Con cái có phải là nợ kiếp trước không?", a: "Có quan niệm dân gian cho rằng con cái đến để đòi nợ hoặc trả nợ. Kinh điển không dạy cách hiểu định mệnh như vậy. Theo nghiệp, quan hệ hiện tại do cách ta đối xử với nhau bây giờ tạo nên; nên chăm lo mối quan hệ thay vì đổ cho quá khứ." }
 draft: false
+heroImage: "/images/posts/phat-day-ve-con-cai-hero-v1.webp"
+heroAlt: "Phật dạy về con cái và tình anh em trong gia đình - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Lời Phật dạy về con cái tập trung trong **Kinh Thiện Sanh**: cha mẹ có **năm bổn phận** với con (thương yêu, nuôi đủ, giữ con khỏi nợ nần, lo việc lập gia đình, trao lại tài sản) và con có **năm bổn phận** với cha mẹ. Tình anh em dựa trên tinh thần **bạn lành**: cùng chịu khổ vui, thương tưởng, khuyên điều lợi, giúp đỡ nhau. Đây là đạo đức hai chiều, không phải phục tùng một chiều.

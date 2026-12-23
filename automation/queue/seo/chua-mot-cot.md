@@ -11,6 +11,8 @@ faq:
   - { q: "Chùa Một Cột thờ ai?", a: "Trong đài sen của chùa thờ tượng Quán Thế Âm Bồ-tát, biểu tượng của lòng từ bi lắng nghe tiếng khổ của chúng sinh." }
   - { q: "Chùa Một Cột là di sản gì?", a: "Chùa là di tích lịch sử văn hóa quốc gia của Việt Nam và là một biểu tượng của Hà Nội. Hình ảnh chùa từng in trên mặt sau đồng xu 5.000 đồng." }
 draft: false
+heroImage: "/images/posts/chua-mot-cot-hero-v1.webp"
+heroAlt: "Chùa Một Cột: lịch sử, kiến trúc và biểu tượng hoa sen - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Chùa Một Cột** (tên gốc **Diên Hựu tự**) ở Ba Đình, Hà Nội, theo sử cũ được dựng năm **1049** thời vua **Lý Thái Tông**. Chùa có hình **đóa sen** nở trên một cột đá giữa hồ, thờ **Quán Thế Âm Bồ-tát**. Công trình hiện nay được dựng lại năm 1955. Đây là biểu tượng văn hóa của Hà Nội, gắn với hình ảnh hoa sen: trong sạch giữa bùn nhơ.

@@ -11,6 +11,8 @@ faq:
   - { q: "Đã làm nhiều việc ác thì quay đầu còn kịp không?", a: "Theo tinh thần Phật giáo, lúc nào cũng có thể bắt đầu làm điều thiện. Chuyện Angulimāla là ví dụ nổi tiếng. Quay đầu không xóa sạch hậu quả, nhưng mở ra con đường mới." }
   - { q: "'Buông dao đồ tể, lập tức thành Phật' nghĩa là gì?", a: "Cũng là thành ngữ Trung Hoa, ý nói một khi buông bỏ ác nghiệp thì tâm Phật hiện ra. Không nên hiểu theo nghĩa đen là thành Phật ngay; đó là cách nói phóng đại để khích lệ." }
 draft: false
+heroImage: "/images/posts/quay-dau-la-bo-hero-v1.webp"
+heroAlt: "'Quay đầu là bờ' có phải lời Phật? Ý nghĩa sám hối - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** "Biển khổ mênh mông, quay đầu là bờ" (khổ hải vô biên, hồi đầu thị ngạn) là **thành ngữ Trung Hoa**, không phải nguyên văn kinh Phật. Tuy vậy, câu này **đúng tinh thần** Phật giáo: "bờ" là **bỉ ngạn**, bờ giải thoát; "quay đầu" là **thức tỉnh, sám hối**, ngưng làm điều ác. Ý nghĩa sâu nhất: bờ không ở đâu xa, chỉ cần quay lại là thấy, và lúc nào bắt đầu cũng chưa muộn.

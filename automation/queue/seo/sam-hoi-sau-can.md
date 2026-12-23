@@ -11,6 +11,8 @@ faq:
   - { q: "Sám hối sáu căn khác sám hối hồng danh thế nào?", a: "Sám hối hồng danh chủ yếu lạy danh hiệu chư Phật; sám hối sáu căn đi vào phân tích lỗi qua từng giác quan, mang tính quán chiếu nhiều hơn. Cả hai đều nhằm nhận lỗi và nguyện chuyển hóa." }
   - { q: "Có cần đến chùa mới sám hối sáu căn được không?", a: "Không cần. Có thể tụng bài văn tại nhà, hoặc đơn giản nhìn lại một ngày qua sáu căn trước khi ngủ." }
 draft: false
+heroImage: "/images/posts/sam-hoi-sau-can-hero-v1.webp"
+heroAlt: "Sám hối sáu căn là gì? Ý nghĩa và cách thực hành - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Sám hối sáu căn** là nhìn lại lỗi lầm phát sinh qua sáu cửa: **mắt, tai, mũi, lưỡi, thân, ý**. Bài văn tụng ở các thiền viện Trúc Lâm bắt nguồn từ **Lục thời sám hối khoa nghi** của vua **Trần Thái Tông**. Cốt lõi không phải đọc cho đủ bài, mà là **thấy rõ** mình đã để giác quan kéo tâm chạy theo tham, sân, si ra sao, rồi **nguyện sửa** từ ngày mai.

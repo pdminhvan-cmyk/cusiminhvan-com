@@ -10,6 +10,8 @@ faq:
   - { q: "Câu quán vô ngã trong kinh là gì?", a: "Kinh Vô ngã tướng dạy nhìn mỗi uẩn như sau: cái này không phải của tôi, cái này không phải là tôi, cái này không phải tự ngã của tôi." }
   - { q: "Người mới nên bắt đầu thực hành vô ngã từ đâu?", a: "Từ việc ghi nhận cảm xúc mà không đồng hóa: thay vì nghĩ tôi giận, hãy thấy đang có cơn giận. Tập thường xuyên, khoảng cách nhỏ ấy giúp tâm bớt bị cảm xúc cuốn đi." }
 draft: false
+heroImage: "/images/posts/cach-thuc-hanh-vo-nga-hero-v1.webp"
+heroAlt: "Cách thực hành vô ngã trong đời sống hằng ngày - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Thực hành **vô ngã** không phải cố tin rằng "mình không tồn tại", mà là tập nhìn thân, cảm giác, suy nghĩ đúng như chúng là: thay đổi, do duyên mà có, **không phải một cái tôi cố định**. Phương pháp cốt lõi từ kinh Vô ngã tướng là quán từng uẩn "không phải của tôi, không phải là tôi". Áp dụng hằng ngày: ghi nhận cảm xúc thay vì đồng hóa, bớt phòng vệ cái tôi, mở lòng hơn với người khác.

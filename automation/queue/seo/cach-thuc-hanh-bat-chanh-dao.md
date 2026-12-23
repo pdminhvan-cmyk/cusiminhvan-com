@@ -11,6 +11,8 @@ faq:
   - { q: "Bát chánh đạo và Tứ diệu đế khác nhau thế nào?", a: "Tứ diệu đế là bốn sự thật về khổ, nguyên nhân khổ, sự chấm dứt khổ và con đường chấm dứt khổ. Bát chánh đạo chính là sự thật thứ tư, tức con đường thực hành." }
   - { q: "Người bận rộn có thực hành Bát chánh đạo được không?", a: "Được. Phần lớn các chi thực hành ngay trong công việc và gia đình: nói thật, làm ăn lương thiện, cố gắng đúng hướng, tỉnh thức trong việc mình làm. Không cần rời bỏ đời sống." }
 draft: false
+heroImage: "/images/posts/cach-thuc-hanh-bat-chanh-dao-hero-v1.webp"
+heroAlt: "Cách thực hành Bát chánh đạo trong đời sống hằng ngày - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** [Bát chánh đạo](/tra-cuu/bat-chanh-dao/) là con đường thoát khổ gồm tám chi, gom thành **giới, định, tuệ**. Thực hành không cần tuần tự từng chi mà **cùng lúc, hỗ trợ nhau**. Người mới bắt đầu từ việc dễ thấy: **nói thật, làm ăn lương thiện, không làm hại**, kết hợp **vài phút chánh niệm** mỗi ngày và **học để thấy đúng**. Bài này gợi ý cách áp dụng từng chi trong học tập, công việc, gia đình.

@@ -11,6 +11,8 @@ faq:
   - { q: "Ngồi thiền như thế nào là đúng?", a: "Lưng thẳng tự nhiên, vai thả lỏng, hơi thở bình thường, chú ý nhẹ nhàng vào một đối tượng như hơi thở. Không gồng ép, không cố đạt trạng thái đặc biệt; khi tâm lạc thì nhẹ nhàng quay lại." }
   - { q: "Người bị trầm cảm có nên ngồi thiền không?", a: "Một số chương trình dựa trên chánh niệm (như MBCT) đã được nghiên cứu cho người từng trầm cảm tái phát. Tuy vậy, người đang trầm cảm nặng, có sang chấn hoặc rối loạn tâm thần nên thiền dưới sự hướng dẫn của chuyên gia và không thay thế điều trị." }
 draft: false
+heroImage: "/images/posts/ngoi-thien-sai-cach-hero-v1.webp"
+heroAlt: "Ngồi thiền sai cách có bị gì? 'Tẩu hỏa nhập ma' và an toàn khi thiền - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Ngồi thiền nhìn chung an toàn, nhưng **sai cách** có thể gây đau lưng, tê chân, căng đầu, hoặc lo âu khi **gồng ép**. Một số ít người gặp trải nghiệm khó khăn khi thiền chuyên sâu. "**Tẩu hỏa nhập ma**" là khái niệm khí công, võ hiệp, **không có trong kinh Phật**. Thiền đúng là thả lỏng, tỉnh thức, theo [trung đạo](/tra-cuu/trung-dao/). Có dấu hiệu bất thường kéo dài, hãy dừng lại và tìm hỗ trợ chuyên môn.

@@ -11,6 +11,8 @@ faq:
   - { q: "Đức Phật sinh ra ở đâu?", a: "Tại vườn Lâm-tỳ-ni (Lumbini), nay thuộc Nepal, gần thành Ca-tỳ-la-vệ (Kapilavatthu) của dòng tộc Thích Ca. Trụ đá vua A-dục dựng ở Lumbini có khắc chữ ghi đây là nơi Đức Phật đản sinh." }
   - { q: "Đức Phật là thần hay người?", a: "Theo kinh điển, Đức Phật là một con người đã giác ngộ, không phải thần sáng tạo. Ngài tự nhận mình là người chỉ đường; việc giải thoát là do mỗi người tự thực hành." }
 draft: false
+heroImage: "/images/posts/duc-phat-co-that-khong-hero-v1.webp"
+heroAlt: "Đức Phật có thật không? Sinh năm nào, ở đâu - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Đa số học giả cho rằng **Đức Phật là nhân vật lịch sử có thật**: một người thuộc dòng tộc Thích Ca, sinh tại **Lâm-tỳ-ni (Lumbini, Nepal ngày nay)**, sống khoảng 80 năm vào thế kỷ 6–5 trước Công nguyên. Năm sinh chính xác chưa thống nhất. Bằng chứng gồm kinh điển cổ của nhiều truyền thống và các di tích khảo cổ như trụ đá vua A-dục ở Lumbini. Kinh điển mô tả Ngài là một con người giác ngộ, không phải thần linh.

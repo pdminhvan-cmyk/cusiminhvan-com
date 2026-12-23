@@ -11,6 +11,8 @@ faq:
   - { q: "Tụng kinh Kim Quang Minh có giúp đất nước bình an không?", a: "Kinh nói Tứ Thiên Vương hộ trì quốc gia có vua chúa trị dân theo chánh pháp. Nên hiểu đây là lời dạy rằng một xã hội an ổn khi người lãnh đạo và người dân sống ngay thẳng, từ bi, không phải tụng kinh là tự nhiên có bình an." }
   - { q: "Kinh Kim Quang Minh có mấy bản dịch chữ Hán?", a: "Phổ biến nhất là bản 4 quyển của ngài Đàm Vô Sấm (đầu thế kỷ V) và bản 10 quyển của ngài Nghĩa Tịnh (đầu thế kỷ VIII) gọi là Kim Quang Minh Tối Thắng Vương kinh. Ngoài ra còn bản hợp bộ do người đời sau biên tập." }
 draft: false
+heroImage: "/images/posts/kinh-kim-quang-minh-hero-v1.webp"
+heroAlt: "Kinh Kim Quang Minh là kinh gì? Nội dung và ý nghĩa - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Kinh Kim Quang Minh** (Suvarṇaprabhāsa Sūtra) là một kinh Đại thừa, tên nghĩa là "ánh sáng vàng". Kinh nổi tiếng với phần **sám hối**, phần **Tứ Thiên Vương hộ quốc**, và các chuyện tiền thân như thái tử **xả thân cho cọp đói**. Kinh từng được nhiều triều đại Á Đông tụng để cầu quốc thái dân an. Hiểu đúng, thông điệp chính là sám hối, từ bi và cai trị bằng chánh pháp.

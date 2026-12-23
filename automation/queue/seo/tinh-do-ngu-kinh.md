@@ -11,6 +11,8 @@ faq:
   - { q: "Kinh Vô Lượng Thọ có bao nhiêu phẩm?", a: "Tùy bản. Bản dịch Khương Tăng Khải chia 2 quyển, không chia phẩm. Bản hội tập của cư sĩ Hạ Liên Cư, được dùng phổ biến hiện nay, có 48 phẩm." }
   - { q: "Người mới nên đọc kinh nào trước?", a: "Kinh A Di Đà ngắn, dễ tụng, hợp cho người mới. Khi đã quen, có thể đọc kinh Vô Lượng Thọ để hiểu 48 đại nguyện, rồi đến kinh Quán Vô Lượng Thọ." }
 draft: false
+heroImage: "/images/posts/tinh-do-ngu-kinh-hero-v1.webp"
+heroAlt: "Tịnh độ tam kinh, ngũ kinh gồm những kinh nào? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tịnh độ tam kinh** là ba kinh nền tảng của pháp môn [Tịnh độ](/tra-cuu/tinh-do/): **Vô Lượng Thọ**, **Quán Vô Lượng Thọ** và **A Di Đà**. **Ngũ kinh** thêm phẩm **Phổ Hiền Hạnh Nguyện** và chương **Đại Thế Chí Niệm Phật Viên Thông**. Kinh Vô Lượng Thọ kể 48 đại nguyện; Quán kinh dạy 16 phép quán; A Di Đà kinh ngắn, khuyên niệm danh hiệu. Đọc kinh để **hiểu và hành**, không phải đếm số biến.

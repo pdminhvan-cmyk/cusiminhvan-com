@@ -11,6 +11,8 @@ faq:
   - { q: "Phước báu có thật không?", a: "Nếu hiểu là một quỹ tiền ảo trên trời thì không nên tin như vậy. Nếu hiểu là hệ quả tự nhiên của việc tốt lên tâm và đời sống, thì có thể tự kiểm nghiệm: người hay giúp đỡ, giữ chữ tín thường sống an hơn, được tin cậy hơn." }
   - { q: "Phước báu đến từ đâu?", a: "Kinh điển nêu ba nguồn chính gọi là ba phước nghiệp sự: bố thí, giữ giới và tu tập tâm. Trong đó tu tập tâm như thiền tâm từ được xem là sinh phước lớn nhất." }
 draft: false
+heroImage: "/images/posts/phuoc-bau-la-gi-hero-v1.webp"
+heroAlt: "Phước báu là gì? Phước hữu lậu, vô lậu và phước từ đâu mà có - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Phước báu** (puñña) là quả lành do việc thiện đem lại: tâm an, quan hệ tốt, hoàn cảnh thuận. Kinh nói phước đến từ ba việc: **bố thí, giữ giới, tu tâm**. **Phước hữu lậu** còn trong sinh tử nên có lúc hết; **phước vô lậu** (công đức) gắn với trí tuệ, hướng giải thoát. Phước **không phải đổi chác** với thần linh: làm thiện vì thiện, quả tự đến theo nhân duyên.

@@ -11,6 +11,8 @@ faq:
   - { q: "Bát giải thoát là gì?", a: "Là tám tầng thiền định giúp tâm vượt dần sự bám víu vào sắc và vô sắc, từ quán sắc cho đến diệt thọ tưởng định. Đây là các trạng thái định cao, không phải tám bước bắt buộc với mọi người." }
   - { q: "Biệt giải thoát là gì?", a: "Biệt giải thoát là tên dịch của Pātimokkha, tức giới bổn của người xuất gia. Gọi vậy vì giữ từng giới thì thoát khỏi từng lỗi tương ứng; khác với các tầng giải thoát trong thiền." }
 draft: false
+heroImage: "/images/posts/tam-giai-thoat-tue-giai-thoat-hero-v1.webp"
+heroAlt: "Tâm giải thoát, tuệ giải thoát, bát giải thoát là gì? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tâm giải thoát** là thoát khỏi tham ái nhờ **định**; **tuệ giải thoát** là thoát khỏi vô minh nhờ **trí tuệ**. Người có cả hai gọi là **câu phần giải thoát**. **Bát giải thoát** là tám tầng định vượt dần sắc và vô sắc. **Tam giải thoát môn** là không, vô tướng, vô nguyện. Còn **biệt giải thoát** là tên khác của **giới bổn**. Các khái niệm khác nhau nhưng cùng hướng về một đích: [giải thoát](/tra-cuu/giai-thoat/) khỏi khổ.

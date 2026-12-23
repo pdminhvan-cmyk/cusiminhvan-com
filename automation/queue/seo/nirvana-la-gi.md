@@ -11,6 +11,8 @@ faq:
   - { q: "Đạt Niết-bàn có phải là chết không?", a: "Không. Đức Phật chứng Niết-bàn năm 35 tuổi dưới cội Bồ-đề và còn sống, giảng dạy 45 năm. Đó gọi là hữu dư y Niết-bàn. Khi bậc giác ngộ qua đời gọi là vô dư y Niết-bàn hay Bát-niết-bàn." }
   - { q: "Nirvana trong đời thường có nghĩa gì?", a: "Trong tiếng Anh, nirvana thường dùng để chỉ trạng thái hạnh phúc tột độ, như ăn món ngon là đạt nirvana. Cách dùng này chỉ mượn chữ và khác xa nghĩa Phật giáo." }
 draft: false
+heroImage: "/images/posts/nirvana-la-gi-hero-v1.webp"
+heroAlt: "Nirvana nghĩa là gì? Niết-bàn không phải thiên đường - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Nirvana** (Pali: **Nibbāna**, Hán Việt: Niết-bàn) nghĩa đen là "**thổi tắt**": sự dập tắt lửa tham, sân, si. Niết-bàn **không phải thiên đường** hay một cõi để đến sau khi chết, mà là sự tự do khỏi phiền não, có thể chứng ngay trong đời này như Đức Phật dưới cội Bồ-đề. Trong tiếng Anh đời thường, "nirvana" chỉ niềm vui tột đỉnh, khác hẳn nghĩa gốc.

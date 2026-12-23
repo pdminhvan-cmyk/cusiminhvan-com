@@ -11,6 +11,8 @@ faq:
   - { q: "Cưu Ma La Thập có vợ không?", a: "Sử liệu như Cao Tăng Truyện chép rằng Ngài bị các vua phương bắc ép phá giới, phải sống chung với nữ giới. Chính Ngài thường khiêm tốn ví mình như bùn nhơ sinh hoa sen, khuyên người chỉ lấy hoa chứ đừng lấy bùn. Chi tiết cụ thể nên xem là ghi chép lịch sử còn được bàn luận." }
   - { q: "Câu chuyện lưỡi không cháy có thật không?", a: "Truyện kể khi hỏa táng, lưỡi của Ngài không cháy, chứng minh bản dịch không sai. Đây là truyền thuyết thể hiện sự tôn kính dành cho công trình dịch thuật, không nên xem là bằng chứng khoa học." }
 draft: false
+heroImage: "/images/posts/cuu-ma-la-thap-la-ai-hero-v1.webp"
+heroAlt: "Cưu Ma La Thập là ai? Dịch giả Kinh Pháp Hoa, Kim Cang - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Cưu Ma La Thập** (Kumārajīva, khoảng 344-413) là cao tăng xứ Quy Tư (Kucha), một trong bốn dịch giả lớn nhất của Phật giáo Trung Hoa. Tại Trường An, Ngài dịch khoảng 35 bộ kinh luận, trong đó có **Kinh Pháp Hoa, Kim Cang, A Di Đà, Duy Ma Cật** và các luận Trung quán. Văn dịch của Ngài trong sáng, dễ tụng, đến nay vẫn là bản phổ biến nhất ở Việt Nam.

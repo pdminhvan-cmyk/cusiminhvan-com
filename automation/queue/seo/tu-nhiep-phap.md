@@ -11,6 +11,8 @@ faq:
   - { q: "Đồng sự nghĩa là gì?", a: "Đồng sự là cùng làm việc, cùng chịu hoàn cảnh với người mình muốn giúp, đặt mình vào vị trí của họ. Ví dụ người lãnh đạo cùng làm với nhân viên, người tình nguyện ở lại với cộng đồng mình giúp." }
   - { q: "Tứ nhiếp pháp có áp dụng cho người không theo đạo Phật không?", a: "Có. Đây là những nguyên tắc giao tiếp và lãnh đạo phổ quát: rộng lượng, nói năng tử tế, giúp ích thực tế và đồng cảm. Ai cũng có thể áp dụng trong gia đình, công việc, cộng đồng." }
 draft: false
+heroImage: "/images/posts/tu-nhiep-phap-hero-v1.webp"
+heroAlt: "Tứ nhiếp pháp là gì? Bố thí, ái ngữ, lợi hành, đồng sự - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** [Tứ nhiếp pháp](/tra-cuu/tu-nhiep-phap/) là **bốn cách kết nối và cảm hóa** người khác: **bố thí** (cho đi), **ái ngữ** (lời nói dịu dàng, chân thật), **lợi hành** (làm việc có ích cho người) và **đồng sự** (cùng làm, cùng sống với người). "Nhiếp" nghĩa là thu hút, gắn kết. Đây là kỹ năng của Bồ-tát, cũng là nguyên tắc giao tiếp và lãnh đạo mà ai cũng có thể dùng ở nhà, nơi làm việc, trong cộng đồng.

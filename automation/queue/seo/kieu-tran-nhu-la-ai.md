@@ -11,6 +11,8 @@ faq:
   - { q: "A Nhã Kiều Trần Như nghĩa là gì?", a: "A Nhã (Aññā) nghĩa là 'đã hiểu'. Sau khi Kiều Trần Như chứng ngộ, Đức Phật thốt lên: 'Koṇḍañña đã hiểu!'. Từ đó tên Ngài gắn thêm chữ A Nhã." }
   - { q: "Kiều Trần Như có phải là Phật không?", a: "Không. Ngài là bậc A-la-hán, đệ tử Phật. Một số người gọi 'Phật Kiều Trần Như' là do nhầm lẫn. Trong Kinh Pháp Hoa, Ngài được Phật thọ ký sẽ thành Phật trong tương lai với hiệu Phổ Minh." }
 draft: false
+heroImage: "/images/posts/kieu-tran-nhu-la-ai-hero-v1.webp"
+heroAlt: "Kiều Trần Như là ai? Vị đệ tử đầu tiên của Đức Phật - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tôn giả Kiều Trần Như** (A Nhã Kiều Trần Như, Pāli *Aññā Koṇḍañña*) là người **đầu tiên chứng ngộ** trong lịch sử Phật giáo, khi nghe Đức Phật giảng Kinh Chuyển Pháp Luân tại Vườn Nai. Ngài là trưởng nhóm **năm vị Tỳ-kheo** từng tu khổ hạnh cùng Thái tử, và cũng là vị Bà-la-môn trẻ nhất từng xem tướng Thái tử lúc mới sinh.

@@ -11,6 +11,8 @@ faq:
   - { q: "Tụng kinh có chữa được bệnh không?", a: "Không có bằng chứng tụng kinh chữa khỏi bệnh thực thể. Tụng kinh có thể giúp tâm bình tĩnh, giảm lo âu, tạo chỗ dựa tinh thần. Người bệnh vẫn phải đi khám và điều trị theo y khoa." }
   - { q: "Đức Phật có khuyến khích dùng thuốc không?", a: "Có. Luật tạng ghi Đức Phật cho phép các tỳ-kheo dùng nhiều loại thuốc, và chính ngài từng chăm sóc vị tỳ-kheo bệnh bị bỏ rơi, dạy rằng ai chăm sóc người bệnh là chăm sóc Như Lai." }
 draft: false
+heroImage: "/images/posts/phat-day-ve-benh-tat-hero-v1.webp"
+heroAlt: "Phật dạy về bệnh tật: thân bệnh mà tâm không bệnh - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Đức Phật dạy **bệnh tật là điều tự nhiên** của thân vô thường, không phải hình phạt. Ngài khuyên **chữa trị thân đúng cách** (chính ngài cho phép dùng thuốc và tự tay chăm người bệnh), đồng thời tập để **tâm không bệnh theo**: không chồng thêm sợ hãi, oán trách lên cơn đau, như tránh **mũi tên thứ hai**. Pháp Cú 204 nhắc: "Không bệnh, lợi tối thượng". Bài viết giải thích cách sống cùng bệnh theo lời Phật.

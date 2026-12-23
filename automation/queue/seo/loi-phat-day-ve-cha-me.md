@@ -11,6 +11,8 @@ faq:
   - { q: "Phật dạy về gia đình như thế nào?", a: "Kinh Giáo thọ Thi-ca-la-việt nêu bổn phận hai chiều: con với cha mẹ, cha mẹ với con, vợ với chồng, chồng với vợ. Gia đình bền vững khi mỗi người làm tròn phần mình bằng sự tôn trọng và thương yêu." }
   - { q: "Cha mẹ đã mất thì báo hiếu thế nào?", a: "Có thể sống tốt, làm việc thiện và hồi hướng, tức là dành tâm niệm tưởng nhớ và chia sẻ điều lành ấy đến cha mẹ. Truyền thống xem đây là cách tiếp nối tình thương; giá trị thiết thực là giữ gìn những điều tốt cha mẹ đã dạy." }
 draft: false
+heroImage: "/images/posts/loi-phat-day-ve-cha-me-hero-v1.webp"
+heroAlt: "Phật dạy về cha mẹ, gia đình và lòng biết ơn - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Đức Phật dạy **hiếu dưỡng cha mẹ là điềm lành tối thượng**, và ơn cha mẹ lớn đến mức cõng cha mẹ suốt trăm năm cũng chưa đền đủ. Nhưng cách báo hiếu sâu nhất không chỉ là vật chất, mà là giúp cha mẹ có **niềm tin chân chính, giữ giới, rộng lượng và trí tuệ**. Về gia đình, Ngài dạy bổn phận **hai chiều** giữa cha mẹ – con cái, vợ – chồng. Nền chung của tất cả là **lòng biết ơn**.

@@ -11,6 +11,8 @@ faq:
   - { q: "Cách đối trị tham, sân, si theo Phật giáo?", a: "Đối trị tham bằng bố thí, quán vô thường; đối trị sân bằng tâm từ, nhẫn nại; đối trị si bằng học hỏi, quán chiếu, phát triển trí tuệ. Nền tảng chung là chánh niệm." }
   - { q: "Người bình thường có diệt hết tham, sân, si được không?", a: "Theo kinh, diệt tận ba gốc này là Niết-bàn, mục tiêu của người tu. Người bình thường có thể làm cho chúng yếu dần, và mỗi lần như vậy là bớt khổ." }
 draft: false
+heroImage: "/images/posts/phat-day-ve-tham-san-si-hero-v1.webp"
+heroAlt: "Phật dạy về tham, sân, si: ba gốc khổ và cách chuyển hóa - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tham, sân, si** là ba gốc bất thiện, thường gọi là [tam độc](/tra-cuu/tam-doc/): tham là bám víu, sân là chống đối, si là mê mờ. Phật dạy mọi hành động gây khổ đều mọc lên từ ba gốc này. Cách chuyển hóa là nhận diện chúng trong tâm, rồi nuôi dưỡng điều ngược lại: rộng rãi, tâm từ, trí tuệ. Diệt tận chúng chính là Niết-bàn.

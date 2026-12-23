@@ -11,6 +11,8 @@ faq:
   - { q: "Vô ngã có phải là 'tôi không tồn tại'?", a: "Không. Vô ngã không phủ nhận con người đang sống, suy nghĩ, chịu trách nhiệm. Nó phủ nhận một cái tôi bất biến, tách biệt. Kinh gọi đó là trung đạo giữa 'có tuyệt đối' và 'không tuyệt đối'." }
   - { q: "Vô thường vô ngã liên hệ thế nào?", a: "Vì mọi thứ vô thường, không thứ gì có thể làm cái tôi bất biến. Kinh Vô ngã tướng lập luận: cái gì vô thường thì là khổ (không thoả mãn), cái gì vô thường, khổ thì không nên xem là 'của tôi, là tôi'." }
 draft: false
+heroImage: "/images/posts/vo-nga-la-gi-hero-v1.webp"
+heroAlt: "Vô ngã là gì? Thuyết vô ngã và kinh Vô ngã tướng - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Vô ngã** (*anattā*) là giáo lý đặc trưng nhất của Phật giáo: trong thân tâm **không có một cái tôi cố định, bất biến, làm chủ**. Cái ta gọi là "tôi" là sự kết hợp của năm uẩn luôn thay đổi theo nhân duyên. **Kinh Vô ngã tướng**, bài pháp thứ hai của Đức Phật, trình bày điều này qua lập luận vô thường → khổ → vô ngã. Vô ngã không phủ nhận con người.

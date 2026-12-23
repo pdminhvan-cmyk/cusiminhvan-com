@@ -11,6 +11,8 @@ faq:
   - { q: "Đeo tràng hạt có được che chở không?", a: "Không nên hiểu như vậy. Tràng hạt là dụng cụ giúp chú tâm khi niệm Phật. Nó nhắc ta sống tỉnh thức, không phải bùa hộ mệnh." }
   - { q: "Người không theo đạo Phật đeo tràng hạt được không?", a: "Được, miễn là tôn trọng. Nên tránh đeo khi vào nhà vệ sinh hay nơi ô uế theo phép lịch sự của nhiều chùa." }
 draft: false
+heroImage: "/images/posts/trang-hat-niem-phat-hero-v1.webp"
+heroAlt: "Tràng hạt niệm Phật: vì sao 108 hạt và dùng thế nào cho đúng - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tràng hạt** (chuỗi hạt, xâu chuỗi) là dụng cụ giúp đếm số lần niệm Phật và giữ tâm khỏi tán loạn. Loại phổ biến có **108 hạt**, tượng trưng cho 108 phiền não cần chuyển hóa; ngoài ra có loại 54, 27, 21 hoặc 18 hạt. Lần mỗi hạt là một lần niệm danh hiệu trong chánh niệm. Tràng hạt quý ở cách dùng, không ở chất liệu hay giá tiền.

@@ -11,6 +11,8 @@ faq:
   - { q: "Cách quy y cho động vật đơn giản là gì?", a: "Giữ tâm bình tĩnh, nhẹ nhàng đọc ba lời quy y Phật, Pháp, Tăng và vài câu niệm Phật bên cạnh con vật, kèm lời chúc nó bớt sợ hãi. Quan trọng hơn là chăm sóc tốt, không làm nó hoảng sợ." }
   - { q: "Phóng sanh có cần làm lễ quy y không?", a: "Không bắt buộc. Điều cốt lõi của phóng sanh là cứu mạng thật sự: thả đúng môi trường, không mua vật bị bắt để thả. Nghi lễ dài có thể làm con vật kiệt sức." }
 draft: false
+heroImage: "/images/posts/quy-y-cho-con-vat-hero-v1.webp"
+heroAlt: "Quy y cho con vật là gì? Hiểu đúng và làm đúng - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Quy y** là lời phát nguyện nương tựa Phật, Pháp, Tăng của người hiểu biết, nên con vật không tự quy y theo nghĩa giới luật. "Quy y cho con vật" trong thực hành Việt Nam là việc người tu niệm Tam Bảo bên con vật để bày tỏ lòng [từ bi](/tra-cuu/tu-bi/). Không có kinh nào hứa con vật nhờ đó mà siêu sinh. Điều quan trọng nhất là đối xử tử tế và cứu mạng thật sự.

@@ -11,6 +11,8 @@ faq:
   - { q: "Hòa thượng Thích Minh Châu dịch những kinh nào?", a: "Ngài dịch Trường Bộ, Trung Bộ, Tương Ưng Bộ, Tăng Chi Bộ và nhiều phần của Tiểu Bộ như Pháp Cú, Kinh Tập, Phật Tự Thuyết, Trưởng Lão Tăng Kệ. Đây là nguồn kinh Pali tiếng Việt được dùng rộng rãi nhất hiện nay." }
   - { q: "Đọc kinh Nikāya bản Thích Minh Châu nên bắt đầu từ đâu?", a: "Người mới có thể bắt đầu với Kinh Pháp Cú và một số bài trong Trung Bộ như Kinh Tứ Niệm Xứ, Kinh Ví Dụ Con Rắn, hoặc Kinh Chuyển Pháp Luân trong Tương Ưng Bộ." }
 draft: false
+heroImage: "/images/posts/hoa-thuong-thich-minh-chau-hero-v1.webp"
+heroAlt: "Hòa thượng Thích Minh Châu là ai? Dịch giả Nikāya tiếng Việt - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Hòa thượng Thích Minh Châu** (1918–2012) là học giả Phật giáo hàng đầu của Việt Nam thế kỷ 20. Ngài là người đầu tiên dịch **trọn bộ bốn bộ Nikāya chính** (Trường, Trung, Tương Ưng, Tăng Chi) và nhiều phần **Tiểu Bộ** từ tiếng Pali sang tiếng Việt, là **Viện trưởng Viện Đại học Vạn Hạnh** và người sáng lập **Viện Nghiên cứu Phật học Việt Nam**. Bản dịch của ngài là nguồn kinh Pali tiếng Việt phổ biến nhất hiện nay.

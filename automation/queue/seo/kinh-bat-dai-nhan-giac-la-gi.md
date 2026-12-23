@@ -11,6 +11,8 @@ faq:
   - { q: "Kinh Bát Đại Nhân Giác có dài không?", a: "Rất ngắn, chỉ khoảng 370 chữ Hán, tụng mất vài phút. Vì ngắn gọn, súc tích nên được dùng nhiều trong khóa tụng và giảng dạy cho người mới." }
   - { q: "Người tại gia có nên tụng kinh này không?", a: "Rất nên. Nội dung thực tế, áp dụng được cho đời sống hằng ngày như biết đủ, siêng năng, học hỏi, rộng lượng. Thiền sư Nhất Hạnh và nhiều vị thầy đã giảng giải kinh này cho người tại gia." }
 draft: false
+heroImage: "/images/posts/kinh-bat-dai-nhan-giac-la-gi-hero-v1.webp"
+heroAlt: "Kinh Bát Đại Nhân Giác là gì? Tám điều giác ngộ dễ hiểu - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Kinh Bát Đại Nhân Giác là bài kinh **rất ngắn** trong Hán tạng (T779), tương truyền do **An Thế Cao** dịch thế kỷ II. Kinh nêu **tám điều giác ngộ** của bậc đại nhân: vô thường, ít ham muốn, biết đủ, tinh tấn, học rộng, bố thí, sống thanh tịnh và phát tâm giúp đời. Nội dung thực tế, dễ áp dụng, rất hợp với người trẻ đang tìm cách sống bớt áp lực. Bản dịch đầy đủ có ở [bài kinh trên trang](/blog/bat-dai-nhan-giac-t779/).

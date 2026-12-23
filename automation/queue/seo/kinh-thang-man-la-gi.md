@@ -10,6 +10,8 @@ faq:
   - { q: "Kinh Thắng Man nói về gì?", a: "Kinh trình bày mười đại nguyện của người tại gia, lý tưởng nhiếp thọ chánh pháp, giáo lý Nhất thừa (mọi con đường đều quy về Phật thừa) và Như Lai tạng (khả năng giác ngộ vốn có trong mọi chúng sinh)." }
   - { q: "Như Lai tạng có phải là một linh hồn bất biến?", a: "Không nên hiểu như vậy. Các luận sư giải thích Như Lai tạng là cách nói về tiềm năng giác ngộ, để khích lệ người tu, không phải một cái ngã thường hằng trái với giáo lý vô ngã." }
 draft: false
+heroImage: "/images/posts/kinh-thang-man-la-gi-hero-v1.webp"
+heroAlt: "Kinh Thắng Man là gì? Bài kinh do một phụ nữ thuyết giảng - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Kinh Thắng Man** (Śrīmālādevī Siṃhanāda Sūtra — "Tiếng rống sư tử của phu nhân Thắng Man") là kinh Đại thừa hiếm hoi mà người thuyết giảng chính là một **phụ nữ tại gia**, được Đức Phật tán thán. Kinh nổi tiếng với mười đại nguyện, giáo lý **Nhất thừa** và **Như Lai tạng** — khả năng giác ngộ vốn có trong mọi người. Đây là kinh quan trọng để hiểu tư tưởng Phật tánh trong Phật giáo Bắc tông.

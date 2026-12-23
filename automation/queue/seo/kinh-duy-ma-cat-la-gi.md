@@ -9,6 +9,8 @@ faq:
   - { q: "Kinh Duy-ma-cật nói về gì?", a: "Kinh bàn về việc tu tập giữa đời thường, trí tuệ không hai (bất nhị), lòng từ bi của Bồ-tát và câu nổi tiếng: tâm tịnh thì cõi Phật tịnh." }
   - { q: "Kinh này có mấy phẩm và ai dịch?", a: "Bản Hán phổ biến nhất do ngài Cưu-ma-la-thập dịch (T475), gồm 14 phẩm. Bản Việt quen thuộc là của HT. Thích Huệ Hưng." }
 draft: false
+heroImage: "/images/posts/kinh-duy-ma-cat-la-gi-hero-v1.webp"
+heroAlt: "Kinh Duy-ma-cật là gì? Nội dung và ý nghĩa - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Kinh Duy-ma-cật** (Vimalakīrti-nirdeśa) là một kinh Đại thừa kể về cư sĩ Duy-ma-cật ở thành Tỳ-da-ly — người sống giữa đời, có gia đình, nhưng trí tuệ vượt cả nhiều vị xuất gia. Kinh nổi tiếng với ý "tâm tịnh thì cõi Phật tịnh", hình ảnh "bệnh vì chúng sinh bệnh" và sự im lặng diễn tả pháp môn bất nhị. Đây là kinh rất gần với người tu tại gia.

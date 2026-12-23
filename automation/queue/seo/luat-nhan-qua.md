@@ -11,6 +11,8 @@ faq:
   - { q: "Sao người tốt vẫn gặp chuyện xấu?", a: "Vì quả chín cần thời gian và điều kiện; nghiệp quá khứ, môi trường, sinh học, hành động của người khác đều tham gia. Phật giáo không nói mọi điều xảy ra đều do nghiệp của chính người ấy." }
   - { q: "Nhân quả có phải là định mệnh không?", a: "Không. Định mệnh nghĩa là mọi thứ đã an bài; nhân quả nghĩa là hành động hôm nay góp phần định hình ngày mai. Con người luôn có khả năng gieo nhân mới." }
 draft: false
+heroImage: "/images/posts/luat-nhan-qua-hero-v1.webp"
+heroAlt: "Luật nhân quả trong Phật giáo: hiểu đúng để sống an - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Luật nhân quả** trong Phật giáo nói rằng mọi hành động có chủ ý — bằng thân, lời nói hay ý nghĩ — đều để lại hệ quả tương xứng, chín muồi khi đủ **duyên**. Đây không phải sự thưởng phạt của một đấng tối cao, cũng không phải định mệnh, mà là quy luật tự nhiên của tâm và hành vi. Hiểu đúng nhân quả giúp ta sống có trách nhiệm, bớt oán trách, và thấy mình luôn có thể bắt đầu lại.

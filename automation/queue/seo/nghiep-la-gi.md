@@ -11,6 +11,8 @@ faq:
   - { q: "Cận tử nghiệp là gì, nên làm gì?", a: "Là trạng thái tâm lúc sắp mất. Truyền thống tin nó ảnh hưởng đến tái sinh. Điều thiết thực nhất người thân có thể làm là giữ không khí yên tĩnh, nhắc lại những việc tốt người ấy đã làm, giúp họ ra đi an lòng." }
   - { q: "Sám hối có xoá được nghiệp không?", a: "Sám hối không xoá hành động đã làm. Nó giúp nhận lỗi, chấm dứt thói quen xấu và gieo hành động mới tốt hơn — nhờ đó hệ quả của việc cũ bị làm nhẹ đi, như muối hoà vào sông lớn." }
 draft: false
+heroImage: "/images/posts/nghiep-la-gi-hero-v1.webp"
+heroAlt: "Nghiệp là gì trong đạo Phật? Có mấy loại nghiệp - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Nghiệp** (*kamma*) là **hành động có chủ ý** qua thân, lời nói và ý nghĩ. Đức Phật dạy chính ý muốn (tư) là nghiệp. Mỗi hành động có chủ ý để lại dấu vết trong tâm và tạo hệ quả, gọi là nghiệp báo. Nghiệp không phải số phận định sẵn, cũng không phải phần thưởng hay hình phạt do ai ban: đó là quy luật nhân quả của hành động, và ta luôn có thể thay đổi bằng hành động mới.

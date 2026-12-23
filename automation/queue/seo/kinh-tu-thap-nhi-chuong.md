@@ -11,6 +11,8 @@ faq:
   - { q: "20 điều khó trong Kinh Tứ Thập Nhị Chương là gì?", a: "Là đoạn liệt kê những việc khó làm với người đời, như nghèo mà bố thí là khó, giàu sang mà học đạo là khó, bị nhục mà không giận là khó, có quyền thế mà không ỷ thế là khó. Ý nghĩa là chỉ ra những chỗ tu tập thật sự." }
   - { q: "Người mới học Phật có nên đọc kinh này không?", a: "Rất nên. Kinh ngắn, mỗi chương vài câu, dễ đọc, nội dung thực tế. Tuy nhiên nên đọc kèm phần giải thích để hiểu đúng bối cảnh, nhất là các chương nói về dục vọng vốn viết cho người xuất gia." }
 draft: false
+heroImage: "/images/posts/kinh-tu-thap-nhi-chuong-hero-v1.webp"
+heroAlt: "Kinh Tứ Thập Nhị Chương: bộ kinh đầu tiên dịch sang chữ Hán - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Kinh Tứ Thập Nhị Chương** là tập 42 đoạn lời dạy ngắn, theo truyền thống là **bộ kinh đầu tiên dịch sang chữ Hán** vào thời Hán Minh Đế (thế kỷ 1), do hai ngài Ca Diếp Ma Đằng và Trúc Pháp Lan. Các học giả hiện đại còn nghi ngờ niên đại này. Kinh nói về giới, thiểu dục, tinh tấn, vô thường; đoạn **20 điều khó** là phần được nhắc nhiều nhất.

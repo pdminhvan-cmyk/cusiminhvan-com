@@ -11,6 +11,8 @@ faq:
   - { q: "Tâm dị thục là gì?", a: "Trong Vi Diệu Pháp, tâm quả dị thục là những tâm sinh khởi như kết quả của nghiệp cũ, ví dụ tâm nhãn thức thấy một cảnh dễ chịu hay khó chịu. Chúng không tạo nghiệp mới; nghiệp mới được tạo ở cách ta phản ứng sau đó." }
   - { q: "Hiểu dị thục có giúp gì trong đời sống?", a: "Có. Nó giúp phân biệt điều đang xảy ra với mình (quả) và điều mình chọn làm (nhân mới). Ta không chọn được mọi hoàn cảnh, nhưng chọn được phản ứng, và đó là nơi tu tập." }
 draft: false
+heroImage: "/images/posts/di-thuc-qua-la-gi-hero-v1.webp"
+heroAlt: "Dị thục quả là gì? Nghiệp cho quả như thế nào - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Dị thục** (vipāka) là **quả chín của nghiệp**. Chữ "dị" (khác) chỉ ba điều: quả chín **khác thời** với nhân, chín **khác cách**, và **khác loại** với nhân: nhân là thiện hay bất thiện, còn quả là cảm thọ dễ chịu hay khó chịu, tự nó không thiện không ác. Theo [Vi Diệu Pháp](/tra-cuu/vi-dieu-phap/), tâm dị thục **không tạo nghiệp mới**; nghiệp mới nằm ở cách ta phản ứng. Đây là chìa khóa để hiểu nghiệp mà không rơi vào định mệnh luận.

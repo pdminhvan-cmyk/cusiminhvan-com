@@ -11,6 +11,8 @@ faq:
   - { q: "Diêm Vương có phán xử con người không?", a: "Kinh Thiên Sứ nói chính nghiệp của người đó dẫn đến quả; Diêm Vương chỉ hỏi và nhắc. Theo giáo lý nghiệp, không có vị thần nào ban thưởng hay trừng phạt." }
   - { q: "Có nên đốt vàng mã cúng Thập điện để giảm tội không?", a: "Không có cơ sở kinh điển. Đốt vàng mã là tập tục dân gian; theo đạo Phật, điều giúp người đã mất và người còn sống là sống thiện, tưởng nhớ và làm việc lợi ích." }
 draft: false
+heroImage: "/images/posts/thap-dien-diem-vuong-hero-v1.webp"
+heroAlt: "Thập điện Diêm Vương có trong kinh Phật không? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Thập điện Diêm Vương** (mười vị vua xét xử cõi âm) **không có trong kinh Phật Ấn Độ**. Đây là tín ngưỡng hình thành ở Trung Hoa khoảng thế kỷ 9–10, pha trộn Phật giáo, Đạo giáo và quan niệm quan lại. Kinh Pali có nhắc vua **Yama** (Diêm Vương) trong Kinh Thiên Sứ, nhưng với vai trò nhắc nhở, không phải quan tòa: chính [nghiệp](/tra-cuu/nghiep/) của mỗi người dẫn đến quả.

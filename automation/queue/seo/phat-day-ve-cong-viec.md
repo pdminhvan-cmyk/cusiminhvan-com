@@ -11,6 +11,8 @@ faq:
   - { q: "Đạo Phật có khuyên bỏ tham vọng sự nghiệp không?", a: "Không hẳn. Đạo Phật phân biệt mong muốn lành mạnh (muốn làm tốt, muốn giúp người) với tham ái không đáy. Có thể nỗ lực thăng tiến, miễn đúng đạo đức và không đánh đổi sức khỏe, gia đình, sự bình an." }
   - { q: "Làm việc kiếm tiền có ảnh hưởng tu tập không?", a: "Không, nếu làm với chánh niệm và đạo đức. Công việc hằng ngày chính là nơi thực tập: nói thật, chăm chỉ, kiên nhẫn với đồng nghiệp. Đức Phật có nhiều đệ tử tại gia giàu có như ông Cấp Cô Độc." }
 draft: false
+heroImage: "/images/posts/phat-day-ve-cong-viec-hero-v1.webp"
+heroAlt: "Phật dạy về công việc và sinh kế chân chính - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Đức Phật dạy người tại gia **làm việc siêng năng**, kiếm sống bằng **nghề chân chính** không gây hại (**chánh mạng**), tránh năm nghề buôn bán gây hại, **quản lý thu nhập** có kế hoạch và dùng tiền để lo cho mình, gia đình, cộng đồng. Làm giàu chân chính không phải điều xấu. Kinh Thiện Sanh còn nêu **bổn phận hai chiều** giữa chủ và người làm. Công việc chính là nơi thực tập đạo đức và chánh niệm mỗi ngày.

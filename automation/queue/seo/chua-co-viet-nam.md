@@ -10,6 +10,8 @@ faq:
   - { q: "Chùa cổ nhất Hà Nội là chùa nào?", a: "Chùa Trấn Quốc bên Hồ Tây thường được xem là chùa cổ nhất Hà Nội, tương truyền dựng thời Lý Nam Đế (thế kỷ 6), ban đầu tên Khai Quốc, ở bên bờ sông Hồng rồi dời vào vị trí hiện nay." }
   - { q: "Chùa cổ nhất Sài Gòn là chùa nào?", a: "Chùa Giác Lâm (quận Tân Bình) được xây khoảng năm 1744, thường được xem là một trong những ngôi chùa cổ nhất TP. Hồ Chí Minh." }
 draft: false
+heroImage: "/images/posts/chua-co-viet-nam-hero-v1.webp"
+heroAlt: "Những ngôi chùa cổ nhất Việt Nam và giá trị lịch sử - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Việt Nam có nhiều ngôi chùa cổ hàng nghìn năm. **Chùa Dâu** (Bắc Ninh) thường được xem là **cổ nhất**, gắn với trung tâm Phật giáo **Luy Lâu**. Tiêu biểu khác: **Trấn Quốc** (Hà Nội), **Phật Tích**, **Bút Tháp** (Bắc Ninh), **Keo** (Thái Bình), **Thiên Mụ** (Huế), **Giác Lâm** (TP.HCM). Niên đại thường dựa trên truyền thuyết và bia ký, cần đọc với mức chắc chắn phù hợp vì các chùa đã qua nhiều lần trùng tu.

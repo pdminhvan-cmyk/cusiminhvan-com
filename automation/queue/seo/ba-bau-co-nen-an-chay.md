@@ -11,6 +11,8 @@ faq:
   - { q: "Ăn chay khi mang thai dễ thiếu chất gì?", a: "Các chất cần chú ý là vitamin B12, sắt, kẽm, i-ốt, canxi, vitamin D, omega-3 (DHA) và đạm. Vitamin B12 gần như không có trong thực vật, người ăn thuần chay thường cần bổ sung theo chỉ định." }
   - { q: "Bà bầu ăn chay vào ngày rằm, mùng một có được không?", a: "Thường là được nếu bữa chay đủ chất: có đậu, đậu phụ, trứng hoặc sữa (nếu ăn chay có trứng sữa), rau, ngũ cốc. Nếu thai kỳ có vấn đề như thiếu máu, tiểu đường thai kỳ, cần hỏi bác sĩ." }
 draft: false
+heroImage: "/images/posts/ba-bau-co-nen-an-chay-hero-v1.webp"
+heroAlt: "Bà bầu có nên ăn chay? Góc nhìn Phật giáo và lời khuyên y tế - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Phật giáo không bắt buộc bà bầu ăn chay**; sức khỏe mẹ và bé là ưu tiên. Về y khoa, một số hiệp hội dinh dưỡng cho rằng chế độ chay **được lên kế hoạch tốt** có thể phù hợp khi mang thai, nhưng phải chú ý **vitamin B12, sắt, i-ốt, DHA, canxi, đạm**. Mỗi thai kỳ khác nhau, vì vậy **hãy hỏi bác sĩ sản khoa hoặc chuyên gia dinh dưỡng** trước khi ăn chay trường hay thay đổi chế độ ăn.

@@ -11,6 +11,8 @@ faq:
   - { q: "Tánh không và vô ngã khác nhau thế nào?", a: "Vô ngã thường nói về con người: không có cái tôi thường hằng. Tánh không mở rộng ra mọi pháp: không chỉ người mà mọi sự vật, khái niệm đều không có tự tính. Hai khái niệm cùng một tinh thần." }
   - { q: "Hiểu tánh không có ích gì trong đời sống?", a: "Giúp ta bớt bám chấp, bớt tuyệt đối hóa cảm xúc, danh tiếng hay thất bại. Khi thấy mọi thứ do duyên mà thành, ta linh hoạt hơn, bớt khổ hơn và có trách nhiệm hơn với các duyên mình tạo ra." }
 draft: false
+heroImage: "/images/posts/tanh-khong-la-gi-hero-v1.webp"
+heroAlt: "Tánh không là gì? Hiểu tánh không và vô ngã không rơi vào hư vô - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tánh không** (śūnyatā) là giáo lý cho rằng mọi sự vật không có tự tính độc lập, cố định; chúng có mặt nhờ nhân duyên và luôn biến đổi. Tánh không **không phải hư vô**: sự vật vẫn có mặt, vẫn vận hành theo nhân quả, chỉ không có một "cốt lõi" bất biến. Đây là phần mở rộng của giáo lý vô ngã, được Bát-nhã và ngài Long Thọ trình bày rõ nhất.

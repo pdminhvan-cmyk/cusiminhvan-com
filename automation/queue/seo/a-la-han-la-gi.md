@@ -10,6 +10,8 @@ faq:
   - { q: "A-la-hán và Bồ tát khác nhau thế nào?", a: "A-la-hán là quả vị giải thoát đã hoàn tất. Bồ tát là người phát nguyện đi con đường dài hướng đến thành Phật để giúp nhiều người. Truyền thống Đại thừa đề cao lý tưởng Bồ tát; truyền thống Nam truyền lấy quả A-la-hán làm mục tiêu tu tập." }
   - { q: "A-la-hán có thần thông không?", a: "Kinh kể một số vị A-la-hán có năng lực đặc biệt, nhưng điều định nghĩa A-la-hán là sự đoạn tận tham, sân, si — không phải thần thông. Đức Phật còn cấm khoe thần thông để thu hút người khác." }
 draft: false
+heroImage: "/images/posts/a-la-han-la-gi-hero-v1.webp"
+heroAlt: "A-la-hán là gì? Có phải là Phật không? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **A-la-hán** (Pāḷi *arahant*, "bậc xứng đáng") là người đã **đoạn tận tham, sân, si**, chấm dứt mọi phiền não và chứng [Niết-bàn](/tra-cuu/niet-ban/) ngay trong đời này. Đây là quả vị cao nhất trong bốn quả Thánh của truyền thống Nguyên thuỷ. Đức Phật cũng là A-la-hán, nhưng Ngài còn là người **tự tìm ra** và **khai mở** con đường cho người khác; các vị A-la-hán đệ tử là người đi theo con đường đó đến đích.

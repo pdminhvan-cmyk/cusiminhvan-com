@@ -11,6 +11,8 @@ faq:
   - { q: "Nếu không có linh hồn thì cái gì tái sinh?", a: "Na Tiên dùng ví dụ ngọn đèn: lửa đêm khuya không phải là lửa đầu hôm nhưng cũng không phải khác hoàn toàn, vì nối tiếp nhau. Tái sinh được hiểu là dòng nhân quả tiếp nối, không phải linh hồn chuyển nhà." }
   - { q: "Kinh Na Tiên có phải lời Phật dạy không?", a: "Không. Đây là tác phẩm hậu Phật, khoảng thế kỷ 1 TCN đến thế kỷ 1 CN. Truyền thống Miến Điện xếp nó vào Tiểu Bộ, còn Thái Lan và Sri Lanka xem là sách ngoài Tạng nhưng rất được tôn trọng." }
 draft: false
+heroImage: "/images/posts/kinh-na-tien-ty-kheo-hero-v1.webp"
+heroAlt: "Kinh Na Tiên Tỳ Kheo: cuộc vấn đáp giữa vua Milinda và Tỳ-kheo Na Tiên - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Kinh Na Tiên Tỳ Kheo** (Milindapañha) là cuộc **vấn đáp giữa vua Milinda**, vị vua gốc Hy Lạp ở tây bắc Ấn Độ, và **Tỳ-kheo Na Tiên** (Nāgasena) về những câu hỏi khó: nếu **vô ngã** thì ai tu, ai chịu quả, cái gì tái sinh? Những ví dụ như **cỗ xe** và **ngọn đèn** trở thành kinh điển để giải thích vô ngã. Đây là cuộc gặp gỡ sớm giữa triết học Hy Lạp và Phật giáo.

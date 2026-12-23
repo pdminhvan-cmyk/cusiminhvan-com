@@ -11,6 +11,8 @@ faq:
   - { q: "Lời Phật dạy về chữ Tâm quan trọng nhất là gì?", a: "Có lẽ là câu mở đầu Kinh Pháp Cú: ý dẫn đầu các pháp, ý làm chủ, ý tạo tác. Mọi lời nói, hành động và hạnh phúc hay khổ đau đều bắt nguồn từ tâm." }
   - { q: "Tâm hướng Phật nghĩa là gì?", a: "Là hướng tâm về những phẩm chất của Đức Phật: tỉnh thức, từ bi, trí tuệ. Không phải hướng về một đấng ban phát, mà là nuôi những phẩm chất ấy trong chính mình." }
 draft: false
+heroImage: "/images/posts/loi-phat-day-tam-an-hero-v1.webp"
+heroAlt: "Lời Phật dạy về tâm an, tịnh tâm và hạnh phúc - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Lời Phật dạy về tâm an xoay quanh một ý: **hạnh phúc thật sự đến từ tâm lắng yên**, không phải từ có thêm điều gì. Kinh Pháp Cú tả niềm vui của người sống không hận thù giữa hận thù, không rộn ràng giữa rộn ràng, và nói "lạc nào bằng tịnh lạc". Tịnh tâm không phải trốn đời hay vô cảm, mà là kỹ năng nhận biết và làm lắng tham, sân, si — học được và luyện được mỗi ngày.

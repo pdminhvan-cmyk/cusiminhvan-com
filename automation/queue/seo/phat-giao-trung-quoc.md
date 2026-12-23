@@ -10,6 +10,8 @@ faq:
   - { q: "Phật giáo Trung Quốc là Đại thừa hay Tiểu thừa?", a: "Chủ yếu là Đại thừa (Bắc tông). Các kinh luận Nam truyền như A-hàm cũng được dịch, nhưng các tông phái lớn như Thiền, Tịnh Độ, Thiên Thai, Hoa Nghiêm đều thuộc Đại thừa." }
   - { q: "Phật giáo Trung Quốc thịnh nhất thời nào?", a: "Thời Tùy và Đường (thế kỷ 6–9), khi các tông phái lớn hình thành, Huyền Trang đi Ấn Độ thỉnh kinh, và Thiền tông của Lục Tổ Huệ Năng phát triển. Năm 845 có cuộc pháp nạn Hội Xương làm Phật giáo suy giảm mạnh." }
 draft: false
+heroImage: "/images/posts/phat-giao-trung-quoc-hero-v1.webp"
+heroAlt: "Phật giáo Trung Quốc: du nhập, các tông phái và ảnh hưởng - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Phật giáo Trung Quốc** bắt đầu từ khoảng **thế kỷ 1** qua Con đường Tơ lụa, phát triển nhờ các dịch giả như **An Thế Cao, Cưu-ma-la-thập, Huyền Trang**, và **thịnh nhất thời Tùy Đường** với các tông **Thiền, Tịnh Độ, Thiên Thai, Hoa Nghiêm**. Đây chủ yếu là **Phật giáo Đại thừa (Bắc tông)**, đã hòa quyện với Nho, Lão và lan tỏa sang **Việt Nam, Triều Tiên, Nhật Bản**.

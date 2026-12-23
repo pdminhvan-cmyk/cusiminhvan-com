@@ -11,6 +11,8 @@ faq:
   - { q: "Bài thơ nổi tiếng nhất của Thiền sư Vạn Hạnh là gì?", a: "Bài kệ Thị đệ tử (Dạy đệ tử) với ý: thân như bóng chớp có rồi không, cây cối xuân tươi thu lại khô héo, mặc cho thịnh suy đừng sợ hãi, vì thịnh suy như giọt sương đầu cành." }
   - { q: "Thiền sư Vạn Hạnh được thờ ở đâu?", a: "Ngài được thờ ở chùa Tiêu (Tiêu Sơn), chùa Lục Tổ (Cổ Pháp) và một số chùa khác ở Bắc Ninh. Ở TP.HCM có Viện Đại học Vạn Hạnh mang tên Ngài trước năm 1975." }
 draft: false
+heroImage: "/images/posts/thien-su-van-hanh-hero-v1.webp"
+heroAlt: "Thiền sư Vạn Hạnh là ai? Người thầy của Lý Công Uẩn - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Thiền sư Vạn Hạnh** (?-1018) là cao tăng đời Tiền Lê - Lý, thuộc thế hệ thứ 12 thiền phái **Tỳ Ni Đa Lưu Chi**, người dạy dỗ và ủng hộ **Lý Công Uẩn** lên ngôi năm 1009. Ngài nổi tiếng với bài kệ **Thị đệ tử** về vô thường: "thịnh suy như giọt sương đầu cành". Các lời sấm truyền gắn với Ngài nên hiểu trong bối cảnh văn hóa - chính trị thời đó.

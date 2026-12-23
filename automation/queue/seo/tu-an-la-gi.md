@@ -11,6 +11,8 @@ faq:
   - { q: "Báo ân Tam Bảo là làm gì?", a: "Báo ân Tam Bảo chủ yếu là học hiểu và thực hành lời Phật dạy, sống có đạo đức, giúp giáo pháp được gìn giữ và lan tỏa. Cúng dường vật chất là một phần nhỏ, không phải điều cốt lõi." }
   - { q: "Lạy tứ ân là gì?", a: "Lạy tứ ân là nghi thức lạy bày tỏ lòng biết ơn đối với bốn ơn lớn, có trong nhiều khóa lễ, kể cả ở Làng Mai. Ý nghĩa là nuôi dưỡng lòng biết ơn, không phải để cầu xin." }
 draft: false
+heroImage: "/images/posts/tu-an-la-gi-hero-v1.webp"
+heroAlt: "Tứ ân là gì? Bốn ơn lớn trong Phật giáo - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tứ ân** là bốn ơn lớn mà người con Phật ghi nhớ và đền đáp: **ơn cha mẹ**, **ơn chúng sinh**, **ơn quốc gia**, **ơn Tam Bảo**. Đây là cách liệt kê phổ biến của Phật giáo Bắc truyền. Tinh thần cốt lõi là **lòng biết ơn**: ta không tự mình có mặt, mà nhờ vô số người và điều kiện nâng đỡ. Báo ân bằng cách sống tử tế và thực hành chánh pháp.

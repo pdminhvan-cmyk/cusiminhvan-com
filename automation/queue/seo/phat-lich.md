@@ -11,6 +11,8 @@ faq:
   - { q: "Phật lịch Thái Lan khác Việt Nam thế nào?", a: "Thái Lan tính Phật lịch bằng dương lịch cộng 543 và đổi năm vào 1/1, nên số năm thường nhỏ hơn Việt Nam, Sri Lanka, Myanmar một đơn vị." }
   - { q: "Phật lịch có chính xác về mặt lịch sử không?", a: "Đó là quy ước tôn giáo. Các nhà sử học hiện đại ước đoán Đức Phật nhập diệt khoảng 480 hoặc 400 trước Công nguyên, muộn hơn mốc 544 TCN của Phật lịch." }
 draft: false
+heroImage: "/images/posts/phat-lich-hero-v1.webp"
+heroAlt: "Phật lịch là gì? Cách tính Phật lịch năm 2027 - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Phật lịch** (PL) là cách tính năm của các nước Phật giáo, lấy mốc là năm Đức Phật nhập Niết-bàn. Ở Việt Nam, Phật lịch thường bằng **dương lịch cộng 544** và chuyển sang năm mới vào mùa Phật đản (rằm tháng Tư âm lịch). Vì vậy năm 2027, trước Phật đản là PL 2570, từ Phật đản trở đi là PL 2571. Phật lịch là quy ước tôn giáo, khác với niên đại mà các nhà sử học ước đoán.

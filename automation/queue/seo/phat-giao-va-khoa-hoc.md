@@ -11,6 +11,8 @@ faq:
   - { q: "Khoa học đã chứng minh thiền có lợi chưa?", a: "Nhiều nghiên cứu cho thấy thực tập chánh niệm có thể giúp giảm căng thẳng và cải thiện khả năng chú ý ở mức độ vừa phải. Tuy nhiên chất lượng nghiên cứu không đồng đều, và thiền không thay thế điều trị y khoa." }
   - { q: "Phật giáo có mâu thuẫn với khoa học không?", a: "Phần cốt lõi về khổ, vô thường, duyên khởi và đạo đức không mâu thuẫn với khoa học. Một số mô tả vũ trụ trong kinh điển (núi Tu-di, các cõi) phản ánh thế giới quan cổ đại, nên đọc như biểu tượng hoặc bối cảnh văn hóa." }
 draft: false
+heroImage: "/images/posts/phat-giao-va-khoa-hoc-hero-v1.webp"
+heroAlt: "Phật giáo và khoa học: điểm gặp nhau và những ngộ nhận - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Phật giáo và khoa học** gặp nhau ở tinh thần **tự kiểm chứng**, cái nhìn **duyên khởi** (mọi hiện tượng do điều kiện), và hiện nay là các **nghiên cứu về thiền, chánh niệm**. Nhưng cũng có nhiều ngộ nhận: Phật giáo không phải "vật lý lượng tử cổ đại", câu nói của Einstein về Phật giáo chưa có nguồn xác thực. Hiểu đúng giúp ta trân trọng Phật pháp mà không thần thánh hóa.

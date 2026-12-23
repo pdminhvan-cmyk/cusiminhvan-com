@@ -11,6 +11,8 @@ faq:
   - { q: "Tụng kinh Địa Tạng có kiêng kỵ gì không?", a: "Không có giới luật cấm tụng vào ban đêm hay ở nhà. Những lời đồn 'tụng kinh Địa Tạng ban đêm sẽ gọi vong' là mê tín. Kinh dạy về nhân quả và lòng hiếu, có thể tụng bất cứ lúc nào." }
   - { q: "Vì sao kinh Địa Tạng được gọi là kinh hiếu của nhà Phật?", a: "Vì hai tiền thân của Bồ Tát Địa Tạng được kể trong kinh đều là người con gái tìm cách cứu mẹ khỏi khổ cảnh. Động lực của đại nguyện bắt đầu từ lòng thương mẹ." }
 draft: false
+heroImage: "/images/posts/kinh-dia-tang-la-gi-hero-v1.webp"
+heroAlt: "Kinh Địa Tạng là gì? Tóm tắt nội dung và ý nghĩa - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Kinh Địa Tạng Bồ Tát Bổn Nguyện** là bộ kinh Đại thừa 13 phẩm, kể về đại nguyện của Bồ Tát Địa Tạng: "địa ngục chưa trống, thề không thành Phật". Kinh xoay quanh ba chủ đề lớn: **lòng hiếu thảo** (hai tiền thân của Ngài đều là người con gái cứu mẹ), **nhân quả nghiệp báo** và **sự cứu giúp người đã khuất**. Đọc đúng, kinh nhắc trách nhiệm đạo đức và lòng bi không bỏ rơi ai.

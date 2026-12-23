@@ -11,6 +11,8 @@ faq:
   - { q: "Đạo Phật nói khi chết đi về đâu?", a: "Theo giáo lý nghiệp, dòng tâm thức tiếp nối theo nghiệp và tâm cuối đời. Không có linh hồn bất biến đi đầu thai, mà là một tiến trình nhân duyên tiếp diễn." }
   - { q: "Cúng 49 ngày có ý nghĩa gì nếu không có trung ấm?", a: "Với người còn sống, 49 ngày là thời gian tưởng nhớ, làm việc thiện hồi hướng và chữa lành nỗi mất mát. Ý nghĩa thực hành này đứng vững dù ta tin hay không tin thuyết trung ấm." }
 draft: false
+heroImage: "/images/posts/than-trung-am-la-gi-hero-v1.webp"
+heroAlt: "Thân trung ấm là gì? Tồn tại bao lâu sau khi chết - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Thân trung ấm** (antarābhava) là trạng thái **giữa chết và tái sinh** theo phái Hữu bộ và Phật giáo Bắc truyền; Thượng tọa bộ **không công nhận**. Con số **49 ngày** đến từ luận Câu-xá, không phải lời Phật trong kinh tạng Nikāya. Mức chắc chắn về chi tiết: **thấp**. Điều chắc chắn hơn: Phật dạy **tâm và nghiệp** quyết định hướng đi, nên lo cho người đã mất là sống tử tế ngay bây giờ.

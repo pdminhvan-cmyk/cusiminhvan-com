@@ -11,6 +11,8 @@ faq:
   - { q: "Tứ như ý túc nằm ở đâu trong 37 phẩm trợ đạo?", a: "Là nhóm thứ ba, sau Tứ niệm xứ và Tứ chánh cần, trước Ngũ căn, Ngũ lực, Thất giác chi và Bát chánh đạo." }
   - { q: "Có thể áp dụng tứ như ý túc vào học tập, công việc không?", a: "Có. Ý muốn rõ ràng, nỗ lực đều, tâm chuyên chú và biết xem lại cách làm là bốn điều kiện cho mọi việc khó. Đạo Phật dùng chúng chủ yếu cho việc tu tâm, nhưng nguyên lý áp dụng rộng." }
 draft: false
+heroImage: "/images/posts/tu-nhu-y-tuc-hero-v1.webp"
+heroAlt: "Tứ như ý túc là gì? Dục, tấn, tâm, quán và ý nghĩa thật - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Tứ như ý túc** (*iddhipāda*) là bốn nền tảng của sự thành tựu: **dục** (ý muốn lành), **tinh tấn** (nỗ lực), **tâm** (chuyên chú), **quán** (trí khảo sát). Mỗi yếu tố đi cùng **định** và nỗ lực đúng. Chữ "như ý" dễ khiến người ta nghĩ đến phép màu; thật ra đây là bốn điều kiện giúp tâm định và việc tu đi đến kết quả, áp dụng được cả cho việc học hay công việc.

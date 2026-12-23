@@ -11,6 +11,8 @@ faq:
   - { q: "Chuông có ý nghĩa gì?", a: "Tiếng chuông dùng để báo hiệu bắt đầu, kết thúc, chuyển đoạn và nhắc chánh niệm. Ở Làng Mai, nghe chuông là dừng lại, thở và trở về với hiện tại." }
   - { q: "Gõ mõ có đuổi được tà ma không?", a: "Đây là cách hiểu dân gian, không phải ý nghĩa Phật giáo. Chuông mõ là pháp khí giúp tâm tập trung; không có tác dụng trừ tà." }
 draft: false
+heroImage: "/images/posts/chuong-mo-trong-phat-giao-hero-v1.webp"
+heroAlt: "Chuông mõ trong Phật giáo: ý nghĩa, có bắt buộc khi tụng kinh? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Chuông và mõ** là hai pháp khí quen thuộc trong chùa Việt. **Mõ** (mộc ngư, hình con cá) giữ nhịp khi tụng, tượng trưng cho sự **tỉnh thức không ngủ quên**; **chuông** báo hiệu bắt đầu, chuyển đoạn, kết thúc và **nhắc chánh niệm**. Khi **tụng kinh tại nhà**, chuông mõ **không bắt buộc**. Chúng là công cụ hỗ trợ sự tập trung, không phải điều kiện để lời kinh "linh nghiệm".

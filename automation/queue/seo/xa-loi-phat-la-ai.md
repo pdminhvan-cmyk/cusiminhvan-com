@@ -10,6 +10,8 @@ faq:
   - { q: "Xá-lợi-phất và xá lợi khác nhau thế nào?", a: "Hoàn toàn khác. Xá-lợi-phất là tên người (Sāriputta, 'con trai của bà Sārī'). Xá lợi (sarīra) là di cốt của bậc tu hành sau khi hoả táng. Hai từ chỉ tình cờ phiên âm giống nhau." }
   - { q: "Xá-lợi-phất giảng những kinh nào?", a: "Nhiều bài kinh trong Trung Bộ do Ngài giảng, như Kinh Chánh tri kiến (MN 9), Đại kinh Dụ dấu chân voi (MN 28), Kinh Phân biệt về sự thật (MN 141). Trong Bát-nhã Tâm kinh, Ngài cũng là người được Bồ tát Quán Tự Tại giảng cho." }
 draft: false
+heroImage: "/images/posts/xa-loi-phat-la-ai-hero-v1.webp"
+heroAlt: "Xá lợi phất là ai? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Xá-lợi-phất** (Pāḷi *Sāriputta*) là một trong hai đại đệ tử của Đức Phật, được tôn xưng là **"đệ nhất trí tuệ"**. Ngài vốn là một du sĩ Bà-la-môn tên Upatissa, gặp Phật pháp qua một bài kệ ngắn về nhân duyên, rồi cùng bạn thân Mục-kiền-liên xin xuất gia. Ngài giảng nhiều bài kinh quan trọng trong Trung Bộ và nhập Niết-bàn trước Đức Phật. Hình ảnh của Ngài là sự kết hợp hiếm có giữa trí tuệ sắc bén và lòng khiêm cung.

@@ -11,6 +11,8 @@ faq:
   - { q: "Ngũ uẩn xí thịnh khổ là gì?", a: "Là khổ thứ tám trong bát khổ: năm uẩn bị chấp thủ là 'tôi, của tôi' thì trở thành nguồn khổ, giống như ngọn lửa bốc mạnh. Kinh gọi gọn là 'năm thủ uẩn là khổ'." }
   - { q: "Hiểu ngũ uẩn có ích gì trong đời sống?", a: "Giúp ta thấy cảm xúc, suy nghĩ, thói quen chỉ là các tiến trình đến rồi đi, không phải 'cái tôi' cố định. Nhờ vậy bớt đồng hóa với cơn giận hay nỗi buồn, dễ quản lý cảm xúc hơn." }
 draft: false
+heroImage: "/images/posts/ngu-uan-la-gi-hero-v1.webp"
+heroAlt: "Ngũ uẩn là gì? Năm uẩn sắc, thọ, tưởng, hành, thức - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Ngũ uẩn** là năm "nhóm" mà Đức Phật dùng để phân tích con người: **sắc** (thân), **thọ** (cảm giác), **tưởng** (nhận biết), **hành** (ý chí, thói quen) và **thức** (sự biết). Ý chính: cái ta gọi là "tôi" thật ra là sự kết hợp liên tục của năm tiến trình đổi thay, không có cái lõi cố định nào. Thấy rõ điều này giúp bớt bám víu và bớt khổ.

@@ -11,6 +11,8 @@ faq:
   - { q: "Chùa của Thiền sư Liễu Quán ở đâu?", a: "Ngài lập thảo am trên núi Thiên Thai, Huế, sau thành chùa Thiền Tôn. Tháp của Ngài cũng ở gần đó. Chùa Thiền Tôn hiện là di tích quan trọng của Phật giáo Huế." }
   - { q: "Liễu Quán là gì?", a: "Liễu Quán là pháp hiệu của Ngài, thường hiểu là 'thấu suốt bằng quán chiếu'. Ngài còn có pháp danh Thiệt Diệu." }
 draft: false
+heroImage: "/images/posts/thien-su-lieu-quan-hero-v1.webp"
+heroAlt: "Thiền sư Liễu Quán là ai? Dòng Lâm Tế Liễu Quán ở Đàng Trong - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Thiền sư Liễu Quán** (1667–1742), người Phú Yên, là vị tổ khai sáng **dòng Lâm Tế Liễu Quán**, dòng thiền mang bản sắc Việt lớn nhất ở miền Trung và miền Nam. Ngài mồ côi sớm, xuất gia từ nhỏ, nhiều năm tham học mới ngộ đạo với Thiền sư Tử Dung. Bài kệ truyền pháp 48 chữ của Ngài vẫn được dùng để đặt pháp danh cho tăng ni và Phật tử đến hôm nay.

@@ -11,6 +11,8 @@ faq:
   - { q: "Sám hối rồi mà vẫn mất ngủ vì day dứt thì sao?", a: "Sám hối đúng là để buông nhẹ, không phải để tự trách liên tục. Nếu cảm giác tội lỗi, lo âu hay mất ngủ kéo dài nhiều tuần, hãy tìm đến người thân, bác sĩ hoặc cơ sở y tế gần nhất để được hỗ trợ." }
   - { q: "Sám hối trước khi ngủ có xóa được lỗi đã làm không?", a: "Không nên hiểu là xóa sạch như tẩy vết mực. Việc đã làm vẫn có hệ quả theo nhân quả. Sám hối giúp ta nhận ra lỗi, không lặp lại, và sửa chữa bằng hành động tốt, nhờ đó hệ quả xấu không tiếp tục lớn lên." }
 draft: false
+heroImage: "/images/posts/sam-hoi-truoc-khi-ngu-hero-v1.webp"
+heroAlt: "Sám hối trước khi ngủ: cách thực hành đơn giản mỗi tối - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Sám hối trước khi ngủ** là dành vài phút cuối ngày để nhìn lại lời nói, việc làm, ý nghĩ của mình, nhận ra chỗ chưa đúng và phát nguyện ngày mai làm tốt hơn. Có thể tụng một bài sám ngắn hoặc chỉ ngồi yên quán xét. Mục đích là tâm nhẹ, sống tỉnh thức, không phải tự trách hay cầu xin được tha tội.

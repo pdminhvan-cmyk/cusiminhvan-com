@@ -11,6 +11,8 @@ faq:
   - { q: "Ma trong Phật giáo là gì?", a: "Ma (Māra) nghĩa là cái gây chết, gây chướng ngại. Kinh luận nói bốn loại ma: phiền não ma, ngũ uẩn ma, tử ma và thiên ma. Phần lớn là biểu tượng của tham, sân, si, sợ hãi bên trong." }
   - { q: "Làm sao vượt qua ma chướng khi tu?", a: "Nhận diện nó như Đức Phật nói: Ma vương, ta biết ngươi. Giữ giới, có bạn lành, tinh tấn đều đặn, nhẫn nại. Không cần lễ trừ ma; khó khăn tâm lý nặng thì tìm hỗ trợ chuyên môn." }
 draft: false
+heroImage: "/images/posts/phat-cao-mot-thuoc-ma-cao-mot-truong-hero-v1.webp"
+heroAlt: "'Phật cao một thước, ma cao một trượng' nghĩa là gì? - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** Câu "**đạo cao một thước, ma cao một trượng**" (một trượng = mười thước) là **thành ngữ Trung Hoa**, không phải lời trong kinh. Ý chính: **tu càng tiến, thử thách càng lớn**, nên cần tỉnh giác và kiên trì. **Ma** trong Phật học chủ yếu là **phiền não, sợ hãi, cám dỗ** bên trong; hình ảnh [Ma vương](/tra-cuu/ma-vuong/) là biểu tượng. Vượt qua bằng **nhận diện**, giữ giới, tinh tấn, nhẫn nại – không phải bằng bùa phép.

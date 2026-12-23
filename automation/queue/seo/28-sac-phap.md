@@ -11,6 +11,8 @@ faq:
   - { q: "Vì sao có nơi nói 27 hay 11 sắc pháp?", a: "Cách đếm 28 là của Vi Diệu Pháp Theravāda. Một số trường phái khác đếm khác: Câu-xá luận kể 11 sắc pháp (5 căn, 5 cảnh và vô biểu sắc). Có tài liệu tách gộp nên ra con số 27." }
   - { q: "Tứ đại có phải là bốn nguyên tố như hóa học không?", a: "Không hẳn. Đất, nước, lửa, gió trong Phật giáo là bốn đặc tính của vật chất như được trải nghiệm: cứng-mềm, kết dính, nóng-lạnh, chuyển động. Chúng không phải nguyên tố hóa học." }
 draft: false
+heroImage: "/images/posts/28-sac-phap-hero-v1.webp"
+heroAlt: "28 sắc pháp là gì? Vật chất trong cái nhìn A-tì-đàm - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **28 sắc pháp** là cách Vi Diệu Pháp Theravāda phân tích **vật chất** (sắc) thành 28 yếu tố: **4 sắc tứ đại** (đất, nước, lửa, gió) và **24 sắc y sinh** nương vào tứ đại, như các giác quan, đối tượng giác quan, sắc tính, sắc mạng quyền. Đây không phải bảng tuần hoàn hóa học, mà là bản đồ vật chất **như được trải nghiệm** qua sáu giác quan, nhằm thấy rõ thân không phải "tôi".

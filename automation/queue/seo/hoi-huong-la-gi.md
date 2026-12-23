@@ -11,6 +11,8 @@ faq:
   - { q: "Ba loại hồi hướng là gì?", a: "Theo truyền thống Bắc tông: hồi tự hướng tha (từ mình hướng đến người), hồi nhân hướng quả (từ việc làm hướng đến giác ngộ), hồi sự hướng lý (từ việc cụ thể hướng đến chân lý)." }
   - { q: "Hồi hướng khác cầu nguyện thế nào?", a: "Cầu nguyện thường là xin một đấng bên ngoài ban cho. Hồi hướng là chính mình làm điều thiện rồi mở lòng chia sẻ, không xin ai điều gì." }
 draft: false
+heroImage: "/images/posts/hoi-huong-la-gi-hero-v1.webp"
+heroAlt: "Hồi hướng là gì? Ý nghĩa và ba cách hồi hướng - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Hồi hướng** (Sanskrit *pariṇāmanā*) là "xoay chuyển, hướng về": lấy điều thiện mình vừa làm — tụng kinh, bố thí, giữ giới — và hướng nó đến người khác hoặc đến mục tiêu giác ngộ. Cả Nam tông lẫn Bắc tông đều có thực hành này. Hồi hướng không phải chuyển khoản phước, cũng không phải cầu xin; đó là **thái độ mở rộng tâm**, không giữ điều tốt cho riêng mình.

@@ -12,6 +12,8 @@ faq:
   - { q: "Niệm bao nhiêu lần mỗi ngày là đủ?", a: "Không có con số bắt buộc. Người mới có thể bắt đầu 108 lần (một vòng chuỗi), khoảng 10 phút. Đều đặn quan trọng hơn số lượng." }
   - { q: "Có thể vừa niệm Quan Âm vừa niệm A Di Đà không?", a: "Được. Nhiều người tu Tịnh độ niệm cả hai. Điều quan trọng là khi niệm giữ tâm chuyên chú, không tán loạn." }
 draft: false
+heroImage: "/images/posts/niem-quan-the-am-bo-tat-hero-v1.webp"
+heroAlt: "Niệm Quan Thế Âm Bồ Tát: ý nghĩa và cách niệm hằng ngày - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Niệm Quan Thế Âm Bồ Tát** là thường xuyên xưng niệm danh hiệu vị Bồ Tát biểu trưng cho lòng đại bi và sự lắng nghe. Có thể niệm ngắn "Nam mô Quan Thế Âm Bồ Tát" hay niệm danh hiệu dài, khoảng 10–20 phút mỗi ngày. Ý nghĩa sâu nhất là **nuôi phẩm chất Quan Âm trong chính mình**: bình tĩnh trước hiểm nguy, lắng nghe sâu và thương người đang khổ, chứ không phải cầu một sự giải cứu thần bí.

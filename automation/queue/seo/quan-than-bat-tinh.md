@@ -11,6 +11,8 @@ faq:
   - { q: "Ai không nên tập quán bất tịnh?", a: "Người đang trầm cảm, có rối loạn ăn uống, rối loạn hình ảnh cơ thể, có ý nghĩ tự hại. Kinh kể một số tỳ-kheo tập sai cách đã chán ghét thân quá mức; sau đó Đức Phật dạy chuyển sang niệm hơi thở." }
   - { q: "Quán bất tịnh khác quán tử thi thế nào?", a: "Quán bất tịnh (ba mươi hai thể trược) quán các bộ phận của thân đang sống; quán tử thi (chín giai đoạn của xác chết) quán tiến trình tan rã sau khi chết. Cả hai đều thuộc phần quán thân trong kinh Niệm Xứ." }
 draft: false
+heroImage: "/images/posts/quan-than-bat-tinh-hero-v1.webp"
+heroAlt: "Quán thân bất tịnh là gì? Mục đích và lưu ý khi tập - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Quán thân bất tịnh** là phép quán trong kinh Niệm Xứ: nhìn thân như tập hợp **31–32 bộ phận** (tóc, lông, móng, răng, da, thịt…), không có gì đáng đắm say. Mục đích là **làm lắng tham ái**, không phải **ghét bỏ thân**. Đây là pháp tu **mạnh**, chỉ hợp với một số người; người đang trầm cảm, có rối loạn ăn uống hay hình ảnh cơ thể **không nên tập**, hãy tìm hỗ trợ chuyên môn.

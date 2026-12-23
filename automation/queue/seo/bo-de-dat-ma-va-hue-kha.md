@@ -11,6 +11,8 @@ faq:
   - { q: "Huệ Khả chặt tay có thật không?", a: "Sách Tục Cao Tăng Truyện (thế kỷ 7) ghi Huệ Khả bị giặc chặt tay, còn chuyện tự chặt tay đứng trong tuyết cầu pháp xuất hiện muộn hơn. Mức chắc chắn thấp; nên hiểu như biểu tượng của quyết tâm." }
   - { q: "Câu chuyện an tâm của Huệ Khả là gì?", a: "Huệ Khả xin thầy an tâm cho mình; Bồ Đề Đạt Ma bảo đưa tâm ra đây; Huệ Khả tìm mãi không thấy; thầy nói ta đã an tâm cho ông rồi. Ý chỉ thẳng vào việc soi lại tâm bất an." }
 draft: false
+heroImage: "/images/posts/bo-de-dat-ma-va-hue-kha-hero-v1.webp"
+heroAlt: "Bồ Đề Đạt Ma và Huệ Khả: chín năm diện bích, truyền y bát - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Bồ Đề Đạt Ma** (thế kỷ 5–6) được xem là Sơ tổ [Thiền tông](/tra-cuu/thien-tong/) Trung Hoa; **Huệ Khả** là Nhị tổ. Chuyện **chín năm diện bích**, **đứng trong tuyết, chặt tay cầu pháp** và **truyền y bát** đều được ghi trong sử liệu muộn, mức chắc chắn **thấp đến trung bình**. Giá trị thật nằm ở ý nghĩa: **quyết tâm tu học** và bài học "**an tâm**" – soi lại tâm bất an thay vì tìm thuốc bên ngoài.

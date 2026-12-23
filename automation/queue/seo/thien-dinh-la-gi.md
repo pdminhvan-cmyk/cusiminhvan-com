@@ -11,6 +11,8 @@ faq:
   - { q: "Tham thiền là gì?", a: "Tham thiền là cách gọi việc tu thiền nói chung, đặc biệt trong Thiền tông là tham cứu một công án hay câu thoại đầu để phá vỡ lối suy nghĩ thông thường." }
   - { q: "Thiền có làm 'xuất hồn' hay có thần thông không?", a: "Mục đích của thiền trong Phật giáo không phải là trải nghiệm kỳ lạ hay năng lực siêu thường. Kinh cảnh báo việc bám vào các trải nghiệm như vậy. Mục tiêu là tâm an và trí tuệ." }
 draft: false
+heroImage: "/images/posts/thien-dinh-la-gi-hero-v1.webp"
+heroAlt: "Thiền định là gì? Tác dụng của thiền theo Phật giáo - ảnh minh hoạ"
 ---
 
 > **Tóm tắt nhanh:** **Thiền định** là luyện tâm tập trung vào một đối tượng — thường là hơi thở — cho đến khi tâm lắng dịu, an ổn, sáng suốt. Kinh điển mô tả bốn tầng [thiền](/tra-cuu/thien-jhana/) (jhāna) với mức độ tĩnh lặng tăng dần. Trong Phật giáo, thiền định không phải mục đích cuối cùng mà là nền tảng cho trí tuệ. Tác dụng thực tế dễ thấy nhất là tâm bớt tán loạn, bớt phản ứng, và sống tỉnh táo hơn.
