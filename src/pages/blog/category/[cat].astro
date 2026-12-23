@@ -3,14 +3,15 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 import PostCard from '../../../components/PostCard.astro';
 import { categories, categoryName, subcategories } from '../../../config';
 import { getCollection } from 'astro:content';
+import { sortSeries } from '../../../utils';
 
 export async function getStaticPaths() {
   return categories.map((c) => ({ params: { cat: c.slug }, props: { cat: c } }));
 }
 const { cat } = Astro.props;
-const posts = (await getCollection('blog', ({ data }) => !data.draft))
-  .filter((p) => p.data.category === cat.slug)
-  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+const posts0 = (await getCollection('blog', ({ data }) => !data.draft))
+  .filter((p) => p.data.category === cat.slug);
+const posts = sortSeries(posts0, (a: any, b: any) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 const allPosts = await getCollection('blog', ({ data }) => !data.draft);
 const CUR = Astro.props.cat?.slug;
 ---

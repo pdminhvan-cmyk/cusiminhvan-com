@@ -1,5 +1,6 @@
 // Hub mục lục theo bộ (SEO đợt 2) + điều hướng trong bộ + đối chiếu MN ↔ MA.
 import { bySuttaOrder, natCmp } from '../config';
+import { seriesCmp } from '../utils';
 
 export type Hub = { path: string; sub: string; name: string; short: string; code?: string };
 export const HUBS: Hub[] = [
@@ -67,6 +68,12 @@ export function workToc(ref: any, blog: any[]) {
   const keys = new Set([d.term, ...(d.aliases || [])].map(normT).filter((k) => k.length > 3));
   const own = new Set((d.posts || []).map((p: any) => p.slug));
   const ps = blog.filter((p) => !p.data.draft && (own.has(p.slug) || (p.data.tags || []).some((t: string) => keys.has(normT(t)))));
+  // loạt bài mã slug kiểu mil3-1a, mn10, an4-170: natural sort như trang tag (seriesCmp)
+  const coded = ps.filter((p) => p.data.order != null || /^[a-z]+\d+(?:[-.]\d+)*[a-z]?(?=-|$)/.test(p.slug));
+  if (coded.length >= 2 && coded.length >= ps.length * 0.6) {
+    const cs = new Set(coded);
+    return { main: [...coded].sort(seriesCmp), other: ps.filter((p) => !cs.has(p)).sort((a, b) => natCmp(a.data.title, b.data.title)) };
+  }
   const cnt = new Map<string, number>();
   for (const p of ps) { const m = p.slug.match(SNUM); if (m) cnt.set(m[1], (cnt.get(m[1]) || 0) + 1); }
   const top = [...cnt].sort((x, y) => y[1] - x[1])[0];
