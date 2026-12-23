@@ -37,7 +37,7 @@ const log = (s) => { console.log(s); out.push(s); };
 export const KHO_ORDER = [
   'kinh-trung-bo', 'kinh-truong-bo', 'kinh-tuong-ung', 'kinh-tang-chi', 'kinh-phap-cu',
   'kinh-tu-thap-nhi-chuong', 'luc-to-dan-kinh', 'kinh-bach-du', 'khai-luan-phat-hoc',
-  'lich-su-phat-giao-viet-nam', 'lich-su-phat-giao-an-do', 'truong-phai-nghien-cuu-phat-hoc',
+  'lich-su-phat-giao-viet-nam', 'tac-pham-tac-gia', 'lich-su-phat-giao-an-do', 'truong-phai-nghien-cuu-phat-hoc',
   'trung-a-ham', 'truong-a-ham', 'tap-a-ham', 'tang-nhat-a-ham', 'kinh-dai-thua', 'tieu-bo',
 ];
 

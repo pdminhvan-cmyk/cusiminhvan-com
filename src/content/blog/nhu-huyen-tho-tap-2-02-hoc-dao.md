@@ -4,7 +4,7 @@ seoTitle: "Học Đạo - thơ thiền Như Huyễn Thiền Sư (HT. Thích Từ
 description: "Bài thơ Học Đạo của Hòa thượng Thích Từ Thông (Như Huyễn Thiền Sư), Tập Thơ 2: nguyên văn trọn bài kèm chú thích trong tập."
 pubDate: 2026-12-17T08:28:00-06:00
 category: "kien-thuc-bo-tro"
-subcategory: "lich-su-phat-giao-viet-nam"
+subcategory: "tac-pham-tac-gia"
 tags: ["thơ thiền", "như huyễn thiền sư", "thích từ thông", "tập thơ 2"]
 work: "Tập Thơ 2 - Như Huyễn Thiền Sư"
 order: 2

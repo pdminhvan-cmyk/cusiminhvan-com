@@ -56,7 +56,8 @@ const daiThua: Node = { label: 'Kinh Đại Thừa', id: 'dai-thua', children: d
 const subLabel: Record<string, string> = {
   'kinh-bach-du': 'Kinh Bách Dụ', 'luc-to-dan-kinh': 'Lục Tổ Đàn Kinh', 'kinh-tu-thap-nhi-chuong': 'Kinh Tứ Thập Nhị Chương',
   'truyen-ke-ke-tho': 'Truyện kể – kệ thơ', 'khai-luan-phat-hoc': 'Khái luận Phật học',
-  'lich-su-phat-giao-viet-nam': 'Lịch sử Phật giáo Việt Nam', 'lich-su-phat-giao-an-do': 'Lịch sử Phật giáo Ấn Độ',
+  'lich-su-phat-giao-viet-nam': 'Lịch sử Phật giáo Việt Nam', 'lich-su-phat-giao-an-do': 'Lịch sử Phật giáo Ấn Độ', 'lich-su-phat-giao-trung-quoc': 'Lịch sử Phật giáo Trung Quốc',
+  'truong-phai-nghien-cuu-phat-hoc': 'Các trường phái nghiên cứu Phật học', 'tac-pham-tac-gia': 'Tác phẩm & tác giả',
 };
 const restOf = (cat: string): Node[] => {
   const ps = take((p) => p.data.category === cat);

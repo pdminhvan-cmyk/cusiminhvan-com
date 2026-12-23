@@ -3,7 +3,7 @@ title: "Toàn tập Trần Nhân Tông (Lê Mạnh Thát)"
 description: "Giới thiệu Toàn tập Trần Nhân Tông của Lê Mạnh Thát: 9 chương nghiên cứu về cuộc đời, kháng chiến, xuất gia, Trúc Lâm và phần thơ, phú, ngữ lục, văn thư."
 pubDate: 2026-12-14T03:44:00+07:00
 category: "kien-thuc-bo-tro"
-subcategory: "lich-su-phat-giao-viet-nam"
+subcategory: "tac-pham-tac-gia"
 tags: ["lê mạnh thát", "trần nhân tông", "trúc lâm yên tử", "thơ văn lý trần", "tác phẩm"]
 work: "Toàn tập Trần Nhân Tông (Lê Mạnh Thát, Nxb TP. Hồ Chí Minh 2000; Nxb Tổng hợp TP. Hồ Chí Minh 2006)"
 heroImage: "/images/posts/toan-tap-tran-nhan-tong-le-manh-that-hero-v1.webp"

@@ -3,7 +3,7 @@ title: "Trần Nhân Tông: cuộc đời và tác phẩm Phật học"
 description: "Trần Nhân Tông (1258–1308): vị vua hai lần kháng Nguyên, xuất gia ở Yên Tử, sơ tổ Thiền phái Trúc Lâm. Tóm lược cuộc đời và mục lục tác phẩm còn lại."
 pubDate: 2026-12-14T03:56:10+07:00
 category: "kien-thuc-bo-tro"
-subcategory: "lich-su-phat-giao-viet-nam"
+subcategory: "tac-pham-tac-gia"
 tags: ["trần nhân tông", "trúc lâm", "thiền việt nam", "yên tử", "tiểu sử", "tác phẩm"]
 work: "Trần Nhân Tông (陳仁宗, 1258–1308) — tổng quan tác phẩm"
 heroImage: "/images/posts/tran-nhan-tong-cuoc-doi-va-tac-pham-hero-v1.webp"

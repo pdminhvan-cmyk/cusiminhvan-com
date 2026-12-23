@@ -3,7 +3,7 @@ title: "Thơ Trần Nhân Tông: Tống Bắc sứ Lý Trọng Tân, Tiêu Phư�
 description: "Bài thơ Tống Bắc sứ Lý Trọng Tân, Tiêu Phương Nhai của Trần Nhân Tông (thất ngôn tứ tuyệt): nguyên văn chữ Hán, phiên âm Hán-Việt và dịch nghĩa theo…"
 pubDate: 2026-12-14T04:02:20+07:00
 category: "kien-thuc-bo-tro"
-subcategory: "lich-su-phat-giao-viet-nam"
+subcategory: "tac-pham-tac-gia"
 tags: ["thơ trần nhân tông", "trần nhân tông", "thơ thiền", "trúc lâm", "tác phẩm"]
 work: "Tống Bắc sứ Lý Trọng Tân, Tiêu Phương Nhai (送北使李仲賓蕭方崖) — Trần Nhân Tông"
 heroImage: "/images/posts/tran-nhan-tong-tho-tong-bac-su-ly-trong-tan-tieu-phuong-nhai-hero-v1.webp"

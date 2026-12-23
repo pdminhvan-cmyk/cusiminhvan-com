@@ -3,7 +3,7 @@ title: "Cư Trần Lạc Đạo Phú hội 6: Thực thế!"
 description: "Cư Trần Lạc Đạo Phú, đệ lục hội của Trần Nhân Tông: nguyên văn chữ Nôm và phiên âm quốc ngữ, kèm đọc hiểu ngắn."
 pubDate: 2026-12-14T03:57:20+07:00
 category: "kien-thuc-bo-tro"
-subcategory: "lich-su-phat-giao-viet-nam"
+subcategory: "tac-pham-tac-gia"
 tags: ["cư trần lạc đạo phú", "trần nhân tông", "trúc lâm", "chữ nôm", "thiền việt nam", "tác phẩm"]
 work: "Cư Trần Lạc Đạo Phú (居塵樂道賦) — Đệ lục hội"
 heroImage: "/images/posts/tran-nhan-tong-cu-tran-lac-dao-phu-hoi-6-hero-v1.webp"

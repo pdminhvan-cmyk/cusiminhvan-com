@@ -3,7 +3,7 @@ title: "Lý Hoặc Luận điều 2: Vì sao gọi là Phật"
 description: "Mâu Tử Lý Hoặc Luận, điều 2: vì sao gọi là phật. Nguyên văn Hán (Hoằng Minh Tập, T2102) đối chiếu bản Việt."
 pubDate: 2026-12-14T03:48:30+07:00
 category: "kien-thuc-bo-tro"
-subcategory: "lich-su-phat-giao-viet-nam"
+subcategory: "tac-pham-tac-gia"
 tags: ["lý hoặc luận", "mâu tử", "phật giáo giao châu", "hoằng minh tập", "tác phẩm"]
 work: "Mâu Tử Lý Hoặc Luận (牟子理惑論), Hoằng Minh Tập (T2102) quyển 1 — điều 2"
 heroImage: "/images/posts/ly-hoac-luan-dieu-2-vi-sao-goi-la-phat-hero-v1.webp"

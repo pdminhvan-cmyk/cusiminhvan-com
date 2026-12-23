@@ -3,7 +3,7 @@ title: "Thơ Trần Nhân Tông: Vũ Lâm thu vãn"
 description: "Bài thơ Vũ Lâm thu vãn của Trần Nhân Tông (thất ngôn tứ tuyệt): nguyên văn chữ Hán, phiên âm Hán-Việt và dịch nghĩa."
 pubDate: 2026-12-14T04:03:10+07:00
 category: "kien-thuc-bo-tro"
-subcategory: "lich-su-phat-giao-viet-nam"
+subcategory: "tac-pham-tac-gia"
 tags: ["thơ trần nhân tông", "trần nhân tông", "thơ thiền", "trúc lâm", "tác phẩm"]
 work: "Vũ Lâm thu vãn (武林秋晚) — Trần Nhân Tông"
 heroImage: "/images/posts/tran-nhan-tong-tho-vu-lam-thu-van-hero-v1.webp"

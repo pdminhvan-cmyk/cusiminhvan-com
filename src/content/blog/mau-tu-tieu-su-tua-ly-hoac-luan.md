@@ -3,7 +3,7 @@ title: "Mâu Tử: tiểu sử qua lời tựa Lý Hoặc Luận"
 description: "Mâu Tử là ai? Tiểu sử tác giả Lý Hoặc Luận qua lời tựa: học Nho, lánh loạn sang Giao Chỉ cuối thời Hán, rồi theo Phật. Hán T2102 và bản Việt."
 pubDate: 2026-12-14T03:48:10+07:00
 category: "kien-thuc-bo-tro"
-subcategory: "lich-su-phat-giao-viet-nam"
+subcategory: "tac-pham-tac-gia"
 tags: ["mâu tử", "lý hoặc luận", "phật giáo giao châu", "tiểu sử", "tác giả"]
 work: "Mâu Tử Lý Hoặc Luận (牟子理惑論) — lời tựa"
 heroImage: "/images/posts/mau-tu-tieu-su-tua-ly-hoac-luan-hero-v1.webp"

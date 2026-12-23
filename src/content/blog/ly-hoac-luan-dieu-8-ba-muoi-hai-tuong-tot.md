@@ -3,7 +3,7 @@ title: "Lý Hoặc Luận điều 8: Ba mươi hai tướng tốt"
 description: "Mâu Tử Lý Hoặc Luận, điều 8: ba mươi hai tướng tốt. Nguyên văn Hán (Hoằng Minh Tập, T2102) đối chiếu bản Việt."
 pubDate: 2026-12-14T03:49:30+07:00
 category: "kien-thuc-bo-tro"
-subcategory: "lich-su-phat-giao-viet-nam"
+subcategory: "tac-pham-tac-gia"
 tags: ["lý hoặc luận", "mâu tử", "phật giáo giao châu", "hoằng minh tập", "tác phẩm"]
 work: "Mâu Tử Lý Hoặc Luận (牟子理惑論), Hoằng Minh Tập (T2102) quyển 1 — điều 8"
 heroImage: "/images/posts/ly-hoac-luan-dieu-8-ba-muoi-hai-tuong-tot-hero-v1.webp"

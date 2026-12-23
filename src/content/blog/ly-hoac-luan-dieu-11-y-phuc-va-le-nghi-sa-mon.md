@@ -3,7 +3,7 @@ title: "Lý Hoặc Luận điều 11: Y phục và lễ nghi sa-môn"
 description: "Mâu Tử Lý Hoặc Luận, điều 11: y phục và lễ nghi sa-môn. Nguyên văn Hán (Hoằng Minh Tập, T2102) đối chiếu bản Việt."
 pubDate: 2026-12-14T03:50:00+07:00
 category: "kien-thuc-bo-tro"
-subcategory: "lich-su-phat-giao-viet-nam"
+subcategory: "tac-pham-tac-gia"
 tags: ["lý hoặc luận", "mâu tử", "phật giáo giao châu", "hoằng minh tập", "tác phẩm"]
 work: "Mâu Tử Lý Hoặc Luận (牟子理惑論), Hoằng Minh Tập (T2102) quyển 1 — điều 11"
 heroImage: "/images/posts/ly-hoac-luan-dieu-11-y-phuc-va-le-nghi-sa-mon-hero-v1.webp"

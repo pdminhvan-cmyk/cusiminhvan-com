@@ -3,7 +3,7 @@ title: "Thơ Trần Nhân Tông: Đại Lãm Thần Quang tự"
 description: "Bài thơ Đại Lãm Thần Quang tự của Trần Nhân Tông (thất ngôn bát cú): nguyên văn chữ Hán, phiên âm Hán-Việt và dịch nghĩa."
 pubDate: 2026-12-14T03:58:40+07:00
 category: "kien-thuc-bo-tro"
-subcategory: "lich-su-phat-giao-viet-nam"
+subcategory: "tac-pham-tac-gia"
 tags: ["thơ trần nhân tông", "trần nhân tông", "thơ thiền", "trúc lâm", "tác phẩm"]
 work: "Đại Lãm Thần Quang tự (大覽神光寺) — Trần Nhân Tông"
 heroImage: "/images/posts/tran-nhan-tong-tho-dai-lam-than-quang-tu-hero-v1.webp"

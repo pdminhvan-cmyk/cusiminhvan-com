@@ -3,7 +3,7 @@ title: "Thơ Trần Nhân Tông: Tặng Bắc sứ Lý Tư Diễn"
 description: "Bài thơ Tặng Bắc sứ Lý Tư Diễn của Trần Nhân Tông (thất ngôn bát cú): nguyên văn chữ Hán, phiên âm Hán-Việt và dịch nghĩa."
 pubDate: 2026-12-14T04:01:40+07:00
 category: "kien-thuc-bo-tro"
-subcategory: "lich-su-phat-giao-viet-nam"
+subcategory: "tac-pham-tac-gia"
 tags: ["thơ trần nhân tông", "trần nhân tông", "thơ thiền", "trúc lâm", "tác phẩm"]
 work: "Tặng Bắc sứ Lý Tư Diễn (贈北使李思衍) — Trần Nhân Tông"
 heroImage: "/images/posts/tran-nhan-tong-tho-tang-bac-su-ly-tu-dien-hero-v1.webp"

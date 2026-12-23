@@ -3,7 +3,7 @@ title: "Thượng Sĩ Hành Trạng: Trần Nhân Tông viết về thầy"
 description: "Thượng Sĩ Hành Trạng: Trần Nhân Tông kể về Tuệ Trung Thượng Sĩ, người thầy dạy ông \"soi sáng lại chính mình\". Trích bản dịch Thích Thanh Từ."
 pubDate: 2026-12-14T03:58:30+07:00
 category: "kien-thuc-bo-tro"
-subcategory: "lich-su-phat-giao-viet-nam"
+subcategory: "tac-pham-tac-gia"
 tags: ["thượng sĩ hành trạng", "tuệ trung thượng sĩ", "trần nhân tông", "trúc lâm", "thiền việt nam", "tác giả"]
 work: "Thượng Sĩ Hành Trạng (上士行狀) — Trần Nhân Tông, trong Tuệ Trung Thượng Sĩ Ngữ Lục"
 heroImage: "/images/posts/tran-nhan-tong-thuong-si-hanh-trang-hero-v1.webp"

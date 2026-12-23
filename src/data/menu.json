@@ -8,12 +8,24 @@
           "label": "Nikāya",
           "children": [
             {
+              "href": "/blog/subcategory/kinh-truong-bo/",
+              "label": "Kinh Trường Bộ"
+            },
+            {
               "href": "/kinh-trung-bo/",
               "label": "Kinh Trung Bộ"
             },
             {
               "href": "/blog/subcategory/kinh-tuong-ung/",
               "label": "Kinh Tương Ưng"
+            },
+            {
+              "href": "/blog/subcategory/kinh-tang-chi/",
+              "label": "Kinh Tăng Chi"
+            },
+            {
+              "href": "/blog/subcategory/tieu-bo/",
+              "label": "Kinh Tiểu Bộ"
             },
             {
               "href": "/kinh-phap-cu/",
@@ -44,20 +56,78 @@
         },
         {
           "href": "/blog/subcategory/kinh-dai-thua/",
-          "label": "Kinh Đại Thừa"
+          "label": "Kinh Đại Thừa",
+          "children": [
+            {
+              "href": "/blog/kinh-dai-thua/phap-hoa/",
+              "label": "Kinh Diệu Pháp Liên Hoa"
+            },
+            {
+              "href": "/blog/kinh-dai-thua/hoa-nghiem/",
+              "label": "Kinh Hoa Nghiêm"
+            },
+            {
+              "href": "/blog/kinh-dai-thua/kim-cang/",
+              "label": "Kinh Kim Cang Bát-nhã"
+            },
+            {
+              "href": "/blog/kinh-dai-thua/duy-ma-cat/",
+              "label": "Kinh Duy-ma-cật"
+            },
+            {
+              "href": "/blog/kinh-dai-thua/vien-giac/",
+              "label": "Kinh Viên Giác"
+            },
+            {
+              "href": "/blog/kinh-dai-thua/dia-tang/",
+              "label": "Kinh Địa Tạng"
+            },
+            {
+              "href": "/blog/kinh-dai-thua/thang-man/",
+              "label": "Kinh Thắng Man"
+            },
+            {
+              "href": "/blog/kinh-dai-thua/duoc-su/",
+              "label": "Kinh Dược Sư"
+            },
+            {
+              "href": "/blog/kinh-dai-thua/a-di-da/",
+              "label": "Kinh A-di-đà"
+            },
+            {
+              "href": "/blog/kinh-dai-thua/duy-thuc/",
+              "label": "Duy Thức"
+            },
+            {
+              "href": "/blog/kinh-dai-thua/kinh-ngan/",
+              "label": "Các kinh ngắn"
+            },
+            {
+              "href": "/blog/subcategory/luc-to-dan-kinh/",
+              "label": "Lục Tổ Đàn Kinh"
+            },
+            {
+              "href": "/blog/subcategory/kinh-tu-thap-nhi-chuong/",
+              "label": "Kinh Tứ Thập Nhị Chương"
+            },
+            {
+              "href": "/blog/subcategory/kinh-bach-du/",
+              "label": "Kinh Bách Dụ"
+            }
+          ]
         }
       ]
     },
     {
-      "href": "/kinh-phap-cu/",
-      "label": "Pháp Cú"
-    },
-    {
       "href": "/tra-cuu/",
-      "label": "Thuật ngữ",
+      "label": "Tra cứu",
       "children": [
         {
           "href": "/tra-cuu/nhom/thuat-ngu/",
+          "label": "Thuật ngữ"
+        },
+        {
+          "href": "/tra-cuu/giao-ly/nen-tang/",
           "label": "Giáo lý",
           "children": [
             {
@@ -95,20 +165,34 @@
           ]
         },
         {
-          "href": "/tra-cuu/nhom/nhan-vat/",
-          "label": "Nhân vật"
-        },
-        {
           "href": "/tra-cuu/nhom/dia-danh/",
           "label": "Địa danh"
         },
         {
-          "href": "/tra-cuu/nhom/tac-pham/",
-          "label": "Tác phẩm & tác giả"
+          "href": "/tra-cuu/nhom/nhan-vat/",
+          "label": "Nhân vật"
+        },
+        {
+          "href": "/blog/subcategory/tac-pham-tac-gia/",
+          "label": "Tác phẩm & tác giả",
+          "children": [
+            {
+              "href": "/blog/subcategory/tac-pham-tac-gia/",
+              "label": "Bài đọc tác phẩm"
+            },
+            {
+              "href": "/tra-cuu/nhom/tac-pham/",
+              "label": "Tra cứu tác phẩm, tác giả"
+            }
+          ]
+        },
+        {
+          "href": "/blog/subcategory/truyen-ke-ke-tho/",
+          "label": "Truyện kể - kệ thơ"
         },
         {
           "href": "/tra-cuu/",
-          "label": "Tra A–Z"
+          "label": "Tra A-Z"
         }
       ]
     },
@@ -123,16 +207,24 @@
         {
           "href": "/blog/subcategory/lich-su-phat-giao-viet-nam/",
           "label": "Lịch sử PGVN"
+        },
+        {
+          "href": "/blog/subcategory/lich-su-phat-giao-an-do/",
+          "label": "Lịch sử Phật giáo Ấn Độ"
+        },
+        {
+          "href": "/blog/subcategory/lich-su-phat-giao-trung-quoc/",
+          "label": "Lịch sử Phật giáo Trung Quốc"
+        },
+        {
+          "href": "/blog/subcategory/truong-phai-nghien-cuu-phat-hoc/",
+          "label": "Các trường phái nghiên cứu Phật học"
         }
       ]
     },
     {
       "href": "/muc-luc/",
       "label": "Mục lục"
-    },
-    {
-      "href": "/blog/",
-      "label": "Bài mới"
     },
     {
       "href": "/gioi-thieu/",

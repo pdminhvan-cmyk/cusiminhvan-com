@@ -3,7 +3,7 @@ title: "Lý Hoặc Luận: phần kết và ba mươi bảy điều"
 description: "Mâu Tử Lý Hoặc Luận, phần kết: phần kết: vì sao ba mươi bảy điều. Nguyên văn Hán (Hoằng Minh Tập, T2102) đối chiếu bản Việt."
 pubDate: 2026-12-14T03:54:30+07:00
 category: "kien-thuc-bo-tro"
-subcategory: "lich-su-phat-giao-viet-nam"
+subcategory: "tac-pham-tac-gia"
 tags: ["lý hoặc luận", "mâu tử", "phật giáo giao châu", "hoằng minh tập", "tác phẩm"]
 work: "Mâu Tử Lý Hoặc Luận (牟子理惑論), Hoằng Minh Tập (T2102) quyển 1 — phần kết"
 heroImage: "/images/posts/ly-hoac-luan-phan-ket-hero-v1.webp"

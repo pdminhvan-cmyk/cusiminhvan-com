@@ -3,7 +3,7 @@ title: "Lý Hoặc Luận điều 19: Giàu sang và nghèo hèn"
 description: "Mâu Tử Lý Hoặc Luận, điều 19: giàu sang và nghèo hèn. Nguyên văn Hán (Hoằng Minh Tập, T2102) đối chiếu bản Việt."
 pubDate: 2026-12-14T03:51:20+07:00
 category: "kien-thuc-bo-tro"
-subcategory: "lich-su-phat-giao-viet-nam"
+subcategory: "tac-pham-tac-gia"
 tags: ["lý hoặc luận", "mâu tử", "phật giáo giao châu", "hoằng minh tập", "tác phẩm"]
 work: "Mâu Tử Lý Hoặc Luận (牟子理惑論), Hoằng Minh Tập (T2102) quyển 1 — điều 19"
 heroImage: "/images/posts/ly-hoac-luan-dieu-19-giau-sang-va-ngheo-hen-hero-v1.webp"

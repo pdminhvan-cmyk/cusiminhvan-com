@@ -3,7 +3,7 @@ title: "Thơ Trần Nhân Tông: Hữu cú vô cú"
 description: "Bài thơ Hữu cú vô cú của Trần Nhân Tông (kệ): nguyên văn chữ Hán, phiên âm Hán-Việt và dịch nghĩa."
 pubDate: 2026-12-14T03:59:40+07:00
 category: "kien-thuc-bo-tro"
-subcategory: "lich-su-phat-giao-viet-nam"
+subcategory: "tac-pham-tac-gia"
 tags: ["thơ trần nhân tông", "trần nhân tông", "thơ thiền", "trúc lâm", "tác phẩm"]
 work: "Hữu cú vô cú (有句無句) — Trần Nhân Tông"
 heroImage: "/images/posts/tran-nhan-tong-tho-huu-cu-vo-cu-hero-v1.webp"

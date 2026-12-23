@@ -3,7 +3,7 @@ title: "Thơ Trần Nhân Tông: Đăng Bảo Đài sơn"
 description: "Bài thơ Đăng Bảo Đài sơn của Trần Nhân Tông (thơ chữ hán): nguyên văn chữ Hán, phiên âm Hán-Việt và dịch nghĩa."
 pubDate: 2026-12-14T03:58:50+07:00
 category: "kien-thuc-bo-tro"
-subcategory: "lich-su-phat-giao-viet-nam"
+subcategory: "tac-pham-tac-gia"
 tags: ["thơ trần nhân tông", "trần nhân tông", "thơ thiền", "trúc lâm", "tác phẩm"]
 work: "Đăng Bảo Đài sơn (登寶臺山) — Trần Nhân Tông"
 heroImage: "/images/posts/tran-nhan-tong-tho-dang-bao-dai-son-hero-v1.webp"

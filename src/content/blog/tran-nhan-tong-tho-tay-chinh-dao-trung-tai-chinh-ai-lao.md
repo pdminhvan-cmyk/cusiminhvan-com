@@ -3,7 +3,7 @@ title: "Thơ Trần Nhân Tông: Tây chinh đạo trung (tái chinh Ai Lao)"
 description: "Bài thơ Tây chinh đạo trung (tái chinh Ai Lao) của Trần Nhân Tông (thất ngôn bát cú): nguyên văn chữ Hán, phiên âm Hán-Việt và dịch nghĩa…"
 pubDate: 2026-12-14T04:01:50+07:00
 category: "kien-thuc-bo-tro"
-subcategory: "lich-su-phat-giao-viet-nam"
+subcategory: "tac-pham-tac-gia"
 tags: ["thơ trần nhân tông", "trần nhân tông", "thơ thiền", "trúc lâm", "tác phẩm"]
 work: "Tây chinh đạo trung (tái chinh Ai Lao) (西征道中再征哀牢) — Trần Nhân Tông"
 heroImage: "/images/posts/tran-nhan-tong-tho-tay-chinh-dao-trung-tai-chinh-ai-lao-hero-v1.webp"

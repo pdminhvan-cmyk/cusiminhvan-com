@@ -3,7 +3,7 @@ title: "Thơ Trần Nhân Tông: Xuân cảnh"
 description: "Bài thơ Xuân cảnh của Trần Nhân Tông (thất ngôn tứ tuyệt): nguyên văn chữ Hán, phiên âm Hán-Việt và dịch nghĩa."
 pubDate: 2026-12-14T04:03:20+07:00
 category: "kien-thuc-bo-tro"
-subcategory: "lich-su-phat-giao-viet-nam"
+subcategory: "tac-pham-tac-gia"
 tags: ["thơ trần nhân tông", "trần nhân tông", "thơ thiền", "trúc lâm", "tác phẩm"]
 work: "Xuân cảnh (春景) — Trần Nhân Tông"
 heroImage: "/images/posts/tran-nhan-tong-tho-xuan-canh-hero-v1.webp"

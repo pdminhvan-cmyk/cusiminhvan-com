@@ -3,7 +3,7 @@ title: "Thơ Trần Nhân Tông: Đề Phổ Minh tự thủy tạ"
 description: "Bài thơ Đề Phổ Minh tự thủy tạ của Trần Nhân Tông (thất ngôn tứ tuyệt): nguyên văn chữ Hán, phiên âm Hán-Việt và dịch nghĩa."
 pubDate: 2026-12-14T03:59:10+07:00
 category: "kien-thuc-bo-tro"
-subcategory: "lich-su-phat-giao-viet-nam"
+subcategory: "tac-pham-tac-gia"
 tags: ["thơ trần nhân tông", "trần nhân tông", "thơ thiền", "trúc lâm", "tác phẩm"]
 work: "Đề Phổ Minh tự thủy tạ (題普明寺水榭) — Trần Nhân Tông"
 heroImage: "/images/posts/tran-nhan-tong-tho-de-pho-minh-tu-thuy-ta-hero-v1.webp"

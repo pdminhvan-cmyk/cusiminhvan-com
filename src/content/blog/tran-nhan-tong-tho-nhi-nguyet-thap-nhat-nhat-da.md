@@ -3,7 +3,7 @@ title: "Thơ Trần Nhân Tông: Nhị nguyệt thập nhất nhật dạ"
 description: "Bài thơ Nhị nguyệt thập nhất nhật dạ của Trần Nhân Tông (thất ngôn tứ tuyệt): nguyên văn chữ Hán, phiên âm Hán-Việt và dịch nghĩa."
 pubDate: 2026-12-14T04:00:20+07:00
 category: "kien-thuc-bo-tro"
-subcategory: "lich-su-phat-giao-viet-nam"
+subcategory: "tac-pham-tac-gia"
 tags: ["thơ trần nhân tông", "trần nhân tông", "thơ thiền", "trúc lâm", "tác phẩm"]
 work: "Nhị nguyệt thập nhất nhật dạ (二月十一日夜) — Trần Nhân Tông"
 heroImage: "/images/posts/tran-nhan-tong-tho-nhi-nguyet-thap-nhat-nhat-da-hero-v1.webp"

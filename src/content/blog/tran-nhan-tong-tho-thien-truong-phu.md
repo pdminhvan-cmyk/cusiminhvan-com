@@ -3,7 +3,7 @@ title: "Thơ Trần Nhân Tông: Thiên Trường phủ"
 description: "Bài thơ Thiên Trường phủ của Trần Nhân Tông (thất ngôn bát cú): nguyên văn chữ Hán, phiên âm Hán-Việt và dịch nghĩa."
 pubDate: 2026-12-14T04:02:00+07:00
 category: "kien-thuc-bo-tro"
-subcategory: "lich-su-phat-giao-viet-nam"
+subcategory: "tac-pham-tac-gia"
 tags: ["thơ trần nhân tông", "trần nhân tông", "thơ thiền", "trúc lâm", "tác phẩm"]
 work: "Thiên Trường phủ (天長府) — Trần Nhân Tông"
 heroImage: "/images/posts/tran-nhan-tong-tho-thien-truong-phu-hero-v1.webp"

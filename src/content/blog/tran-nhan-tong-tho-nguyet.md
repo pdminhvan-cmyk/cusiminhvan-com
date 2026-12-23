@@ -3,7 +3,7 @@ title: "Thơ Trần Nhân Tông: Nguyệt"
 description: "Bài thơ Nguyệt của Trần Nhân Tông (thất ngôn tứ tuyệt): nguyên văn chữ Hán, phiên âm Hán-Việt và dịch nghĩa."
 pubDate: 2026-12-14T04:00:10+07:00
 category: "kien-thuc-bo-tro"
-subcategory: "lich-su-phat-giao-viet-nam"
+subcategory: "tac-pham-tac-gia"
 tags: ["thơ trần nhân tông", "trần nhân tông", "thơ thiền", "trúc lâm", "tác phẩm"]
 work: "Nguyệt (月) — Trần Nhân Tông"
 heroImage: "/images/posts/tran-nhan-tong-tho-nguyet-hero-v1.webp"

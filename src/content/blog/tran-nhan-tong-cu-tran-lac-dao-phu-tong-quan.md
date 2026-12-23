@@ -3,7 +3,7 @@ title: "Cư Trần Lạc Đạo Phú của Trần Nhân Tông: tổng quan"
 description: "Cư Trần Lạc Đạo Phú: bài phú chữ Nôm mười hội của Trần Nhân Tông, sống giữa đời mà vui đạo. Cấu trúc, nguyên văn Nôm, quốc ngữ và mục lục từng hội."
 pubDate: 2026-12-14T03:56:20+07:00
 category: "kien-thuc-bo-tro"
-subcategory: "lich-su-phat-giao-viet-nam"
+subcategory: "tac-pham-tac-gia"
 tags: ["cư trần lạc đạo phú", "trần nhân tông", "trúc lâm", "chữ nôm", "thiền việt nam", "tác phẩm"]
 work: "Cư Trần Lạc Đạo Phú (居塵樂道賦)"
 heroImage: "/images/posts/tran-nhan-tong-cu-tran-lac-dao-phu-tong-quan-hero-v1.webp"

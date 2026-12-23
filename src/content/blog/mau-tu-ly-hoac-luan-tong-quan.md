@@ -3,7 +3,7 @@ title: "Lý Hoặc Luận của Mâu Tử: tổng quan 37 điều"
 description: "Mâu Tử Lý Hoặc Luận: văn bản biện hộ Phật giáo sớm nhất bằng Hán văn, soạn ở Giao Chỉ, 37 điều vấn đáp Phật, Nho, Đạo. Mục lục, nguyên văn Hán và bản Việt."
 pubDate: 2026-12-14T03:48:00+07:00
 category: "kien-thuc-bo-tro"
-subcategory: "lich-su-phat-giao-viet-nam"
+subcategory: "tac-pham-tac-gia"
 tags: ["lý hoặc luận", "mâu tử", "phật giáo giao châu", "hoằng minh tập", "tam giáo", "tác phẩm"]
 work: "Mâu Tử Lý Hoặc Luận (牟子理惑論), Hoằng Minh Tập (T2102) quyển 1"
 heroImage: "/images/posts/mau-tu-ly-hoac-luan-tong-quan-hero-v1.webp"

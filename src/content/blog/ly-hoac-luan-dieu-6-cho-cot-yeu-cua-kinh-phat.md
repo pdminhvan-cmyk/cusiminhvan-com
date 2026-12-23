@@ -3,7 +3,7 @@ title: "Lý Hoặc Luận điều 6: Chỗ cốt yếu của kinh Phật"
 description: "Mâu Tử Lý Hoặc Luận, điều 6: chỗ cốt yếu của kinh phật. Nguyên văn Hán (Hoằng Minh Tập, T2102) đối chiếu bản Việt."
 pubDate: 2026-12-14T03:49:10+07:00
 category: "kien-thuc-bo-tro"
-subcategory: "lich-su-phat-giao-viet-nam"
+subcategory: "tac-pham-tac-gia"
 tags: ["lý hoặc luận", "mâu tử", "phật giáo giao châu", "hoằng minh tập", "tác phẩm"]
 work: "Mâu Tử Lý Hoặc Luận (牟子理惑論), Hoằng Minh Tập (T2102) quyển 1 — điều 6"
 heroImage: "/images/posts/ly-hoac-luan-dieu-6-cho-cot-yeu-cua-kinh-phat-hero-v1.webp"

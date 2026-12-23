@@ -3,7 +3,7 @@ title: "Thơ Trần Nhân Tông: Tức sự I"
 description: "Bài thơ Tức sự I của Trần Nhân Tông (thơ chữ hán): nguyên văn chữ Hán, phiên âm Hán-Việt và dịch nghĩa."
 pubDate: 2026-12-14T04:02:50+07:00
 category: "kien-thuc-bo-tro"
-subcategory: "lich-su-phat-giao-viet-nam"
+subcategory: "tac-pham-tac-gia"
 tags: ["thơ trần nhân tông", "trần nhân tông", "thơ thiền", "trúc lâm", "tác phẩm"]
 work: "Tức sự I — Trần Nhân Tông"
 heroImage: "/images/posts/tran-nhan-tong-tho-tuc-su-i-hero-v1.webp"

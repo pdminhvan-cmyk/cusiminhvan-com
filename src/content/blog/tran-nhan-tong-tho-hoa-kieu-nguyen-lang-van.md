@@ -3,7 +3,7 @@ title: "Thơ Trần Nhân Tông: Họa Kiều Nguyên Lãng vận"
 description: "Bài thơ Họa Kiều Nguyên Lãng vận của Trần Nhân Tông (thất ngôn bát cú): nguyên văn chữ Hán, phiên âm Hán-Việt và dịch nghĩa."
 pubDate: 2026-12-14T03:59:30+07:00
 category: "kien-thuc-bo-tro"
-subcategory: "lich-su-phat-giao-viet-nam"
+subcategory: "tac-pham-tac-gia"
 tags: ["thơ trần nhân tông", "trần nhân tông", "thơ thiền", "trúc lâm", "tác phẩm"]
 work: "Họa Kiều Nguyên Lãng vận (和喬元郎韻) — Trần Nhân Tông"
 heroImage: "/images/posts/tran-nhan-tong-tho-hoa-kieu-nguyen-lang-van-hero-v1.webp"

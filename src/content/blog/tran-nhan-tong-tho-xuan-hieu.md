@@ -3,7 +3,7 @@ title: "Thơ Trần Nhân Tông: Xuân hiểu"
 description: "Bài thơ Xuân hiểu của Trần Nhân Tông (tứ tuyệt): nguyên văn chữ Hán, phiên âm Hán-Việt và dịch nghĩa."
 pubDate: 2026-12-14T04:03:30+07:00
 category: "kien-thuc-bo-tro"
-subcategory: "lich-su-phat-giao-viet-nam"
+subcategory: "tac-pham-tac-gia"
 tags: ["thơ trần nhân tông", "trần nhân tông", "thơ thiền", "trúc lâm", "tác phẩm"]
 work: "Xuân hiểu (春曉) — Trần Nhân Tông"
 heroImage: "/images/posts/tran-nhan-tong-tho-xuan-hieu-hero-v1.webp"

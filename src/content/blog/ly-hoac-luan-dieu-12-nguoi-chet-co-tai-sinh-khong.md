@@ -3,7 +3,7 @@ title: "Lý Hoặc Luận điều 12: Người chết có tái sinh không"
 description: "Mâu Tử Lý Hoặc Luận, điều 12: người chết có tái sinh không. Nguyên văn Hán (Hoằng Minh Tập, T2102) đối chiếu bản Việt."
 pubDate: 2026-12-14T03:50:10+07:00
 category: "kien-thuc-bo-tro"
-subcategory: "lich-su-phat-giao-viet-nam"
+subcategory: "tac-pham-tac-gia"
 tags: ["lý hoặc luận", "mâu tử", "phật giáo giao châu", "hoằng minh tập", "tác phẩm"]
 work: "Mâu Tử Lý Hoặc Luận (牟子理惑論), Hoằng Minh Tập (T2102) quyển 1 — điều 12"
 heroImage: "/images/posts/ly-hoac-luan-dieu-12-nguoi-chet-co-tai-sinh-khong-hero-v1.webp"

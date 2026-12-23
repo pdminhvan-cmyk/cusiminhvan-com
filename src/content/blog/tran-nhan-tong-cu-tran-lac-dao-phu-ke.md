@@ -3,7 +3,7 @@ title: "Bài kệ Cư trần lạc đạo thả tùy duyên"
 description: "Bài kệ chữ Hán kết Cư Trần Lạc Đạo Phú của Trần Nhân Tông: \"Cư trần lạc đạo thả tùy duyên\". Nguyên văn, phiên âm và dịch nghĩa."
 pubDate: 2026-12-14T03:58:10+07:00
 category: "kien-thuc-bo-tro"
-subcategory: "lich-su-phat-giao-viet-nam"
+subcategory: "tac-pham-tac-gia"
 tags: ["cư trần lạc đạo phú", "trần nhân tông", "kệ", "trúc lâm", "tác phẩm"]
 work: "Cư Trần Lạc Đạo Phú (居塵樂道賦) — Kệ vân"
 heroImage: "/images/posts/tran-nhan-tong-cu-tran-lac-dao-phu-ke-hero-v1.webp"

@@ -3,7 +3,7 @@ title: "Thơ Trần Nhân Tông: Tảo mai I"
 description: "Bài thơ Tảo mai I của Trần Nhân Tông (thất ngôn bát cú): nguyên văn chữ Hán, phiên âm Hán-Việt và dịch nghĩa."
 pubDate: 2026-12-14T04:01:20+07:00
 category: "kien-thuc-bo-tro"
-subcategory: "lich-su-phat-giao-viet-nam"
+subcategory: "tac-pham-tac-gia"
 tags: ["thơ trần nhân tông", "trần nhân tông", "thơ thiền", "trúc lâm", "tác phẩm"]
 work: "Tảo mai I — Trần Nhân Tông"
 heroImage: "/images/posts/tran-nhan-tong-tho-tao-mai-i-hero-v1.webp"

@@ -3,7 +3,7 @@ title: "Thơ Trần Nhân Tông: Thiên Trường vãn vọng"
 description: "Bài thơ Thiên Trường vãn vọng của Trần Nhân Tông (thất ngôn tứ tuyệt): nguyên văn chữ Hán, phiên âm Hán-Việt và dịch nghĩa."
 pubDate: 2026-12-14T04:02:10+07:00
 category: "kien-thuc-bo-tro"
-subcategory: "lich-su-phat-giao-viet-nam"
+subcategory: "tac-pham-tac-gia"
 tags: ["thơ trần nhân tông", "trần nhân tông", "thơ thiền", "trúc lâm", "tác phẩm"]
 work: "Thiên Trường vãn vọng (天長晚望) — Trần Nhân Tông"
 heroImage: "/images/posts/tran-nhan-tong-tho-thien-truong-van-vong-hero-v1.webp"

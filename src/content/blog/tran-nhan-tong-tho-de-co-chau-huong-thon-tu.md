@@ -3,7 +3,7 @@ title: "Thơ Trần Nhân Tông: Đề Cổ Châu hương thôn tự"
 description: "Bài thơ Đề Cổ Châu hương thôn tự của Trần Nhân Tông (ngũ ngôn tứ tuyệt): nguyên văn chữ Hán, phiên âm Hán-Việt và dịch nghĩa."
 pubDate: 2026-12-14T03:59:00+07:00
 category: "kien-thuc-bo-tro"
-subcategory: "lich-su-phat-giao-viet-nam"
+subcategory: "tac-pham-tac-gia"
 tags: ["thơ trần nhân tông", "trần nhân tông", "thơ thiền", "trúc lâm", "tác phẩm"]
 work: "Đề Cổ Châu hương thôn tự (題古州鄉村寺) — Trần Nhân Tông"
 heroImage: "/images/posts/tran-nhan-tong-tho-de-co-chau-huong-thon-tu-hero-v1.webp"

@@ -4,7 +4,7 @@ seoTitle: "Làm Gì Để Thấy Được Như Lai - thơ thiền Như Huyễn T
 description: "Bài thơ Làm Gì Để Thấy Được Như Lai của Hòa thượng Thích Từ Thông (Như Huyễn Thiền Sư), Tập Thơ 3: nguyên văn trọn bài kèm chú thích trong tập."
 pubDate: 2026-12-17T08:43:00-06:00
 category: "kien-thuc-bo-tro"
-subcategory: "lich-su-phat-giao-viet-nam"
+subcategory: "tac-pham-tac-gia"
 tags: ["thơ thiền", "như huyễn thiền sư", "thích từ thông", "tập thơ 3"]
 work: "Tập Thơ 3 - Như Huyễn Thiền Sư"
 order: 3
