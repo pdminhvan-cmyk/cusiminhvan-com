@@ -144,6 +144,9 @@ if (!argv.includes('--no-live-check')) {
 const t0 = plans[0];
 const now = new Date(Date.now() + 7 * 3600e3); const p2 = (n) => String(n).padStart(2, '0');
 const pubDate = `${now.getUTCFullYear()}-${p2(now.getUTCMonth() + 1)}-${p2(now.getUTCDate())}T${p2(now.getUTCHours())}:${p2(now.getUTCMinutes())}:00+07:00`;
+// Bai dang phai co heroImage + file anh ton tai (tao bang: node tools/gen-hero.mjs truoc khi dua vao queue).
+const heroCheck = (s, t) => { const m = /^heroImage:\s*"?([^"\n]+)"?/m.exec(t.split(/\n---/)[0]); if (!m || !fs.existsSync(path.join(ROOT, 'public', m[1].replace(/^\//, '')))) console.log(`::warning::${s}: thieu heroImage/anh hero - chay node tools/gen-hero.mjs`); };
+for (const s of [...t0.seo.map(x => ['seo', x]), ...t0.tp.map(x => ['tp', x])]) heroCheck(s[1], fs.readFileSync(s[0] === 'seo' ? path.join(Q, 'seo', s[1] + '.md') : path.join(TP_DIR, s[1] + '.md'), 'utf8').replace(/\r\n/g, '\n'));
 for (const s of t0.seo) {
   let t = fs.readFileSync(path.join(Q, 'seo', s + '.md'), 'utf8').replace(/^\uFEFF/, '').replace(/\r\n/g, '\n');
   if (!/^pubDate:/m.test(t)) { console.error(`${s}: thieu pubDate`); process.exit(1); }

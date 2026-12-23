@@ -3,6 +3,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { getCollection } from 'astro:content';
 import { daiThuaSeries, seriesOf } from '../lib/daithua';
+import { sortSeries } from '../utils';
 
 const posts = await getCollection('blog', ({ data }) => !data.draft);
 let refs: any[] = [];
@@ -61,7 +62,7 @@ const restOf = (cat: string): Node[] => {
   const ps = take((p) => p.data.category === cat);
   const subs = [...new Set(ps.map((p) => p.data.subcategory || ''))];
   return subs.map((s) => ({ label: subLabel[s] || (s ? s.replace(/-/g, ' ') : 'Khác'),
-    items: ps.filter((p) => (p.data.subcategory || '') === s).sort(bySlug).map(toItem) }));
+    items: sortSeries(ps.filter((p) => (p.data.subcategory || '') === s), bySlug).map(toItem) }));
 };
 const kinhKhac: Node = { label: 'Kinh khác', id: 'kinh-khac', children: restOf('kinh-dien') };
 const kienThuc: Node = { label: 'Kiến thức', id: 'kien-thuc', children: restOf('kien-thuc-bo-tro') };
