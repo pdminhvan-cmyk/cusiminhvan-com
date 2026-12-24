@@ -2,7 +2,7 @@
 title: "Các cuộc kết tập kinh điển Phật giáo: từ hang Thất Diệp ở Rājagaha đến động Mahāpāsāṇa ở Yangon"
 seoTitle: "Các cuộc kết tập kinh điển Phật giáo qua 2.500 năm"
 description: "Kinh điển Phật giáo được giữ gìn thế nào sau khi Đức Phật nhập diệt? Đọc lại sáu kỳ kết tập Theravāda, kỳ Kashmir, và những gì các nguồn Pāḷi, Hán tạng, giới sử học nói khác nhau."
-pubDate: 2026-12-24T02:30:00-06:00
+pubDate: 2026-12-24T02:00:00-06:00
 category: "kien-thuc-bo-tro"
 subcategory: "lich-su-phat-giao-the-gioi"
 tags: ["kết tập","lịch sử Phật học","giới luật","tứ phần luật","bia ký A-dục","vua A-dục"]

@@ -2,7 +2,7 @@
 title: "Buddhaghosa (Phật Âm): cuộc đời, Thanh Tịnh Đạo và hệ thống chú giải Theravāda"
 seoTitle: "Buddhaghosa (Phật Âm): cuộc đời và tác phẩm"
 description: "Vị luận sư thế kỷ V đã định hình cách Theravāda đọc Tam tạng suốt 1.500 năm. Đọc lại Cūḷavaṃsa, Thanh Tịnh Đạo và những tranh luận về quê quán của ngài Buddhaghosa."
-pubDate: 2026-12-24T02:35:00-06:00
+pubDate: 2026-12-24T02:05:00-06:00
 category: "kien-thuc-bo-tro"
 subcategory: "lich-su-phat-giao-the-gioi"
 tags: ["thanh tịnh đạo","lịch sử Phật học","kết tập","bảy thanh tịnh"]
