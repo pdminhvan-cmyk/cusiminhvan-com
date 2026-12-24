@@ -11,10 +11,10 @@ const raw = JSON.parse(fs.readFileSync(src, 'utf8'));
 const GROUPS = [
   { id: 'nikaya', name: 'Nikāya / A-hàm', desc: 'Kinh tạng Pāḷi và A-hàm Hán tạng.', playlists: [
     'PLcx-Ax_VPTu8', 'PLa8ARXpwhhVs', 'PLHx0Ow9UZZ9s', 'PLPRgg7fpucqU'] },
-  { id: 'dai-thua', name: 'Kinh Đại Thừa', desc: 'Kim Cang, Pháp Hoa, Hoa Nghiêm, Duy Ma, Viên Giác, Duy Thức…', playlists: [
+  { id: 'dai-thua', name: 'Kinh Đại Thừa', desc: 'Kim Cang, Pháp Hoa, Hoa Nghiêm, Duy Ma, Viên Giác, Bát Nhã, Ưu Bà Tắc Giới.', playlists: [
     'PLKLxi3_lGQCoAV8k5ZUldaaxmTokXqw9d', 'PLXS6uWLs6cp0', 'PLVhmIhMhFdyE', 'PLGnuMbXx7pNg', 'PLKLxi3_lGQCriOwKbzJnSGCVZm-Mduei4', 'thien-tai-tim-dao',
     'PLKLxi3_lGQCqLPqtZNaoariDIOxhVlcPs', 'PLKLxi3_lGQCqKftxB9V85YV1tDUdmNMhX', 'PLKLxi3_lGQCoF_ucvFw5owJj2EsUYXJRM', 'PLKLxi3_lGQCqigAvDUyKp5a3JYAeAfuFD', 'PLcjPWy2eR7bs'] },
-  { id: 'luan-luat-thien', name: 'Luận – Luật – Thiền', desc: 'Trung Quán, Dị Bộ Tông Luân, Nhập Bồ Tát Hạnh, Thanh Tịnh Đạo, Vi Diệu Pháp, Luật học, Thiền.', playlists: [
+  { id: 'luan-luat-thien', name: 'Luận – Luật – Thiền', desc: 'Thành Duy Thức, Khởi Tín, Trung Quán, Dị Bộ Tông Luân, Nhập Bồ Tát Hạnh, Thanh Tịnh Đạo, Vi Diệu Pháp, Luật học, Thiền, Chứng Đạo Ca, Văn học Hán tạng.', playlists: [
     'PLZPjv4ct5Axo', 'PLSV-ePLnNRVI', 'PLAI1e4yXkgyg', 'PLalWhzWpZLwE', 'PLF5U6BOiDsPU', 'PLU4RQ4lVug4A', 'PLa08-AJZuFyc', 'PLSn5_ONmCN5E', 'PLKLxi3_lGQCpPs_QXvgCATAZ2LyoQRZAj',
     'PLGCaIPZZ5P_w', 'PLffQPRaaiY3c', 'PLXyoYd_VALhA', 'PLRasy97H2yMY'] },
   { id: 'lich-su-triet-hoc', name: 'Lịch sử – Triết học', desc: 'Các lớp học lịch sử Phật giáo, triết học, đạo đức, logic, tâm lý học.', playlists: [
@@ -25,7 +25,7 @@ const GROUPS = [
   { id: 'truyen-ke', name: 'Truyện kể', desc: 'Tiền thân Jātaka, chuyện nhân quả, kể chuyện Đức Phật, lời vàng Phật dạy.', playlists: [
     'PLKLxi3_lGQCpngFHAb69_8oIRTL6krEvq', 'PLKLxi3_lGQCrkAG7XE88bNpknD1wHw6rM', 'PLKLxi3_lGQCqkOaGC_W_DFBMI9edXIYUQ',
     'PLKLxi3_lGQCo-2J_faaYnvz6CMC6gxYqg', 'PLKLxi3_lGQCqVHf_meajYYtz_x_ao1tLh'] },
-  { id: 'phap-am', name: 'Pháp âm', desc: 'Pháp âm chư tôn đức.', playlists: [
+  { id: 'phap-am', name: 'Pháp âm', desc: 'Pháp âm chư tôn đức, học Phật qua âm nhạc.', playlists: [
     'PLddgCkz1C7gk', 'PLSsBh0h5UDaA', 'PLKLxi3_lGQCrcaZtOKsjeCwKE2p1fTnDc', 'PLKLxi3_lGQCp0FnP5sXmviMRWhZMKH3Ha', 'PLKLxi3_lGQCpfc8vuyPHeH4TWfoXOff1P'] },
 ];
 
