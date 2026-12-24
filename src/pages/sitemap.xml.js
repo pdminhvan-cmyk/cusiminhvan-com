@@ -46,7 +46,7 @@ export async function GET() {
 
   add('/', maxDate([allPostsLm, allRefsLm]));
   add('/blog/', allPostsLm);
-  for (const p of ['kinh-sach', 'phap-am', 'gioi-thieu', 'tim-kiem']) add(`/${p}/`, null);
+  for (const p of ['kinh-sach', 'phap-am', 'video', 'gioi-thieu', 'tim-kiem']) add(`/${p}/`, null);
   add('/tra-cuu/', allRefsLm);
   // hub mục lục (đợt 2)
   const hubDefs = [

@@ -4,6 +4,7 @@ import { getCollection } from 'astro:content';
 import { site, categoryName } from '../../config';
 import { formatDate, isoDate, readingTime, slugify, collectTags, tagPageSlugs } from '../../utils';
 import Playlist from '../../components/Playlist.astro';
+import SeriesVideos from '../../components/SeriesVideos.astro';
 import { subcategoryName } from '../../config';
 import { hubOf, seriesSort, buildParallels, dhpNum as verseNum, workChainOf } from '../../lib/series';
 
@@ -110,6 +111,7 @@ if (data.faq.length > 0) {
     <div class="prose">
       <Content />
     </div>
+    <SeriesVideos slug={post.slug} />
     {data.source && (
       <p class="source-note">📖 Nguồn / bản quyền: {data.source}</p>
     )}

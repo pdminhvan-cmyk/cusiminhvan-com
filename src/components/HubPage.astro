@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import SeriesVideos from './SeriesVideos.astro';
 import { getCollection } from 'astro:content';
 import { site } from '../config';
 import { HUBS, seriesSort, DHP_VAGGA, dhpNum, buildParallels } from '../lib/series';
@@ -33,6 +34,7 @@ const jsonld = [
     <h1>{title}</h1>
     <div class="prose hub-intro"><slot /></div>
     <p class="hub-count">Hiện có <strong>{posts.length}</strong> bài · <a href={`/blog/subcategory/${sub}/`}>xem dạng thẻ ảnh</a></p>
+    <SeriesVideos keys={[sub]} />
     {groups.map((g) => (
       <>
         {g.name && <h2 class="hub-group">{g.name}</h2>}

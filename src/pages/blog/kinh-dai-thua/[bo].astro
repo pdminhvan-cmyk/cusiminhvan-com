@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import PostCard from '../../../components/PostCard.astro';
+import SeriesVideos from '../../../components/SeriesVideos.astro';
 import { getCollection } from 'astro:content';
 import { groupDaiThua, translatorOf } from '../../../lib/daithua';
 
@@ -30,6 +31,7 @@ const desc = `${g.name} (${g.han}) — ${g.posts.length} ${g.unit === 'kinh' ? '
         <li><a href={`/blog/${p.slug}/`}><span class="series-toc-n">{i + 1}</span><span>{p.data.title}</span></a></li>
       ))}
     </ol>
+    <SeriesVideos keys={[`/blog/kinh-dai-thua/${g.slug}/`]} />
     <div class="post-cards">{g.posts.map((post) => <PostCard post={post} />)}</div>
     <nav class="series-nav">
       {prev ? <a class="series-prev" href={`/blog/kinh-dai-thua/${prev.slug}/`}><small>← Bộ trước</small>{prev.name}</a> : <span></span>}

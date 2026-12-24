@@ -1,0 +1,77 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Playlist from '../components/Playlist.astro';
+import yt from '../data/youtube.json';
+import { site } from '../config';
+const P = yt.playlists as Record<string, any>;
+const groups = yt.groups.map((g) => ({ ...g, items: g.playlists.map((id) => P[id]).filter(Boolean) }));
+const all = groups.flatMap((g) => g.items);
+const total = all.reduce((s, p) => s + p.count, 0);
+const title = 'Video bài giảng Phật pháp';
+const description = `Thư viện video kênh YouTube Cư sĩ Minh Vân: ${all.length} danh sách phát, ${total} video bài giảng – Nikāya, Kinh Đại Thừa, Luận, Lịch sử, Cổ ngữ, Truyện kể, Pháp âm.`;
+const url = new URL('/video/', site.url).href;
+const featured = P['thien-tai-tim-dao'] ?? all[0];
+const jsonld = [
+  { '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, description, url, inLanguage: 'vi-VN',
+    isPartOf: { '@type': 'WebSite', name: site.name, url: site.url },
+    mainEntity: { '@type': 'ItemList', numberOfItems: all.length,
+      itemListElement: all.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: p.url, name: p.title })) } },
+  { '@context': 'https://schema.org', '@type': 'ItemList', name: featured.title,
+    itemListElement: featured.videos.slice(0, 20).map((v: any, i: number) => ({ '@type': 'ListItem', position: i + 1, item: {
+      '@type': 'VideoObject', name: v.title, description: v.title, uploadDate: v.published,
+      thumbnailUrl: `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`, embedUrl: `https://www.youtube-nocookie.com/embed/${v.id}`,
+      contentUrl: `https://www.youtube.com/watch?v=${v.id}`, inLanguage: 'vi' } })) },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Trang chủ', item: site.url + '/' },
+    { '@type': 'ListItem', position: 2, name: 'Video', item: url } ] },
+];
+---
+<BaseLayout title={title} seoTitle={`${title} – ${all.length} danh sách phát | Minh Vân`} description={description} jsonld={jsonld}>
+  <section class="section container vhub">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Trang chủ</a> › <span>Video</span></nav>
+    <div class="section-head">
+      <div class="eyebrow">🎬 Kênh YouTube</div>
+      <h1>{title}</h1>
+      <p class="sub">{all.length} danh sách phát · {total} video · <a href={yt.channel.url} target="_blank" rel="noopener">{yt.channel.handle}</a></p>
+    </div>
+    <nav class="vhub-toc" aria-label="Nhóm video">
+      {groups.map((g) => <a href={`#${g.id}`}>{g.name} <small>({g.items.length})</small></a>)}
+    </nav>
+    <div class="vhub-featured">
+      <h2>Mới: {featured.title}</h2>
+      <Playlist videos={featured.virtual ? featured.videos.map((v: any) => v.id) : undefined} id={featured.virtual ? undefined : featured.id} title={featured.title} thumbnail={featured.thumbnail} count={featured.count} url={featured.url} />
+    </div>
+    {groups.map((g) => (
+      <section class="vhub-group" id={g.id}>
+        <h2>{g.name}</h2>
+        <p class="vhub-desc">{g.desc}</p>
+        <div class="vhub-grid">
+          {g.items.map((p) => (
+            <a class="vcard" href={p.url} target="_blank" rel="noopener">
+              <div class="vcard-thumb"><img src={p.thumbnail} alt={p.title} width="480" height="360" loading="lazy" decoding="async" /><span class="vcard-count">▶ {p.count} video</span></div>
+              <h3>{p.title}</h3>
+            </a>
+          ))}
+        </div>
+      </section>
+    ))}
+  </section>
+  <style>
+    .vhub { max-width: 1100px; }
+    .breadcrumb { font-size: .9rem; color: var(--muted, #777); margin-bottom: .8rem; }
+    .vhub-toc { display: flex; flex-wrap: wrap; gap: .5rem; justify-content: center; margin: 1rem 0 2rem; }
+    .vhub-toc a { padding: .35rem .8rem; border: 1px solid var(--border); border-radius: 999px; font-size: .92rem; text-decoration: none; }
+    .vhub-featured { max-width: 760px; margin: 0 auto 2.5rem; }
+    .vhub-featured h2 { font-size: 1.15rem; text-align: center; }
+    .vhub-group { margin-top: 2.4rem; scroll-margin-top: 90px; }
+    .vhub-group h2 { font-size: 1.4rem; margin-bottom: .2rem; }
+    .vhub-desc { color: var(--fg-soft, #666); margin: 0 0 1rem; }
+    .vhub-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 1.1rem; }
+    .vcard { display: block; text-decoration: none; color: inherit; border-radius: 12px; overflow: hidden; background: var(--card, #fff); box-shadow: var(--shadow); transition: transform .15s; }
+    .vcard:hover { transform: translateY(-3px); }
+    .vcard-thumb { position: relative; aspect-ratio: 16/9; overflow: hidden; background: #000; }
+    .vcard-thumb img { width: 100%; height: 100%; object-fit: cover; }
+    .vcard-count { position: absolute; right: .5rem; bottom: .5rem; background: rgba(0,0,0,.78); color: #fff; font-size: .8rem; padding: .15rem .5rem; border-radius: 6px; }
+    .vcard h3 { font-size: .98rem; line-height: 1.35; margin: 0; padding: .7rem .8rem .9rem; }
+  </style>
+</BaseLayout>

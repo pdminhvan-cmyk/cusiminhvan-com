@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import PostCard from '../../../components/PostCard.astro';
+import SeriesVideos from '../../../components/SeriesVideos.astro';
 import { allSubcategories, bySuttaOrder } from '../../../config';
 import { getCollection } from 'astro:content';
 import fs from 'node:fs';
@@ -31,6 +32,7 @@ const groups = sub.slug === 'kinh-dai-thua' ? groupDaiThua(posts) : null;
       <a href="/blog/category/kinh-dien/">← Tam Tạng Thánh Điển</a>
       {hub && <a href={hub.path}>📜 Mục lục {hub.short} →</a>}
     </div>
+    <SeriesVideos keys={[sub.slug]} />
     {groups ? (
       <div class="series-grid">{groups.map((g) => (
         <a class="series-card" href={`/blog/kinh-dai-thua/${g.slug}/`}>

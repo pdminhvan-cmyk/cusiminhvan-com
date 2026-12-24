@@ -1,0 +1,4797 @@
+{
+ "channel": {
+  "id": "UCYyNRprUSqjlJeCkqjYFsPg",
+  "handle": "@cusiminhvan",
+  "url": "https://www.youtube.com/@cusiminhvan"
+ },
+ "fetched": "2026-12-24T15:55:08.165Z",
+ "groups": [
+  {
+   "id": "nikaya",
+   "name": "Nikāya / A-hàm",
+   "desc": "Kinh tạng Pāḷi và A-hàm Hán tạng.",
+   "playlists": [
+    "PLcx-Ax_VPTu8",
+    "PLa8ARXpwhhVs",
+    "PLHx0Ow9UZZ9s",
+    "PLPRgg7fpucqU",
+    "PLKLxi3_lGQCpfc8vuyPHeH4TWfoXOff1P"
+   ]
+  },
+  {
+   "id": "dai-thua",
+   "name": "Kinh Đại Thừa",
+   "desc": "Kim Cang, Pháp Hoa, Hoa Nghiêm, Duy Ma, Viên Giác, Duy Thức…",
+   "playlists": [
+    "PLKLxi3_lGQCoAV8k5ZUldaaxmTokXqw9d",
+    "PLXS6uWLs6cp0",
+    "PLVhmIhMhFdyE",
+    "PLGnuMbXx7pNg",
+    "PLKLxi3_lGQCriOwKbzJnSGCVZm-Mduei4",
+    "thien-tai-tim-dao",
+    "PLKLxi3_lGQCqLPqtZNaoariDIOxhVlcPs",
+    "PLKLxi3_lGQCqKftxB9V85YV1tDUdmNMhX",
+    "PLKLxi3_lGQCoF_ucvFw5owJj2EsUYXJRM",
+    "PLZPjv4ct5Axo",
+    "PLSV-ePLnNRVI",
+    "PLKLxi3_lGQCqigAvDUyKp5a3JYAeAfuFD",
+    "PLRasy97H2yMY",
+    "PLcjPWy2eR7bs",
+    "PLXyoYd_VALhA"
+   ]
+  },
+  {
+   "id": "luan-luat-thien",
+   "name": "Luận – Luật – Thiền",
+   "desc": "Trung Quán, Dị Bộ Tông Luân, Nhập Bồ Tát Hạnh, Thanh Tịnh Đạo, Vi Diệu Pháp, Luật học, Thiền.",
+   "playlists": [
+    "PLAI1e4yXkgyg",
+    "PLalWhzWpZLwE",
+    "PLF5U6BOiDsPU",
+    "PLU4RQ4lVug4A",
+    "PLa08-AJZuFyc",
+    "PLSn5_ONmCN5E",
+    "PLGCaIPZZ5P_w",
+    "PLffQPRaaiY3c"
+   ]
+  },
+  {
+   "id": "lich-su-triet-hoc",
+   "name": "Lịch sử – Triết học",
+   "desc": "Các lớp học lịch sử Phật giáo, triết học, đạo đức, logic, tâm lý học.",
+   "playlists": [
+    "PLIg4xWxnBQDg",
+    "PLGoM5Glqf7Vw",
+    "PLBA1CD_Rq4A4",
+    "PLbh5niB-3N1g",
+    "PLJOARnfGddaE",
+    "PLYQ7WyWgPjUY",
+    "PLJlZsOaL6zrs",
+    "PLbhAO6G6yxPM",
+    "PLAmi2ShTndPg",
+    "PLYqrDw9AdsCU",
+    "PLQ9M71ziCZZ4",
+    "PLNCsyI_frD9U",
+    "PLURvo7WI1Th8",
+    "PLUYubKECiAcY",
+    "PLL_gbwMC-zw0"
+   ]
+  },
+  {
+   "id": "co-ngu",
+   "name": "Cổ ngữ",
+   "desc": "Học tiếng Pāḷi, Phạn, Hán cổ và tiếng Anh Phật pháp.",
+   "playlists": [
+    "PLWxIEcZ_ANjk",
+    "PLMAbFEoEuMEs",
+    "PLDh3QDSfNPmw",
+    "PLY8dIViD8ReI"
+   ]
+  },
+  {
+   "id": "truyen-ke",
+   "name": "Truyện kể",
+   "desc": "Tiền thân Jātaka, chuyện nhân quả, kể chuyện Đức Phật, lời vàng Phật dạy.",
+   "playlists": [
+    "PLKLxi3_lGQCpngFHAb69_8oIRTL6krEvq",
+    "PLKLxi3_lGQCrkAG7XE88bNpknD1wHw6rM",
+    "PLKLxi3_lGQCqkOaGC_W_DFBMI9edXIYUQ",
+    "PLKLxi3_lGQCo-2J_faaYnvz6CMC6gxYqg",
+    "PLKLxi3_lGQCqVHf_meajYYtz_x_ao1tLh"
+   ]
+  },
+  {
+   "id": "phap-am",
+   "name": "Pháp âm",
+   "desc": "Pháp âm chư tôn đức.",
+   "playlists": [
+    "PLddgCkz1C7gk",
+    "PLSsBh0h5UDaA",
+    "PLKLxi3_lGQCrcaZtOKsjeCwKE2p1fTnDc",
+    "PLKLxi3_lGQCp0FnP5sXmviMRWhZMKH3Ha"
+   ]
+  }
+ ],
+ "embeds": {
+  "/blog/kinh-dai-thua/kim-cang/": [
+   "PLKLxi3_lGQCoAV8k5ZUldaaxmTokXqw9d",
+   "PLXS6uWLs6cp0",
+   "PLVhmIhMhFdyE"
+  ],
+  "/blog/kinh-dai-thua/vien-giac/": [
+   "PLKLxi3_lGQCqKftxB9V85YV1tDUdmNMhX",
+   "PLKLxi3_lGQCoF_ucvFw5owJj2EsUYXJRM"
+  ],
+  "/blog/kinh-dai-thua/duy-ma-cat/": [
+   "PLKLxi3_lGQCqLPqtZNaoariDIOxhVlcPs"
+  ],
+  "/blog/kinh-dai-thua/hoa-nghiem/": [
+   "thien-tai-tim-dao",
+   "PLKLxi3_lGQCriOwKbzJnSGCVZm-Mduei4"
+  ],
+  "/blog/kinh-dai-thua/phap-hoa/": [
+   "PLGnuMbXx7pNg"
+  ],
+  "/blog/kinh-dai-thua/duy-thuc/": [
+   "PLZPjv4ct5Axo"
+  ],
+  "kinh-trung-bo": [
+   "PLa8ARXpwhhVs"
+  ],
+  "kinh-truong-bo": [
+   "PLcx-Ax_VPTu8"
+  ],
+  "truong-a-ham": [
+   "PLPRgg7fpucqU"
+  ],
+  "kinh-phap-cu": [
+   "PLKLxi3_lGQCpfc8vuyPHeH4TWfoXOff1P"
+  ],
+  "tieu-bo": [
+   "PLHx0Ow9UZZ9s",
+   "PLKLxi3_lGQCpngFHAb69_8oIRTL6krEvq"
+  ],
+  "lich-su-phat-giao-trung-quoc": [
+   "PLIg4xWxnBQDg"
+  ],
+  "lich-su-phat-giao-viet-nam": [
+   "PLGoM5Glqf7Vw",
+   "PLBA1CD_Rq4A4"
+  ],
+  "lich-su-phat-giao-an-do": [
+   "PLJlZsOaL6zrs",
+   "PLYQ7WyWgPjUY"
+  ],
+  "tieng-han-co": [
+   "PLDh3QDSfNPmw"
+  ],
+  "tieng-pali": [
+   "PLWxIEcZ_ANjk"
+  ],
+  "post:^ja\\d+-bon-sanh-": [
+   "PLKLxi3_lGQCpngFHAb69_8oIRTL6krEvq"
+  ],
+  "post:^dai-thua-khoi-tin-luan-": [
+   "PLSV-ePLnNRVI"
+  ],
+  "post:^bo-tat-gioi-": [
+   "PLKLxi3_lGQCqigAvDUyKp5a3JYAeAfuFD"
+  ],
+  "post:^(abhidhamma|vi-dieu-phap|thanh-tinh-dao)": [
+   "PLa08-AJZuFyc"
+  ]
+ },
+ "playlists": {
+  "PLXS6uWLs6cp0": {
+   "id": "PLXS6uWLs6cp0",
+   "title": "Kinh Kim Cang – Khóa VI (ĐĐ. TS. Thích Trí Minh)",
+   "description": "",
+   "thumbnail": "https://i.ytimg.com/vi/-EX9W2H3_4c/hqdefault.jpg",
+   "count": 11,
+   "url": "https://www.youtube.com/playlist?list=PLXS6uWLs6cp0",
+   "videos": [
+    {
+     "id": "-EX9W2H3_4c",
+     "title": "Kinh Kim Cang l Bài 1 l KHÓA VI l ĐĐ.TS.T. Trí Minh l 2-10-2021",
+     "published": "2021-10-03T11:06:08Z"
+    },
+    {
+     "id": "MaDyQ_34AJU",
+     "title": "Kinh Kim Cang l Bài 2 l KHÓA VI l ĐĐ.TS.T. Trí Minh l 2-10-2021",
+     "published": "2021-10-03T11:07:05Z"
+    },
+    {
+     "id": "gHSFtfGX8nQ",
+     "title": "Kinh Kim Cang l Bài 3 l KHÓA VI l ĐĐ.TS.T. Trí Minh l 16-10-2021",
+     "published": "2021-10-18T14:23:06Z"
+    },
+    {
+     "id": "rX6uTv4bujI",
+     "title": "Kinh Kim Cang l Bài 4 l KHÓA VI l ĐĐ.TS.T. Trí Minh l 16-10-2021",
+     "published": "2021-10-18T14:23:11Z"
+    },
+    {
+     "id": "hgwPkhDWphA",
+     "title": "Kinh Kim Cang l Bài 5A l KHÓA VI l ĐĐ.TS.T. Trí Minh l 23-10-2021",
+     "published": "2021-10-26T01:41:43Z"
+    },
+    {
+     "id": "NQzkQ1FjwRw",
+     "title": "Kinh Kim Cang l Bài 5B l KHÓA VI l ĐĐ.TS.T. Trí Minh l 23-10-2021",
+     "published": "2021-10-26T01:41:39Z"
+    },
+    {
+     "id": "wC8VEHar4Us",
+     "title": "2021 11 07 KINH KIM CANG 1",
+     "published": "2021-11-09T01:10:38Z"
+    },
+    {
+     "id": "4BBq3sTr2HA",
+     "title": "2021 11 07 KINH KIM CANG 2",
+     "published": "2021-11-09T01:10:42Z"
+    },
+    {
+     "id": "w3FTv5__bVQ",
+     "title": "TX6_KKC-Phẩm 12-16_Ngày 13-11-2021_ĐĐ.TS.T. Trí Minh",
+     "published": "2021-11-17T00:30:01Z"
+    },
+    {
+     "id": "32KOXm1a6Xo",
+     "title": "04-12-2021_KKC_BUỔI 8A_ĐĐ.TS.T. TRÍ MINH",
+     "published": "2021-12-05T14:32:13Z"
+    },
+    {
+     "id": "A61c_qUeSUA",
+     "title": "04-12-2021_KKC_BUỔI 8B_ĐĐ.TS.T. TRÍ MINH",
+     "published": "2021-12-05T14:32:08Z"
+    }
+   ]
+  },
+  "PLYqrDw9AdsCU": {
+   "id": "PLYqrDw9AdsCU",
+   "title": "Triết học chính trị - xã hội Phật giáo",
+   "description": "",
+   "thumbnail": "https://i.ytimg.com/vi/XfEMmrLI1Wc/hqdefault.jpg",
+   "count": 12,
+   "url": "https://www.youtube.com/playlist?list=PLYqrDw9AdsCU",
+   "videos": [
+    {
+     "id": "XfEMmrLI1Wc",
+     "title": "TRIẾT HỌC CHÍNH TRỊ - XÃ HỘI PHẬT GIÁO | NS.TS.TN. HẰNG LIÊN - NGÀY 26/9/2021",
+     "published": "2021-09-26T11:02:24Z"
+    },
+    {
+     "id": "W4roScm9678",
+     "title": "TRIẾT HỌC CHÍNH TRỊ - XÃ HỘI PHẬT GIÁO | NS.TS.TN. HẰNG LIÊN - NGÀY 03/10/2021",
+     "published": "2021-10-03T11:05:14Z"
+    },
+    {
+     "id": "kdqMFguNNwM",
+     "title": "BUỔI 3A_TỪ XA K.VI_NS.TS.TN. Hằng Liên_09-10-2021",
+     "published": "2021-10-15T00:09:43Z"
+    },
+    {
+     "id": "Oo1w24OOHjw",
+     "title": "BUỔI 3B_TỪ XA K.VI_NS.TS.TN. Hằng Liên_09-10-2021",
+     "published": "2021-10-15T00:09:49Z"
+    },
+    {
+     "id": "K8fmHu6NPxo",
+     "title": "2021 11 17 Triet học CTXH NS HuongNhu 1A",
+     "published": "2021-11-23T12:40:43Z"
+    },
+    {
+     "id": "I-O9DYU20m4",
+     "title": "2021 11 17 Triet học CTXH NS HuongNhu 1B",
+     "published": "2021-11-23T12:40:27Z"
+    },
+    {
+     "id": "v8thak2WTvY",
+     "title": "2021 11 24 Triet học CTXH NS HuongNhu BUỔI 2",
+     "published": "2021-11-26T06:58:21Z"
+    },
+    {
+     "id": "hQ4TJ5XRCoo",
+     "title": "2021 12 01 Triet CTXH PhucLoiXH",
+     "published": "2021-12-02T14:27:02Z"
+    },
+    {
+     "id": "wi9vZ3dW7zY",
+     "title": "TX.VI_11-12-2021_TRIẾT CTXHPG",
+     "published": "2021-12-11T23:31:32Z"
+    },
+    {
+     "id": "JTerkEOWUAU",
+     "title": "2021 12 19 Triet CTXH TX6",
+     "published": "2021-12-20T07:32:35Z"
+    },
+    {
+     "id": "7khGkrQn_3o",
+     "title": "2021 12 26 Triet CT XHPG cuối 1",
+     "published": "2021-12-27T02:15:59Z"
+    },
+    {
+     "id": "ZL_R2s0DMcw",
+     "title": "2021 12 26 Triet CT XHPG cuối 2",
+     "published": "2021-12-27T02:15:55Z"
+    }
+   ]
+  },
+  "PLUYubKECiAcY": {
+   "id": "PLUYubKECiAcY",
+   "title": "Tư duy phản biện",
+   "description": "",
+   "thumbnail": "https://i.ytimg.com/vi/A40bgr7Tcws/hqdefault.jpg",
+   "count": 2,
+   "url": "https://www.youtube.com/playlist?list=PLUYubKECiAcY",
+   "videos": [
+    {
+     "id": "A40bgr7Tcws",
+     "title": "22 01 2022 TX6 TƯ DUY BUỔI 1",
+     "published": "2022-01-22T09:28:27Z"
+    },
+    {
+     "id": "Pis8h-xhpMY",
+     "title": "20 02 2022 TƯ DUY PB   BUỔI 2",
+     "published": "2022-02-24T14:20:36Z"
+    }
+   ]
+  },
+  "PLBA1CD_Rq4A4": {
+   "id": "PLBA1CD_Rq4A4",
+   "title": "Tông phái Phật giáo Việt Nam",
+   "description": "",
+   "thumbnail": "https://i.ytimg.com/vi/PoV-C8tzvxs/hqdefault.jpg",
+   "count": 8,
+   "url": "https://www.youtube.com/playlist?list=PLBA1CD_Rq4A4",
+   "videos": [
+    {
+     "id": "PoV-C8tzvxs",
+     "title": "1. Giới thiệu tổng quan",
+     "published": "2026-01-11T23:44:13Z"
+    },
+    {
+     "id": "zt8VAOySj3w",
+     "title": "2. Bối cảnh PGVN TK20 & Đặc trưng PGKS (P.1)",
+     "published": "2026-01-15T04:32:36Z"
+    },
+    {
+     "id": "gPK-BkqzOzQ",
+     "title": "3. Đặc trưng Phật giáo Khất sĩ (tt)",
+     "published": "2026-01-18T07:14:29Z"
+    },
+    {
+     "id": "8NcrIAkSK4c",
+     "title": "4. Đặc trưng Phật giáo Khất sĩ (tt, hết)",
+     "published": "2026-01-22T00:20:47Z"
+    },
+    {
+     "id": "k1KXRY6sdBM",
+     "title": "5. HPKS - Quá trình hình thành và phát triển",
+     "published": "2026-02-04T12:34:32Z"
+    },
+    {
+     "id": "FS6Dqe9hQZA",
+     "title": "1. CK-Phật giáo Bắc tông",
+     "published": "2026-04-04T04:34:36Z"
+    },
+    {
+     "id": "04MQHwmP9F0",
+     "title": "2. CK Bắc tông (11-4-2026)",
+     "published": "2026-04-11T05:01:48Z"
+    },
+    {
+     "id": "rrCo4PpQvFA",
+     "title": "3. CK-Bắc tông (25-4-2026)",
+     "published": "2026-04-25T23:50:16Z"
+    }
+   ]
+  },
+  "PLQ9M71ziCZZ4": {
+   "id": "PLQ9M71ziCZZ4",
+   "title": "Đạo đức học Phật giáo",
+   "description": "",
+   "thumbnail": "https://i.ytimg.com/vi/NMNuInxfqMs/hqdefault.jpg",
+   "count": 13,
+   "url": "https://www.youtube.com/playlist?list=PLQ9M71ziCZZ4",
+   "videos": [
+    {
+     "id": "NMNuInxfqMs",
+     "title": "01. Giới thiệu chương trình; Nhóm tổng quan",
+     "published": "2025-09-29T01:25:58Z"
+    },
+    {
+     "id": "m58yudCiUqs",
+     "title": "02. Nhóm tổng quan tt (4.10.25)",
+     "published": "2025-10-04T15:54:15Z"
+    },
+    {
+     "id": "V9FmdH1tlbc",
+     "title": "03. Nhóm tổng quan tt",
+     "published": "2025-10-06T00:46:23Z"
+    },
+    {
+     "id": "ifPT7UR0jFE",
+     "title": "04. Thiện và đặc tính của thiện",
+     "published": "2025-10-11T23:12:20Z"
+    },
+    {
+     "id": "pimlWTK697k",
+     "title": "05. Thiện và đặc tính (tt); Như lý tác ý",
+     "published": "2025-10-13T00:08:29Z"
+    },
+    {
+     "id": "9M-ZA20MCNk",
+     "title": "06. Như lý tác ý tt; Tư tâm sở",
+     "published": "2025-10-15T00:34:12Z"
+    },
+    {
+     "id": "vyM5_dKZUcc",
+     "title": "07a. Tâm sở tư tt",
+     "published": "2025-10-19T07:50:10Z"
+    },
+    {
+     "id": "BNmh8G5MiVE",
+     "title": "07b.Tàm & Quý",
+     "published": "2025-10-19T07:51:54Z"
+    },
+    {
+     "id": "vV4qMwErO08",
+     "title": "08. Sám hối trong Phật giáo",
+     "published": "2025-10-22T11:10:23Z"
+    },
+    {
+     "id": "h1D1ln6_GGs",
+     "title": "09. Đạo đức Phật giáo qua ẩm thực",
+     "published": "2025-11-22T00:22:07Z"
+    },
+    {
+     "id": "bYc868qIL9U",
+     "title": "10. Mười thiện và bất thiện",
+     "published": "2025-11-25T00:32:30Z"
+    },
+    {
+     "id": "dfnZ_v7mGIw",
+     "title": "11. Tội và phước",
+     "published": "2025-11-25T01:30:40Z"
+    },
+    {
+     "id": "ndbIYYjZiNs",
+     "title": "12. Chân - Thiện - Giải thoát",
+     "published": "2025-11-25T16:24:04Z"
+    }
+   ]
+  },
+  "PLbh5niB-3N1g": {
+   "id": "PLbh5niB-3N1g",
+   "title": "Phật giáo Nguyên thủy và Đại thừa",
+   "description": "",
+   "thumbnail": "https://i.ytimg.com/vi/hdbZXptfbQE/hqdefault.jpg",
+   "count": 4,
+   "url": "https://www.youtube.com/playlist?list=PLbh5niB-3N1g",
+   "videos": [
+    {
+     "id": "hdbZXptfbQE",
+     "title": "1. Buổi học ngày 26-9-2026",
+     "published": "2026-09-26T04:17:57Z"
+    },
+    {
+     "id": "t1DHrmYPyjk",
+     "title": "2. Buổi học ngày 03-10-2026",
+     "published": "2026-10-03T06:36:42Z"
+    },
+    {
+     "id": "745z4_XaSqo",
+     "title": "3. Buổi học ngày 05-12-2026",
+     "published": "2026-12-05T04:27:14Z"
+    },
+    {
+     "id": "XGd5QaMKq7c",
+     "title": "4. Buổi học ngày 06-12-2026",
+     "published": "2026-12-06T04:31:46Z"
+    }
+   ]
+  },
+  "PLAI1e4yXkgyg": {
+   "id": "PLAI1e4yXkgyg",
+   "title": "Luận Trung Quán",
+   "description": "",
+   "thumbnail": "https://i.ytimg.com/vi/lU8-1zS3ex0/hqdefault.jpg",
+   "count": 13,
+   "url": "https://www.youtube.com/playlist?list=PLAI1e4yXkgyg",
+   "videos": [
+    {
+     "id": "lU8-1zS3ex0",
+     "title": "1. Giới thiệu chung về Luận Trung quán",
+     "published": "2026-09-27T05:17:31Z"
+    },
+    {
+     "id": "q45tNCg-q7g",
+     "title": "2. Nguyên nhân và mục đích tạo luận",
+     "published": "2026-09-27T11:24:25Z"
+    },
+    {
+     "id": "OapKJq9W_cM",
+     "title": "3. Triết lý trọng yếu",
+     "published": "2026-10-01T00:26:14Z"
+    },
+    {
+     "id": "G7W4AyZEnqE",
+     "title": "4. Buổi học ngày 02-10-2026",
+     "published": "2026-10-02T15:40:42Z"
+    },
+    {
+     "id": "ceQfMDF_YdM",
+     "title": "5. Buổi học ngày 04-10-2026",
+     "published": "2026-10-05T02:19:45Z"
+    },
+    {
+     "id": "RCy4YIugIBc",
+     "title": "6. Buổi học ngày 19-10-2026",
+     "published": "2026-10-19T15:21:04Z"
+    },
+    {
+     "id": "jNPo-tLxOLY",
+     "title": "7. Buổi học ngày 26-10-2026",
+     "published": "2026-10-26T15:50:23Z"
+    },
+    {
+     "id": "jxXaFy9bdF0",
+     "title": "8. Buổi học ngày 30-10-2026",
+     "published": "2026-10-30T23:12:29Z"
+    },
+    {
+     "id": "zUVO7ydTc2k",
+     "title": "9. Buổi học ngày 13-11-2026",
+     "published": "2026-11-13T15:44:50Z"
+    },
+    {
+     "id": "_2UpaLTLKhQ",
+     "title": "10. Buổi học ngày 16-11-2026",
+     "published": "2026-11-17T11:35:54Z"
+    },
+    {
+     "id": "1qN8ej1N21U",
+     "title": "11. Buổi học ngày 20-11-2026",
+     "published": "2026-11-20T15:11:45Z"
+    },
+    {
+     "id": "h0XOi51CRCA",
+     "title": "12. Buổi học ngày 24-11-2026",
+     "published": "2026-11-24T15:34:36Z"
+    },
+    {
+     "id": "-r6hXIRaW4g",
+     "title": "13. Buổi học ngày 26-11-2026 (kết thúc)",
+     "published": "2026-11-27T00:27:48Z"
+    }
+   ]
+  },
+  "PLSV-ePLnNRVI": {
+   "id": "PLSV-ePLnNRVI",
+   "title": "Luận Đại Thừa Khởi Tín",
+   "description": "",
+   "thumbnail": "https://i.ytimg.com/vi/oxsmMnRXjf8/hqdefault.jpg",
+   "count": 8,
+   "url": "https://www.youtube.com/playlist?list=PLSV-ePLnNRVI",
+   "videos": [
+    {
+     "id": "oxsmMnRXjf8",
+     "title": "1. Giải nghĩa tiêu đề; Giới thiệu nội dung",
+     "published": "2026-08-29T08:43:39Z"
+    },
+    {
+     "id": "kpOvv0JibvI",
+     "title": "2. Buổi học ngày 30-8-2026",
+     "published": "2026-08-30T05:34:06Z"
+    },
+    {
+     "id": "efXsOUw1w0Q",
+     "title": "3. Buổi học ngày 05-9-2026",
+     "published": "2026-09-05T05:27:49Z"
+    },
+    {
+     "id": "kxYHLGkJGu0",
+     "title": "4. Buổi học ngày 06-9-2026",
+     "published": "2026-09-08T14:08:43Z"
+    },
+    {
+     "id": "3V0DuqT4XYM",
+     "title": "5. Buổi học ngày 12-9-2026",
+     "published": "2026-09-12T12:39:29Z"
+    },
+    {
+     "id": "oObq7dY8iVc",
+     "title": "6. Buổi học ngày 24-10-2026",
+     "published": "2026-10-24T03:51:14Z"
+    },
+    {
+     "id": "SQWlG2QwWQ0",
+     "title": "7. Buổi học ngày 14-11-2026",
+     "published": "2026-11-14T16:33:35Z"
+    },
+    {
+     "id": "BPGYpf8V_8w",
+     "title": "8. Buổi học ngày 15-11-2026",
+     "published": "2026-11-15T05:11:13Z"
+    }
+   ]
+  },
+  "PLalWhzWpZLwE": {
+   "id": "PLalWhzWpZLwE",
+   "title": "Dị Bộ Tông Luân Luận",
+   "description": "",
+   "thumbnail": "https://i.ytimg.com/vi/2MHRYlnRiZg/hqdefault.jpg",
+   "count": 13,
+   "url": "https://www.youtube.com/playlist?list=PLalWhzWpZLwE",
+   "videos": [
+    {
+     "id": "2MHRYlnRiZg",
+     "title": "1. Giới thiệu tổng quan DBTLL",
+     "published": "2026-01-17T04:13:17Z"
+    },
+    {
+     "id": "gNvw-s7Tn5c",
+     "title": "2. Duyên khởi tạo luận và lịch sử phân chia bộ phái",
+     "published": "2026-01-25T04:52:24Z"
+    },
+    {
+     "id": "lsaKl-eNYKo",
+     "title": "3a. Ôn kiến thức",
+     "published": "2026-03-28T13:18:30Z"
+    },
+    {
+     "id": "zBsp1zp7ekw",
+     "title": "3b. Lược sử và quan điểm về đức Phật theo Đại Chúng bộ & 3 bộ phái trực hệ",
+     "published": "2026-03-28T13:19:54Z"
+    },
+    {
+     "id": "_JGUmx4yLEE",
+     "title": "4a. Ôn Tổng quan DB",
+     "published": "2026-03-29T12:23:03Z"
+    },
+    {
+     "id": "wa_MkmF_nAY",
+     "title": "4b. Trưởng lão bộ, Quan điểm giáo lý của ĐCB",
+     "published": "2026-03-29T12:24:11Z"
+    },
+    {
+     "id": "vRBlE_OtWXQ",
+     "title": "5. Ôn các quan điểm về đức Phật theo Đại Chúng bộ",
+     "published": "2026-03-31T00:32:26Z"
+    },
+    {
+     "id": "QCM3TjxdciQ",
+     "title": "6. Ôn các quan điểm về Bồ tát; Lộ trình tu chứng và quả vị Thanh văn",
+     "published": "2026-04-01T00:04:56Z"
+    },
+    {
+     "id": "CcnA-5BHsqI",
+     "title": "7. Lộ trình tu chứng & quả vị Thanh văn (tt); Quan điểm giáo lý của 4 bộ phái",
+     "published": "2026-04-02T00:14:03Z"
+    },
+    {
+     "id": "hQzkmjKcYRI",
+     "title": "8. Quan điểm của Thuyết nhất thiết hữu bộ (71-79)",
+     "published": "2026-04-07T00:05:35Z"
+    },
+    {
+     "id": "RVcCufbB3FE",
+     "title": "9. Lịch sử Hữu bộ (thêm)",
+     "published": "2026-04-08T00:45:58Z"
+    },
+    {
+     "id": "9efw0klqV40",
+     "title": "10. Quan điểm của Tuyết Sơn và Độc Tử bộ",
+     "published": "2026-04-15T23:40:47Z"
+    },
+    {
+     "id": "zCBl9P2O2Tg",
+     "title": "11. Quan điểm của Pháp tạng bộ",
+     "published": "2026-04-17T01:20:19Z"
+    }
+   ]
+  },
+  "PLZPjv4ct5Axo": {
+   "id": "PLZPjv4ct5Axo",
+   "title": "Luận Thành Duy Thức",
+   "description": "",
+   "thumbnail": "https://i.ytimg.com/vi/am54MmSsKuI/hqdefault.jpg",
+   "count": 16,
+   "url": "https://www.youtube.com/playlist?list=PLZPjv4ct5Axo",
+   "videos": [
+    {
+     "id": "am54MmSsKuI",
+     "title": "BÀI 1  TỔNG QUAN VỀ TÔNG DU GIÀ TT  Thích Nhật Từ",
+     "published": "2022-04-11T07:49:28Z"
+    },
+    {
+     "id": "iAMLThkvzaY",
+     "title": "BÀI 2 GIỚI THIỆU VỀ THÀNH DUY THỨC LUẬN   TT  THÍCH NHẬT TỪ",
+     "published": "2022-04-11T07:50:37Z"
+    },
+    {
+     "id": "Osp6gQ5ABKU",
+     "title": "BÀI 3  BẢN CHẤT CỦA CÁI TÔI   TT  THÍCH NHẬT TỪ",
+     "published": "2022-04-11T07:51:11Z"
+    },
+    {
+     "id": "ey352Jcfa_k",
+     "title": "BÀI 4  PHÁ CHẤP PHÁP NGOẠI ĐẠO   TT  THÍCH NHẬT TỪ",
+     "published": "2022-04-11T07:52:05Z"
+    },
+    {
+     "id": "cFH9QcOjd-0",
+     "title": "BÀI 5  PHÁ CHẤP PHÁP CỦA CÁC TRƯỜNG PHÁI PHẬT GIÁO   TT  Thích Nhật Từ",
+     "published": "2022-04-11T07:52:50Z"
+    },
+    {
+     "id": "T5Alh0LdOLI",
+     "title": "Bài 6   Chấp pháp của sự vật   TT  Thích Nhật Từ",
+     "published": "2022-04-11T07:53:36Z"
+    },
+    {
+     "id": "LiNQuxBS1Os",
+     "title": "BÀI 7  THỨC A LẠI DA   TT  Thích Nhật Từ",
+     "published": "2022-04-11T07:54:13Z"
+    },
+    {
+     "id": "Se4J9dMXTyw",
+     "title": "BÀI 8  HẠT GIỐNG VÀ TÍNH CÁCH CON NGƯỜI   TT  THÍCH NHẬT TỪ",
+     "published": "2022-04-11T07:54:46Z"
+    },
+    {
+     "id": "xokrIRkEx_M",
+     "title": "Bài 9  Thức Mạt na, TT  Thích Nhật Từ",
+     "published": "2022-04-11T07:55:28Z"
+    },
+    {
+     "id": "8U5rjL-Guts",
+     "title": "BÀI 10 BẢN CHẤT VÀ CHUYỂN HÓA THỨC MẠT   TT  Thích Nhật Từ",
+     "published": "2022-04-11T07:56:05Z"
+    },
+    {
+     "id": "2yNadPAFkmM",
+     "title": "BÀI 11 BẢN CHẤT Ý THỨC   TT  Thích Nhật Từ",
+     "published": "2022-04-11T07:56:45Z"
+    },
+    {
+     "id": "wcl_nRUsDcg",
+     "title": "BÀI 12 NĂM THỨC GIÁC QUAN   TT  Thích Nhật Từ",
+     "published": "2022-04-11T07:58:51Z"
+    },
+    {
+     "id": "5nSUpMGhPEw",
+     "title": "BÀI 13 NHÂN DUYÊN CỦA THỨC   TT  THÍCH NHẬT TỪ",
+     "published": "2022-04-11T07:59:39Z"
+    },
+    {
+     "id": "kSt_Suke0h8",
+     "title": "Bài 14  Tâm lý phổ quát   TT  Thích Nhật Từ",
+     "published": "2022-04-11T08:00:23Z"
+    },
+    {
+     "id": "je7rNiVU2JM",
+     "title": "BÀI 15  TÂM LÝ CHUYÊN BIỆT   TT  THÍCH NHẬT TỪ",
+     "published": "2022-04-11T08:01:05Z"
+    },
+    {
+     "id": "f6fHMNhErds",
+     "title": "BÀI 16  TÂM LÝ THIỆN   TT  THÍCH NHẬT TỪ",
+     "published": "2022-04-11T08:02:03Z"
+    }
+   ]
+  },
+  "PLGnuMbXx7pNg": {
+   "id": "PLGnuMbXx7pNg",
+   "title": "Tư tưởng Kinh Pháp Hoa",
+   "description": "",
+   "thumbnail": "https://i.ytimg.com/vi/scwRnwb85M0/hqdefault.jpg",
+   "count": 6,
+   "url": "https://www.youtube.com/playlist?list=PLGnuMbXx7pNg",
+   "videos": [
+    {
+     "id": "scwRnwb85M0",
+     "title": "1. Buổi 1 (ngày 10-01-2026)",
+     "published": "2026-01-10T10:11:11Z"
+    },
+    {
+     "id": "x7Zx-hT-f88",
+     "title": "2. Buổi 2 (ngày 17-01-2026)",
+     "published": "2026-01-18T04:16:49Z"
+    },
+    {
+     "id": "KcTcTnVltV4",
+     "title": "3. Buổi 3 (24-01-2026)",
+     "published": "2026-01-24T09:36:02Z"
+    },
+    {
+     "id": "Slf7MQi1k4Y",
+     "title": "4. Buổi 4 (ngày 4-4-2026)",
+     "published": "2026-04-04T05:08:00Z"
+    },
+    {
+     "id": "pufIIkpXo28",
+     "title": "5. Buổi 5 (ngày 11-4-2026)",
+     "published": "2026-04-11T05:00:01Z"
+    },
+    {
+     "id": "8LhnD5xXQis",
+     "title": "6. Buổi 6 (end, 25-4-2026)",
+     "published": "2026-04-25T14:13:52Z"
+    }
+   ]
+  },
+  "PLF5U6BOiDsPU": {
+   "id": "PLF5U6BOiDsPU",
+   "title": "Nhập Bồ Tát Hạnh",
+   "description": "",
+   "thumbnail": "https://i.ytimg.com/vi/m7YaIMWvp8I/hqdefault.jpg",
+   "count": 14,
+   "url": "https://www.youtube.com/playlist?list=PLF5U6BOiDsPU",
+   "videos": [
+    {
+     "id": "m7YaIMWvp8I",
+     "title": "1. Cuộc đời và tư tưởng của Sāntideva; Bồ-đề tâm 22.3.25",
+     "published": "2025-03-22T04:06:05Z"
+    },
+    {
+     "id": "6DYcInj_hCk",
+     "title": "2. Bồ-đề tâm tt 22.3.2025",
+     "published": "2025-03-22T10:30:23Z"
+    },
+    {
+     "id": "D1nK0WjabUA",
+     "title": "3. Sám hối 22.3.2025",
+     "published": "2025-03-22T10:31:45Z"
+    },
+    {
+     "id": "rRUGCdKPUa4",
+     "title": "4. Sám hối tt; Phát Bồ đề tâm; Thực hành Bồ đề tâm 23.3.25",
+     "published": "2025-03-23T04:18:17Z"
+    },
+    {
+     "id": "lJ2ha_yi0aY",
+     "title": "5. Thực hành Bồ-đề tâm tt",
+     "published": "2025-03-23T23:59:21Z"
+    },
+    {
+     "id": "MotAM5-vxTE",
+     "title": "6. Giữ gìn tâm ý; đề tiểu luận",
+     "published": "2025-03-24T00:00:17Z"
+    },
+    {
+     "id": "-T7jrRTUopk",
+     "title": "B1-Cuộc đời và tư tưởng của Sāntideva (11.2.2023)",
+     "published": "2023-02-11T15:01:57Z"
+    },
+    {
+     "id": "MeGZvHfP-is",
+     "title": "B2. Bồ-đề tâm trong Nhập Bồ-tát hạnh (18.2.2023)",
+     "published": "2023-02-18T14:48:01Z"
+    },
+    {
+     "id": "umipc0UNfpw",
+     "title": "B2tt. Bồ-đề tâm trong Nhập Bồ-tát hạnh (25.2.2023)",
+     "published": "2023-03-02T07:07:29Z"
+    },
+    {
+     "id": "jmiCWkYHm_Q",
+     "title": "03. Sám hối (4.3.2023)",
+     "published": "2023-03-04T15:05:43Z"
+    },
+    {
+     "id": "jsxmSipm-OM",
+     "title": "Sám hối tt; Phát Bồ đề tâm",
+     "published": "2023-04-08T14:56:42Z"
+    },
+    {
+     "id": "5aa751CfTjw",
+     "title": "Phát Bồ đề tâm tt",
+     "published": "2023-04-15T14:56:36Z"
+    },
+    {
+     "id": "T-BsxJWxhLk",
+     "title": "Thực hành Bồ đề tâm",
+     "published": "2023-04-22T10:25:48Z"
+    },
+    {
+     "id": "l0Ujy17MVMs",
+     "title": "Giữ gìn tâm ý",
+     "published": "2023-04-23T04:41:03Z"
+    }
+   ]
+  },
+  "PLAmi2ShTndPg": {
+   "id": "PLAmi2ShTndPg",
+   "title": "Triết học tôn giáo",
+   "description": "",
+   "thumbnail": "https://i.ytimg.com/vi/kZTcwUgpvvM/hqdefault.jpg",
+   "count": 16,
+   "url": "https://www.youtube.com/playlist?list=PLAmi2ShTndPg",
+   "videos": [
+    {
+     "id": "kZTcwUgpvvM",
+     "title": "2022 01 11 TrietTonGiao buoi1",
+     "published": "2022-01-13T00:14:21Z"
+    },
+    {
+     "id": "CJ8OzTa0M68",
+     "title": "2022 01 13 TRIẾT TÔN GIÁO BUỔI 2",
+     "published": "2022-01-14T05:57:30Z"
+    },
+    {
+     "id": "6ZpkTT5SQfI",
+     "title": "2022-01-18_TRIET HOC TON GIAO_BUỔI 3",
+     "published": "2022-01-19T13:17:42Z"
+    },
+    {
+     "id": "PV_p3kAkptA",
+     "title": "20 01 2022 TRIẾT TG BUỔI 4",
+     "published": "2022-01-23T14:37:08Z"
+    },
+    {
+     "id": "aQ2bjgO9N0Q",
+     "title": "22 2 2022 TX6 Triết học TG Buổi5",
+     "published": "2022-02-24T14:23:16Z"
+    },
+    {
+     "id": "m_cRkJs93QU",
+     "title": "24 02 2022 TrietTonGiao Buổi 6",
+     "published": "2022-02-24T14:46:25Z"
+    },
+    {
+     "id": "KrSO-0U044I",
+     "title": "8 3 2022 Triết học tôn giáo Buổi 7",
+     "published": "2022-03-09T00:41:49Z"
+    },
+    {
+     "id": "29CbeTWzlCE",
+     "title": "10 3 2022 Triết học tôn giáo Buổi 8",
+     "published": "2022-03-10T15:44:54Z"
+    },
+    {
+     "id": "DMvBKnT43Ig",
+     "title": "15 3 2022 Triết học TG Buổi 8",
+     "published": "2022-03-15T14:14:47Z"
+    },
+    {
+     "id": "4s-Sm7jdDB4",
+     "title": "29-3-2022_Triết học TG Buổi 9",
+     "published": "2022-03-29T14:35:02Z"
+    },
+    {
+     "id": "xDihYNkteQg",
+     "title": "31 3 2022 Triết học TG   buổi 10",
+     "published": "2022-03-31T15:05:34Z"
+    },
+    {
+     "id": "oZ1UNc44iFc",
+     "title": "5 4 2 22 Triết TG buổi 11",
+     "published": "2022-04-05T15:13:28Z"
+    },
+    {
+     "id": "HvnW3VlZbpA",
+     "title": "12 4 2022 Triết TG b12",
+     "published": "2022-04-12T15:06:53Z"
+    },
+    {
+     "id": "r4b2qhYZT2g",
+     "title": "14 4 2022 Triết TG 13",
+     "published": "2022-04-14T14:34:17Z"
+    },
+    {
+     "id": "TOGPw2mzDG8",
+     "title": "21 4 2022 TRIẾT TG 14",
+     "published": "2022-04-21T14:22:56Z"
+    },
+    {
+     "id": "PouiLMlFgzw",
+     "title": "27-4-2022_Triết TG cuối",
+     "published": "2022-04-27T03:44:19Z"
+    }
+   ]
+  },
+  "PLNCsyI_frD9U": {
+   "id": "PLNCsyI_frD9U",
+   "title": "Logic học Phật giáo",
+   "description": "",
+   "thumbnail": "https://i.ytimg.com/vi/OzIc-2zGjdo/hqdefault.jpg",
+   "count": 12,
+   "url": "https://www.youtube.com/playlist?list=PLNCsyI_frD9U",
+   "videos": [
+    {
+     "id": "OzIc-2zGjdo",
+     "title": "1. Khái quát về Logic học Phật giáo",
+     "published": "2026-08-29T08:54:08Z"
+    },
+    {
+     "id": "w5sWNDl-eow",
+     "title": "2. Nguồn gốc lịch sử",
+     "published": "2026-08-30T12:51:41Z"
+    },
+    {
+     "id": "J7F_j6X7deo",
+     "title": "3. Nhân minh",
+     "published": "2026-09-05T09:45:39Z"
+    },
+    {
+     "id": "-egh_tholMY",
+     "title": "4. Nhân 3 tướng; Đồng phẩm dị phẩm",
+     "published": "2026-09-19T15:10:23Z"
+    },
+    {
+     "id": "kmq_Wu84oh0",
+     "title": "5a. Buổi học ngày 03-10-2026",
+     "published": "2026-10-03T06:38:09Z"
+    },
+    {
+     "id": "IACWaOYQhR8",
+     "title": "5b. Buổi học ngày 03-10-2026",
+     "published": "2026-10-03T06:39:06Z"
+    },
+    {
+     "id": "_Soi0aPjXgc",
+     "title": "6. Buổi học ngày 21-10-2026",
+     "published": "2026-10-21T15:32:18Z"
+    },
+    {
+     "id": "MaRYf41UXLM",
+     "title": "7. Buổi học ngày 24-10-2026",
+     "published": "2026-10-24T05:20:11Z"
+    },
+    {
+     "id": "IAxdzzyzmKA",
+     "title": "8. Buổi học ngày 31-10-2026",
+     "published": "2026-10-31T16:49:46Z"
+    },
+    {
+     "id": "ApoKQJoqVzY",
+     "title": "9. Buổi học ngày 15-11-2026",
+     "published": "2026-11-15T05:12:49Z"
+    },
+    {
+     "id": "BXNk8ElDTn8",
+     "title": "10. Buổi học ngày 28-11-2026",
+     "published": "2026-11-28T04:52:23Z"
+    },
+    {
+     "id": "ft2Aee4btDc",
+     "title": "11. Buổi học ngày 05-12-2026 (end)",
+     "published": "2026-12-05T05:14:52Z"
+    }
+   ]
+  },
+  "PLYQ7WyWgPjUY": {
+   "id": "PLYQ7WyWgPjUY",
+   "title": "Triết học Ấn",
+   "description": "",
+   "thumbnail": "https://i.ytimg.com/vi/gyZfsYvwySk/hqdefault.jpg",
+   "count": 28,
+   "url": "https://www.youtube.com/playlist?list=PLYQ7WyWgPjUY",
+   "videos": [
+    {
+     "id": "gyZfsYvwySk",
+     "title": "14 9 2022 Giới thiệu chương trình Triết học Ấn Độ",
+     "published": "2022-09-15T04:31:18Z"
+    },
+    {
+     "id": "5l2nO-ylQVg",
+     "title": "28-9-2022_Vấn đề cơ bản của triết học ÂD",
+     "published": "2022-09-29T00:40:51Z"
+    },
+    {
+     "id": "yI2v6E_Nsr0",
+     "title": "01-10-2022 Vấn đề cơ bản của triết học (tt)",
+     "published": "2022-10-01T04:30:13Z"
+    },
+    {
+     "id": "ABKVzwgeznE",
+     "title": "5-10-2022 Ngọn nguồn triết học Ấn Độ",
+     "published": "2022-10-05T15:21:46Z"
+    },
+    {
+     "id": "xiiic_oaMHY",
+     "title": "11-10-2022 Ngọn nguồn Triết học Ấn Độ (tt)",
+     "published": "2022-10-11T15:39:23Z"
+    },
+    {
+     "id": "64_EPDy75II",
+     "title": "13-10-2022 Triết lý nhân sinh Ấn Độ",
+     "published": "2022-10-13T15:11:29Z"
+    },
+    {
+     "id": "Nu3qIoSMEkg",
+     "title": "17-10-2022 Triết lý nhân sinh Ấn Độ (tt)",
+     "published": "2022-10-17T14:55:46Z"
+    },
+    {
+     "id": "opLP3pPhlVA",
+     "title": "18-10-2022 Triết lý nhân sinh Ấn Độ (tt)",
+     "published": "2022-10-19T01:57:08Z"
+    },
+    {
+     "id": "rpF3bD496bQ",
+     "title": "25-10-2022_Triết lý nhân sinh Ấn Độ (tt)",
+     "published": "2022-10-25T15:05:36Z"
+    },
+    {
+     "id": "3FJ0hdqGwPI",
+     "title": "27-10-2022-Triết lý nhân sinh ÂD (tt)",
+     "published": "2022-10-27T15:29:24Z"
+    },
+    {
+     "id": "M-_-EodcYwY",
+     "title": "10-11-2022 Sāṁkhya Darśana (triết học Sāṁkhya)",
+     "published": "2022-11-11T01:56:25Z"
+    },
+    {
+     "id": "Ta11Wq5hsIE",
+     "title": "14-11-2022-Sāṁkhya Darśana (triết học Sāṁkhya)-(tt)",
+     "published": "2022-11-14T14:42:10Z"
+    },
+    {
+     "id": "cXQ05xu61AA",
+     "title": "15-11-2022 Sāṁkhya Darśana (triết học Sāṁkhya)-(tt)",
+     "published": "2022-11-15T15:10:50Z"
+    },
+    {
+     "id": "Om0-ObeOUOY",
+     "title": "24 11 2022 Yoga Darśana",
+     "published": "2022-11-24T14:54:47Z"
+    },
+    {
+     "id": "beZXBkik3pI",
+     "title": "25-11-2022 Yoga Darśana (tt)",
+     "published": "2022-11-25T15:04:12Z"
+    },
+    {
+     "id": "ivlogRl8SdU",
+     "title": "29-11-2022 Nyāya Darśana",
+     "published": "2022-11-29T14:54:27Z"
+    },
+    {
+     "id": "LYowrzu9Cy8",
+     "title": "01 12 2022 Nyāya Darśana (tt)",
+     "published": "2022-12-01T14:54:10Z"
+    },
+    {
+     "id": "X5mKTIQVJy0",
+     "title": "06-12-2022 Nyāya Darśana (tt)",
+     "published": "2022-12-06T15:12:01Z"
+    },
+    {
+     "id": "_FuBg9IyxVo",
+     "title": "8-12-2022 Vedānta Darśana",
+     "published": "2022-12-08T14:55:33Z"
+    },
+    {
+     "id": "HsVN1BwYEiw",
+     "title": "15-12-2022 Vedānta Darśana (tt)",
+     "published": "2022-12-15T15:36:30Z"
+    },
+    {
+     "id": "_C6VqifL0nU",
+     "title": "16-12-2022 Diṅnāga và Dharmakīrti (Nhận thức luận)",
+     "published": "2022-12-16T14:13:18Z"
+    },
+    {
+     "id": "SfSs7vLIrA4",
+     "title": "B1-Hướng dẫn môn học",
+     "published": "2024-01-20T15:41:17Z"
+    },
+    {
+     "id": "lX9bubuCNZc",
+     "title": "B2-THAD-27.2.2024",
+     "published": "2024-02-28T00:41:10Z"
+    },
+    {
+     "id": "wAXpNAVz_5o",
+     "title": "Tiểu luận, Rāmānuja...",
+     "published": "2024-02-29T15:32:53Z"
+    },
+    {
+     "id": "YGIxbzRzd0Q",
+     "title": "B4. Śaṅkarācārya Advaita Vedānta - Brahman (ngày 21.3.2024)",
+     "published": "2024-03-21T16:03:01Z"
+    },
+    {
+     "id": "t1I6v1SOS9c",
+     "title": "Rāmānuja - Brahman / Jiva (11/4/2024)",
+     "published": "2024-04-11T15:24:55Z"
+    },
+    {
+     "id": "y38bXq9QIIA",
+     "title": "Jiva",
+     "published": "2024-04-17T04:31:11Z"
+    },
+    {
+     "id": "GLrYWV5WPyc",
+     "title": "Buổi cuối 7.5.2024",
+     "published": "2024-05-07T23:15:24Z"
+    }
+   ]
+  },
+  "PLVhmIhMhFdyE": {
+   "id": "PLVhmIhMhFdyE",
+   "title": "Kinh Kim Cang (lớp học)",
+   "description": "",
+   "thumbnail": "https://i.ytimg.com/vi/zjd62OCL5DA/hqdefault.jpg",
+   "count": 5,
+   "url": "https://www.youtube.com/playlist?list=PLVhmIhMhFdyE",
+   "videos": [
+    {
+     "id": "zjd62OCL5DA",
+     "title": "1. Giới thiệu Kinh Kim Cang",
+     "published": "2026-01-11T04:24:12Z"
+    },
+    {
+     "id": "F0nyuohoq0o",
+     "title": "2. Nội dung Kinh Kim Cang",
+     "published": "2026-01-25T03:39:28Z"
+    },
+    {
+     "id": "CVngK9jvax8",
+     "title": "3. Hạnh nguyện Bồ-tát trong Kinh Kim Cang",
+     "published": "2026-03-29T04:22:48Z"
+    },
+    {
+     "id": "AKsJaDfp1hg",
+     "title": "4. Hạnh nguyện Bồ-tát (tt)",
+     "published": "2026-04-06T01:37:42Z"
+    },
+    {
+     "id": "Du5OUQMQqjg",
+     "title": "5. Quan niệm về đức Phật; Ôn cuối kỳ",
+     "published": "2026-04-25T23:43:50Z"
+    }
+   ]
+  },
+  "PLa08-AJZuFyc": {
+   "id": "PLa08-AJZuFyc",
+   "title": "Vi diệu pháp ứng dụng",
+   "description": "",
+   "thumbnail": "https://i.ytimg.com/vi/ZFcTFd8_KOE/hqdefault.jpg",
+   "count": 31,
+   "url": "https://www.youtube.com/playlist?list=PLa08-AJZuFyc",
+   "videos": [
+    {
+     "id": "ZFcTFd8_KOE",
+     "title": "Buổi giảng ngày 17-01-2026",
+     "published": "2026-03-01T15:55:14Z"
+    },
+    {
+     "id": "d-3e6TnkK4c",
+     "title": "Buổi giảng ngày 26-01-2026",
+     "published": "2026-04-09T08:28:21Z"
+    },
+    {
+     "id": "jLCcTB5gIdE",
+     "title": "VDPCB1 -Bài 1Tổng quan về ABHIDHAMMA - Ngày 24 07 2022 -",
+     "published": "2022-08-06T08:27:06Z"
+    },
+    {
+     "id": "91CHv97NRuI",
+     "title": "VDPCB2  Bài 1Tổng quan về ABHIDHAMMA   Ngày 24 07 2022",
+     "published": "2022-08-20T07:07:00Z"
+    },
+    {
+     "id": "I_W-LjO3gdw",
+     "title": "VDPCB3 - Bài 2_Tục đế - Chân đế - Ngày 31-07-2022",
+     "published": "2022-08-18T22:36:30Z"
+    },
+    {
+     "id": "0DQ508_Cp-4",
+     "title": "VDPCB4 - Bài 2: Tục đế - Chân đế, giảng ngày 07-8-2022",
+     "published": "2022-08-30T04:32:32Z"
+    },
+    {
+     "id": "Ogqbu9l92eA",
+     "title": "VDPCB5 - Bài 2: Tục đế - Chân đế; Bài 3: Tâm hiệp thế và Tâm siêu thế",
+     "published": "2022-09-04T14:33:53Z"
+    },
+    {
+     "id": "cvuSSD0en-A",
+     "title": "VDPCB6 - Bài 3: Tâm hiệp thế & Tâm siêu thế, giảng ngày 21-8-2022",
+     "published": "2022-09-12T05:08:56Z"
+    },
+    {
+     "id": "l195IH2HxII",
+     "title": "Tra loi cau hoi 17-9-2022 HV 99",
+     "published": "2022-09-27T02:46:27Z"
+    },
+    {
+     "id": "cVsNzDjBSbU",
+     "title": "VDPCB7 - Bài 4: Pháp thiện - Pháp bất thiện - Pháp bất định 28.8.2022",
+     "published": "2022-10-04T12:36:02Z"
+    },
+    {
+     "id": "YcSvQQSs5UI",
+     "title": "VDPCB8 - Bài 4: Pháp thiện - Pháp bất thiện - Pháp bất định_04.9.2022",
+     "published": "2022-10-06T15:13:34Z"
+    },
+    {
+     "id": "N4y1n0MzLf8",
+     "title": "VDPCB9 - Bài 4: Pháp thiện - Pháp bất thiện - Pháp bất định_11.9.2022",
+     "published": "2022-10-12T11:02:40Z"
+    },
+    {
+     "id": "nAiHMsqaqXE",
+     "title": "VDPCB10 - Bài 4: Pháp thiện - Pháp bất thiện - Pháp bất định_18-9-2022",
+     "published": "2022-10-19T07:41:04Z"
+    },
+    {
+     "id": "Owigl7otdls",
+     "title": "VDPCB11 - Bài 4: Pháp thiện - Pháp bất thiện - Pháp bất định_25-09-2022",
+     "published": "2022-10-26T04:06:52Z"
+    },
+    {
+     "id": "-0ZREiWsLFw",
+     "title": "VDPCB12 - Bài 4: Pháp thiện - Pháp bất thiện - Pháp bất định 02-10-2022",
+     "published": "2022-11-09T15:52:11Z"
+    },
+    {
+     "id": "45ljImcSK6k",
+     "title": "VDPCB13 - Bài 4: Pháp thiện - Pháp bất thiện - Pháp bất định 09-10-2022",
+     "published": "2022-11-16T00:12:07Z"
+    },
+    {
+     "id": "emUbXwXUhqI",
+     "title": "VDPCB14 - Bài 4: Pháp thiện - Pháp bất thiện - Pháp bất định ngày 16-10-2022",
+     "published": "2022-11-23T12:19:27Z"
+    },
+    {
+     "id": "b99T2RFJ2is",
+     "title": "VDPCB15 - Bài 4: Pháp thiện - Pháp bất thiện - Pháp bất định ngày 30-10-2022",
+     "published": "2022-11-27T12:47:03Z"
+    },
+    {
+     "id": "0j0qD7xjHg8",
+     "title": "22-10-2022 Trả lời câu hỏi B2",
+     "published": "2022-12-01T03:54:22Z"
+    },
+    {
+     "id": "GbkblmOTA-A",
+     "title": "VDPCB16 - Bài 4: Pháp thiện - Pháp bất thiện - Pháp bất định ngày 06-11-2022",
+     "published": "2022-12-16T09:34:50Z"
+    },
+    {
+     "id": "ZToyDbROCS4",
+     "title": "10-12-2022_Tra loi cau hoi hv B3",
+     "published": "2022-12-24T08:40:34Z"
+    },
+    {
+     "id": "8CFhnh0JIXw",
+     "title": "VDPCB17 - Bài 5: Tâm vô nhân - Lộ trình tâm 13-11-2022",
+     "published": "2022-12-26T07:53:32Z"
+    },
+    {
+     "id": "taXXMpVcDN0",
+     "title": "VDPCB18 - Bài 5: Tâm vô nhân - Lộ trình tâm 20-11-2022",
+     "published": "2023-01-01T01:53:46Z"
+    },
+    {
+     "id": "huqfw9ZsPNw",
+     "title": "VDPCB19 - Bài 5: Tâm vô nhân - Lộ trình tâm 27-11-2022",
+     "published": "2023-01-10T06:28:40Z"
+    },
+    {
+     "id": "EgYWSoYr2w8",
+     "title": "VDPCB20 - Bài 5: Tâm vô nhân - Lộ trình tâm 04-12-2022",
+     "published": "2023-03-02T07:07:29Z"
+    },
+    {
+     "id": "zMf5h1wNYtk",
+     "title": "VDPCB21 - Bài 5: Tâm vô nhân - Lộ trình tâm 11-12-2022",
+     "published": "2023-03-02T07:07:29Z"
+    },
+    {
+     "id": "SkXP_E8HbQI",
+     "title": "VDPCB22 - Bài 5: Tâm vô nhân - Lộ trình tâm 18-12-2022",
+     "published": "2023-03-02T07:07:29Z"
+    },
+    {
+     "id": "Kjv4GhrSpKw",
+     "title": "Buổi ngày 07-10-2023",
+     "published": "2023-10-19T08:54:42Z"
+    },
+    {
+     "id": "gyhEf8MCR-g",
+     "title": "Buổi 2_28-10-2023",
+     "published": "2023-11-27T01:54:14Z"
+    },
+    {
+     "id": "DQg1eS0giIg",
+     "title": "Buổi 3_25-11-2023",
+     "published": "2023-12-15T14:53:11Z"
+    },
+    {
+     "id": "2luRTHax3eU",
+     "title": "02-12-23_TPTYL_B4",
+     "published": "2023-12-21T03:27:57Z"
+    }
+   ]
+  },
+  "PLcjPWy2eR7bs": {
+   "id": "PLcjPWy2eR7bs",
+   "title": "Tư tưởng văn học Bát Nhã",
+   "description": "",
+   "thumbnail": "https://i.ytimg.com/vi/UEs7Y0YSUME/hqdefault.jpg",
+   "count": 9,
+   "url": "https://www.youtube.com/playlist?list=PLcjPWy2eR7bs",
+   "videos": [
+    {
+     "id": "UEs7Y0YSUME",
+     "title": "1. Văn học Bát-nhã",
+     "published": "2026-09-12T12:41:39Z"
+    },
+    {
+     "id": "awl53Jmn9bs",
+     "title": "2. Sự hình thành và phát triển",
+     "published": "2026-09-28T16:01:32Z"
+    },
+    {
+     "id": "YcR_kGDT9jk",
+     "title": "3. Trí tuệ Bát-nhã",
+     "published": "2026-10-01T00:27:51Z"
+    },
+    {
+     "id": "T5kEjRtWPkY",
+     "title": "4. Tánh không (04-10-26)",
+     "published": "2026-10-04T03:50:44Z"
+    },
+    {
+     "id": "XsvuGjS5bxg",
+     "title": "4. Phương pháp luận lý Bát-nhã",
+     "published": "2026-10-05T00:48:16Z"
+    },
+    {
+     "id": "zkeOEiaSPZs",
+     "title": "5. Tâm lý trong Bát-nhã",
+     "published": "2026-10-05T01:02:10Z"
+    },
+    {
+     "id": "gxpPdpDmSiI",
+     "title": "6. Đạo đức trong Bát-nhã",
+     "published": "2026-10-22T16:04:58Z"
+    },
+    {
+     "id": "s1qer37_OI8",
+     "title": "7. Bản thể luận",
+     "published": "2026-10-27T15:56:37Z"
+    },
+    {
+     "id": "fT8_Y1PREDA",
+     "title": "8. Lý tưởng Bồ tát",
+     "published": "2026-11-14T16:30:04Z"
+    }
+   ]
+  },
+  "PLU4RQ4lVug4A": {
+   "id": "PLU4RQ4lVug4A",
+   "title": "Thanh Tịnh Đạo",
+   "description": "",
+   "thumbnail": "https://i.ytimg.com/vi/QtOZ2bWOUjk/hqdefault.jpg",
+   "count": 11,
+   "url": "https://www.youtube.com/playlist?list=PLU4RQ4lVug4A",
+   "videos": [
+    {
+     "id": "QtOZ2bWOUjk",
+     "title": "2022-01-15_THANH TINH ĐAO_ BUOI 1",
+     "published": "2022-01-15T13:43:18Z"
+    },
+    {
+     "id": "4AZ5zfDwd5U",
+     "title": "22 01 2022 THANH TỊNH ĐẠO BUỔI 2",
+     "published": "2022-01-22T12:42:07Z"
+    },
+    {
+     "id": "eg5JnKSQILw",
+     "title": "Chương 2, 19-02-2022 Luận TTĐ",
+     "published": "2022-02-20T02:09:43Z"
+    },
+    {
+     "id": "cMDmhU0U6Fw",
+     "title": "26 02 2022 Chuong3 4 ThanhTinhDao",
+     "published": "2022-02-26T13:05:02Z"
+    },
+    {
+     "id": "CJD3p0YtDcw",
+     "title": "5 3 2022 Luận TTĐ Chương V XIII",
+     "published": "2022-03-05T14:54:44Z"
+    },
+    {
+     "id": "DNI3jR3YRmQ",
+     "title": "12 3 2022 Tứ niệm xứ Niệm hơi thở ThanhTinhDao B6",
+     "published": "2022-03-12T11:12:07Z"
+    },
+    {
+     "id": "CuRmZwn9SdY",
+     "title": "19 3 2022 Mô tả về tuệ Tuệ quán về 5 uẩn",
+     "published": "2022-03-19T13:20:47Z"
+    },
+    {
+     "id": "2oE8Mbd7NC4",
+     "title": "2 4 2022 Thanh tịnh đạo b8",
+     "published": "2022-04-02T10:57:14Z"
+    },
+    {
+     "id": "geWUF-fGnrU",
+     "title": "9 4 2022 LuậnTTD Đoạn nghi Đạo phi đạo",
+     "published": "2022-04-09T10:52:05Z"
+    },
+    {
+     "id": "-V0kPSGOAVM",
+     "title": "16 4 2022 TTD",
+     "published": "2022-04-16T10:13:30Z"
+    },
+    {
+     "id": "DTUFDYaOwxQ",
+     "title": "23 4 2022 Thanh tịnh đạo buổi cuối",
+     "published": "2022-04-23T10:44:48Z"
+    }
+   ]
+  },
+  "PLcx-Ax_VPTu8": {
+   "id": "PLcx-Ax_VPTu8",
+   "title": "Kinh Trường Bộ",
+   "description": "",
+   "thumbnail": "https://i.ytimg.com/vi/XP9ate58H40/hqdefault.jpg",
+   "count": 4,
+   "url": "https://www.youtube.com/playlist?list=PLcx-Ax_VPTu8",
+   "videos": [
+    {
+     "id": "XP9ate58H40",
+     "title": "1. Buổi học ngày 26-9-2026 (a)",
+     "published": "2026-09-26T04:59:10Z"
+    },
+    {
+     "id": "GTi4dpz0-pU",
+     "title": "2. Buổi học ngày 26-9-2026 (b)",
+     "published": "2026-09-26T10:24:14Z"
+    },
+    {
+     "id": "-Q4wB6_Fka4",
+     "title": "3. Buổi học ngày 31-10-2026",
+     "published": "2026-10-31T05:09:29Z"
+    },
+    {
+     "id": "Eg7v0oiEIb4",
+     "title": "4. Buổi học ngày 01-11-2026",
+     "published": "2026-11-01T05:37:58Z"
+    }
+   ]
+  },
+  "PLSn5_ONmCN5E": {
+   "id": "PLSn5_ONmCN5E",
+   "title": "Luật học Phật giáo",
+   "description": "",
+   "thumbnail": "https://i.ytimg.com/vi/HziOa0ADpWg/hqdefault.jpg",
+   "count": 7,
+   "url": "https://www.youtube.com/playlist?list=PLSn5_ONmCN5E",
+   "videos": [
+    {
+     "id": "HziOa0ADpWg",
+     "title": "1. Khái quát về luật học, Chế định giới luật",
+     "published": "2026-01-17T04:14:52Z"
+    },
+    {
+     "id": "AOalmA2QN54",
+     "title": "2. Vai trò của giới luật",
+     "published": "2026-01-18T04:35:15Z"
+    },
+    {
+     "id": "eXtkqk6WQLE",
+     "title": "3. Tổng luận về Yết-ma (lớp Tăng Ni)",
+     "published": "2026-03-29T08:52:45Z"
+    },
+    {
+     "id": "pKOMJujwqf0",
+     "title": "4. Giới thiệu 5 bộ quảng luật Hán tạng (lớp Tăng Ni)",
+     "published": "2026-04-01T00:06:34Z"
+    },
+    {
+     "id": "YhxaT_HioM8",
+     "title": "5. Giảng giải Kinh Phạm võng Bồ-tát giới (cư sĩ)",
+     "published": "2026-04-12T01:13:36Z"
+    },
+    {
+     "id": "AH5f1qoHS_Q",
+     "title": "6. Giảng giải Kinh Ưu-bà-tắc giới",
+     "published": "2026-04-18T15:57:42Z"
+    },
+    {
+     "id": "mm01OA9cX7M",
+     "title": "7. Ôn cuối kỳ (4-5-2026)",
+     "published": "2026-05-05T00:06:43Z"
+    }
+   ]
+  },
+  "PLPRgg7fpucqU": {
+   "id": "PLPRgg7fpucqU",
+   "title": "Kinh Trường A-hàm",
+   "description": "",
+   "thumbnail": "https://i.ytimg.com/vi/Z3XYjvGZGIU/hqdefault.jpg",
+   "count": 7,
+   "url": "https://www.youtube.com/playlist?list=PLPRgg7fpucqU",
+   "videos": [
+    {
+     "id": "Z3XYjvGZGIU",
+     "title": "1. Kinh Thiện Sinh",
+     "published": "2026-09-27T11:36:14Z"
+    },
+    {
+     "id": "HzwazzJ86Ak",
+     "title": "2. Làm giàu đúng pháp - Nghệ thuật quản lý tài sản (theo Kinh Thiện sinh)",
+     "published": "2026-10-04T09:52:16Z"
+    },
+    {
+     "id": "hUyFZNOND1I",
+     "title": "3. Kinh Thích-đề-hoàn-nhân vấn",
+     "published": "2026-10-04T23:11:54Z"
+    },
+    {
+     "id": "gcGdYv9WdLg",
+     "title": "4. Ôn tập giữa kỳ",
+     "published": "2026-10-11T05:28:33Z"
+    },
+    {
+     "id": "kCGkyphiQ4A",
+     "title": "1.CK_Kinh Tiểu duyên",
+     "published": "2026-10-31T05:05:34Z"
+    },
+    {
+     "id": "XjIC-1pUOMQ",
+     "title": "2.CK_Chuyển luân Thánh vương tu hành",
+     "published": "2026-11-14T16:35:01Z"
+    },
+    {
+     "id": "rsdSka5Ti8Y",
+     "title": "3.CK_Kinh Sa-môn quả",
+     "published": "2026-11-21T05:22:32Z"
+    }
+   ]
+  },
+  "PLIg4xWxnBQDg": {
+   "id": "PLIg4xWxnBQDg",
+   "title": "Lịch sử Phật giáo Trung Quốc",
+   "description": "",
+   "thumbnail": "https://i.ytimg.com/vi/cW5PSrmWUJQ/hqdefault.jpg",
+   "count": 16,
+   "url": "https://www.youtube.com/playlist?list=PLIg4xWxnBQDg",
+   "videos": [
+    {
+     "id": "cW5PSrmWUJQ",
+     "title": "1. Tổng quan, PG Đông truyền (9-9-2026)",
+     "published": "2026-09-09T23:55:39Z"
+    },
+    {
+     "id": "nHiaJEyjPA8",
+     "title": "2. Phật giáo thời Đông Hán",
+     "published": "2026-09-22T16:02:04Z"
+    },
+    {
+     "id": "mNOfdWdtLkk",
+     "title": "3. Lịch sử Phật giáo thời Tam quốc",
+     "published": "2026-09-29T23:58:34Z"
+    },
+    {
+     "id": "3kRJmgEyU7w",
+     "title": "4. Phật giáo thời Tam Quốc (tt) và thời Tây Tấn",
+     "published": "2026-10-05T23:47:44Z"
+    },
+    {
+     "id": "SYf50xSw400",
+     "title": "5. Phật giáo thời Tây Tấn (tt)",
+     "published": "2026-10-07T23:31:25Z"
+    },
+    {
+     "id": "fmyURa9-odo",
+     "title": "6. Phật giáo thời Đông Tấn",
+     "published": "2026-10-09T23:43:56Z"
+    },
+    {
+     "id": "xtKKELVwL00",
+     "title": "7. Phật giáo thời Nam Bắc triều",
+     "published": "2026-10-11T14:32:11Z"
+    },
+    {
+     "id": "5ENy5f99mBI",
+     "title": "CK-1a. Buổi học ngày 24-10-2026",
+     "published": "2026-10-24T05:14:21Z"
+    },
+    {
+     "id": "0Mps_nKfe8o",
+     "title": "CK-1b. Buổi học ngày 24-10-2026",
+     "published": "2026-10-24T05:16:13Z"
+    },
+    {
+     "id": "FpV7FEfzZUE",
+     "title": "CK-2a. Buổi học ngày 24-10-2026",
+     "published": "2026-10-24T10:12:24Z"
+    },
+    {
+     "id": "5m8Au-dQ320",
+     "title": "CK-2b. Buổi học ngày 24-10-2026",
+     "published": "2026-10-24T10:13:35Z"
+    },
+    {
+     "id": "M_nSgL4L39A",
+     "title": "CK-3a. Buổi học ngày 01-11-2026",
+     "published": "2026-11-01T04:10:14Z"
+    },
+    {
+     "id": "QHwgZ4J-gzo",
+     "title": "CK-3b. Buổi học ngày 01-11-2026",
+     "published": "2026-11-01T04:11:35Z"
+    },
+    {
+     "id": "DYXoyICw6lo",
+     "title": "CK-4a. Buổi học ngày 01-11-2026",
+     "published": "2026-11-01T10:05:54Z"
+    },
+    {
+     "id": "x6rhvA_asHg",
+     "title": "CK-4b. Buổi học ngày 01-11-2026",
+     "published": "2026-11-01T10:07:15Z"
+    },
+    {
+     "id": "NmbuDuPH_Hk",
+     "title": "5-CK_Buổi học ngày 05-12-2026",
+     "published": "2026-12-05T04:23:45Z"
+    }
+   ]
+  },
+  "PLbhAO6G6yxPM": {
+   "id": "PLbhAO6G6yxPM",
+   "title": "Triết học Phương Tây",
+   "description": "",
+   "thumbnail": "https://i.ytimg.com/vi/WQoCMm217h4/hqdefault.jpg",
+   "count": 6,
+   "url": "https://www.youtube.com/playlist?list=PLbhAO6G6yxPM",
+   "videos": [
+    {
+     "id": "WQoCMm217h4",
+     "title": "1. Buổi học ngày 26-9-2026 (a)",
+     "published": "2026-09-26T09:32:35Z"
+    },
+    {
+     "id": "A7Vu1k03U_w",
+     "title": "2. Buổi học ngày 26-9-2026 (b)",
+     "published": "2026-09-26T22:46:37Z"
+    },
+    {
+     "id": "rxHtRPUfPCo",
+     "title": "3. Buổi học ngày 10-10-2026",
+     "published": "2026-10-10T22:40:40Z"
+    },
+    {
+     "id": "CT5UrrSM2no",
+     "title": "4. ÔN TẬP GIỮA KỲ",
+     "published": "2026-10-14T01:02:39Z"
+    },
+    {
+     "id": "g8696a0OX40",
+     "title": "5. Buổi học ngày 07-12-2026",
+     "published": "2026-12-09T02:44:11Z"
+    },
+    {
+     "id": "N7vFZ0hE5bE",
+     "title": "6. Buổi học ngày 08-12-2026",
+     "published": "2026-12-09T00:35:37Z"
+    }
+   ]
+  },
+  "PLJlZsOaL6zrs": {
+   "id": "PLJlZsOaL6zrs",
+   "title": "Triết học Ấn Độ",
+   "description": "",
+   "thumbnail": "https://i.ytimg.com/vi/P0KjFFGcABs/hqdefault.jpg",
+   "count": 9,
+   "url": "https://www.youtube.com/playlist?list=PLJlZsOaL6zrs",
+   "videos": [
+    {
+     "id": "P0KjFFGcABs",
+     "title": "1. Buổi học ngày 14-9-2026",
+     "published": "2026-09-15T00:15:55Z"
+    },
+    {
+     "id": "UHDnEIiVMOA",
+     "title": "2. Buổi học ngày 16-9-2026",
+     "published": "2026-09-16T23:51:50Z"
+    },
+    {
+     "id": "FZC7aClxeDA",
+     "title": "3. Buổi học ngày 21-9-2026",
+     "published": "2026-09-22T00:45:48Z"
+    },
+    {
+     "id": "WrA9RBiLd7g",
+     "title": "4a. Buổi học ngày 23-9-2026",
+     "published": "2026-09-24T00:23:26Z"
+    },
+    {
+     "id": "SUAaiuCy3yE",
+     "title": "4b. Buổi học ngày 23-9-2026",
+     "published": "2026-09-24T00:24:29Z"
+    },
+    {
+     "id": "NgTWlkcnmag",
+     "title": "5. Buổi học ngày 19-10-2026",
+     "published": "2026-10-20T00:57:58Z"
+    },
+    {
+     "id": "7UN9w0sECfk",
+     "title": "6. Buổi học ngày 21-10-2026",
+     "published": "2026-10-22T00:00:00Z"
+    },
+    {
+     "id": "ipX9urXTFoI",
+     "title": "7. Buổi học ngày 28-10-2026",
+     "published": "2026-10-29T00:40:39Z"
+    },
+    {
+     "id": "_doAJjQIOus",
+     "title": "8. Buổi học ngày 11-11-2026",
+     "published": "2026-11-11T23:33:04Z"
+    }
+   ]
+  },
+  "PLRasy97H2yMY": {
+   "id": "PLRasy97H2yMY",
+   "title": "Văn học Hán tạng",
+   "description": "",
+   "thumbnail": "https://i.ytimg.com/vi/lMsRszpe2KI/hqdefault.jpg",
+   "count": 4,
+   "url": "https://www.youtube.com/playlist?list=PLRasy97H2yMY",
+   "videos": [
+    {
+     "id": "lMsRszpe2KI",
+     "title": "1. Tính văn học trong Kinh Pháp Hoa (1)",
+     "published": "2026-11-29T10:01:07Z"
+    },
+    {
+     "id": "PeRKYryz5QE",
+     "title": "2. Tính văn học trong Kinh Pháp Hoa (2)",
+     "published": "2026-11-29T10:02:44Z"
+    },
+    {
+     "id": "gIW_ShoAZl4",
+     "title": "3. Tính văn học trong Kinh Thắng Man (1)",
+     "published": "2026-12-06T12:05:31Z"
+    },
+    {
+     "id": "ySKaG4LjwX4",
+     "title": "4. Tính văn học trong Kinh Thắng Man (2), Kinh Kim Cang",
+     "published": "2026-12-06T12:06:52Z"
+    }
+   ]
+  },
+  "PLL_gbwMC-zw0": {
+   "id": "PLL_gbwMC-zw0",
+   "title": "Phương pháp nghiên cứu",
+   "description": "",
+   "thumbnail": "https://i.ytimg.com/vi/KEQH2wI8bUY/hqdefault.jpg",
+   "count": 4,
+   "url": "https://www.youtube.com/playlist?list=PLL_gbwMC-zw0",
+   "videos": [
+    {
+     "id": "KEQH2wI8bUY",
+     "title": "1A. B1-2 Tổng quan NCKH, Trình tự NCKH",
+     "published": "2026-12-12T13:25:18Z"
+    },
+    {
+     "id": "9s69cYdC2OY",
+     "title": "1B. B1-2 Tổng quan NCKH, Trình tự NCKH",
+     "published": "2026-12-12T13:26:58Z"
+    },
+    {
+     "id": "hxjd9PJbkFY",
+     "title": "2A. Tiến trình nghiên cứu và chọn đề tài",
+     "published": "2026-12-20T10:17:35Z"
+    },
+    {
+     "id": "4QRjMj6vAHk",
+     "title": "2B. Tiến trình nghiên cứu và chọn đề tài (tt)",
+     "published": "2026-12-20T10:19:02Z"
+    }
+   ]
+  },
+  "PLJOARnfGddaE": {
+   "id": "PLJOARnfGddaE",
+   "title": "Tín ngưỡng và tôn giáo Việt Nam",
+   "description": "",
+   "thumbnail": "https://i.ytimg.com/vi/Na7-3f8DHKg/hqdefault.jpg",
+   "count": 5,
+   "url": "https://www.youtube.com/playlist?list=PLJOARnfGddaE",
+   "videos": [
+    {
+     "id": "Na7-3f8DHKg",
+     "title": "Buổi 1 ngày 29-8-2026",
+     "published": "2026-08-29T09:54:49Z"
+    },
+    {
+     "id": "y5oPzLfJQ1w",
+     "title": "2. Buổi 2 (ngày 12-9-2026)",
+     "published": "2026-09-12T12:25:46Z"
+    },
+    {
+     "id": "02vD7cMKBRY",
+     "title": "3. Buổi học ngày 27-9-2026",
+     "published": "2026-09-27T12:17:00Z"
+    },
+    {
+     "id": "QHS6xulgg3s",
+     "title": "4a. Buổi học ngày 03-10-2026",
+     "published": "2026-10-03T06:33:51Z"
+    },
+    {
+     "id": "PsxFserBsgM",
+     "title": "4b. Buổi học ngày 03-10-2026",
+     "published": "2026-10-03T06:35:08Z"
+    }
+   ]
+  },
+  "PLURvo7WI1Th8": {
+   "id": "PLURvo7WI1Th8",
+   "title": "Tâm lý học",
+   "description": "",
+   "thumbnail": "https://i.ytimg.com/vi/sfryMDT8L0M/hqdefault.jpg",
+   "count": 8,
+   "url": "https://www.youtube.com/playlist?list=PLURvo7WI1Th8",
+   "videos": [
+    {
+     "id": "sfryMDT8L0M",
+     "title": "1. Buổi 1",
+     "published": "2026-05-28T06:17:15Z"
+    },
+    {
+     "id": "OqfcQ5lzOQo",
+     "title": "2. Buổi 2",
+     "published": "2026-05-28T06:20:22Z"
+    },
+    {
+     "id": "i0BiQ_ii280",
+     "title": "3a. Buổi 3 P.1",
+     "published": "2026-05-28T06:27:02Z"
+    },
+    {
+     "id": "L988m_Pn9Tg",
+     "title": "3b. Buổi 3 P.2",
+     "published": "2026-05-28T06:28:01Z"
+    },
+    {
+     "id": "oZA_-lD3gnA",
+     "title": "4. Đời sống tình cảm",
+     "published": "2026-10-10T04:27:48Z"
+    },
+    {
+     "id": "LYuVfyTjn8Q",
+     "title": "5. Ý chí, Nhân cách",
+     "published": "2026-10-17T05:24:53Z"
+    },
+    {
+     "id": "yeLgtqGD2Gs",
+     "title": "6a. Nhân cách (tt)",
+     "published": "2026-10-31T05:12:18Z"
+    },
+    {
+     "id": "ZMMlU1AU6_A",
+     "title": "6b. Nhân cách (CK)",
+     "published": "2026-10-31T05:13:32Z"
+    }
+   ]
+  },
+  "PLHx0Ow9UZZ9s": {
+   "id": "PLHx0Ow9UZZ9s",
+   "title": "Kinh Tiểu Bộ",
+   "description": "",
+   "thumbnail": "https://i.ytimg.com/vi/qqhjQ284hbA/hqdefault.jpg",
+   "count": 6,
+   "url": "https://www.youtube.com/playlist?list=PLHx0Ow9UZZ9s",
+   "videos": [
+    {
+     "id": "qqhjQ284hbA",
+     "title": "1. Khái lược tập 1-2-3-4",
+     "published": "2026-05-28T06:11:03Z"
+    },
+    {
+     "id": "jtjVSP467Sg",
+     "title": "2. Khái lược tập 5-6-7",
+     "published": "2026-05-28T06:13:53Z"
+    },
+    {
+     "id": "Cb1I3vhd5FQ",
+     "title": "3. Khái lược tập 8-9 & ôn giữa kỳ",
+     "published": "2026-05-28T06:15:23Z"
+    },
+    {
+     "id": "1_o6W-keFyg",
+     "title": "4. Khái lược tập 10, 11, 12",
+     "published": "2026-10-10T11:06:44Z"
+    },
+    {
+     "id": "ba9C81Lwtws",
+     "title": "5. Khái lược tập 13, ôn 1",
+     "published": "2026-10-10T11:11:14Z"
+    },
+    {
+     "id": "VaJcRKC92to",
+     "title": "6. Khái lược tập 14-15-16 và ôn tập",
+     "published": "2026-10-11T09:27:01Z"
+    }
+   ]
+  },
+  "PLa8ARXpwhhVs": {
+   "id": "PLa8ARXpwhhVs",
+   "title": "Kinh Trung Bộ",
+   "description": "",
+   "thumbnail": "https://i.ytimg.com/vi/4U032vX5ZUQ/hqdefault.jpg",
+   "count": 13,
+   "url": "https://www.youtube.com/playlist?list=PLa8ARXpwhhVs",
+   "videos": [
+    {
+     "id": "4U032vX5ZUQ",
+     "title": "1. Tổng quan Kinh Trung bộ",
+     "published": "2026-09-27T00:03:46Z"
+    },
+    {
+     "id": "34PVsfshXdY",
+     "title": "2. 10 chủ đề giáo lý; Nghiệp và quả của nghiệp trong Kinh Trung bộ",
+     "published": "2026-10-01T23:22:49Z"
+    },
+    {
+     "id": "iOscjU9Zunk",
+     "title": "3. Ôn tổng quan",
+     "published": "2026-10-07T01:50:25Z"
+    },
+    {
+     "id": "bGM4T8UOKcE",
+     "title": "4a. Vấn đáp",
+     "published": "2026-10-12T02:10:48Z"
+    },
+    {
+     "id": "3OJuORJWJxU",
+     "title": "4b. Tiểu kinh nghiệp phân biệt",
+     "published": "2026-10-12T01:59:42Z"
+    },
+    {
+     "id": "voML_Oji76k",
+     "title": "5. Đại kinh nghiệp phân biệt",
+     "published": "2026-10-12T03:12:37Z"
+    },
+    {
+     "id": "x_oODROt22o",
+     "title": "6. Nghệ thuật sử dụng lời nói trong KTB",
+     "published": "2026-10-14T23:43:32Z"
+    },
+    {
+     "id": "2-ECopkkWik",
+     "title": "7. Nghệ thuật sử dụng lời nói trong Kinh Trung bộ (tt)",
+     "published": "2026-10-21T00:34:47Z"
+    },
+    {
+     "id": "vhnh7q33lZg",
+     "title": "8. Ôn tập giữa kỳ",
+     "published": "2026-11-01T17:17:50Z"
+    },
+    {
+     "id": "bzhYLxJ0SGc",
+     "title": "CK-1A. Kinh Niệm xứ",
+     "published": "2026-12-20T10:04:52Z"
+    },
+    {
+     "id": "Tirmo4U8nkc",
+     "title": "CK-1B. Kinh Niệm xứ",
+     "published": "2026-12-20T10:05:55Z"
+    },
+    {
+     "id": "5Lqz5Sg0ums",
+     "title": "CK-2A. Kinh Thừa tự pháp",
+     "published": "2026-12-20T10:11:46Z"
+    },
+    {
+     "id": "jvQW8Rvsjt8",
+     "title": "2B. Kinh Tất cả lậu hoặc",
+     "published": "2026-12-20T10:12:54Z"
+    }
+   ]
+  },
+  "PLGoM5Glqf7Vw": {
+   "id": "PLGoM5Glqf7Vw",
+   "title": "Lịch sử Phật giáo Việt Nam",
+   "description": "",
+   "thumbnail": "https://i.ytimg.com/vi/yBGfWlluY7c/hqdefault.jpg",
+   "count": 6,
+   "url": "https://www.youtube.com/playlist?list=PLGoM5Glqf7Vw",
+   "videos": [
+    {
+     "id": "yBGfWlluY7c",
+     "title": "1. Buổi học ngày 26-9-2026",
+     "published": "2026-09-26T04:31:41Z"
+    },
+    {
+     "id": "ZsAKDwe-4vA",
+     "title": "2a. Buổi học ngày 03-10-2026",
+     "published": "2026-10-03T06:27:25Z"
+    },
+    {
+     "id": "-0nVZr6ZjoQ",
+     "title": "2b. Buổi học ngày 03-10-2026",
+     "published": "2026-10-03T06:30:00Z"
+    },
+    {
+     "id": "WBdQEbOw_zY",
+     "title": "3. Buổi học sáng ngày 28-11-2026",
+     "published": "2026-11-28T04:28:12Z"
+    },
+    {
+     "id": "UlHPLieEVLc",
+     "title": "4. Buổi học chiều ngày 28-11-2026",
+     "published": "2026-11-28T09:31:54Z"
+    },
+    {
+     "id": "Me7SVTcUpHc",
+     "title": "5. Buổi học ngày 13-12-2026 (cuối)",
+     "published": "2026-12-13T11:53:10Z"
+    }
+   ]
+  },
+  "PLY8dIViD8ReI": {
+   "id": "PLY8dIViD8ReI",
+   "title": "Học tiếng Anh (Phật pháp)",
+   "description": "",
+   "thumbnail": "https://i.ytimg.com/vi/LsV3G2V3Qe4/hqdefault.jpg",
+   "count": 10,
+   "url": "https://www.youtube.com/playlist?list=PLY8dIViD8ReI",
+   "videos": [
+    {
+     "id": "LsV3G2V3Qe4",
+     "title": "1. Lesson 1 (P.1)",
+     "published": "2026-09-15T00:09:56Z"
+    },
+    {
+     "id": "pP_DvzW5EZ0",
+     "title": "2. Lesson 1 (P.2)",
+     "published": "2026-09-29T00:57:27Z"
+    },
+    {
+     "id": "RGTPWt0h1yw",
+     "title": "3. Lesson 2 (P.1)",
+     "published": "2026-09-29T02:28:09Z"
+    },
+    {
+     "id": "TcKaJWXWhdc",
+     "title": "4. Lesson 2 (P.2)",
+     "published": "2026-10-09T23:47:22Z"
+    },
+    {
+     "id": "JhY0a-RcCcM",
+     "title": "5. Lesson 3 (P.1)",
+     "published": "2026-10-16T22:48:16Z"
+    },
+    {
+     "id": "6zfja_9lDBc",
+     "title": "6. Lesson 3 (P.2, end)",
+     "published": "2026-10-28T16:31:37Z"
+    },
+    {
+     "id": "X0bZb4EhdJA",
+     "title": "7. Lesson 4 (P.1)",
+     "published": "2026-12-02T14:45:00Z"
+    },
+    {
+     "id": "_6aB-0ZdUWA",
+     "title": "8. Lesson 4 (P.2)",
+     "published": "2026-12-05T15:12:57Z"
+    },
+    {
+     "id": "wHM-uoW24Hw",
+     "title": "9. Lesson 5 (P.1)",
+     "published": "2026-12-06T14:34:20Z"
+    },
+    {
+     "id": "GyywMe4WzFo",
+     "title": "10. Lesson 5 (P.2, end)",
+     "published": "2026-12-07T15:07:08Z"
+    }
+   ]
+  },
+  "PLDh3QDSfNPmw": {
+   "id": "PLDh3QDSfNPmw",
+   "title": "Học tiếng Hán Cổ",
+   "description": "",
+   "thumbnail": "https://i.ytimg.com/vi/SBmU9UZNnEs/hqdefault.jpg",
+   "count": 13,
+   "url": "https://www.youtube.com/playlist?list=PLDh3QDSfNPmw",
+   "videos": [
+    {
+     "id": "SBmU9UZNnEs",
+     "title": "1. Giới thiệu tổng quát (26-9-26)",
+     "published": "2026-09-26T22:48:58Z"
+    },
+    {
+     "id": "HpMmVivJ1GI",
+     "title": "2. Các nét cơ bản (26-9-26)",
+     "published": "2026-09-26T22:50:55Z"
+    },
+    {
+     "id": "2XvdavpZ8g0",
+     "title": "3. Các nét cơ bản (30-9-2026)",
+     "published": "2026-09-30T15:15:22Z"
+    },
+    {
+     "id": "RGcJsaBBZ5g",
+     "title": "4. Các nét cơ bản (P.3)",
+     "published": "2026-10-12T15:10:42Z"
+    },
+    {
+     "id": "cQ8Tc6dj7r0",
+     "title": "5. Bút thuận (P.1)",
+     "published": "2026-10-17T22:54:07Z"
+    },
+    {
+     "id": "5u-mwZwZvAg",
+     "title": "6. Bút thuận (P.2)",
+     "published": "2026-10-19T15:13:45Z"
+    },
+    {
+     "id": "Hj4BnsZC73I",
+     "title": "7. Bút thuận (P.3)",
+     "published": "2026-10-26T15:52:25Z"
+    },
+    {
+     "id": "WFuZxujwWDw",
+     "title": "8. Ôn tập giữa kỳ",
+     "published": "2026-10-27T15:52:05Z"
+    },
+    {
+     "id": "8woHQs5LtVA",
+     "title": "9. Lục thư (P.1)",
+     "published": "2026-11-19T00:14:08Z"
+    },
+    {
+     "id": "iKiPgYVNiSw",
+     "title": "10. Lục thư (P.2)",
+     "published": "2026-11-24T15:33:18Z"
+    },
+    {
+     "id": "yxxA7LKgWp8",
+     "title": "11. Lục thư (P.3)",
+     "published": "2026-11-30T15:54:54Z"
+    },
+    {
+     "id": "fpayrJ1XJDU",
+     "title": "12. 214 bộ (P.1)",
+     "published": "2026-12-09T00:31:24Z"
+    },
+    {
+     "id": "cTT6FwmC44M",
+     "title": "13. 214 bộ (tt, end)",
+     "published": "2026-12-16T00:12:52Z"
+    }
+   ]
+  },
+  "PLMAbFEoEuMEs": {
+   "id": "PLMAbFEoEuMEs",
+   "title": "Học tiếng Phạn (Sankrit)",
+   "description": "",
+   "thumbnail": "https://i.ytimg.com/vi/ASBsbGV9yrA/hqdefault.jpg",
+   "count": 36,
+   "url": "https://www.youtube.com/playlist?list=PLMAbFEoEuMEs",
+   "videos": [
+    {
+     "id": "ASBsbGV9yrA",
+     "title": "Lời mở đầu văn viết",
+     "published": "2020-06-07T04:55:45Z"
+    },
+    {
+     "id": "3NFDnp4I9UU",
+     "title": "Bài 1",
+     "published": "2020-06-07T08:00:02Z"
+    },
+    {
+     "id": "ni9yK6iUDWQ",
+     "title": "Bài 3",
+     "published": "2020-06-07T07:57:37Z"
+    },
+    {
+     "id": "iMouC-jvKtQ",
+     "title": "Bai 4",
+     "published": "2020-06-07T07:57:09Z"
+    },
+    {
+     "id": "nvYBdV3rzqU",
+     "title": "Bai 5",
+     "published": "2020-06-07T07:56:33Z"
+    },
+    {
+     "id": "tFYCpB76YNY",
+     "title": "Bài 6",
+     "published": "2020-06-07T07:56:05Z"
+    },
+    {
+     "id": "xceXkjD4-5s",
+     "title": "Bai 7",
+     "published": "2020-06-07T07:55:39Z"
+    },
+    {
+     "id": "PeoTWngZ5sQ",
+     "title": "Bài 8 1",
+     "published": "2020-06-07T07:52:10Z"
+    },
+    {
+     "id": "-nVq-MDoe58",
+     "title": "Bài 8 2",
+     "published": "2020-06-07T07:50:50Z"
+    },
+    {
+     "id": "wFPZfaKqcGY",
+     "title": "Bài 8",
+     "published": "2020-06-07T07:50:08Z"
+    },
+    {
+     "id": "41ayrma3ETs",
+     "title": "Bài 9 1",
+     "published": "2020-06-07T07:49:25Z"
+    },
+    {
+     "id": "Vcv374F1V6s",
+     "title": "Bài 9 2",
+     "published": "2020-06-07T07:48:47Z"
+    },
+    {
+     "id": "Ya6MgDzjqZI",
+     "title": "Bài 9 3",
+     "published": "2020-06-07T07:48:02Z"
+    },
+    {
+     "id": "c_DvH_BbEls",
+     "title": "Bài 10",
+     "published": "2020-06-07T07:47:15Z"
+    },
+    {
+     "id": "7-R8PujvFhc",
+     "title": "Bái 11",
+     "published": "2020-06-07T07:16:38Z"
+    },
+    {
+     "id": "yU7iqJxmbTk",
+     "title": "Bài 12 1",
+     "published": "2020-06-07T07:16:02Z"
+    },
+    {
+     "id": "JaeTo9-pHLE",
+     "title": "Bài 12 2",
+     "published": "2020-06-07T07:15:29Z"
+    },
+    {
+     "id": "ssn2BuVcOD8",
+     "title": "Bài 13 1",
+     "published": "2020-06-07T07:14:47Z"
+    },
+    {
+     "id": "fsYfx8wyrjU",
+     "title": "Bài 13 2",
+     "published": "2020-06-07T07:14:18Z"
+    },
+    {
+     "id": "OYzQmme3WWc",
+     "title": "Bài 14",
+     "published": "2020-06-07T07:13:19Z"
+    },
+    {
+     "id": "vyO4pfCB7rw",
+     "title": "Bài 15 Câu 3  4 ĐaiBi",
+     "published": "2020-06-07T07:12:41Z"
+    },
+    {
+     "id": "sVtZTEcIjo4",
+     "title": "Bài 16",
+     "published": "2020-06-07T07:12:05Z"
+    },
+    {
+     "id": "Swsq6Jw1img",
+     "title": "Bài 17 Câu 5 6 ĐaiBi",
+     "published": "2020-06-07T07:11:27Z"
+    },
+    {
+     "id": "1PNzJxbRlZY",
+     "title": "Bai 18",
+     "published": "2020-06-07T07:10:41Z"
+    },
+    {
+     "id": "5lkbn3-OCaA",
+     "title": "Bài 19",
+     "published": "2020-06-07T07:09:57Z"
+    },
+    {
+     "id": "sMQz4WQx9fM",
+     "title": "Bài 20 Câu 7 8 ĐạiBi",
+     "published": "2020-06-07T07:09:11Z"
+    },
+    {
+     "id": "3AwhvajR590",
+     "title": "Bài 21",
+     "published": "2020-06-07T07:08:32Z"
+    },
+    {
+     "id": "CkUOB2pnkgU",
+     "title": "Bài 22",
+     "published": "2020-06-07T07:07:48Z"
+    },
+    {
+     "id": "LsDEvfDXp4I",
+     "title": "Bài 23",
+     "published": "2020-06-07T07:06:54Z"
+    },
+    {
+     "id": "CUp3a2rFSzE",
+     "title": "Bài 24",
+     "published": "2020-06-07T07:06:16Z"
+    },
+    {
+     "id": "5Yb9ZHUkpG0",
+     "title": "Bài 25 Câu 9 10 ĐaiBi",
+     "published": "2020-06-07T07:05:17Z"
+    },
+    {
+     "id": "CfQ4VtjAE6A",
+     "title": "Bài 26  Câu  11 12 ĐaiBi",
+     "published": "2020-06-07T07:03:52Z"
+    },
+    {
+     "id": "2vCaGxaVf_w",
+     "title": "Bài 27",
+     "published": "2020-06-07T05:01:57Z"
+    },
+    {
+     "id": "rjisQQbzzrM",
+     "title": "Bài 28  Câu 13 14 ĐạiBi",
+     "published": "2020-06-07T05:01:21Z"
+    },
+    {
+     "id": "zq9QO7b_19I",
+     "title": "Bài 29 Câu 15 16 ĐạiBi",
+     "published": "2020-06-07T05:00:03Z"
+    },
+    {
+     "id": "kfE_vVm51hU",
+     "title": "Bài 30 Câu 17 18 ĐaiBi",
+     "published": "2020-06-07T04:58:44Z"
+    }
+   ]
+  },
+  "PLWxIEcZ_ANjk": {
+   "id": "PLWxIEcZ_ANjk",
+   "title": "Học tiếng Pali (Nam Phạn)",
+   "description": "",
+   "thumbnail": "https://i.ytimg.com/vi/h6ezd4GwJt4/hqdefault.jpg",
+   "count": 9,
+   "url": "https://www.youtube.com/playlist?list=PLWxIEcZ_ANjk",
+   "videos": [
+    {
+     "id": "h6ezd4GwJt4",
+     "title": "1. Giới thiệu tổng quan Cổ ngữ Pāli",
+     "published": "2026-09-16T23:47:53Z"
+    },
+    {
+     "id": "z-Snw0YS6po",
+     "title": "2. Mẫu tự Pāli và cách phát âm",
+     "published": "2026-09-23T16:21:22Z"
+    },
+    {
+     "id": "3QTMzOnvn3A",
+     "title": "3. Từ loại tiếng Pāli",
+     "published": "2026-09-29T16:00:13Z"
+    },
+    {
+     "id": "jVBYavSI8dw",
+     "title": "4. Biến cách danh từ Nam tánh vĩ ngữ 'a'",
+     "published": "2026-10-07T23:28:22Z"
+    },
+    {
+     "id": "vfWDYXtPCzY",
+     "title": "5. Đọc hiểu Kinh Pháp cú",
+     "published": "2026-10-10T11:15:05Z"
+    },
+    {
+     "id": "1Ru8d0X1TQU",
+     "title": "6. Chia động từ thì hiện tại",
+     "published": "2026-10-10T11:16:05Z"
+    },
+    {
+     "id": "dy6nQ6uguq8",
+     "title": "7. Ôn GK1 (30-10-2026)",
+     "published": "2026-10-30T23:13:32Z"
+    },
+    {
+     "id": "84u_-3G5Ic8",
+     "title": "8. Đọc hiểu Kinh Pháp Cú Kệ số 3 & 4",
+     "published": "2026-11-23T14:31:08Z"
+    },
+    {
+     "id": "iT2_EyKtyH8",
+     "title": "9. Các loại động từ",
+     "published": "2026-11-24T00:59:39Z"
+    }
+   ]
+  },
+  "PLddgCkz1C7gk": {
+   "id": "PLddgCkz1C7gk",
+   "title": "HT Trí Siêu - GS Lê Mạnh Thát",
+   "description": "",
+   "thumbnail": "https://i.ytimg.com/vi/0klId0D1US8/hqdefault.jpg",
+   "count": 29,
+   "url": "https://www.youtube.com/playlist?list=PLddgCkz1C7gk",
+   "videos": [
+    {
+     "id": "0klId0D1US8",
+     "title": "Lễ hải táng Cố Ht. Thích Tuệ Sỹ #shorts",
+     "published": "2024-01-12T04:15:31Z"
+    },
+    {
+     "id": "rn6k9bpbRFw",
+     "title": "Thiền sư Lê Mạnh Thát phát biểu về Phật hoàng Trần Nhân Tông",
+     "published": "2025-12-22T02:28:31Z"
+    },
+    {
+     "id": "2Vvcku6FlYc",
+     "title": "Tư liệu - Ôn Tuệ Sỹ và Trí Siêu Lê Mạnh Thát",
+     "published": "2026-07-15T16:14:34Z"
+    },
+    {
+     "id": "B1-paFBEAag",
+     "title": "Thiền sư Lê Mạnh Thát/tiếng thét Trúc Lâm/như sư tử chúa vừa cất lên, tuyên thuyết Bồ Đề Tâm Giới...",
+     "published": "2026-12-11T11:52:11Z"
+    },
+    {
+     "id": "d6uHLniZfS8",
+     "title": "Thiền sư LÊ MẠNH THÁT,nhà thông thái ,đỉnh cao Phật học VN.",
+     "published": "2023-12-01T17:17:14Z"
+    },
+    {
+     "id": "HW8I89_sjsI",
+     "title": "2 VỊ THIỀN SƯ LỖI LẠC  (Hòa thượng Tuệ Sỹ  - Lê Mạnh Thát)",
+     "published": "2023-11-27T04:20:04Z"
+    },
+    {
+     "id": "2JTc44WhVhQ",
+     "title": "GS.TS Lê Mạnh Thát thuyết giảng đề tài Quan niệm và nguyên lý của Phật giáo (Đại thừa).",
+     "published": "2022-10-06T07:44:03Z"
+    },
+    {
+     "id": "_CZy8PbQQbw",
+     "title": "Tư liệu | Một đoạn uống trà với thầy Lê Mạnh Thát | Dũng Trung Kqd",
+     "published": "2026-12-13T17:33:27Z"
+    },
+    {
+     "id": "vNkf6UYlFt0",
+     "title": "chia sẻ quý báu của thiền sư Lê Mạnh Thát bên tháp ngài A Nan tại Vesali#phuocsonmedia",
+     "published": "2024-10-29T23:00:43Z"
+    },
+    {
+     "id": "VaDc2Inl4qw",
+     "title": "PHÁT BIỂU CỦA GS.LÊ MẠNH PHÁT TẠI HỘI THẢO \"TỔ SƯ THIỆN HOA VÀ SỰ CẢI CÁCH PHẬT GIÁO VIỆT NAM\"",
+     "published": "2024-01-16T13:49:22Z"
+    },
+    {
+     "id": "teK0bIqGU2k",
+     "title": "Thiền sư Lê Mạnh Thát tại Trúc Lâm Giác Hải 30/10  Khánh thành Tăng xá chuẩn bị lễ Truyền thụ BĐTG",
+     "published": "2026-12-10T23:20:52Z"
+    },
+    {
+     "id": "bkKBKyBphLc",
+     "title": "Thiền sư Lê Mạnh Thát chia sẽ về thiền sư Đại Thừa Đăng tại Chùa Linh Sơn Kusinagar, Ấn Độ 1",
+     "published": "2024-10-26T14:00:37Z"
+    },
+    {
+     "id": "mP-J1il_3iM",
+     "title": "GS. Lê Mạnh Thát nói về Việc Học và Giáo dục Phật giáo (Phần 1)",
+     "published": "2023-06-22T07:26:27Z"
+    },
+    {
+     "id": "onSerSGGlqk",
+     "title": "Quan điểm Thiền sư Lê Mạnh Thát về lịch sử cuộc đời đức Phật#phuocsonmedia #thien",
+     "published": "2024-10-29T07:00:34Z"
+    },
+    {
+     "id": "ExOIqmeQyFo",
+     "title": "Thiền sư Lê Mạnh Thát: Buổi gắp gỡ tác giả và ký sách Lịch sử hình thành văn hệ bát nhã",
+     "published": "2025-08-21T01:20:49Z"
+    },
+    {
+     "id": "I4do_kU30ME",
+     "title": "HT. Trí Siêu Lê Mạnh Thát kể vài kỉ niệm với thầy Tuệ Sỹ",
+     "published": "2024-11-11T00:56:59Z"
+    },
+    {
+     "id": "nf37aGzN3FM",
+     "title": "Giáo sư Tiến sĩ Lão thiền sư Lê Mạnh Thát chia sẽ tại Phân viện Phiên dịch kinh điển chùa Long Hưng",
+     "published": "2022-09-30T04:17:29Z"
+    },
+    {
+     "id": "VxIwep1TAJo",
+     "title": "Kinh nghiệm nghiên cứu Phật giáo ấn độ và việt nam - GS.TS. LÊ MẠNH THÁT (PHẦN 1)",
+     "published": "2023-06-12T12:00:10Z"
+    },
+    {
+     "id": "l1b454hhaCk",
+     "title": "PHÁT BIỂU CỦA GS. LÊ MẠNH PHÁT TẠI LỄ HỘI THẢO \"TỔ SƯ THIỆN HOA VÀ SỰ CẢI CÁCH PHẬT GIÁO VIỆT NAM\"",
+     "published": "2024-01-14T04:00:09Z"
+    },
+    {
+     "id": "c9SbXN8uutA",
+     "title": "Giáo sư Thiền Sư Lê Mạnh Thát và ngôi chùa nơi ông ra đời ở Câu Hoan, Quảng Trị",
+     "published": "2018-09-19T09:11:57Z"
+    },
+    {
+     "id": "dD8z4_Lgw-E",
+     "title": "Giáo sư Thiền sư Lê Mạnh Thát chia sẻ về chủ đề Chùa Việt.",
+     "published": "2018-10-27T14:18:35Z"
+    },
+    {
+     "id": "t8ETICKMkYg",
+     "title": "thiền sư Lê Mạnh Thát khảo sát núi Quỳnh Viên, Cửa Sót nơi phát tích đạo Phật vào Việt Nam đầu tiên",
+     "published": "2023-04-22T15:30:22Z"
+    },
+    {
+     "id": "sBPaOuLswxE",
+     "title": "thiền sư Lê Mạnh Thát cùng đoàn đi tìm dấu tích 2300 năm nơi Chữ Đồng Tử gặp nhà sư Phật Quang.",
+     "published": "2023-04-23T21:09:05Z"
+    },
+    {
+     "id": "SKJ5FeNKsCA",
+     "title": "Thiền sư Giáo sư Lê Mạnh Thát điền dã nghiên cứu về Sư bà Phương Dung Nữ tướng thời Hai Bà Trưng",
+     "published": "2021-11-26T11:46:46Z"
+    },
+    {
+     "id": "Or8SpI7VJOs",
+     "title": "GS. Lê Mạnh Thát | Lịch sử Phật giáo Quảng Trị (Đã xử lý âm thanh) | 11.7.2024",
+     "published": "2024-07-11T08:33:25Z"
+    },
+    {
+     "id": "LLjPvz9W7bE",
+     "title": "Trò chuyện cùng Giáo sư Tiến sĩ, Hòa thượng Thiền sư Lê Mạnh Thát về phát biểu của Cụ Nguyễn Du",
+     "published": "2018-08-07T12:24:55Z"
+    },
+    {
+     "id": "BGsGuocdp44",
+     "title": "Tiến sĩ Thiền sư Lê Mạnh Thát thăm Long Đọi Sơn",
+     "published": "2020-07-18T15:21:41Z"
+    },
+    {
+     "id": "egWHyzejgnM",
+     "title": "Tham vấn thiền sư Lê Mạnh Thát về các vị thánh tăng đời Lý#phuocsonmedia #vipassana #thinhhanh",
+     "published": "2024-10-25T03:00:26Z"
+    },
+    {
+     "id": "dNWUSqWCw28",
+     "title": "Con đường tu Phật của vua Trần Nhân Tông - Toạ đàm cùng GS Lê Mạnh Thát",
+     "published": "2025-06-06T15:36:53Z"
+    }
+   ]
+  },
+  "PLSsBh0h5UDaA": {
+   "id": "PLSsBh0h5UDaA",
+   "title": "Pháp âm Cố Hòa thượng Thích Từ Thông - Như Huyễn Thiền Sư",
+   "description": "",
+   "thumbnail": "https://i.ytimg.com/vi/IDkqtbfHHb8/hqdefault.jpg",
+   "count": 13,
+   "url": "https://www.youtube.com/playlist?list=PLSsBh0h5UDaA",
+   "videos": [
+    {
+     "id": "IDkqtbfHHb8",
+     "title": "Thầy Thích Từ Thông dạy 7 cách lạy Phật | Phật tử nên biết để có nhiều công đức",
+     "published": "2026-12-06T01:00:00Z"
+    },
+    {
+     "id": "BVVKN0prtIg",
+     "title": "Thầy Thích Từ Thông giảng về chân lý Vô Thường quá hay | Phật Tử Nên Nghe Để Có An Lạc",
+     "published": "2026-12-05T13:00:08Z"
+    },
+    {
+     "id": "SOQ8mUCANE8",
+     "title": "Tri Kiến Vô Kiến: Thầy Từ Thông giảng quá hay, rất hoan hỷ",
+     "published": "2026-12-05T07:00:07Z"
+    },
+    {
+     "id": "JJtBfJX8znQ",
+     "title": "Lợi ích của Phật tử khi áp dụng lời Thầy dạy: Phật Pháp Quả Thật Màu Nhiệm",
+     "published": "2026-12-05T01:00:29Z"
+    },
+    {
+     "id": "G7w_esgyPII",
+     "title": "Thầy Từ Thông giảng về Duyên Giác Thừa - Trung Thừa | Phật Tử Nên Nghe",
+     "published": "2026-12-04T13:00:35Z"
+    },
+    {
+     "id": "Qeo2KpsEDIw",
+     "title": "Xuất gia Thanh Văn thừa quan trọng điều gì? Phật tử nghe được rất quý!",
+     "published": "2026-12-04T07:00:02Z"
+    },
+    {
+     "id": "ne6LfNx1Lq4",
+     "title": "Vì sao lạy Phật nhiều mà vẫn bị nghiệp chướng? Thầy Từ Thông giảng quá hay!",
+     "published": "2026-12-04T01:00:12Z"
+    },
+    {
+     "id": "4gFFD34uWpk",
+     "title": "Thiên Thừa Là Gì? Làm Sao Để Được Phước Báu Lên Cõi Trời?",
+     "published": "2026-12-03T13:00:03Z"
+    },
+    {
+     "id": "QhgVllGdKwQ",
+     "title": "Giới là gì? Biệt biệt giải thoát là sao?",
+     "published": "2026-12-03T07:00:22Z"
+    },
+    {
+     "id": "Ph_FtZ6RlAE",
+     "title": "Nhân Thừa Là Gì? Phật tử tại gia làm sao để được an lạc?",
+     "published": "2026-12-03T01:00:36Z"
+    },
+    {
+     "id": "EFtOfLax1wQ",
+     "title": "Tư tưởng Đại Thừa là sao? Vì sao khó nghe, khó hiểu, khó hành?",
+     "published": "2026-12-02T13:00:07Z"
+    },
+    {
+     "id": "Rx_iqOuvQWU",
+     "title": "Vọng Tưởng Không Cần Trừ | Chỉ Cần Tỉnh Thức",
+     "published": "2026-12-02T07:00:09Z"
+    },
+    {
+     "id": "O_ALLscvByU",
+     "title": "Thầy không xuống tóc cho đệ tử vì lý do gì? Bí mật về sự tu tập",
+     "published": "2026-12-02T01:00:38Z"
+    }
+   ]
+  },
+  "PLXyoYd_VALhA": {
+   "id": "PLXyoYd_VALhA",
+   "title": "Chứng Đạo Ca - Thích Từ Thông",
+   "description": "",
+   "thumbnail": "https://i.ytimg.com/vi/EgBUa0QFUMA/hqdefault.jpg",
+   "count": 2,
+   "url": "https://www.youtube.com/playlist?list=PLXyoYd_VALhA",
+   "videos": [
+    {
+     "id": "EgBUa0QFUMA",
+     "title": "Chứng Đạo Ca (Kỳ 2) - Thích Từ Thông: Lời Dạy Sâu Sắc Cho Người Học Phật",
+     "published": "2026-12-08T13:00:02Z"
+    },
+    {
+     "id": "f0DZVaAAXPk",
+     "title": "Chứng Đạo Ca (Kỳ 1) - Thích Từ Thông: Lời Dạy Sâu Sắc Cho Người Học Phật",
+     "published": "2026-12-01T13:00:15Z"
+    }
+   ]
+  },
+  "PLGCaIPZZ5P_w": {
+   "id": "PLGCaIPZZ5P_w",
+   "title": "Thiền Nam truyền",
+   "description": "",
+   "thumbnail": "https://i.ytimg.com/vi/zAVosnuj_4E/hqdefault.jpg",
+   "count": 39,
+   "url": "https://www.youtube.com/playlist?list=PLGCaIPZZ5P_w",
+   "videos": [
+    {
+     "id": "zAVosnuj_4E",
+     "title": "1. P. Nam truyền: Giới thiệu",
+     "published": "2026-05-28T00:10:33Z"
+    },
+    {
+     "id": "iAEnlwCb6es",
+     "title": "2. P. Nam truyền: Kinh Niệm xứ",
+     "published": "2026-05-28T00:12:30Z"
+    },
+    {
+     "id": "_rMQqY7dJNE",
+     "title": "3. P. Nam truyền: Chánh niệm trên hơi thở P.1",
+     "published": "2026-05-28T00:13:41Z"
+    },
+    {
+     "id": "Jc3a7_QEZRM",
+     "title": "4. P. Nam truyền: Chánh niệm trên hơi thở P.2",
+     "published": "2026-05-28T00:15:14Z"
+    },
+    {
+     "id": "7MXcVxy-vWM",
+     "title": "5. P. Nam truyền: Hiểu và vượt qua khổ đau qua thiền Vipassana",
+     "published": "2026-05-28T00:16:22Z"
+    },
+    {
+     "id": "8JFqw773f_I",
+     "title": "6. P. Nam truyền: Quán tâm",
+     "published": "2026-05-28T00:17:28Z"
+    },
+    {
+     "id": "dg2lV0YyZBY",
+     "title": "7. P.Nam truyền: Năm triền cái",
+     "published": "2026-09-06T01:41:42Z"
+    },
+    {
+     "id": "FXffAvh136c",
+     "title": "8. P.Nam truyền: Ôn giữa kỳ",
+     "published": "2026-09-06T23:37:53Z"
+    },
+    {
+     "id": "s8_7QDcSlX8",
+     "title": "[Day 01] Thiền Chỉ Quán-NS Diệu Hiếu-22-09-2021",
+     "published": "2024-08-28T01:20:04Z"
+    },
+    {
+     "id": "qutrqwWxsMo",
+     "title": "[Day 2A] Thiền Chỉ Quán-NS Diệu Hiếu-29-09-2021",
+     "published": "2024-08-28T02:40:26Z"
+    },
+    {
+     "id": "IQxMtxzmg7o",
+     "title": "[Day 2B] Thiền Chỉ Quán-NS Diệu Hiếu-29-09-2021",
+     "published": "2024-08-28T02:44:56Z"
+    },
+    {
+     "id": "Vlt3LzJIJPY",
+     "title": "[Day 3A] Thiền Chỉ Quán-NS Diệu Hiếu-06-10-2021",
+     "published": "2024-08-28T03:12:48Z"
+    },
+    {
+     "id": "bskpHlGEz5E",
+     "title": "[Day 3B] Thiền Chỉ Quán-NS Diệu Hiếu-06-10-2021",
+     "published": "2024-08-28T05:16:29Z"
+    },
+    {
+     "id": "RZD_XnGBl94",
+     "title": "[Day 4A] Thiền Chỉ Quán-NS Diệu Hiếu-13-10-2021",
+     "published": "2024-08-28T05:50:37Z"
+    },
+    {
+     "id": "yt54UnKWd-M",
+     "title": "[Day 4B] Thiền Chỉ Quán-NS Diệu Hiếu-13-10-2021",
+     "published": "2024-08-28T06:06:34Z"
+    },
+    {
+     "id": "ICWO_jOFclE",
+     "title": "[Day 05] Thiền Chỉ Quán-NS Diệu Hiếu-20-10-2021",
+     "published": "2024-08-28T06:46:35Z"
+    },
+    {
+     "id": "4ajTZ3Hqs2Y",
+     "title": "[Day 6A] Thiền Chỉ Quán-NS Diệu Hiếu-03-11-2021",
+     "published": "2024-08-28T06:56:46Z"
+    },
+    {
+     "id": "JQDiDmN_S9o",
+     "title": "[Day 6B] Thiền Chỉ Quán-NS Diệu Hiếu-03-11-2021",
+     "published": "2024-08-28T07:28:02Z"
+    },
+    {
+     "id": "hiJ0crfL6J4",
+     "title": "[Day 7A] Thiền Chỉ Quán-NS Diệu Hiếu-10-11-2021",
+     "published": "2024-08-28T23:44:33Z"
+    },
+    {
+     "id": "oEtiwmXuVZc",
+     "title": "[Day 7B] Thiền Chỉ Quán-NS Diệu Hiếu-10-11-2021",
+     "published": "2024-08-28T23:47:49Z"
+    },
+    {
+     "id": "CX1NoKgmAXc",
+     "title": "[Day 8A] Thiền Chỉ Quán-NS Diệu Hiếu-17-11-2021",
+     "published": "2024-08-28T23:58:34Z"
+    },
+    {
+     "id": "2vzLHty6tyk",
+     "title": "[Day 8B] Thiền Chỉ Quán-NS Diệu Hiếu-17-11-2021",
+     "published": "2024-08-29T00:02:44Z"
+    },
+    {
+     "id": "_Svc0ThBp0c",
+     "title": "[Day 9A] Thiền Chỉ quán-NS Diệu Hiếu-24_11_2021",
+     "published": "2024-08-29T00:13:51Z"
+    },
+    {
+     "id": "RftJqMyFLtw",
+     "title": "[Day 9B] Thiền Chỉ quán-NS Diệu Hiếu-24_11_2021",
+     "published": "2024-08-29T00:22:59Z"
+    },
+    {
+     "id": "i4bdVfehW2g",
+     "title": "[Day 10A] Thiền Chỉ Quán-NS Diệu Hiếu-1_12_2021",
+     "published": "2024-08-29T00:31:22Z"
+    },
+    {
+     "id": "O5vY3_b5iiE",
+     "title": "[Day 10B] Thiền Chỉ Quán-NS Diệu Hiếu-1_12_2021",
+     "published": "2024-08-29T00:37:04Z"
+    },
+    {
+     "id": "ceFs_dgKIrw",
+     "title": "[Day 11] Thiền chỉ quán-NS Diệu Hiếu-09_12_2021",
+     "published": "2024-08-29T00:41:13Z"
+    },
+    {
+     "id": "4xWplB2Lui4",
+     "title": "B1. Giới thiệu",
+     "published": "2023-09-27T15:17:35Z"
+    },
+    {
+     "id": "CTXo2Du3HBU",
+     "title": "B2. Chánh niệm trên hơi thở",
+     "published": "2023-09-29T14:57:23Z"
+    },
+    {
+     "id": "pcUo0JCnXQ4",
+     "title": "B3a. Chánh niệm, tỉnh giác (P1)",
+     "published": "2023-10-05T15:11:40Z"
+    },
+    {
+     "id": "pBR0kPMX9Q4",
+     "title": "B3b. Chánh niệm, tỉnh giác (P2)",
+     "published": "2023-10-05T15:12:36Z"
+    },
+    {
+     "id": "5HpiAuaaVKE",
+     "title": "B4  Tứ niệm xứ",
+     "published": "2023-10-06T14:58:34Z"
+    },
+    {
+     "id": "bIAJwuPCkKI",
+     "title": "Quán pháp niệm xứ",
+     "published": "2023-10-11T15:01:08Z"
+    },
+    {
+     "id": "W17pByacfmA",
+     "title": "Cách loại trừ triền cái",
+     "published": "2023-10-13T14:59:21Z"
+    },
+    {
+     "id": "R0GoTxB-Cqo",
+     "title": "Cách loại trừ sân hận",
+     "published": "2023-10-25T15:22:19Z"
+    },
+    {
+     "id": "iihv9CVHS0s",
+     "title": "8. Quán thân ô trược, quán tứ đại",
+     "published": "2023-10-27T15:03:59Z"
+    },
+    {
+     "id": "3QUojRGU8Rk",
+     "title": "Ứng dụng thiền vào cuộc sống",
+     "published": "2023-10-28T05:00:55Z"
+    },
+    {
+     "id": "cq5RTWWcS4Q",
+     "title": "11 Chánh niệm trên hơi thở",
+     "published": "2023-11-01T15:07:06Z"
+    },
+    {
+     "id": "QAkd-ayfWgs",
+     "title": "Thiền quán pháp về 5 thủ uẩn",
+     "published": "2023-11-07T15:08:16Z"
+    }
+   ]
+  },
+  "PLffQPRaaiY3c": {
+   "id": "PLffQPRaaiY3c",
+   "title": "Thiền Bắc Truyền",
+   "description": "",
+   "thumbnail": "https://i.ytimg.com/vi/BmL7WsvRBhU/hqdefault.jpg",
+   "count": 6,
+   "url": "https://www.youtube.com/playlist?list=PLffQPRaaiY3c",
+   "videos": [
+    {
+     "id": "BmL7WsvRBhU",
+     "title": "1. Bắc truyền: Giới thiệu và giao lưu",
+     "published": "2026-10-07T01:36:33Z"
+    },
+    {
+     "id": "OcGWzoFYAJI",
+     "title": "2. Bắc truyền: Thiền trên lộ trình giác ngộ & giải thoát",
+     "published": "2026-10-09T00:54:51Z"
+    },
+    {
+     "id": "SUMBrOYO7vU",
+     "title": "3. Bắc truyền: Thiền tông ở Ấn Độ 1",
+     "published": "2026-10-15T15:39:24Z"
+    },
+    {
+     "id": "KwDqj4jW11M",
+     "title": "4. Bắc truyền: Thiền tông ở Trung Quốc",
+     "published": "2026-10-21T00:30:36Z"
+    },
+    {
+     "id": "nEOiewFhj0I",
+     "title": "5. Bắc truyền: Thiền tông Việt Nam",
+     "published": "2026-10-22T16:03:18Z"
+    },
+    {
+     "id": "jM0wkauPbcE",
+     "title": "6. Bắc truyền: Ôn CK",
+     "published": "2026-10-29T15:45:40Z"
+    }
+   ]
+  },
+  "PLKLxi3_lGQCpngFHAb69_8oIRTL6krEvq": {
+   "id": "PLKLxi3_lGQCpngFHAb69_8oIRTL6krEvq",
+   "title": "Tiền thân Jātaka – Kinh Bổn Sanh",
+   "description": "Kể chuyện Đức Phật: Tiền Thân Jataka | Kinh Bổn Sanh\n\n#loiphatday  #phatphap #giacngo #lờiphậtdạy #phậtgiáo #tinhthuc\n\nChào mừng bạn đến với kênh @cusiminhvan Cư sĩ Minh Vân.\n\nGiữa nhịp sống hối hả của cơm áo gạo tiền, áp lực công sở và những lo toan bộn bề trong gia đình, có bao giờ bạn cảm thấy mệ",
+   "thumbnail": "https://i.ytimg.com/vi/mksruqtJzxk/hqdefault.jpg",
+   "count": 19,
+   "url": "https://www.youtube.com/playlist?list=PLKLxi3_lGQCpngFHAb69_8oIRTL6krEvq",
+   "videos": [
+    {
+     "id": "mksruqtJzxk",
+     "title": "Giới thiệu seri kể chuyện tiền thân Đức Phật trên kênh Cư sĩ Minh Vân",
+     "published": "2026-05-19T11:57:42Z"
+    },
+    {
+     "id": "3VL3ZMbCsUQ",
+     "title": "Jataka 01: Chuyện Về Chánh Pháp Đích Thực Giúp Bạn Buông Bỏ Muộn Phiền",
+     "published": "2026-05-20T12:00:12Z"
+    },
+    {
+     "id": "Ob_ojuy2HIA",
+     "title": "Jataka 02: Làm Sao Để Không Bị Lừa Gạt Lúc Nguy Nan? | Cư sĩ Minh Vân",
+     "published": "2026-05-21T12:00:22Z"
+    },
+    {
+     "id": "fm0ds0I4aDw",
+     "title": "Nghe Truyện Tiền Thân Đức Phật: Chuyện Chiếc Bát Vàng Ý Nghĩa",
+     "published": "2026-05-22T06:00:40Z"
+    },
+    {
+     "id": "_CcaGMMI6c4",
+     "title": "Làm sao để từ tay trắng thành triệu phú? | Chuyện Tiền Thân Đức Phật",
+     "published": "2026-05-23T06:00:02Z"
+    },
+    {
+     "id": "igQ_pNKWbXY",
+     "title": "Jataka 05: Chuyện Đấu Gạo - Nghe Để Buông Bỏ Phiền Não | Cư sĩ Minh Vân",
+     "published": "2026-05-24T06:00:02Z"
+    },
+    {
+     "id": "sflSbzxWn5k",
+     "title": "Jataka 06: Chuyện Thiên pháp (Tiền thân Devadhamma taka) | Cư sĩ Minh Vân",
+     "published": "2026-05-24T17:00:34Z"
+    },
+    {
+     "id": "cJUasl17vRc",
+     "title": "Jataka 07: Chuyện Nàng lượm củi (Kattahari Jataka - Hoàng-tử Không-cha)   Cư sĩ Minh Vân",
+     "published": "2026-05-26T06:00:06Z"
+    },
+    {
+     "id": "OkJvYPloOTY",
+     "title": "Jataka 08: Chuyện Vương tử Gamani (Tiền thân Gamani) | Cư sĩ Minh Vân",
+     "published": "2026-05-27T06:00:39Z"
+    },
+    {
+     "id": "B9D9-VcjsV4",
+     "title": "Jataka 09. Chuyện Vua Makhadeva (Tiền-thân Makhadeva) | Cư sĩ Minh Vân",
+     "published": "2026-05-28T06:00:37Z"
+    },
+    {
+     "id": "LLQ4SdOEMvk",
+     "title": "Jataka 10: Chuyện Trú-xứ Hạnh-phúc (Tiền-thân Sukhavihari) | Cư sĩ Minh Vân",
+     "published": "2026-05-29T06:00:03Z"
+    },
+    {
+     "id": "OkQC7xx9-yE",
+     "title": "Jataka 11: Chuyện Con nai điềm lành (Tiền-thân Lakkhana) | Cư sĩ Minh Vân",
+     "published": "2026-06-03T06:00:08Z"
+    },
+    {
+     "id": "lTjeuuWqwAc",
+     "title": "Jataka 12: Chuyện Con nai cây đa (Tiền-thân Nigrodhamiga) | Cư sĩ Minh Vân",
+     "published": "2026-06-09T06:00:09Z"
+    },
+    {
+     "id": "v6ONX6Mji1k",
+     "title": "Jataka 13: Chuyện Con nai núi (Tiền-thân Kandina) | Cư sĩ Minh Vân",
+     "published": "2026-06-10T06:00:36Z"
+    },
+    {
+     "id": "A_D6fEIEWuI",
+     "title": "Jataka 14: Chuyện Con nai gió (Tiền-thân Vatamiga) | Cư sĩ Minh Vân",
+     "published": "2026-06-11T11:00:18Z"
+    },
+    {
+     "id": "PmMeMNhxW3Y",
+     "title": "Jataka 15: Chuyện Nai Kharadiya (Tiền-thân Kharadiya) | Cư sĩ Minh Vân",
+     "published": "2026-06-12T11:00:08Z"
+    },
+    {
+     "id": "4XNclD3F6nc",
+     "title": "Jataka 16: Chuyện con nai giả chết (Tiền-thân Tipallatthamiga) | Cư sĩ Minh Vân",
+     "published": "2026-06-13T11:00:38Z"
+    },
+    {
+     "id": "dUjple3qOiI",
+     "title": "Jataka 17: Chuyện Gió thổi (Tiền-thân Maluta) | Cư sĩ Minh Vân",
+     "published": "2026-06-18T06:00:18Z"
+    },
+    {
+     "id": "wgTxwMIg0Lk",
+     "title": "Jataka 18: Chuyện Đồ ăn cúng người chết (Tiền-thân Matakabhatta) |  Cư sĩ Minh Vân",
+     "published": "2026-06-19T06:00:31Z"
+    }
+   ]
+  },
+  "PLKLxi3_lGQCrkAG7XE88bNpknD1wHw6rM": {
+   "id": "PLKLxi3_lGQCrkAG7XE88bNpknD1wHw6rM",
+   "title": "Kể chuyện Phật pháp: Truyện Nhân Quả qua Lời Phật Dạy trong Kinh Jataka",
+   "description": "Kể chuyện Phật pháp: Truyện Nhân Quả qua Lời Phật Dạy trong Kinh Jataka\n\nChào mừng bạn đến với kênh  @cusiminhvan  Cư sĩ Minh Vân.\n\nGiữa nhịp sống hối hả của cơm áo gạo tiền, áp lực công sở và những lo toan bộn bề trong gia đình, có bao giờ bạn cảm thấy mệt mỏi và muốn tìm lại một khoảng lặng bình a",
+   "thumbnail": "https://i.ytimg.com/vi/wgTxwMIg0Lk/hqdefault.jpg",
+   "count": 19,
+   "url": "https://www.youtube.com/playlist?list=PLKLxi3_lGQCrkAG7XE88bNpknD1wHw6rM",
+   "videos": [
+    {
+     "id": "wgTxwMIg0Lk",
+     "title": "Jataka 18: Chuyện Đồ ăn cúng người chết (Tiền-thân Matakabhatta) |  Cư sĩ Minh Vân",
+     "published": "2026-06-19T06:00:31Z"
+    },
+    {
+     "id": "dUjple3qOiI",
+     "title": "Jataka 17: Chuyện Gió thổi (Tiền-thân Maluta) | Cư sĩ Minh Vân",
+     "published": "2026-06-18T06:00:18Z"
+    },
+    {
+     "id": "4XNclD3F6nc",
+     "title": "Jataka 16: Chuyện con nai giả chết (Tiền-thân Tipallatthamiga) | Cư sĩ Minh Vân",
+     "published": "2026-06-13T11:00:38Z"
+    },
+    {
+     "id": "PmMeMNhxW3Y",
+     "title": "Jataka 15: Chuyện Nai Kharadiya (Tiền-thân Kharadiya) | Cư sĩ Minh Vân",
+     "published": "2026-06-12T11:00:08Z"
+    },
+    {
+     "id": "A_D6fEIEWuI",
+     "title": "Jataka 14: Chuyện Con nai gió (Tiền-thân Vatamiga) | Cư sĩ Minh Vân",
+     "published": "2026-06-11T11:00:18Z"
+    },
+    {
+     "id": "v6ONX6Mji1k",
+     "title": "Jataka 13: Chuyện Con nai núi (Tiền-thân Kandina) | Cư sĩ Minh Vân",
+     "published": "2026-06-10T06:00:36Z"
+    },
+    {
+     "id": "lTjeuuWqwAc",
+     "title": "Jataka 12: Chuyện Con nai cây đa (Tiền-thân Nigrodhamiga) | Cư sĩ Minh Vân",
+     "published": "2026-06-09T06:00:09Z"
+    },
+    {
+     "id": "OkQC7xx9-yE",
+     "title": "Jataka 11: Chuyện Con nai điềm lành (Tiền-thân Lakkhana) | Cư sĩ Minh Vân",
+     "published": "2026-06-03T06:00:08Z"
+    },
+    {
+     "id": "LLQ4SdOEMvk",
+     "title": "Jataka 10: Chuyện Trú-xứ Hạnh-phúc (Tiền-thân Sukhavihari) | Cư sĩ Minh Vân",
+     "published": "2026-05-29T06:00:03Z"
+    },
+    {
+     "id": "B9D9-VcjsV4",
+     "title": "Jataka 09. Chuyện Vua Makhadeva (Tiền-thân Makhadeva) | Cư sĩ Minh Vân",
+     "published": "2026-05-28T06:00:37Z"
+    },
+    {
+     "id": "OkJvYPloOTY",
+     "title": "Jataka 08: Chuyện Vương tử Gamani (Tiền thân Gamani) | Cư sĩ Minh Vân",
+     "published": "2026-05-27T06:00:39Z"
+    },
+    {
+     "id": "cJUasl17vRc",
+     "title": "Jataka 07: Chuyện Nàng lượm củi (Kattahari Jataka - Hoàng-tử Không-cha)   Cư sĩ Minh Vân",
+     "published": "2026-05-26T06:00:06Z"
+    },
+    {
+     "id": "sflSbzxWn5k",
+     "title": "Jataka 06: Chuyện Thiên pháp (Tiền thân Devadhamma taka) | Cư sĩ Minh Vân",
+     "published": "2026-05-24T17:00:34Z"
+    },
+    {
+     "id": "igQ_pNKWbXY",
+     "title": "Jataka 05: Chuyện Đấu Gạo - Nghe Để Buông Bỏ Phiền Não | Cư sĩ Minh Vân",
+     "published": "2026-05-24T06:00:02Z"
+    },
+    {
+     "id": "_CcaGMMI6c4",
+     "title": "Làm sao để từ tay trắng thành triệu phú? | Chuyện Tiền Thân Đức Phật",
+     "published": "2026-05-23T06:00:02Z"
+    },
+    {
+     "id": "fm0ds0I4aDw",
+     "title": "Nghe Truyện Tiền Thân Đức Phật: Chuyện Chiếc Bát Vàng Ý Nghĩa",
+     "published": "2026-05-22T06:00:40Z"
+    },
+    {
+     "id": "Ob_ojuy2HIA",
+     "title": "Jataka 02: Làm Sao Để Không Bị Lừa Gạt Lúc Nguy Nan? | Cư sĩ Minh Vân",
+     "published": "2026-05-21T12:00:22Z"
+    },
+    {
+     "id": "3VL3ZMbCsUQ",
+     "title": "Jataka 01: Chuyện Về Chánh Pháp Đích Thực Giúp Bạn Buông Bỏ Muộn Phiền",
+     "published": "2026-05-20T12:00:12Z"
+    },
+    {
+     "id": "mksruqtJzxk",
+     "title": "Giới thiệu seri kể chuyện tiền thân Đức Phật trên kênh Cư sĩ Minh Vân",
+     "published": "2026-05-19T11:57:42Z"
+    }
+   ]
+  },
+  "PLKLxi3_lGQCqVHf_meajYYtz_x_ao1tLh": {
+   "id": "PLKLxi3_lGQCqVHf_meajYYtz_x_ao1tLh",
+   "title": "Lời vàng Phật dạy",
+   "description": "Lời vàng Phật dạy",
+   "thumbnail": "https://i.ytimg.com/vi/yxizBql3SZ0/hqdefault.jpg",
+   "count": 57,
+   "url": "https://www.youtube.com/playlist?list=PLKLxi3_lGQCqVHf_meajYYtz_x_ao1tLh",
+   "videos": [
+    {
+     "id": "yxizBql3SZ0",
+     "title": "Phật Giáo và AI: Liệu máy tính có thể thiền định?",
+     "published": "2026-05-09T08:01:05Z"
+    },
+    {
+     "id": "vV1CX-z6UyA",
+     "title": "Tại sao Lá Cờ Phật Giáo lại có đúng 5 màu sắc này?",
+     "published": "2026-06-02T05:00:11Z"
+    },
+    {
+     "id": "nT6WrpGaVKc",
+     "title": "Hiểu rõ điều này, cuộc sống của bạn sẽ không còn đau khổ!",
+     "published": "2026-05-08T08:00:49Z"
+    },
+    {
+     "id": "_YtdTY2IqCY",
+     "title": "Bí Ẩn 7 Bước Sen Vàng Và Cuộc Đời Đức Phật Thích Ca Mâu Ni",
+     "published": "2026-05-29T05:00:03Z"
+    },
+    {
+     "id": "HBq5GayqVrc",
+     "title": "Chết đi về đâu - Những điều Phật giáo khám phá",
+     "published": "2026-05-10T08:00:27Z"
+    },
+    {
+     "id": "mksruqtJzxk",
+     "title": "Giới thiệu seri kể chuyện tiền thân Đức Phật trên kênh Cư sĩ Minh Vân",
+     "published": "2026-05-19T11:57:42Z"
+    },
+    {
+     "id": "cJUasl17vRc",
+     "title": "Jataka 07: Chuyện Nàng lượm củi (Kattahari Jataka - Hoàng-tử Không-cha)   Cư sĩ Minh Vân",
+     "published": "2026-05-26T06:00:06Z"
+    },
+    {
+     "id": "mIMBmzx2txs",
+     "title": "Vô ngã: Tại sao bạn không phải là chính bạn?",
+     "published": "2026-05-07T04:19:16Z"
+    },
+    {
+     "id": "OkJvYPloOTY",
+     "title": "Jataka 08: Chuyện Vương tử Gamani (Tiền thân Gamani) | Cư sĩ Minh Vân",
+     "published": "2026-05-27T06:00:39Z"
+    },
+    {
+     "id": "LLQ4SdOEMvk",
+     "title": "Jataka 10: Chuyện Trú-xứ Hạnh-phúc (Tiền-thân Sukhavihari) | Cư sĩ Minh Vân",
+     "published": "2026-05-29T06:00:03Z"
+    },
+    {
+     "id": "dUjple3qOiI",
+     "title": "Jataka 17: Chuyện Gió thổi (Tiền-thân Maluta) | Cư sĩ Minh Vân",
+     "published": "2026-06-18T06:00:18Z"
+    },
+    {
+     "id": "cbIWFXxBPbo",
+     "title": "Đại Lễ Phật Đản: Ngày Lễ Thay Đổi Triệu Trái Tim!",
+     "published": "2026-05-30T05:00:04Z"
+    },
+    {
+     "id": "u7STbu4kfAI",
+     "title": "Phật là gì ngoài những bức tượng bạn thấy mỗi ngày?",
+     "published": "2026-05-07T13:01:41Z"
+    },
+    {
+     "id": "_CcaGMMI6c4",
+     "title": "Làm sao để từ tay trắng thành triệu phú? | Chuyện Tiền Thân Đức Phật",
+     "published": "2026-05-23T06:00:02Z"
+    },
+    {
+     "id": "3VL3ZMbCsUQ",
+     "title": "Jataka 01: Chuyện Về Chánh Pháp Đích Thực Giúp Bạn Buông Bỏ Muộn Phiền",
+     "published": "2026-05-20T12:00:12Z"
+    },
+    {
+     "id": "A_D6fEIEWuI",
+     "title": "Jataka 14: Chuyện Con nai gió (Tiền-thân Vatamiga) | Cư sĩ Minh Vân",
+     "published": "2026-06-11T11:00:18Z"
+    },
+    {
+     "id": "B9D9-VcjsV4",
+     "title": "Jataka 09. Chuyện Vua Makhadeva (Tiền-thân Makhadeva) | Cư sĩ Minh Vân",
+     "published": "2026-05-28T06:00:37Z"
+    },
+    {
+     "id": "4_HFA4UTnF0",
+     "title": "Tại Sao Phải Tắm Phật? Bí Mật Tâm Linh Đằng Sau Nghi Lễ Phật Đản",
+     "published": "2026-06-01T05:00:02Z"
+    },
+    {
+     "id": "v6ONX6Mji1k",
+     "title": "Jataka 13: Chuyện Con nai núi (Tiền-thân Kandina) | Cư sĩ Minh Vân",
+     "published": "2026-06-10T06:00:36Z"
+    },
+    {
+     "id": "fm0ds0I4aDw",
+     "title": "Nghe Truyện Tiền Thân Đức Phật: Chuyện Chiếc Bát Vàng Ý Nghĩa",
+     "published": "2026-05-22T06:00:40Z"
+    },
+    {
+     "id": "OkQC7xx9-yE",
+     "title": "Jataka 11: Chuyện Con nai điềm lành (Tiền-thân Lakkhana) | Cư sĩ Minh Vân",
+     "published": "2026-06-03T06:00:08Z"
+    },
+    {
+     "id": "wgTxwMIg0Lk",
+     "title": "Jataka 18: Chuyện Đồ ăn cúng người chết (Tiền-thân Matakabhatta) |  Cư sĩ Minh Vân",
+     "published": "2026-06-19T06:00:31Z"
+    },
+    {
+     "id": "sflSbzxWn5k",
+     "title": "Jataka 06: Chuyện Thiên pháp (Tiền thân Devadhamma taka) | Cư sĩ Minh Vân",
+     "published": "2026-05-24T17:00:34Z"
+    },
+    {
+     "id": "WN0ojwBdo38",
+     "title": "Thiện Tài Tìm Đạo: Kỳ 14 | Phổ Nhãn Hòa Hương",
+     "published": "2026-05-25T14:00:35Z"
+    },
+    {
+     "id": "tfqtcmNm3gk",
+     "title": "Thiện Tài Tìm Đạo: Kỳ 16 | Vô Ngại Giải Thoát Pháp Môn",
+     "published": "2026-05-27T14:00:26Z"
+    },
+    {
+     "id": "2tChxpQ6G2E",
+     "title": "Học Phật Bắt Đầu Từ Đâu | Cư sĩ Minh Vân",
+     "published": "2026-05-17T08:00:06Z"
+    },
+    {
+     "id": "PmMeMNhxW3Y",
+     "title": "Jataka 15: Chuyện Nai Kharadiya (Tiền-thân Kharadiya) | Cư sĩ Minh Vân",
+     "published": "2026-06-12T11:00:08Z"
+    },
+    {
+     "id": "xTctlEVnZPU",
+     "title": "Thiện Tài Tìm Đạo: Kỳ 20 | Như Huyễn Giải Thoát Pháp Môn",
+     "published": "2026-05-31T14:00:08Z"
+    },
+    {
+     "id": "QuiIJM5mWRg",
+     "title": "Vượt qua nỗi đau mất mát | Cư sĩ Minh Vân",
+     "published": "2026-05-22T08:00:16Z"
+    },
+    {
+     "id": "vXgNlPo-BMQ",
+     "title": "Đời Là Cõi Tạm | Cư sĩ Minh Vân",
+     "published": "2026-05-24T08:00:39Z"
+    },
+    {
+     "id": "g0rCUfLQkVU",
+     "title": "Thiện Tài Tìm Đạo: Kỳ 17 | Tu Sửa Tâm",
+     "published": "2026-05-28T14:00:09Z"
+    },
+    {
+     "id": "2uKfbIvL5TA",
+     "title": "Tại Sao Quy Y Tam Bảo Lại Là Chìa Khóa để Sống Yên Bình?",
+     "published": "2026-05-16T08:00:03Z"
+    },
+    {
+     "id": "47YxXemkNXI",
+     "title": "Thiện Tài Tìm Đạo: Kỳ 13 | Công Xảo Thần Thông Trí",
+     "published": "2026-05-24T14:00:06Z"
+    },
+    {
+     "id": "S-2jCvC95lU",
+     "title": "Thiện Tài Tìm Đạo: Kỳ 18 | Kho Báu Của Lòng Nhân Ái",
+     "published": "2026-05-29T14:00:11Z"
+    },
+    {
+     "id": "4XNclD3F6nc",
+     "title": "Jataka 16: Chuyện con nai giả chết (Tiền-thân Tipallatthamiga) | Cư sĩ Minh Vân",
+     "published": "2026-06-13T11:00:38Z"
+    },
+    {
+     "id": "Ob_ojuy2HIA",
+     "title": "Jataka 02: Làm Sao Để Không Bị Lừa Gạt Lúc Nguy Nan? | Cư sĩ Minh Vân",
+     "published": "2026-05-21T12:00:22Z"
+    },
+    {
+     "id": "igQ_pNKWbXY",
+     "title": "Jataka 05: Chuyện Đấu Gạo - Nghe Để Buông Bỏ Phiền Não | Cư sĩ Minh Vân",
+     "published": "2026-05-24T06:00:02Z"
+    },
+    {
+     "id": "Sa49aHitngc",
+     "title": "Nếu Bạn Muốn Yên Tĩnh, Hãy Xem Điều Này Ngay",
+     "published": "2026-05-12T08:00:24Z"
+    },
+    {
+     "id": "niSuY473Dv8",
+     "title": "Tam Pháp Ấn: Tìm Hiểu Bản Chất Thực Tế Của Cuộc Sống",
+     "published": "2026-05-14T08:00:45Z"
+    },
+    {
+     "id": "hYEQnO1HOkU",
+     "title": "Tứ Vô Lượng Tâm | Cư sĩ Minh Vân",
+     "published": "2026-05-20T08:00:36Z"
+    },
+    {
+     "id": "LkjXe5lI2fk",
+     "title": "Thiện Tài Tìm Đạo: Kỳ 12 | Nước Hiểm Nạn",
+     "published": "2026-05-23T14:00:21Z"
+    },
+    {
+     "id": "wMv4E-ietDE",
+     "title": "Giận Dữ Sẽ Biến Mất Nếu Bạn Làm Điều Này",
+     "published": "2026-05-21T08:00:56Z"
+    },
+    {
+     "id": "eZ_4RNLcEiM",
+     "title": "Sự Thật Về Đại Lễ Vesak: Ít Ai Biết Điều Này!",
+     "published": "2026-05-27T05:00:09Z"
+    },
+    {
+     "id": "wG93KYL_Iuc",
+     "title": "Phật Giáo và Hạnh Phúc Gia Đình | Cư sĩ Minh Vân",
+     "published": "2026-05-11T08:01:05Z"
+    },
+    {
+     "id": "8LYrQ-T8iYY",
+     "title": "Làm Chủ Tâm Trí Thay Đổi Cuộc Đời | Cư sĩ Minh Vân",
+     "published": "2026-05-25T08:00:06Z"
+    },
+    {
+     "id": "U4kqXXQu1qE",
+     "title": "Tại Sao Liên Hợp Quốc Công Nhận Lễ Vesak Là Ngày Hòa Bình Thế Giới?",
+     "published": "2026-06-03T05:00:02Z"
+    },
+    {
+     "id": "IjeoW8fKV4E",
+     "title": "Bí Ẩn Cuộc Đời Đức Phật Thích Ca Mâu Ni",
+     "published": "2026-05-26T05:00:06Z"
+    },
+    {
+     "id": "Zmtbq3QIOaM",
+     "title": "Vì sao ngày lễ Vesak lại thay đổi cuộc đời bạn?",
+     "published": "2026-05-28T05:00:03Z"
+    },
+    {
+     "id": "vxDH_-B9DYk",
+     "title": "Liễu Nghĩa Kinh vs Bất Liễu Nghĩa Kinh | Cư sĩ Minh Vân",
+     "published": "2026-05-18T08:00:50Z"
+    },
+    {
+     "id": "MXkjey1YwJg",
+     "title": "Thiện Tài Tìm Đạo: Kỳ 15 | Sức Mạnh Lời Thệ Nguyện",
+     "published": "2026-05-26T14:00:14Z"
+    },
+    {
+     "id": "lTjeuuWqwAc",
+     "title": "Jataka 12: Chuyện Con nai cây đa (Tiền-thân Nigrodhamiga) | Cư sĩ Minh Vân",
+     "published": "2026-06-09T06:00:09Z"
+    },
+    {
+     "id": "RVmKKp5Qbuk",
+     "title": "Vì Sao Người Sống Hạnh Phúc Đều Giữ 5 Giới Này",
+     "published": "2026-05-13T08:00:20Z"
+    },
+    {
+     "id": "8K7KZ6trbeQ",
+     "title": "Thiện Tài Tìm Đạo: Kỳ 19 | Phổ Nhãn Thanh Tịnh Pháp Môn",
+     "published": "2026-05-30T14:00:04Z"
+    },
+    {
+     "id": "-TiZjc6-WuM",
+     "title": "Tam Huệ Học Là Gì? Ba Bước Học Phật Từ Nghe Đến Hiểu Đến Làm",
+     "published": "2026-05-15T08:00:01Z"
+    },
+    {
+     "id": "f3hefla-4RA",
+     "title": "Tại Sao Cả Thế Giới Đều Kính Ngưỡng Ngày Đại Lễ Này?",
+     "published": "2026-05-31T05:00:04Z"
+    },
+    {
+     "id": "RVA88HDDtOw",
+     "title": "Bình An trong Sóng Gió | Cư sĩ Minh Vân",
+     "published": "2026-05-23T08:00:17Z"
+    },
+    {
+     "id": "Lenpy2qqZmQ",
+     "title": "Phật Giáo Và Kinh Doanh | Tại Sao Nhiều Người Nhầm Lẫn?",
+     "published": "2026-05-19T08:00:13Z"
+    }
+   ]
+  },
+  "PLKLxi3_lGQCo-2J_faaYnvz6CMC6gxYqg": {
+   "id": "PLKLxi3_lGQCo-2J_faaYnvz6CMC6gxYqg",
+   "title": "Kể chuyện đêm khuya",
+   "description": "",
+   "thumbnail": "https://i.ytimg.com/vi/wgTxwMIg0Lk/hqdefault.jpg",
+   "count": 54,
+   "url": "https://www.youtube.com/playlist?list=PLKLxi3_lGQCo-2J_faaYnvz6CMC6gxYqg",
+   "videos": [
+    {
+     "id": "wgTxwMIg0Lk",
+     "title": "Jataka 18: Chuyện Đồ ăn cúng người chết (Tiền-thân Matakabhatta) |  Cư sĩ Minh Vân",
+     "published": "2026-06-19T06:00:31Z"
+    },
+    {
+     "id": "dUjple3qOiI",
+     "title": "Jataka 17: Chuyện Gió thổi (Tiền-thân Maluta) | Cư sĩ Minh Vân",
+     "published": "2026-06-18T06:00:18Z"
+    },
+    {
+     "id": "4XNclD3F6nc",
+     "title": "Jataka 16: Chuyện con nai giả chết (Tiền-thân Tipallatthamiga) | Cư sĩ Minh Vân",
+     "published": "2026-06-13T11:00:38Z"
+    },
+    {
+     "id": "PmMeMNhxW3Y",
+     "title": "Jataka 15: Chuyện Nai Kharadiya (Tiền-thân Kharadiya) | Cư sĩ Minh Vân",
+     "published": "2026-06-12T11:00:08Z"
+    },
+    {
+     "id": "A_D6fEIEWuI",
+     "title": "Jataka 14: Chuyện Con nai gió (Tiền-thân Vatamiga) | Cư sĩ Minh Vân",
+     "published": "2026-06-11T11:00:18Z"
+    },
+    {
+     "id": "v6ONX6Mji1k",
+     "title": "Jataka 13: Chuyện Con nai núi (Tiền-thân Kandina) | Cư sĩ Minh Vân",
+     "published": "2026-06-10T06:00:36Z"
+    },
+    {
+     "id": "lTjeuuWqwAc",
+     "title": "Jataka 12: Chuyện Con nai cây đa (Tiền-thân Nigrodhamiga) | Cư sĩ Minh Vân",
+     "published": "2026-06-09T06:00:09Z"
+    },
+    {
+     "id": "OkQC7xx9-yE",
+     "title": "Jataka 11: Chuyện Con nai điềm lành (Tiền-thân Lakkhana) | Cư sĩ Minh Vân",
+     "published": "2026-06-03T06:00:08Z"
+    },
+    {
+     "id": "U4kqXXQu1qE",
+     "title": "Tại Sao Liên Hợp Quốc Công Nhận Lễ Vesak Là Ngày Hòa Bình Thế Giới?",
+     "published": "2026-06-03T05:00:02Z"
+    },
+    {
+     "id": "vV1CX-z6UyA",
+     "title": "Tại sao Lá Cờ Phật Giáo lại có đúng 5 màu sắc này?",
+     "published": "2026-06-02T05:00:11Z"
+    },
+    {
+     "id": "4_HFA4UTnF0",
+     "title": "Tại Sao Phải Tắm Phật? Bí Mật Tâm Linh Đằng Sau Nghi Lễ Phật Đản",
+     "published": "2026-06-01T05:00:02Z"
+    },
+    {
+     "id": "xTctlEVnZPU",
+     "title": "Thiện Tài Tìm Đạo: Kỳ 20 | Như Huyễn Giải Thoát Pháp Môn",
+     "published": "2026-05-31T14:00:08Z"
+    },
+    {
+     "id": "f3hefla-4RA",
+     "title": "Tại Sao Cả Thế Giới Đều Kính Ngưỡng Ngày Đại Lễ Này?",
+     "published": "2026-05-31T05:00:04Z"
+    },
+    {
+     "id": "8K7KZ6trbeQ",
+     "title": "Thiện Tài Tìm Đạo: Kỳ 19 | Phổ Nhãn Thanh Tịnh Pháp Môn",
+     "published": "2026-05-30T14:00:04Z"
+    },
+    {
+     "id": "cbIWFXxBPbo",
+     "title": "Đại Lễ Phật Đản: Ngày Lễ Thay Đổi Triệu Trái Tim!",
+     "published": "2026-05-30T05:00:04Z"
+    },
+    {
+     "id": "S-2jCvC95lU",
+     "title": "Thiện Tài Tìm Đạo: Kỳ 18 | Kho Báu Của Lòng Nhân Ái",
+     "published": "2026-05-29T14:00:11Z"
+    },
+    {
+     "id": "LLQ4SdOEMvk",
+     "title": "Jataka 10: Chuyện Trú-xứ Hạnh-phúc (Tiền-thân Sukhavihari) | Cư sĩ Minh Vân",
+     "published": "2026-05-29T06:00:03Z"
+    },
+    {
+     "id": "_YtdTY2IqCY",
+     "title": "Bí Ẩn 7 Bước Sen Vàng Và Cuộc Đời Đức Phật Thích Ca Mâu Ni",
+     "published": "2026-05-29T05:00:03Z"
+    },
+    {
+     "id": "g0rCUfLQkVU",
+     "title": "Thiện Tài Tìm Đạo: Kỳ 17 | Tu Sửa Tâm",
+     "published": "2026-05-28T14:00:09Z"
+    },
+    {
+     "id": "B9D9-VcjsV4",
+     "title": "Jataka 09. Chuyện Vua Makhadeva (Tiền-thân Makhadeva) | Cư sĩ Minh Vân",
+     "published": "2026-05-28T06:00:37Z"
+    },
+    {
+     "id": "Zmtbq3QIOaM",
+     "title": "Vì sao ngày lễ Vesak lại thay đổi cuộc đời bạn?",
+     "published": "2026-05-28T05:00:03Z"
+    },
+    {
+     "id": "tfqtcmNm3gk",
+     "title": "Thiện Tài Tìm Đạo: Kỳ 16 | Vô Ngại Giải Thoát Pháp Môn",
+     "published": "2026-05-27T14:00:26Z"
+    },
+    {
+     "id": "OkJvYPloOTY",
+     "title": "Jataka 08: Chuyện Vương tử Gamani (Tiền thân Gamani) | Cư sĩ Minh Vân",
+     "published": "2026-05-27T06:00:39Z"
+    },
+    {
+     "id": "eZ_4RNLcEiM",
+     "title": "Sự Thật Về Đại Lễ Vesak: Ít Ai Biết Điều Này!",
+     "published": "2026-05-27T05:00:09Z"
+    },
+    {
+     "id": "MXkjey1YwJg",
+     "title": "Thiện Tài Tìm Đạo: Kỳ 15 | Sức Mạnh Lời Thệ Nguyện",
+     "published": "2026-05-26T14:00:14Z"
+    },
+    {
+     "id": "cJUasl17vRc",
+     "title": "Jataka 07: Chuyện Nàng lượm củi (Kattahari Jataka - Hoàng-tử Không-cha)   Cư sĩ Minh Vân",
+     "published": "2026-05-26T06:00:06Z"
+    },
+    {
+     "id": "IjeoW8fKV4E",
+     "title": "Bí Ẩn Cuộc Đời Đức Phật Thích Ca Mâu Ni",
+     "published": "2026-05-26T05:00:06Z"
+    },
+    {
+     "id": "WN0ojwBdo38",
+     "title": "Thiện Tài Tìm Đạo: Kỳ 14 | Phổ Nhãn Hòa Hương",
+     "published": "2026-05-25T14:00:35Z"
+    },
+    {
+     "id": "8LYrQ-T8iYY",
+     "title": "Làm Chủ Tâm Trí Thay Đổi Cuộc Đời | Cư sĩ Minh Vân",
+     "published": "2026-05-25T08:00:06Z"
+    },
+    {
+     "id": "sflSbzxWn5k",
+     "title": "Jataka 06: Chuyện Thiên pháp (Tiền thân Devadhamma taka) | Cư sĩ Minh Vân",
+     "published": "2026-05-24T17:00:34Z"
+    },
+    {
+     "id": "47YxXemkNXI",
+     "title": "Thiện Tài Tìm Đạo: Kỳ 13 | Công Xảo Thần Thông Trí",
+     "published": "2026-05-24T14:00:06Z"
+    },
+    {
+     "id": "vXgNlPo-BMQ",
+     "title": "Đời Là Cõi Tạm | Cư sĩ Minh Vân",
+     "published": "2026-05-24T08:00:39Z"
+    },
+    {
+     "id": "igQ_pNKWbXY",
+     "title": "Jataka 05: Chuyện Đấu Gạo - Nghe Để Buông Bỏ Phiền Não | Cư sĩ Minh Vân",
+     "published": "2026-05-24T06:00:02Z"
+    },
+    {
+     "id": "LkjXe5lI2fk",
+     "title": "Thiện Tài Tìm Đạo: Kỳ 12 | Nước Hiểm Nạn",
+     "published": "2026-05-23T14:00:21Z"
+    },
+    {
+     "id": "RVA88HDDtOw",
+     "title": "Bình An trong Sóng Gió | Cư sĩ Minh Vân",
+     "published": "2026-05-23T08:00:17Z"
+    },
+    {
+     "id": "_CcaGMMI6c4",
+     "title": "Làm sao để từ tay trắng thành triệu phú? | Chuyện Tiền Thân Đức Phật",
+     "published": "2026-05-23T06:00:02Z"
+    },
+    {
+     "id": "QuiIJM5mWRg",
+     "title": "Vượt qua nỗi đau mất mát | Cư sĩ Minh Vân",
+     "published": "2026-05-22T08:00:16Z"
+    },
+    {
+     "id": "fm0ds0I4aDw",
+     "title": "Nghe Truyện Tiền Thân Đức Phật: Chuyện Chiếc Bát Vàng Ý Nghĩa",
+     "published": "2026-05-22T06:00:40Z"
+    },
+    {
+     "id": "Ob_ojuy2HIA",
+     "title": "Jataka 02: Làm Sao Để Không Bị Lừa Gạt Lúc Nguy Nan? | Cư sĩ Minh Vân",
+     "published": "2026-05-21T12:00:22Z"
+    },
+    {
+     "id": "wMv4E-ietDE",
+     "title": "Giận Dữ Sẽ Biến Mất Nếu Bạn Làm Điều Này",
+     "published": "2026-05-21T08:00:56Z"
+    },
+    {
+     "id": "3VL3ZMbCsUQ",
+     "title": "Jataka 01: Chuyện Về Chánh Pháp Đích Thực Giúp Bạn Buông Bỏ Muộn Phiền",
+     "published": "2026-05-20T12:00:12Z"
+    },
+    {
+     "id": "hYEQnO1HOkU",
+     "title": "Tứ Vô Lượng Tâm | Cư sĩ Minh Vân",
+     "published": "2026-05-20T08:00:36Z"
+    },
+    {
+     "id": "mksruqtJzxk",
+     "title": "Giới thiệu seri kể chuyện tiền thân Đức Phật trên kênh Cư sĩ Minh Vân",
+     "published": "2026-05-19T11:57:42Z"
+    },
+    {
+     "id": "Lenpy2qqZmQ",
+     "title": "Phật Giáo Và Kinh Doanh | Tại Sao Nhiều Người Nhầm Lẫn?",
+     "published": "2026-05-19T08:00:13Z"
+    },
+    {
+     "id": "vxDH_-B9DYk",
+     "title": "Liễu Nghĩa Kinh vs Bất Liễu Nghĩa Kinh | Cư sĩ Minh Vân",
+     "published": "2026-05-18T08:00:50Z"
+    },
+    {
+     "id": "2tChxpQ6G2E",
+     "title": "Học Phật Bắt Đầu Từ Đâu | Cư sĩ Minh Vân",
+     "published": "2026-05-17T08:00:06Z"
+    },
+    {
+     "id": "2uKfbIvL5TA",
+     "title": "Tại Sao Quy Y Tam Bảo Lại Là Chìa Khóa để Sống Yên Bình?",
+     "published": "2026-05-16T08:00:03Z"
+    },
+    {
+     "id": "-TiZjc6-WuM",
+     "title": "Tam Huệ Học Là Gì? Ba Bước Học Phật Từ Nghe Đến Hiểu Đến Làm",
+     "published": "2026-05-15T08:00:01Z"
+    },
+    {
+     "id": "niSuY473Dv8",
+     "title": "Tam Pháp Ấn: Tìm Hiểu Bản Chất Thực Tế Của Cuộc Sống",
+     "published": "2026-05-14T08:00:45Z"
+    },
+    {
+     "id": "RVmKKp5Qbuk",
+     "title": "Vì Sao Người Sống Hạnh Phúc Đều Giữ 5 Giới Này",
+     "published": "2026-05-13T08:00:20Z"
+    },
+    {
+     "id": "wG93KYL_Iuc",
+     "title": "Phật Giáo và Hạnh Phúc Gia Đình | Cư sĩ Minh Vân",
+     "published": "2026-05-11T08:01:05Z"
+    },
+    {
+     "id": "HBq5GayqVrc",
+     "title": "Chết đi về đâu - Những điều Phật giáo khám phá",
+     "published": "2026-05-10T08:00:27Z"
+    },
+    {
+     "id": "yxizBql3SZ0",
+     "title": "Phật Giáo và AI: Liệu máy tính có thể thiền định?",
+     "published": "2026-05-09T08:01:05Z"
+    },
+    {
+     "id": "lK_YuPIeC84",
+     "title": "Kể chuyện đêm khuya | Hãy Tỉnh Thức Trước Khi Quá Muộn",
+     "published": "2026-05-05T17:15:15Z"
+    }
+   ]
+  },
+  "PLKLxi3_lGQCqKftxB9V85YV1tDUdmNMhX": {
+   "id": "PLKLxi3_lGQCqKftxB9V85YV1tDUdmNMhX",
+   "title": "Thích Từ Thông giảng Kinh Như Lai Viên Giác",
+   "description": "",
+   "thumbnail": "https://i.ytimg.com/vi/v7J_ELqXvks/hqdefault.jpg",
+   "count": 19,
+   "url": "https://www.youtube.com/playlist?list=PLKLxi3_lGQCqKftxB9V85YV1tDUdmNMhX",
+   "videos": [
+    {
+     "id": "v7J_ELqXvks",
+     "title": "H.T Thích Từ Thông - Như Lai Viên Giác - Kỳ 01",
+     "published": "2016-08-21T09:17:36Z"
+    },
+    {
+     "id": "-z41a7dYE6I",
+     "title": "H.T Thích Từ Thông - Như Lai Viên Giác - Kỳ 02",
+     "published": "2016-08-21T09:18:12Z"
+    },
+    {
+     "id": "mLb2xD0kLcM",
+     "title": "H.T Thích Từ Thông - Như Lai Viên Giác - Kỳ 03",
+     "published": "2016-08-21T09:18:47Z"
+    },
+    {
+     "id": "g2G6erAZXhM",
+     "title": "H.T Thích Từ Thông - Như Lai Viên Giác - Kỳ 04",
+     "published": "2016-08-21T09:19:22Z"
+    },
+    {
+     "id": "Stc1xtm4vqY",
+     "title": "H.T Thích Từ Thông - Như Lai Viên Giác - Kỳ 05",
+     "published": "2016-08-21T09:20:04Z"
+    },
+    {
+     "id": "kEaazh-pK14",
+     "title": "H.T Thích Từ Thông - Như Lai Viên Giác - Kỳ 06",
+     "published": "2016-08-21T09:20:40Z"
+    },
+    {
+     "id": "pHZttISQQ1M",
+     "title": "H.T Thích Từ Thông - Như Lai Viên Giác - Kỳ 07",
+     "published": "2016-08-21T09:31:11Z"
+    },
+    {
+     "id": "FEKoRPEccUY",
+     "title": "H.T Thích Từ Thông - Như Lai Viên Giác - Kỳ 08",
+     "published": "2016-08-21T09:32:04Z"
+    },
+    {
+     "id": "hfS5UaOQajw",
+     "title": "H.T Thích Từ Thông - Như Lai Viên Giác - Kỳ 09",
+     "published": "2016-08-21T09:32:32Z"
+    },
+    {
+     "id": "i2CFIln4GT8",
+     "title": "H.T Thích Từ Thông - Như Lai Viên Giác - Kỳ 10",
+     "published": "2016-08-21T09:33:01Z"
+    },
+    {
+     "id": "_5xhre-fI0Q",
+     "title": "H.T Thích Từ Thông - Như Lai Viên Giác - Kỳ 11",
+     "published": "2016-08-21T09:33:32Z"
+    },
+    {
+     "id": "-ZdzG1FC58s",
+     "title": "H.T Thích Từ Thông - Như Lai Viên Giác - Kỳ 12",
+     "published": "2016-08-21T09:34:18Z"
+    },
+    {
+     "id": "IP1208DtSCY",
+     "title": "H.T Thích Từ Thông - Như Lai Viên Giác - Kỳ 13",
+     "published": "2016-08-21T09:35:08Z"
+    },
+    {
+     "id": "MRoD1WMtfaU",
+     "title": "H.T Thích Từ Thông - Như Lai Viên Giác - Kỳ 14",
+     "published": "2016-08-21T09:35:53Z"
+    },
+    {
+     "id": "cnqgpg-QD_M",
+     "title": "H.T Thích Từ Thông - Như Lai Viên Giác - Kỳ 15",
+     "published": "2016-08-21T09:36:21Z"
+    },
+    {
+     "id": "dG2_MIcf0tU",
+     "title": "H.T Thích Từ Thông - Như Lai Viên Giác - Kỳ 16",
+     "published": "2016-08-21T09:36:50Z"
+    },
+    {
+     "id": "-Zbbcd-3UsU",
+     "title": "H.T Thích Từ Thông - Như Lai Viên Giác - Kỳ 17",
+     "published": "2016-08-21T09:37:48Z"
+    },
+    {
+     "id": "pMfaKz-ie7c",
+     "title": "H.T Thích Từ Thông - Như Lai Viên Giác - Kỳ 18",
+     "published": "2016-08-21T09:38:18Z"
+    },
+    {
+     "id": "JCi6ZM35oxk",
+     "title": "H.T Thích Từ Thông - Như Lai Viên Giác - Kỳ 19",
+     "published": "2016-08-21T09:38:48Z"
+    }
+   ]
+  },
+  "PLKLxi3_lGQCoF_ucvFw5owJj2EsUYXJRM": {
+   "id": "PLKLxi3_lGQCoF_ucvFw5owJj2EsUYXJRM",
+   "title": "Như Lai Viên Giác - Thích Từ Thông",
+   "description": "",
+   "thumbnail": "https://i.ytimg.com/vi/F_Er4CF8Ow8/hqdefault.jpg",
+   "count": 4,
+   "url": "https://www.youtube.com/playlist?list=PLKLxi3_lGQCoF_ucvFw5owJj2EsUYXJRM",
+   "videos": [
+    {
+     "id": "F_Er4CF8Ow8",
+     "title": "Như Lai Viên Giác Kinh - Trực chỉ đề cương (Phần 1/3) - HT Thích Từ Thông",
+     "published": "2018-04-25T09:05:51Z"
+    },
+    {
+     "id": "tW6T1DfMles",
+     "title": "Như Lai Viên Giác Kinh - Trực chỉ đề cương (Phần 2/3) - HT Thích Từ Thông",
+     "published": "2018-04-25T12:18:16Z"
+    },
+    {
+     "id": "225fPpfyFJg",
+     "title": "Như Lai Viên Giác Kinh - Trực chỉ đề cương (Phần 3/3) - HT Thích Từ Thông",
+     "published": "2018-04-25T12:18:17Z"
+    },
+    {
+     "id": "v7J_ELqXvks",
+     "title": "H.T Thích Từ Thông - Như Lai Viên Giác - Kỳ 01",
+     "published": "2016-08-21T09:17:36Z"
+    }
+   ]
+  },
+  "PLKLxi3_lGQCoAV8k5ZUldaaxmTokXqw9d": {
+   "id": "PLKLxi3_lGQCoAV8k5ZUldaaxmTokXqw9d",
+   "title": "Kinh Kim Cang - Thầy Tuệ Sỹ",
+   "description": "",
+   "thumbnail": "https://i.ytimg.com/vi/9A_YlDyXZuo/hqdefault.jpg",
+   "count": 62,
+   "url": "https://www.youtube.com/playlist?list=PLKLxi3_lGQCoAV8k5ZUldaaxmTokXqw9d",
+   "videos": [
+    {
+     "id": "9A_YlDyXZuo",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 1) | 05-25-08",
+     "published": "2021-07-28T16:04:20Z"
+    },
+    {
+     "id": "Nv7rfzDztGI",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 02)",
+     "published": "2021-07-28T16:03:45Z"
+    },
+    {
+     "id": "ycUqk6HOiyo",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 3)",
+     "published": "2021-07-28T16:02:22Z"
+    },
+    {
+     "id": "aEMG7WENcZk",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 4)",
+     "published": "2021-07-28T16:03:09Z"
+    },
+    {
+     "id": "8lB2vJ3I8ZM",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 5)",
+     "published": "2021-07-28T16:00:12Z"
+    },
+    {
+     "id": "f4ruorc9Mp8",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 6)",
+     "published": "2021-07-28T16:04:55Z"
+    },
+    {
+     "id": "fLbiyXDCMRE",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 7)",
+     "published": "2021-07-28T16:01:26Z"
+    },
+    {
+     "id": "hyKi2gagycA",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 8)",
+     "published": "2021-07-28T15:58:19Z"
+    },
+    {
+     "id": "KGWl_C8G-uk",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 9)",
+     "published": "2021-07-28T15:56:57Z"
+    },
+    {
+     "id": "Xm0nXXoe7F0",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 10)",
+     "published": "2021-07-28T15:59:21Z"
+    },
+    {
+     "id": "ViW-xkcxoxM",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 11)",
+     "published": "2021-08-16T12:33:18Z"
+    },
+    {
+     "id": "m8PrzpuDsE4",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 12)",
+     "published": "2021-08-16T12:34:06Z"
+    },
+    {
+     "id": "zUbcm5S-y0M",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 13)",
+     "published": "2024-01-06T00:30:10Z"
+    },
+    {
+     "id": "sg1pGJzf3XU",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 14)",
+     "published": "2021-08-19T07:31:48Z"
+    },
+    {
+     "id": "uFUFyPlUkro",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 15)",
+     "published": "2021-08-19T07:31:18Z"
+    },
+    {
+     "id": "f5UPZw6tnRE",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 16) | 10-05-08",
+     "published": "2021-08-19T07:30:43Z"
+    },
+    {
+     "id": "bdSQ91x4j6o",
+     "title": "Giảng KINH KIM CANG, thầy Tuệ Sỹ, buổi 17 (Phụ đề Việt ngữ)",
+     "published": "2025-02-27T09:40:30Z"
+    },
+    {
+     "id": "XSxJwiC9St8",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 18)",
+     "published": "2021-08-19T07:30:05Z"
+    },
+    {
+     "id": "W47_O3Mk-TM",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 19)",
+     "published": "2021-08-19T07:29:25Z"
+    },
+    {
+     "id": "BwGUMtaCpvY",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 20)",
+     "published": "2021-08-19T07:28:25Z"
+    },
+    {
+     "id": "dNN7pcMD-qI",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 21)",
+     "published": "2021-08-19T07:27:40Z"
+    },
+    {
+     "id": "-28tiATBU4o",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 22)",
+     "published": "2021-08-19T07:27:03Z"
+    },
+    {
+     "id": "DGeiULBNvko",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 23)",
+     "published": "2026-01-06T10:22:09Z"
+    },
+    {
+     "id": "-gol2_P6md8",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 24)",
+     "published": "2026-01-06T10:26:19Z"
+    },
+    {
+     "id": "At9s4fH_2xE",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 25)",
+     "published": "2021-08-19T07:26:20Z"
+    },
+    {
+     "id": "PaSziy8LljU",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 26)",
+     "published": "2023-02-20T13:36:36Z"
+    },
+    {
+     "id": "SIX6yOJhxGI",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 27)",
+     "published": "2021-08-19T07:25:39Z"
+    },
+    {
+     "id": "_7ZWrxyFQgE",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 28)",
+     "published": "2021-08-19T07:24:52Z"
+    },
+    {
+     "id": "3xMg7jwExJw",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 29)",
+     "published": "2021-08-16T12:32:00Z"
+    },
+    {
+     "id": "Xrmtp3qlnyI",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 30)",
+     "published": "2021-08-16T12:32:39Z"
+    },
+    {
+     "id": "EQiGl527bZw",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 31)",
+     "published": "2026-01-06T10:31:13Z"
+    },
+    {
+     "id": "kBW0HKZj5wA",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 32)",
+     "published": "2021-08-16T12:31:21Z"
+    },
+    {
+     "id": "on0Z-BhGwOA",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 33)",
+     "published": "2021-08-16T12:30:28Z"
+    },
+    {
+     "id": "IjX70AC07rU",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 34)",
+     "published": "2024-10-08T12:46:57Z"
+    },
+    {
+     "id": "hDV5QkPdAoU",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 35)",
+     "published": "2026-01-06T10:45:48Z"
+    },
+    {
+     "id": "jLhK9PGiCq0",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 36)",
+     "published": "2026-01-06T10:44:52Z"
+    },
+    {
+     "id": "xjgo3i1YIz8",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 37)",
+     "published": "2026-01-06T10:43:25Z"
+    },
+    {
+     "id": "HrumbCvjX5c",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 38)",
+     "published": "2026-01-06T10:46:56Z"
+    },
+    {
+     "id": "ES1QxyhkGs8",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 39)",
+     "published": "2026-01-06T10:47:35Z"
+    },
+    {
+     "id": "N_XTRfVhuT8",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 40)",
+     "published": "2026-01-06T10:48:19Z"
+    },
+    {
+     "id": "nXyjGtCXRDA",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 41)",
+     "published": "2026-01-06T10:49:05Z"
+    },
+    {
+     "id": "9fdeydh8Y4M",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 42)",
+     "published": "2026-01-06T10:51:30Z"
+    },
+    {
+     "id": "-JNXbAUSWPs",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 43)",
+     "published": "2026-01-06T21:43:57Z"
+    },
+    {
+     "id": "AKtEuLoNEfg",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 44)",
+     "published": "2026-01-06T21:43:29Z"
+    },
+    {
+     "id": "D5c5YodYEuI",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 45)",
+     "published": "2026-01-06T21:43:08Z"
+    },
+    {
+     "id": "7oQXZRvzyms",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 46)",
+     "published": "2026-01-06T21:42:41Z"
+    },
+    {
+     "id": "0IueuL0sCwk",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 47)",
+     "published": "2026-01-06T21:42:15Z"
+    },
+    {
+     "id": "iWr8V247XuM",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 48)",
+     "published": "2026-01-06T21:41:41Z"
+    },
+    {
+     "id": "-21CdFITzqc",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 49)",
+     "published": "2026-01-06T21:41:01Z"
+    },
+    {
+     "id": "lM8uiA-3MqY",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 50)",
+     "published": "2026-01-06T21:40:45Z"
+    },
+    {
+     "id": "xTV0oBoG6Yk",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 51)",
+     "published": "2026-01-06T21:40:24Z"
+    },
+    {
+     "id": "7fA1-xyi2j8",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 52)",
+     "published": "2026-01-06T21:34:15Z"
+    },
+    {
+     "id": "rkpPMfmM8aA",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 53)",
+     "published": "2026-01-08T04:35:12Z"
+    },
+    {
+     "id": "r2K-ZyFXiTU",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 54)",
+     "published": "2026-01-08T04:35:02Z"
+    },
+    {
+     "id": "qGsNJWhFbiI",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 55)",
+     "published": "2026-01-08T04:34:53Z"
+    },
+    {
+     "id": "xbZyrrM74xo",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 56)",
+     "published": "2026-01-08T04:34:43Z"
+    },
+    {
+     "id": "hioGYBs2ylo",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 57)",
+     "published": "2026-01-08T04:35:42Z"
+    },
+    {
+     "id": "XymlPjDSDLs",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 58)",
+     "published": "2026-01-08T04:34:35Z"
+    },
+    {
+     "id": "UV9zFuKEdpQ",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 59)",
+     "published": "2026-01-08T04:34:24Z"
+    },
+    {
+     "id": "u0NM5ODlLeQ",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 60)",
+     "published": "2026-01-08T04:34:15Z"
+    },
+    {
+     "id": "Np8QG37zyoY",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 61)",
+     "published": "2026-01-08T04:34:02Z"
+    },
+    {
+     "id": "O9hXMWZ1BRY",
+     "title": "Kinh Kim Cang giảng giải - Thầy Thích Tuệ Sỹ (Buổi 62)",
+     "published": "2026-01-08T04:33:44Z"
+    }
+   ]
+  },
+  "PLKLxi3_lGQCqLPqtZNaoariDIOxhVlcPs": {
+   "id": "PLKLxi3_lGQCqLPqtZNaoariDIOxhVlcPs",
+   "title": "Duy Ma Cật - Thầy Tuệ Sỹ",
+   "description": "",
+   "thumbnail": "https://i.ytimg.com/vi/QiTUOw_f7e4/hqdefault.jpg",
+   "count": 6,
+   "url": "https://www.youtube.com/playlist?list=PLKLxi3_lGQCqLPqtZNaoariDIOxhVlcPs",
+   "videos": [
+    {
+     "id": "QiTUOw_f7e4",
+     "title": "Tuệ Sỹ - Giảng kinh Duy Ma Cật - Phần 1",
+     "published": "2021-07-28T14:06:15Z"
+    },
+    {
+     "id": "mfsH_bLI7ws",
+     "title": "Tuệ Sỹ - Giảng kinh Duy Ma Cật - Phần 2",
+     "published": "2021-07-28T14:09:12Z"
+    },
+    {
+     "id": "veRbN2sZiks",
+     "title": "Tuệ Sỹ  - Giảng kinh Duy Ma Cật - Phần 3",
+     "published": "2021-07-28T14:17:07Z"
+    },
+    {
+     "id": "-KLkwCjMFKY",
+     "title": "Tuệ Sỹ - Giảng kinh Duy Ma Cật - Phần 4",
+     "published": "2021-07-28T14:07:47Z"
+    },
+    {
+     "id": "-5dzgPDF6GU",
+     "title": "Tuệ Sỹ - Giảng kinh Duy Ma Cật - Phần 5",
+     "published": "2021-07-28T14:43:42Z"
+    },
+    {
+     "id": "El6cZG2uOTM",
+     "title": "Tuệ Sỹ - Giảng kinh Duy Ma Cật - Phần 6",
+     "published": "2021-07-28T14:10:14Z"
+    }
+   ]
+  },
+  "PLKLxi3_lGQCqigAvDUyKp5a3JYAeAfuFD": {
+   "id": "PLKLxi3_lGQCqigAvDUyKp5a3JYAeAfuFD",
+   "title": "Kinh Ưu Bà Tắc - Bồ Tát Giới",
+   "description": "",
+   "thumbnail": "https://i.ytimg.com/vi/alMfMKGyuUc/hqdefault.jpg",
+   "count": 10,
+   "url": "https://www.youtube.com/playlist?list=PLKLxi3_lGQCqigAvDUyKp5a3JYAeAfuFD",
+   "videos": [
+    {
+     "id": "alMfMKGyuUc",
+     "title": "GIỚI BỒ TÁT của Phật Tử tại gia 01, HT.LS.THÍCH MINH THÔNG",
+     "published": "2018-08-21T15:28:04Z"
+    },
+    {
+     "id": "FQkWAPXPJyY",
+     "title": "GIỚI BỒ TÁT của Phật Tử tại gia 02, HT.LS.THÍCH MINH THÔNG",
+     "published": "2018-08-21T16:21:15Z"
+    },
+    {
+     "id": "XMdcQVbi82A",
+     "title": "GIỚI BỒ TÁT của Phật Tử tại gia 03, HT.LS.THÍCH MINH THÔNG",
+     "published": "2018-08-22T14:35:54Z"
+    },
+    {
+     "id": "KS_8Wdj2sXA",
+     "title": "GIỚI BỒ TÁT của Phật Tử tại gia 05, HT.LS.THÍCH MINH THÔNG",
+     "published": "2018-08-23T13:59:12Z"
+    },
+    {
+     "id": "dCpJ2zo5TgM",
+     "title": "GIỚI BỒ TÁT của Phật Tử tại gia 06, HT.LS.THÍCH MINH THÔNG",
+     "published": "2018-08-23T16:22:50Z"
+    },
+    {
+     "id": "ppWvfPIgT8M",
+     "title": "GIỚI BỒ TÁT của Phật Tử tại gia 07, HT.LS.THÍCH MINH THÔNG",
+     "published": "2018-08-26T12:50:35Z"
+    },
+    {
+     "id": "aoVQdEYN1eM",
+     "title": "GIỚI BỒ TÁT của Phật Tử tại gia 08, HT.LS.THÍCH MINH THÔNG",
+     "published": "2018-08-26T17:51:48Z"
+    },
+    {
+     "id": "Q0v1g6c16yk",
+     "title": "GIỚI BỒ TÁT của Phật Tử tại gia 09, HT.LS.THÍCH MINH THÔNG",
+     "published": "2018-08-28T12:52:28Z"
+    },
+    {
+     "id": "iEqloYVBHz8",
+     "title": "GIỚI BỒ TÁT của Phật Tử tại gia 10, HT.LS.THÍCH MINH THÔNG",
+     "published": "2018-08-28T12:55:29Z"
+    },
+    {
+     "id": "Xc-vPVSJN2w",
+     "title": "GIỚI BỒ TÁT của Phật Tử tại gia 11, HT.LS.THÍCH MINH THÔNG",
+     "published": "2018-08-28T14:09:50Z"
+    }
+   ]
+  },
+  "PLKLxi3_lGQCriOwKbzJnSGCVZm-Mduei4": {
+   "id": "PLKLxi3_lGQCriOwKbzJnSGCVZm-Mduei4",
+   "title": "Kinh Hoa Nghiêm - Thích Tuệ Sỹ",
+   "description": "",
+   "thumbnail": "https://i.ytimg.com/vi/bgRWKHdJKsI/hqdefault.jpg",
+   "count": 4,
+   "url": "https://www.youtube.com/playlist?list=PLKLxi3_lGQCriOwKbzJnSGCVZm-Mduei4",
+   "videos": [
+    {
+     "id": "bgRWKHdJKsI",
+     "title": "Giảng kinh Hoa Nghiêm - Thầy Tuệ Sỹ - Bài 01 (20.5.2020)",
+     "published": "2025-03-19T12:46:09Z"
+    },
+    {
+     "id": "tGm3aBsczkg",
+     "title": "HT. Tuệ Sỹ giảng kinh Hoa Nghiêm Bài 2",
+     "published": "2023-12-08T02:03:51Z"
+    },
+    {
+     "id": "xUdXEBtMgQE",
+     "title": "Giảng kinh Hoa Nghiêm - Thầy Tuệ Sỹ - Bài 03 (17.6.2020)",
+     "published": "2025-03-17T16:47:57Z"
+    },
+    {
+     "id": "nXYeo_leySI",
+     "title": "Giảng kinh Hoa Nghiêm - Thầy Tuệ Sỹ - Bài 04 (24.6.2020)",
+     "published": "2025-03-20T13:22:59Z"
+    }
+   ]
+  },
+  "PLKLxi3_lGQCpfc8vuyPHeH4TWfoXOff1P": {
+   "id": "PLKLxi3_lGQCpfc8vuyPHeH4TWfoXOff1P",
+   "title": "Học Phật với âm nhạc cùng cư sĩ Minh Vân",
+   "description": "Học Phật với âm nhạc cùng cư sĩ Minh Vân",
+   "thumbnail": "https://i.ytimg.com/vi/C764zoT7pjQ/hqdefault.jpg",
+   "count": 3,
+   "url": "https://www.youtube.com/playlist?list=PLKLxi3_lGQCpfc8vuyPHeH4TWfoXOff1P",
+   "videos": [
+    {
+     "id": "C764zoT7pjQ",
+     "title": "[MUSIC] 🎼Người Không Oán Trách - Kinh Pháp Cú 🙏",
+     "published": "2025-08-04T12:00:06Z"
+    },
+    {
+     "id": "pQodFjJSn6k",
+     "title": "[Music] Tâm Ý Dẫn Đầu",
+     "published": "2025-08-03T12:47:57Z"
+    },
+    {
+     "id": "rLUp35LD7B0",
+     "title": "[MUSIC] 🎼 Tâm ý dẫn đầu - Kinh Pháp Cú 🙏",
+     "published": "2025-08-03T06:26:19Z"
+    }
+   ]
+  },
+  "PLKLxi3_lGQCrcaZtOKsjeCwKE2p1fTnDc": {
+   "id": "PLKLxi3_lGQCrcaZtOKsjeCwKE2p1fTnDc",
+   "title": "Playlist Sư Toại Khanh",
+   "description": "",
+   "thumbnail": "https://i.ytimg.com/vi/R1jFoLHuK8k/hqdefault.jpg",
+   "count": 9,
+   "url": "https://www.youtube.com/playlist?list=PLKLxi3_lGQCrcaZtOKsjeCwKE2p1fTnDc",
+   "videos": [
+    {
+     "id": "R1jFoLHuK8k",
+     "title": "Bài giảng được CHỜ ĐỢI NHẤT - Sư Toại Khanh (28.11.2023)",
+     "published": "2023-11-28T05:26:27Z"
+    },
+    {
+     "id": "OTKFj0Gc_8A",
+     "title": "Vấn Đáp Cuối Cùng tại Việt Nam - 30.10.2023 - Sư Toại Khanh ( SIÊU HAY)",
+     "published": "2023-10-30T04:56:01Z"
+    },
+    {
+     "id": "LRSr_cIBTtc",
+     "title": "Bài pháp SIÊU HAY tại Việt Nam - Sư Toại Khanh (28.10.2023)",
+     "published": "2023-10-28T03:36:01Z"
+    },
+    {
+     "id": "8K3SClmogls",
+     "title": "Bài pháp : Trẻ và Chay (Quá hay)  -  Sư Toại Khanh",
+     "published": "2023-10-24T03:09:07Z"
+    },
+    {
+     "id": "qoQXS7WSiQI",
+     "title": "Hỏi Gì Đáp Nấy [Mới Nhất 23.10.2023] - Sư Toại Khanh tại Việt Nam (SIÊU HAY)",
+     "published": "2023-10-23T03:25:45Z"
+    },
+    {
+     "id": "MXgz2CUUMKg",
+     "title": "Bài mới nhất 12/10/2023  I  SƯ TOẠI KHANH  (mới nhất tại Việt Nam) Siêu Hay",
+     "published": "2023-10-13T02:41:07Z"
+    },
+    {
+     "id": "NWTCycr73JM",
+     "title": "Sư Toại Khanh bài giảng SIÊU HAY tại Việt Nam 10.10.2023 (Siêu Hot)",
+     "published": "2023-10-10T04:02:06Z"
+    },
+    {
+     "id": "j-sycbxK6LI",
+     "title": "Tại sao Sư Toại Khanh bị NGOẠI ĐẠO PHÁ khi về Việt Nam giảng Pháp (09.10.2023)",
+     "published": "2023-10-09T02:00:13Z"
+    },
+    {
+     "id": "3SHN-gJN4yw",
+     "title": "Bài giảng mới nhất TẠI VIỆT NAM 07.10.2023 - Sư Toại Khanh (Giác Nguyên)",
+     "published": "2023-10-07T11:30:02Z"
+    }
+   ]
+  },
+  "PLKLxi3_lGQCp0FnP5sXmviMRWhZMKH3Ha": {
+   "id": "PLKLxi3_lGQCp0FnP5sXmviMRWhZMKH3Ha",
+   "title": "Playlist Sư Bửu Chánh",
+   "description": "",
+   "thumbnail": "https://i.ytimg.com/vi/wDfwNrlhjnQ/hqdefault.jpg",
+   "count": 38,
+   "url": "https://www.youtube.com/playlist?list=PLKLxi3_lGQCp0FnP5sXmviMRWhZMKH3Ha",
+   "videos": [
+    {
+     "id": "wDfwNrlhjnQ",
+     "title": "Không phải tiền, không phải danh vọng - Đây là điều người sắp C.H.Ế.T quan tâm nhất - HT. Bửu Chánh",
+     "published": "2025-07-29T01:16:51Z"
+    },
+    {
+     "id": "J6nYBw5Z5mc",
+     "title": "Tập nhìn người bằng ánh mắt dễ thương - Sư Bửu Chánh (Trường Hạ Long Vân)",
+     "published": "2025-07-24T02:03:23Z"
+    },
+    {
+     "id": "uCCqv1wSChw",
+     "title": "Cách thực hành chánh niệm - HT. Bửu Chánh (Giảng tại Pháp Viện Minh Đăng Quang)",
+     "published": "2025-07-20T01:01:01Z"
+    },
+    {
+     "id": "IlZj1hyEW98",
+     "title": "Biết rõ việc mình đang làm - HT. Bửu Cánh",
+     "published": "2025-07-19T01:30:27Z"
+    },
+    {
+     "id": "ZAs5vyFgLsA",
+     "title": "Giận ai đó là rước khổ về mình - Sư Bửu Chánh (hay quá 16.07.2025)",
+     "published": "2025-07-16T05:26:45Z"
+    },
+    {
+     "id": "GkoBqTlq34M",
+     "title": "Tu trong mọi hoàn cảnh - HT. Bửu Chánh (quá hay 15.07.2025)",
+     "published": "2025-07-15T11:00:12Z"
+    },
+    {
+     "id": "zpxqErtQoxk",
+     "title": "Làm sao thay đổi được NGIỆP BÁO và NHÂN QUẢ - HT. Bửu Chánh",
+     "published": "2025-07-12T06:24:37Z"
+    },
+    {
+     "id": "yBaVxhUmyAA",
+     "title": "Pháp thoại 08.07.2025 - HT. Bửu Chánh (Trường hạ Chùa Long Vân, Đồng Nai)",
+     "published": "2025-07-08T02:37:45Z"
+    },
+    {
+     "id": "KV6Zi0onf7k",
+     "title": "Cuộc sống của mỗi người là do nghiệp tạo thành - HT. Bửu Chánh (New 28.06.2025)",
+     "published": "2025-06-28T11:30:15Z"
+    },
+    {
+     "id": "-IOXvN20adw",
+     "title": "Người có phước mới có mặt ngày hôm nay - HT. Bửu Chánh",
+     "published": "2025-06-25T11:30:02Z"
+    },
+    {
+     "id": "pU-osjE1ImM",
+     "title": "Cuộc đời mình là do mình quyết định - HT. Bửu Chánh (quá hay 17.06.2025)",
+     "published": "2025-06-17T11:30:48Z"
+    },
+    {
+     "id": "sCbp-VoN0yE",
+     "title": "Giải thoát mọi sự phiền não - HT. Thích Bửu Chánh (chùa Tịnh Thất Kim Cang - Tp. Biên Hòa)",
+     "published": "2025-06-10T02:00:50Z"
+    },
+    {
+     "id": "R9wwhigMEMQ",
+     "title": "Im lặng chính là bài học ngàn vàng - Ht. Bửu Chánh (31.05.2025)",
+     "published": "2025-05-31T12:43:25Z"
+    },
+    {
+     "id": "wF8SmO5TWeE",
+     "title": "Người dân Bhutan nghĩ về CÁI CHẾT để sống hạnh phúc ? HT. Bửu Chánh",
+     "published": "2025-05-29T03:21:30Z"
+    },
+    {
+     "id": "jkjPsJ6_Yuk",
+     "title": "Lời Khen Chê Trong Cuộc Sống - HT. Bửu Chánh (27.05.2025)",
+     "published": "2025-05-27T02:18:28Z"
+    },
+    {
+     "id": "DHcUehzUoAU",
+     "title": "Sự khác nhau giữa phiền não và khổ đau - Sư Bửu Chánh",
+     "published": "2025-05-24T02:24:46Z"
+    },
+    {
+     "id": "eY9xO5k5Q30",
+     "title": "Dành quá nhiều thời gian để kiếm sống... nhưng... dành quá ít thời gian để sống - HT. Bửu Chánh",
+     "published": "2025-05-22T02:03:23Z"
+    },
+    {
+     "id": "yZUSag8TiXE",
+     "title": "Vì sao Bhutan đánh giá giàu có bằng hạnh phúc ? Đáng suy ngẫm - HT. Bửu Chánh",
+     "published": "2025-05-18T03:44:36Z"
+    },
+    {
+     "id": "G-s2l2uiu5c",
+     "title": "Mỗi người đều có hoàn cảnh riêng - Sư Bửu Chánh (rất hay)",
+     "published": "2025-05-12T01:56:45Z"
+    },
+    {
+     "id": "YN7OiC56t9M",
+     "title": "Tập sống đời đơn giản - HT. Thích Bửu Chánh",
+     "published": "2025-05-11T02:00:38Z"
+    },
+    {
+     "id": "5MpuLuX97p4",
+     "title": "Tại sao cần phải tu tâm - HT. Thích Bửu Chánh",
+     "published": "2025-04-21T05:38:52Z"
+    },
+    {
+     "id": "jxdupolt6p8",
+     "title": "Giải đáp thắc mắc RẤT THỰC TẾ - HT. Thích Bửu Chánh (quá hay)",
+     "published": "2025-04-19T01:27:51Z"
+    },
+    {
+     "id": "mgYPYdjEfS4",
+     "title": "Cái bẫy của cơn giận - HT. Thích Bửu Chánh",
+     "published": "2025-04-14T02:00:29Z"
+    },
+    {
+     "id": "GYG48XltI4A",
+     "title": "Biết Không Thật Liền Dứt Khổ Đau - Sư Bửu Chánh (hay quá)",
+     "published": "2025-04-13T01:15:19Z"
+    },
+    {
+     "id": "t5HK_lQhfqI",
+     "title": "Có 2 thứ PHẢI SỚM THAY ĐỔI - Sư Bửu Chánh (Quá hay)",
+     "published": "2025-04-10T01:45:04Z"
+    },
+    {
+     "id": "MWh44hWvaNU",
+     "title": "Thời gian không bờ, đời người không bến - Sư Bửu Chánh",
+     "published": "2025-04-07T11:30:13Z"
+    },
+    {
+     "id": "v5ZbY0k3xeI",
+     "title": "Thời thế đổi thay, muốn sống sót phải chuyển mình - Sư Bửu Chánh",
+     "published": "2025-04-05T01:55:50Z"
+    },
+    {
+     "id": "AdrNeDziv8M",
+     "title": "Hiểu đúng về Hạnh Tu Đầu Đà - HT. Thích Bửu Chánh (rất sâu sắc)",
+     "published": "2025-04-03T11:30:08Z"
+    },
+    {
+     "id": "kPGmSBOyOuE",
+     "title": "Nỗi Đau Động Đất Myanmar - HT. Thích Bửu Chánh (01.04.2025)",
+     "published": "2025-04-01T11:04:05Z"
+    },
+    {
+     "id": "kDC99v1TFJE",
+     "title": "Núi Chứa Chan \"Gia Lào\" - Những điều bất ngờ sắp tới - HT. Thích Bửu Chánh",
+     "published": "2025-03-31T11:17:12Z"
+    },
+    {
+     "id": "zTNlqf05vSo",
+     "title": "Lựa chọn quan trọng của cuộc đời -HT. Thích Bửu Chánh (quá hay)",
+     "published": "2025-03-29T03:31:16Z"
+    },
+    {
+     "id": "XK0ul0J2azs",
+     "title": "Càng nói nhiều thì càng dễ Phiền Não - Sư Bửu Chánh (26.03.2025)",
+     "published": "2025-03-26T02:20:26Z"
+    },
+    {
+     "id": "__e3hjTNhFI",
+     "title": "Tu Tâm Để Bớt Nghiệp - HT. Thích Bửu Chánh (rất sâu sắc)",
+     "published": "2025-03-24T03:30:38Z"
+    },
+    {
+     "id": "NBVPfBCEzSw",
+     "title": "Tu Hạnh Đầu Đà đúng nghĩa  I  Sư Bửu Chánh (22.03.2025)",
+     "published": "2025-03-22T03:25:59Z"
+    },
+    {
+     "id": "5h-pMoOa_Co",
+     "title": "THIỀN như thế nào để có hiệu quả nhất ?  Sư Bửu Chánh",
+     "published": "2025-03-17T03:31:51Z"
+    },
+    {
+     "id": "dP3IrGWSRBw",
+     "title": "Tu 3 điều này cả đời an vui, hạnh phúc - HT.  Bửu Chánh (14.03.2025)",
+     "published": "2025-03-14T11:30:32Z"
+    },
+    {
+     "id": "NxBSS5KIEco",
+     "title": "PHÁP ĐẦU ĐÀ - Sư Bửu Chánh (Video hay 10.03.2025)",
+     "published": "2025-03-10T02:14:03Z"
+    },
+    {
+     "id": "BrHvBBsJmzE",
+     "title": "2 bài pháp Siêu Hay của HT. BỬU CHÁNH và TT. CHÁNH ĐỊNH (23.06.2022)",
+     "published": "2022-06-23T10:26:05Z"
+    }
+   ]
+  },
+  "PLKLxi3_lGQCqkOaGC_W_DFBMI9edXIYUQ": {
+   "id": "PLKLxi3_lGQCqkOaGC_W_DFBMI9edXIYUQ",
+   "title": "Kể chuyện Phật",
+   "description": "",
+   "thumbnail": "https://i.ytimg.com/vi/5pbwzYrWg6Y/hqdefault.jpg",
+   "count": 11,
+   "url": "https://www.youtube.com/playlist?list=PLKLxi3_lGQCqkOaGC_W_DFBMI9edXIYUQ",
+   "videos": [
+    {
+     "id": "5pbwzYrWg6Y",
+     "title": "Phước Nghiêm thất hứa gì với Thầy Minh Tuệ? Câu chuyện Lá Thất Hứa và những lời Phật dạy",
+     "published": "2025-02-22T13:15:33Z"
+    },
+    {
+     "id": "DpAxxpG0ZWU",
+     "title": "Luyến ái sinh sầu ưu: Thích Minh Tuệ | Cư sĩ Minh Vân kể chuyện Kinh Pháp Cú",
+     "published": "2025-02-22T01:30:06Z"
+    },
+    {
+     "id": "Tbbfe0B9afg",
+     "title": "Chiếc lá rơi từ vô minh: Bất ngờ lời phật dạy trong Kinh Lá Rừng | Cư sĩ Minh Vân",
+     "published": "2025-02-20T01:25:00Z"
+    },
+    {
+     "id": "AmUY_9bTrVY",
+     "title": "Thích Minh Tuệ: Chiếc lá rơi từ Vô Minh | Kinh Lá Rừng Phật Dạy Điều Gì?",
+     "published": "2025-02-19T13:58:06Z"
+    },
+    {
+     "id": "-xpfkBwLhsk",
+     "title": "Kinh lá rừng: Tương Ưng Bộ Hòa Thượng Minh Châu dịch | Cư sĩ Minh Vân đọc",
+     "published": "2025-02-19T11:02:51Z"
+    },
+    {
+     "id": "Gohpnbv2rvA",
+     "title": "Phật tử hỏi căng, thầy Minh Tuệ trả lời quá hay | Cư sĩ Minh Vân",
+     "published": "2025-02-18T13:10:51Z"
+    },
+    {
+     "id": "-jEv7z7961c",
+     "title": "Thích Minh Tuệ ngày 15/2/2025: Ăn lúa xong ta lại lên đường | Cư sĩ Minh Vân",
+     "published": "2025-02-15T06:31:50Z"
+    },
+    {
+     "id": "ACCouZNAfNA",
+     "title": "Thích Minh Tuệ kể chuyện Con Sói và Sư Tử: Tiết lộ lời Phật dạy trong kinh Nikaya | Cư sĩ Minh Vân",
+     "published": "2025-02-13T03:45:23Z"
+    },
+    {
+     "id": "DJ_DOabItTw",
+     "title": "Thích Minh Tuệ: Luyến ái sinh sầu ưu - Luyến ái sinh sợ hãi | Cư sĩ Minh Vân",
+     "published": "2025-02-12T06:48:09Z"
+    },
+    {
+     "id": "hU0rSO7GXN0",
+     "title": "Ăn Lúa Xong Ta Lại Lên Đường | Cư sĩ Minh Vân",
+     "published": "2025-02-10T11:45:06Z"
+    },
+    {
+     "id": "RrYfy6afIUQ",
+     "title": "Đức Phật kể chuyện con chó: Quả báo kẻ vô ơn | Cư sĩ Minh Vân",
+     "published": "2025-02-10T03:27:41Z"
+    }
+   ]
+  },
+  "thien-tai-tim-dao": {
+   "id": "thien-tai-tim-dao",
+   "virtual": true,
+   "title": "Thiện Tài Tìm Đạo (Kinh Hoa Nghiêm – Nhập Pháp Giới)",
+   "description": "Hành trình cầu đạo của đồng tử Thiện Tài qua các thiện tri thức, theo phẩm Nhập Pháp Giới kinh Hoa Nghiêm.",
+   "thumbnail": "https://i.ytimg.com/vi/tCubjIhFtME/hqdefault.jpg",
+   "count": 11,
+   "url": "https://www.youtube.com/watch?v=tCubjIhFtME",
+   "videos": [
+    {
+     "id": "tCubjIhFtME",
+     "title": "Hành Trình Vĩ Đại Bắt Đầu - Thiện Tài và Lời Gọi Của Phương Nam",
+     "published": "2026-05-12T14:00:06Z"
+    },
+    {
+     "id": "NmtQ_m8bK34",
+     "title": "Thiện Tài Tìm Đạo | Kỳ 02: Tỳ kheo Đức Vân và pháp môn Niệm Phật",
+     "published": "2026-05-13T14:00:37Z"
+    },
+    {
+     "id": "-lLpWz_l2dk",
+     "title": "Thiện Tài Tìm Đạo | Kỳ 03: Phổ Nhãn Pháp Môn",
+     "published": "2026-05-14T14:00:00Z"
+    },
+    {
+     "id": "hOw-UwSzc2E",
+     "title": "Thiện Tài Tìm Đạo | Kỳ 04: Vô Ngại Thệ Nguyện",
+     "published": "2026-05-15T14:01:05Z"
+    },
+    {
+     "id": "kYS8Vc7HVUM",
+     "title": "Thiện Tài Tìm Đạo | Kỳ 05: Luân Tự Trang Nghiêm",
+     "published": "2026-05-16T14:01:06Z"
+    },
+    {
+     "id": "lFfaYP0aTLE",
+     "title": "Thiện Tài Tìm Đạo | Kỳ 06: Vô Ngại Trang Nghiêm Giải Thoát",
+     "published": "2026-05-17T14:01:04Z"
+    },
+    {
+     "id": "i7-2aqvGNGI",
+     "title": "Thiện Tài Tìm Đạo | Kỳ 07: Công Đức Của Sự Tĩnh Lặng",
+     "published": "2026-05-18T14:01:04Z"
+    },
+    {
+     "id": "0Ap5rtKFetI",
+     "title": "Thiện Tài Tìm Đạo | Kỳ 08: Ly Cấu Vô Ngại Trang Nghiêm",
+     "published": "2026-05-19T14:00:00Z"
+    },
+    {
+     "id": "yMZ8a1UKRaU",
+     "title": "Thiện Tài Tìm Đạo | Kỳ 09: Vô Ngại Giải Thoát Pháp Môn",
+     "published": "2026-05-20T14:01:45Z"
+    },
+    {
+     "id": "m0g7_E_A55Y",
+     "title": "Thiện Tài Tìm Đạo | Kỳ 10: Vô Tận Luân",
+     "published": "2026-05-21T14:01:04Z"
+    },
+    {
+     "id": "A0RC000pBxY",
+     "title": "Thiện Tài Tìm Đạo | Kỳ 11: Thánh Trí Trang Nghiêm",
+     "published": "2026-05-22T14:00:23Z"
+    }
+   ]
+  }
+ }
+}

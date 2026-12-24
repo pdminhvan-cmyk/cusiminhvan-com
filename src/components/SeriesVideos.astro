@@ -1,0 +1,39 @@
+---
+// Khối "Video bài giảng" cho trang series: tra src/data/youtube.json theo key (đường dẫn trang, slug subcategory, hoặc slug bài).
+import yt from '../data/youtube.json';
+import Playlist from './Playlist.astro';
+import { site } from '../config';
+interface Props { keys?: string[]; slug?: string; heading?: string }
+const { keys = [], slug, heading = 'Video bài giảng' } = Astro.props;
+const E = yt.embeds as Record<string, string[]>;
+const P = yt.playlists as Record<string, any>;
+const ids = new Set<string>();
+for (const k of keys) (E[k] || []).forEach((i) => ids.add(i));
+if (slug) for (const [k, v] of Object.entries(E)) if (k.startsWith('post:') && new RegExp(k.slice(5)).test(slug)) v.forEach((i) => ids.add(i));
+const list = [...ids].map((i) => P[i]).filter(Boolean);
+const pageUrl = new URL(Astro.url.pathname, site.url).href;
+const jsonld = list.length ? {
+  '@context': 'https://schema.org', '@type': 'ItemList', name: `${heading} – ${list.map((p) => p.title).join(', ')}`.slice(0, 200), url: pageUrl,
+  itemListElement: list.flatMap((p) => p.videos.slice(0, 10)).slice(0, 20).map((v: any, i: number) => ({
+    '@type': 'ListItem', position: i + 1, item: {
+      '@type': 'VideoObject', name: v.title, description: v.title, uploadDate: v.published,
+      thumbnailUrl: `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`,
+      embedUrl: `https://www.youtube-nocookie.com/embed/${v.id}`, contentUrl: `https://www.youtube.com/watch?v=${v.id}`, inLanguage: 'vi' } })),
+} : null;
+---
+{list.length > 0 && (
+  <section class="series-videos" aria-label={heading}>
+    <h2 class="series-videos-h">🎬 {heading}</h2>
+    <div class={`series-videos-grid${list.length > 1 ? ' multi' : ''}`}>
+      {list.map((p) => <Playlist id={p.virtual ? undefined : p.id} videos={p.virtual ? p.videos.map((v: any) => v.id) : undefined} title={p.title} thumbnail={p.thumbnail} count={p.count} url={p.url} />)}
+    </div>
+    <p class="series-videos-more"><a href="/video/">Tất cả video theo chủ đề →</a></p>
+    <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />
+  </section>
+)}
+<style>
+  .series-videos { margin: 2rem 0; }
+  .series-videos-h { font-size: 1.25rem; margin-bottom: .4rem; }
+  .series-videos-grid.multi { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 0 1.2rem; }
+  .series-videos-more { text-align: right; font-size: .92rem; }
+</style>
