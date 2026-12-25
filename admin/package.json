@@ -1,0 +1,9 @@
+{
+  "name": "cusi-admin",
+  "private": true,
+  "type": "module",
+  "description": "Admin cusiminhvan.com — Cloudflare Worker, ghi qua GitHub API",
+  "scripts": {
+    "test": "node --test test/guards.test.mjs test/github.test.mjs test/access.test.mjs"
+  }
+}

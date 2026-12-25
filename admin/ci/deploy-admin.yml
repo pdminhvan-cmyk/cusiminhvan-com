@@ -1,0 +1,70 @@
+# COPY file này vào .github/workflows/deploy-admin.yml (qua giao diện web GitHub — token máy không có quyền workflow).
+# Deploy Worker cusi-admin (admin.cusiminhvan.com). KHÔNG đụng Pages project của site.
+# Secrets: CF_WORKERS_API_TOKEN (token Workers riêng, xem SETUP-OWNER.md), CLOUDFLARE_ACCOUNT_ID (dùng lại của site), ADMIN_GH_TOKEN
+# Variables: ACCESS_TEAM_DOMAIN (vd cusi.cloudflareaccess.com), ACCESS_AUD, ADMIN_EMAILS
+name: deploy-admin
+on:
+  push:
+    branches: [main]
+    paths: ['admin/**']
+  workflow_dispatch:
+concurrency:
+  group: cusi-admin-deploy
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  test-deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: admin
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Unit test (pubDate guard, SHA conflict, JWT Access)
+        run: npm test
+      - name: Kiem cau hinh
+        env:
+          T: ${{ vars.ACCESS_TEAM_DOMAIN }}
+          A: ${{ vars.ACCESS_AUD }}
+          M: ${{ vars.ADMIN_EMAILS }}
+          K: ${{ secrets.CF_WORKERS_API_TOKEN }}
+          G: ${{ secrets.ADMIN_GH_TOKEN }}
+        run: |
+          [ -n "$T" ] && [ -n "$A" ] && [ -n "$M" ] || { echo "::error::Thieu Variables ACCESS_TEAM_DOMAIN / ACCESS_AUD / ADMIN_EMAILS"; exit 1; }
+          [ -n "$K" ] && [ -n "$G" ] || { echo "::error::Thieu secret CF_WORKERS_API_TOKEN / ADMIN_GH_TOKEN"; exit 1; }
+      - name: Deploy Worker
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CF_WORKERS_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          workingDirectory: admin
+          command: >-
+            deploy
+            --var ACCESS_TEAM_DOMAIN:${{ vars.ACCESS_TEAM_DOMAIN }}
+            --var ACCESS_AUD:${{ vars.ACCESS_AUD }}
+            --var ADMIN_EMAILS:${{ vars.ADMIN_EMAILS }}
+      - name: Chuan bi secret Worker (file tam, xoa ngay sau)
+        env:
+          G: ${{ secrets.ADMIN_GH_TOKEN }}
+        run: node -e "require('fs').writeFileSync('/tmp/wsec.json', JSON.stringify({GITHUB_TOKEN: process.env.G}), {mode: 0o600})"
+      - name: Dat secret GITHUB_TOKEN cho Worker
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CF_WORKERS_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          workingDirectory: admin
+          command: secret bulk /tmp/wsec.json
+      - name: Xoa file secret
+        if: always()
+        run: rm -f /tmp/wsec.json
+      - name: Kiem song (chua dang nhap phai bi chan 302/403)
+        run: |
+          sleep 15
+          code=$(curl -s -o /dev/null -w '%{http_code}' https://admin.cusiminhvan.com/ || true)
+          echo "admin.cusiminhvan.com -> $code"
+          case "$code" in 302|403|401) echo "OK: duoc bao ve";; 200) echo "::error::Tra 200 khi chua dang nhap!"; exit 1;; *) echo "::warning::HTTP $code (DNS/cert co the dang tao)";; esac

@@ -1,0 +1,98 @@
+# COPY file này vào .github/workflows/ai-article.yml (qua giao diện web GitHub).
+# Job AI viết bài: gọi từ admin.cusiminhvan.com (workflow_dispatch) hoặc tay ở tab Actions.
+# Gemini viết -> lint kit corpus -> Claude soát/sửa -> lint lại -> gen-hero -> commit automation/queue (KHÔNG deploy).
+# Secrets: GEMINI_API_KEY, ANTHROPIC_API_KEY, CORPUS_TOKEN (đọc repo corpus private), [TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID]
+# Variables tuỳ chọn: GEMINI_MODEL (mặc định gemini-2.5-pro), CLAUDE_MODEL (mặc định claude-sonnet-4-5)
+name: ai-article
+run-name: "ai-article ${{ inputs.job_id }} ${{ inputs.slug }}"
+on:
+  workflow_dispatch:
+    inputs:
+      job_id: { description: 'Mã job (admin tự sinh)', required: false, default: 'tay' }
+      slug: { description: 'Slug bài (a-z0-9-)', required: true }
+      topic: { description: 'Chủ đề / tiêu đề mong muốn', required: true }
+      keyword: { description: 'Từ khoá chính', required: false, default: '' }
+      notes: { description: 'Ghi chú cho người viết', required: false, default: '' }
+      requested_by: { description: 'Email người gọi', required: false, default: '' }
+permissions:
+  contents: write
+concurrency:
+  group: cusi-ai-article
+  cancel-in-progress: false
+jobs:
+  write:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: pdminhvan-cmyk/cusiminhvan-corpus
+          token: ${{ secrets.CORPUS_TOKEN }}
+          path: corpus
+          sparse-checkout: |
+            kit/tools
+            corpus/mn
+            check-coverage.mjs
+            CONVENTIONS.md
+            ARTICLE-SPEC.md
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Viet + lint + soat
+        env:
+          SLUG: ${{ inputs.slug }}
+          TOPIC: ${{ inputs.topic }}
+          KEYWORD: ${{ inputs.keyword }}
+          NOTES: ${{ inputs.notes }}
+          JOB_ID: ${{ inputs.job_id }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
+          CORPUS_DIR: corpus
+          OUT_DIR: ai-out
+        run: node admin/ai/write-article.mjs
+      - name: Anh hero
+        env:
+          SLUG: ${{ inputs.slug }}
+        run: |
+          npm ci --no-audit --no-fund
+          node tools/gen-hero.mjs
+          # chi giu hero cua bai moi; tra lai moi file khac gen-hero co the da cham
+          img=$(grep -m1 '^heroImage:' "automation/queue/seo/$SLUG.md" | sed -E 's/^heroImage:[[:space:]]*"?([^"]*)"?.*/\1/')
+          cp "automation/queue/seo/$SLUG.md" /tmp/new.md
+          cp automation/queue/PLAN.csv /tmp/PLAN.csv
+          [ -n "$img" ] && cp "public$img" /tmp/hero.img || true
+          git checkout -- . && git clean -fdq -- public src automation/queue/seo
+          cp /tmp/new.md "automation/queue/seo/$SLUG.md"
+          cp /tmp/PLAN.csv automation/queue/PLAN.csv
+          [ -n "$img" ] && cp /tmp/hero.img "public$img" || echo "::warning::khong tao duoc hero"
+          echo "HERO=$img" >> "$GITHUB_ENV"
+      - name: Commit vao hang doi (khong deploy)
+        env:
+          SLUG: ${{ inputs.slug }}
+        run: |
+          git config user.name cusi-ai-bot
+          git config user.email bot@cusiminhvan.com
+          git add "automation/queue/seo/$SLUG.md" automation/queue/PLAN.csv
+          [ -n "$HERO" ] && git add "public$HERO"
+          git commit -m "ai: bai hang doi $SLUG (job ${{ inputs.job_id }}, Gemini viet + Claude soat)"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push origin HEAD:main && exit 0; sleep 5; done; exit 1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ai-${{ inputs.slug }}
+          path: ai-out
+          retention-days: 14
+      - name: Telegram
+        if: always()
+        env:
+          TG: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          CHAT: ${{ secrets.TELEGRAM_CHAT_ID }}
+          ST: ${{ job.status }}
+        run: |
+          [ -z "$TG" ] && exit 0
+          curl -s -o /dev/null "https://api.telegram.org/bot$TG/sendMessage" --data-urlencode "chat_id=$CHAT" \
+            --data-urlencode "text=cusi AI: ${{ inputs.slug }} -> $ST. ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

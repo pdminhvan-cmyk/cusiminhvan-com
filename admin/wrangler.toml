@@ -1,0 +1,15 @@
+# cusi-admin — Cloudflare Worker. CHỈ deploy qua GitHub Actions (.github/workflows/deploy-admin.yml).
+# KHÔNG chạy wrangler trên máy. Không liên quan tới Pages project cusiminhvan-com (site).
+name = "cusi-admin"
+main = "src/worker.js"
+compatibility_date = "2025-09-01"
+workers_dev = false          # không mở *.workers.dev (đường vòng qua Access)
+preview_urls = false
+routes = [{ pattern = "admin.cusiminhvan.com", custom_domain = true }]
+
+[vars]
+GH_OWNER = "pdminhvan-cmyk"
+GH_REPO = "cusiminhvan-com"
+GH_BRANCH = "main"
+# ACCESS_TEAM_DOMAIN, ACCESS_AUD, ADMIN_EMAILS: truyền bằng --var từ GitHub Variables (xem workflow)
+# GITHUB_TOKEN: Worker secret (từ GitHub secret ADMIN_GH_TOKEN)
