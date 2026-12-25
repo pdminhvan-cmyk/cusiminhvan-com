@@ -39,7 +39,7 @@ const LOCK = path.join(ROOT, '_deploy.lock');
 
 // auth git: fetch/pull tu URL co PAT (repo private), KHONG luu PAT vao .git/config, KHONG treo hoi mat khau
 const GH_USER = process.env.GITHUB_USER, GH_PAT = process.env.GITHUB_PAT;
-const GH_REPO = 'github.com/vuaivn/cusiminhvan-com.git';
+const GH_REPO = 'github.com/pdminhvan-cmyk/cusiminhvan-com.git';
 const GH_AUTH = (GH_USER && GH_PAT) ? `https://${GH_USER}:${GH_PAT}@${GH_REPO}` : `https://${GH_REPO}`;
 // che PAT khoi log (token van trong list rotate, nhung khong in ra)
 const maskTok = (x) => { let o = String(x ?? ''); for (const t of [GH_PAT, process.env.CLOUDFLARE_API_TOKEN]) if (t) o = o.split(t).join('***'); return o.replace(/(gh[pousr]_|github_pat_)[A-Za-z0-9_]+/g, '$1***').replace(/(https?:\/\/[^\s:@\/]+:)[^\s@\/]+@/g, '$1***@'); };
